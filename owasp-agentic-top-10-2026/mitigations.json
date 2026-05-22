@@ -1,0 +1,2251 @@
+{
+  "mitigations": [
+    {
+      "id": "ASI01-M1",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 9,
+        "page_end": 11,
+        "section": "ASI01: Agent Goal Hijack"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI01",
+        "source_category_name": "Agent Goal Hijack"
+      },
+      "title": "Treat all natural-language inputs as untrusted",
+      "description": "Route user-provided text, uploaded documents, and retrieved content through the same input-validation and prompt-injection safeguards defined in LLM01:2025 before they can influence goal selection, planning, or tool calls.",
+      "control_family": [
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI01-M2",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 9,
+        "page_end": 11,
+        "section": "ASI01: Agent Goal Hijack"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI01",
+        "source_category_name": "Agent Goal Hijack"
+      },
+      "title": "Least privilege for agent tools and human approval for goal-changing actions",
+      "description": "Minimize the impact of goal hijacking by enforcing least privilege for agent tools and requiring human approval for high-impact or goal-changing actions.",
+      "control_family": [
+        "least-privilege / least-agency",
+        "human approval for sensitive actions"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI01-M3",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 9,
+        "page_end": 11,
+        "section": "ASI01: Agent Goal Hijack"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI01",
+        "source_category_name": "Agent Goal Hijack"
+      },
+      "title": "Lock and auditable system prompts",
+      "description": "Define and lock agent system prompts so that goal priorities and permitted actions are explicit and auditable. Changes in goals or reward definitions must go through configuration management and human approval.",
+      "control_family": [
+        "human approval for sensitive actions",
+        "audit logging and telemetry"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI01-M4",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 9,
+        "page_end": 11,
+        "section": "ASI01: Agent Goal Hijack"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI01",
+        "source_category_name": "Agent Goal Hijack"
+      },
+      "title": "Runtime user-intent and agent-intent validation",
+      "description": "At run time, validate both user intent and agent intent before executing goal-changing or high-impact actions. Require confirmation - via human approval, policy engine, or platform guardrails - whenever the agent proposes actions that deviate from the original task or scope. Pause or block execution on any unexpected goal shift, surface the deviation for review, and record it for audit.",
+      "control_family": [
+        "human approval for sensitive actions",
+        "audit logging and telemetry",
+        "policy enforcement",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI01-M5",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 9,
+        "page_end": 11,
+        "section": "ASI01: Agent Goal Hijack"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI01",
+        "source_category_name": "Agent Goal Hijack"
+      },
+      "title": "Intent capsule pattern",
+      "description": "When building agents, evaluate use of 'intent capsule', an emerging pattern to bind the declared goal, constraints, and context to each execution cycle in a signed envelope, restricting run-time use.",
+      "control_family": [
+        "supply chain / provenance",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI01-M6",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 9,
+        "page_end": 11,
+        "section": "ASI01: Agent Goal Hijack"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI01",
+        "source_category_name": "Agent Goal Hijack"
+      },
+      "title": "Sanitize and validate connected data sources",
+      "description": "Sanitize and validate any connected data source - including RAG inputs, emails, calendar invites, uploaded files, external APIs, browsing output, and peer-agent messages - using CDR, prompt-carrier detection, and content filtering before the data can influence agent goals or actions.",
+      "control_family": [
+        "general agent governance"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI01-M7",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 9,
+        "page_end": 11,
+        "section": "ASI01: Agent Goal Hijack"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI01",
+        "source_category_name": "Agent Goal Hijack"
+      },
+      "title": "Comprehensive logging and behavioral baseline monitoring",
+      "description": "Maintain comprehensive logging and continuous monitoring of agent activity, establishing a behavioral baseline that includes goal state, tool-use patterns, and invariant properties. Track a stable identifier for the active goal where feasible, and alert on any deviations so that unauthorized goal drift is immediately visible in operations.",
+      "control_family": [
+        "audit logging and telemetry"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI01-M8",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 9,
+        "page_end": 11,
+        "section": "ASI01: Agent Goal Hijack"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI01",
+        "source_category_name": "Agent Goal Hijack"
+      },
+      "title": "Periodic red-team tests for goal override",
+      "description": "Conduct periodic red-team tests simulating goal override and verify rollback effectiveness.",
+      "control_family": [
+        "red team / adversarial test",
+        "containment / kill switch"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI01-M9",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 9,
+        "page_end": 11,
+        "section": "ASI01: Agent Goal Hijack"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI01",
+        "source_category_name": "Agent Goal Hijack"
+      },
+      "title": "Integrate agents into Insider Threat Program",
+      "description": "Incorporate AI Agents into the established Insider Threat Program to monitor any insider prompts intended to get access to sensitive data or to alter the agent behavior and allow for investigation in case of outlier activity.",
+      "control_family": [
+        "audit logging and telemetry",
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI02-M1",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 12,
+        "page_end": 14,
+        "section": "ASI02: Tool Misuse and Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI02",
+        "source_category_name": "Tool Misuse and Exploitation"
+      },
+      "title": "Least Agency and Least Privilege for Tools",
+      "description": "Define per-tool least-privilege profiles (scopes, maximum rate, and egress allowlists) and restrict agentic tool functionality and each tool's permissions and data scope to those profiles - e.g., read-only queries for databases, no send/delete rights for email summarizers, and minimal CRUD operations when exposing APIs. Express these profiles as IAM or authorization policy stanzas attached to each tool.",
+      "control_family": [
+        "least-privilege / least-agency",
+        "policy enforcement",
+        "egress / network controls",
+        "rate limiting / budget",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI02-M2",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 12,
+        "page_end": 14,
+        "section": "ASI02: Tool Misuse and Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI02",
+        "source_category_name": "Tool Misuse and Exploitation"
+      },
+      "title": "Action-Level Authentication and Approval",
+      "description": "Require explicit authentication for each tool invocation and human confirmation for high-impact or destructive actions (delete, transfer, publish). Display a pre-execution plan or dry-run diff before final approval.",
+      "control_family": [
+        "human approval for sensitive actions"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI02-M3",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 12,
+        "page_end": 14,
+        "section": "ASI02: Tool Misuse and Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI02",
+        "source_category_name": "Tool Misuse and Exploitation"
+      },
+      "title": "Execution Sandboxes and Egress Controls",
+      "description": "Run tool or code execution in isolated sandboxes. Enforce outbound allowlists and deny all non-approved network destinations.",
+      "control_family": [
+        "isolation / sandboxing",
+        "egress / network controls"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI02-M4",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 12,
+        "page_end": 14,
+        "section": "ASI02: Tool Misuse and Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI02",
+        "source_category_name": "Tool Misuse and Exploitation"
+      },
+      "title": "Policy Enforcement Middleware (Intent Gate)",
+      "description": "Treat LLM or planner outputs as untrusted. A pre-execution Policy Enforcement Point (PEP/PDP) validates intent and arguments, enforces schemas and rate limits, issues short-lived credentials, and revokes or audits on drift.",
+      "control_family": [
+        "least-privilege / least-agency",
+        "audit logging and telemetry",
+        "policy enforcement",
+        "rate limiting / budget",
+        "intent / schema validation",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI02-M5",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 12,
+        "page_end": 14,
+        "section": "ASI02: Tool Misuse and Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI02",
+        "source_category_name": "Tool Misuse and Exploitation"
+      },
+      "title": "Adaptive Tool Budgeting",
+      "description": "Apply usage ceilings (cost, rate, or token budgets) with automatic revocation or throttling when exceeded.",
+      "control_family": [
+        "rate limiting / budget",
+        "identity and access management",
+        "containment / kill switch"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI02-M6",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 12,
+        "page_end": 14,
+        "section": "ASI02: Tool Misuse and Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI02",
+        "source_category_name": "Tool Misuse and Exploitation"
+      },
+      "title": "Just-in-Time and Ephemeral Access",
+      "description": "Grant temporary credentials or API tokens that expire immediately after use. Bind keys to specific user sessions to prevent lateral abuse.",
+      "control_family": [
+        "memory scoping / retention",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI02-M7",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 12,
+        "page_end": 14,
+        "section": "ASI02: Tool Misuse and Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI02",
+        "source_category_name": "Tool Misuse and Exploitation"
+      },
+      "title": "Semantic and Identity Validation (Semantic Firewalls)",
+      "description": "Enforce fully qualified tool names and version pins to avoid tool alias collisions or typo-squatted tools; validate the intended semantics of tool calls (e.g., query type or category) rather than relying on syntax alone. Fail closed on ambiguous resolution and prompt for user disambiguation.",
+      "control_family": [
+        "intent / schema validation",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI02-M8",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 12,
+        "page_end": 14,
+        "section": "ASI02: Tool Misuse and Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI02",
+        "source_category_name": "Tool Misuse and Exploitation"
+      },
+      "title": "Logging, Monitoring, and Drift Detection",
+      "description": "Maintain immutable logs of all tool invocations and parameter changes. Continuously monitor for anomalous execution rates, unusual tool-chaining patterns (e.g., DB read followed by external transfer), and policy violations.",
+      "control_family": [
+        "audit logging and telemetry",
+        "policy enforcement",
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI03-M1",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 15,
+        "page_end": 17,
+        "section": "ASI03: Identity and Privilege Abuse"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI03",
+        "source_category_name": "Identity and Privilege Abuse"
+      },
+      "title": "Enforce Task-Scoped, Time-Bound Permissions",
+      "description": "Issue short-lived, narrowly scoped tokens per task and cap rights with permission boundaries - using per-agent identities and short-lived credentials (e.g., mTLS certificates or scoped tokens) - to limit blast radius, block delegated-abuse and maintenance-window attacks, and mitigate un-scoped inheritance, orphaned privileges, and reflection-loop elevation.",
+      "control_family": [
+        "least-privilege / least-agency",
+        "supply chain / provenance",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI03-M2",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 15,
+        "page_end": 17,
+        "section": "ASI03: Identity and Privilege Abuse"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI03",
+        "source_category_name": "Identity and Privilege Abuse"
+      },
+      "title": "Isolate Agent Identities and Contexts",
+      "description": "Run per-session sandboxes with separated permissions and memory, wiping state between tasks to prevent Memory-Based Escalation and reduce Cross-Repository Data Exfiltration.",
+      "control_family": [
+        "isolation / sandboxing",
+        "memory scoping / retention",
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI03-M3",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 15,
+        "page_end": 17,
+        "section": "ASI03: Identity and Privilege Abuse"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI03",
+        "source_category_name": "Identity and Privilege Abuse"
+      },
+      "title": "Mandate Per-Action Authorization",
+      "description": "Re-verify each privileged step with a centralized policy engine that checks external data, stopping Cross-Agent Trust Exploitation and Reflection Loop Elevation.",
+      "control_family": [
+        "policy enforcement"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI03-M4",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 15,
+        "page_end": 17,
+        "section": "ASI03: Identity and Privilege Abuse"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI03",
+        "source_category_name": "Identity and Privilege Abuse"
+      },
+      "title": "Apply Human-in-the-Loop for Privilege Escalation",
+      "description": "Require human approval for high-privilege or irreversible actions to provide a safety net that would stop Memory-Based Escalation, Cross-Agent Trust Exploitation, and Maintenance Window attacks.",
+      "control_family": [
+        "human approval for sensitive actions",
+        "memory scoping / retention"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI03-M5",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 15,
+        "page_end": 17,
+        "section": "ASI03: Identity and Privilege Abuse"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI03",
+        "source_category_name": "Identity and Privilege Abuse"
+      },
+      "title": "Define Intent",
+      "description": "Bind OAuth tokens to a signed intent that includes subject, audience, purpose, and session. Reject any token use where the bound intent doesn't match the current request.",
+      "control_family": [
+        "supply chain / provenance",
+        "intent / schema validation",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI03-M6",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 15,
+        "page_end": 17,
+        "section": "ASI03: Identity and Privilege Abuse"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI03",
+        "source_category_name": "Identity and Privilege Abuse"
+      },
+      "title": "Evaluate Agentic Identity Management Platforms",
+      "description": "Major platforms integrate agents into their identity and access management systems, treating them as managed non-human identities with scoped credentials, audit trails, and lifecycle controls. Examples include Microsoft Entra, AWS Bedrock Agents, Salesforce Agentforce, Workday's Agentic System of Record (ASOR) model, and similar emerging patterns in Google Vertex AI.",
+      "control_family": [
+        "least-privilege / least-agency",
+        "audit logging and telemetry",
+        "rate limiting / budget",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI03-M7",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 15,
+        "page_end": 17,
+        "section": "ASI03: Identity and Privilege Abuse"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI03",
+        "source_category_name": "Identity and Privilege Abuse"
+      },
+      "title": "Bind permissions to subject, resource, purpose, and duration",
+      "description": "Require re-authentication on context switch. Prevent privilege inheritance across agents unless the original intent is re-validated. Include automated revocation on idle or anomaly.",
+      "control_family": [
+        "intent / schema validation",
+        "containment / kill switch"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI03-M8",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 15,
+        "page_end": 17,
+        "section": "ASI03: Identity and Privilege Abuse"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI03",
+        "source_category_name": "Identity and Privilege Abuse"
+      },
+      "title": "Detect Delegated and Transitive Permissions",
+      "description": "Monitor when an agent gains new permissions indirectly through delegation chains. Flag cases where a low-privilege agent inherits or is handed higher-privilege scopes during multi-agent workflows.",
+      "control_family": [
+        "audit logging and telemetry"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI03-M9",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 15,
+        "page_end": 17,
+        "section": "ASI03: Identity and Privilege Abuse"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI03",
+        "source_category_name": "Identity and Privilege Abuse"
+      },
+      "title": "Detect abnormal cross-agent privilege elevation and device-code phishing",
+      "description": "Detect abnormal cross-agent privilege elevation and device-code style phishing flows by monitoring when agents request new scopes or reuse tokens outside their original, signed intent.",
+      "control_family": [
+        "audit logging and telemetry",
+        "supply chain / provenance",
+        "intent / schema validation",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI04-M1",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 18,
+        "page_end": 20,
+        "section": "ASI04: Agentic Supply Chain Vulnerabilities"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI04",
+        "source_category_name": "Agentic Supply Chain Vulnerabilities"
+      },
+      "title": "Provenance and SBOMs / AIBOMs",
+      "description": "Sign and attest manifests, prompts, and tool definitions; require and operationalize SBOMs, AIBOMs with periodic attestations; maintain inventory of AI components; use curated registries and block untrusted sources.",
+      "control_family": [
+        "supply chain / provenance",
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI04-M2",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 18,
+        "page_end": 20,
+        "section": "ASI04: Agentic Supply Chain Vulnerabilities"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI04",
+        "source_category_name": "Agentic Supply Chain Vulnerabilities"
+      },
+      "title": "Dependency gatekeeping",
+      "description": "Allowlist and pin; scan for typosquats (PyPI, npm, LangChain, LlamaIndex); verify provenance before install or activation; auto-reject unsigned or unverified.",
+      "control_family": [
+        "supply chain / provenance",
+        "egress / network controls"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI04-M3",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 18,
+        "page_end": 20,
+        "section": "ASI04: Agentic Supply Chain Vulnerabilities"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI04",
+        "source_category_name": "Agentic Supply Chain Vulnerabilities"
+      },
+      "title": "Containment and builds",
+      "description": "Run sensitive agents in sandboxed containers with strict network or syscall limits; require reproducible builds.",
+      "control_family": [
+        "isolation / sandboxing",
+        "egress / network controls"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI04-M4",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 18,
+        "page_end": 20,
+        "section": "ASI04: Agentic Supply Chain Vulnerabilities"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI04",
+        "source_category_name": "Agentic Supply Chain Vulnerabilities"
+      },
+      "title": "Secure prompts and memory",
+      "description": "Put prompts, orchestration scripts, and memory schemas under version control with peer review; scan for anomalies.",
+      "control_family": [
+        "memory scoping / retention",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI04-M5",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 18,
+        "page_end": 20,
+        "section": "ASI04: Agentic Supply Chain Vulnerabilities"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI04",
+        "source_category_name": "Agentic Supply Chain Vulnerabilities"
+      },
+      "title": "Inter-agent security",
+      "description": "Enforce mutual auth and attestation via PKI and mTLS; no open registration; sign and verify all inter-agent messages.",
+      "control_family": [
+        "supply chain / provenance"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI04-M6",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 18,
+        "page_end": 20,
+        "section": "ASI04: Agentic Supply Chain Vulnerabilities"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI04",
+        "source_category_name": "Agentic Supply Chain Vulnerabilities"
+      },
+      "title": "Continuous validation and monitoring",
+      "description": "Re-check signatures, hashes, and SBOMs (incl. AIBOMs) at runtime; monitor behavior, privilege use, lineage, and inter-module telemetry for anomalies.",
+      "control_family": [
+        "audit logging and telemetry",
+        "supply chain / provenance",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI04-M7",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 18,
+        "page_end": 20,
+        "section": "ASI04: Agentic Supply Chain Vulnerabilities"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI04",
+        "source_category_name": "Agentic Supply Chain Vulnerabilities"
+      },
+      "title": "Pinning",
+      "description": "Pin prompts, tools, and configs by content hash and commit ID. Require staged rollout with differential tests and auto-rollback on hash drift or behavioral change.",
+      "control_family": [
+        "containment / kill switch"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI04-M8",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 18,
+        "page_end": 20,
+        "section": "ASI04: Agentic Supply Chain Vulnerabilities"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI04",
+        "source_category_name": "Agentic Supply Chain Vulnerabilities"
+      },
+      "title": "Supply chain kill switch",
+      "description": "Implement emergency revocation mechanisms that can instantly disable specific tools, prompts, or agent connections across all deployments when a compromise is detected, preventing further cascading damage.",
+      "control_family": [
+        "containment / kill switch"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI04-M9",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 18,
+        "page_end": 20,
+        "section": "ASI04: Agentic Supply Chain Vulnerabilities"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI04",
+        "source_category_name": "Agentic Supply Chain Vulnerabilities"
+      },
+      "title": "Zero-trust security model in application design",
+      "description": "Design system with security fault tolerance that assumes failure or exploitation of LLM or agentic function components.",
+      "control_family": [
+        "supply chain / provenance"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI05-M1",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 21,
+        "page_end": 23,
+        "section": "ASI05: Unexpected Code Execution (RCE)"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI05",
+        "source_category_name": "Unexpected Code Execution (RCE)"
+      },
+      "title": "Follow LLM05:2025 mitigations - input validation and output encoding",
+      "description": "Follow the mitigations of LLM05:2025 Improper Output Handling with input validation and output encoding to sanitize agent-generated code.",
+      "control_family": [
+        "rate limiting / budget",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI05-M2",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 21,
+        "page_end": 23,
+        "section": "ASI05: Unexpected Code Execution (RCE)"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI05",
+        "source_category_name": "Unexpected Code Execution (RCE)"
+      },
+      "title": "Prevent direct agent-to-production - vibe coding gates",
+      "description": "Prevent direct agent-to-production systems and operationalize use of vibe coding systems with pre-production checks: including the guidelines of this entry with security evaluations, adversarial unit tests and detection of unsafe memory evaluators.",
+      "control_family": [
+        "memory scoping / retention"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI05-M3",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 21,
+        "page_end": 23,
+        "section": "ASI05: Unexpected Code Execution (RCE)"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI05",
+        "source_category_name": "Unexpected Code Execution (RCE)"
+      },
+      "title": "Ban eval in production agents",
+      "description": "Require safe interpreters and taint-tracking on generated code.",
+      "control_family": [
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI05-M4",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 21,
+        "page_end": 23,
+        "section": "ASI05: Unexpected Code Execution (RCE)"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI05",
+        "source_category_name": "Unexpected Code Execution (RCE)"
+      },
+      "title": "Execution environment security",
+      "description": "Never run as root. Run code in sandboxed containers with strict limits including network access; lint and block known-vulnerable packages and use framework sandboxes like mcp-run-python. Where possible, restrict filesystem access to a dedicated working directory and log file diffs for critical paths.",
+      "control_family": [
+        "isolation / sandboxing",
+        "audit logging and telemetry",
+        "egress / network controls"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI05-M5",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 21,
+        "page_end": 23,
+        "section": "ASI05: Unexpected Code Execution (RCE)"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI05",
+        "source_category_name": "Unexpected Code Execution (RCE)"
+      },
+      "title": "Architecture and design - per-session isolation",
+      "description": "Isolate per-session environments with permission boundaries; apply least privilege; fail secure by default; separate code generation from execution with validation gates.",
+      "control_family": [
+        "least-privilege / least-agency",
+        "isolation / sandboxing",
+        "supply chain / provenance",
+        "rate limiting / budget",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI05-M6",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 21,
+        "page_end": 23,
+        "section": "ASI05: Unexpected Code Execution (RCE)"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI05",
+        "source_category_name": "Unexpected Code Execution (RCE)"
+      },
+      "title": "Access control and approvals",
+      "description": "Require human approval for elevated runs; keep an allowlist for auto-execution under version control; enforce role and action-based controls.",
+      "control_family": [
+        "human approval for sensitive actions",
+        "egress / network controls"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI05-M7",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 21,
+        "page_end": 23,
+        "section": "ASI05: Unexpected Code Execution (RCE)"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI05",
+        "source_category_name": "Unexpected Code Execution (RCE)"
+      },
+      "title": "Code analysis and monitoring",
+      "description": "Do static scans before execution; enable runtime monitoring; watch for prompt-injection patterns; log and audit all generation and runs.",
+      "control_family": [
+        "audit logging and telemetry"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI06-M1",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 24,
+        "page_end": 26,
+        "section": "ASI06: Memory & Context Poisoning"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI06",
+        "source_category_name": "Memory & Context Poisoning"
+      },
+      "title": "Baseline data protection",
+      "description": "Encryption in transit and at rest combined with least-privilege access.",
+      "control_family": [
+        "least-privilege / least-agency"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI06-M2",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 24,
+        "page_end": 26,
+        "section": "ASI06: Memory & Context Poisoning"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI06",
+        "source_category_name": "Memory & Context Poisoning"
+      },
+      "title": "Content validation",
+      "description": "Scan all new memory writes and model outputs (rules + AI) for malicious or sensitive content before commit.",
+      "control_family": [
+        "memory scoping / retention",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI06-M3",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 24,
+        "page_end": 26,
+        "section": "ASI06: Memory & Context Poisoning"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI06",
+        "source_category_name": "Memory & Context Poisoning"
+      },
+      "title": "Memory segmentation",
+      "description": "Isolate user sessions and domain contexts to prevent knowledge and sensitive data leakage.",
+      "control_family": [
+        "isolation / sandboxing",
+        "memory scoping / retention"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI06-M4",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 24,
+        "page_end": 26,
+        "section": "ASI06: Memory & Context Poisoning"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI06",
+        "source_category_name": "Memory & Context Poisoning"
+      },
+      "title": "Access and retention",
+      "description": "Allow only authenticated, curated sources; enforce context-aware access per task; minimize retention by data sensitivity.",
+      "control_family": [
+        "memory scoping / retention",
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI06-M5",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 24,
+        "page_end": 26,
+        "section": "ASI06: Memory & Context Poisoning"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI06",
+        "source_category_name": "Memory & Context Poisoning"
+      },
+      "title": "Provenance and anomalies",
+      "description": "Require source attribution and detect suspicious updates or frequencies.",
+      "control_family": [
+        "supply chain / provenance"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI06-M6",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 24,
+        "page_end": 26,
+        "section": "ASI06: Memory & Context Poisoning"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI06",
+        "source_category_name": "Memory & Context Poisoning"
+      },
+      "title": "Prevent automatic re-ingestion of agent's own outputs",
+      "description": "Prevent automatic re-ingestion of an agent's own generated outputs into trusted memory to avoid self-reinforcing contamination or 'bootstrap poisoning.'",
+      "control_family": [
+        "memory scoping / retention",
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI06-M7",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 24,
+        "page_end": 26,
+        "section": "ASI06: Memory & Context Poisoning"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI06",
+        "source_category_name": "Memory & Context Poisoning"
+      },
+      "title": "Resilience and verification",
+      "description": "Perform adversarial tests, use snapshots/rollback and version control, and require human review for high-risk actions. For shared vector or memory stores, use per-tenant namespaces and trust scores for entries, decaying or expiring unverified memory over time and supporting rollback/quarantine for suspected poisoning.",
+      "control_family": [
+        "human approval for sensitive actions",
+        "memory scoping / retention",
+        "red team / adversarial test",
+        "containment / kill switch"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI06-M8",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 24,
+        "page_end": 26,
+        "section": "ASI06: Memory & Context Poisoning"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI06",
+        "source_category_name": "Memory & Context Poisoning"
+      },
+      "title": "Expire unverified memory",
+      "description": "Expire unverified memory to limit poison persistence.",
+      "control_family": [
+        "memory scoping / retention"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI06-M9",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 24,
+        "page_end": 26,
+        "section": "ASI06: Memory & Context Poisoning"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI06",
+        "source_category_name": "Memory & Context Poisoning"
+      },
+      "title": "Weight retrieval by trust and tenancy",
+      "description": "Require two factors to surface high-impact memory (e.g., provenance score plus human-verified tag) and decay low-trust entries over time.",
+      "control_family": [
+        "supply chain / provenance",
+        "memory scoping / retention"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI07-M1",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 27,
+        "page_end": 29,
+        "section": "ASI07: Insecure Inter-Agent Communication"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI07",
+        "source_category_name": "Insecure Inter-Agent Communication"
+      },
+      "title": "Secure agent channels",
+      "description": "Use end-to-end encryption with per-agent credentials and mutual authentication. Enforce PKI certificate pinning, forward secrecy, and regular protocol reviews to prevent interception or spoofing.",
+      "control_family": [
+        "supply chain / provenance",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI07-M2",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 27,
+        "page_end": 29,
+        "section": "ASI07: Insecure Inter-Agent Communication"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI07",
+        "source_category_name": "Insecure Inter-Agent Communication"
+      },
+      "title": "Message integrity and semantic protection",
+      "description": "Digitally sign messages, hash both payload and context, and validate for hidden or modified natural-language instructions. Apply natural-language-aware sanitization and intent-diffing to detect goal/parameter tampering or hidden instructions.",
+      "control_family": [
+        "supply chain / provenance",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI07-M3",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 27,
+        "page_end": 29,
+        "section": "ASI07: Insecure Inter-Agent Communication"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI07",
+        "source_category_name": "Insecure Inter-Agent Communication"
+      },
+      "title": "Agent-aware anti-replay",
+      "description": "Protect all exchanges with nonces, session identifiers, and timestamps tied to task windows. Maintain short-term message fingerprints or state hashes to detect cross-context replays.",
+      "control_family": [
+        "general agent governance"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI07-M4",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 27,
+        "page_end": 29,
+        "section": "ASI07: Insecure Inter-Agent Communication"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI07",
+        "source_category_name": "Insecure Inter-Agent Communication"
+      },
+      "title": "Protocol and capability security",
+      "description": "Disable weak or legacy communication modes. Require agent-specific trust negotiation and bind protocol authentication to agent identity. Enforce version and capability policies at gateways or middleware.",
+      "control_family": [
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI07-M5",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 27,
+        "page_end": 29,
+        "section": "ASI07: Insecure Inter-Agent Communication"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI07",
+        "source_category_name": "Insecure Inter-Agent Communication"
+      },
+      "title": "Limit metadata-based inference",
+      "description": "Reduce the attack surface for traffic analysis by using fixed-size or padded messages where feasible, smoothing communication rates, and avoiding deterministic communication schedules. These lightweight measures make it harder for attackers to infer agent roles or decision cycles from metadata alone.",
+      "control_family": [
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI07-M6",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 27,
+        "page_end": 29,
+        "section": "ASI07: Insecure Inter-Agent Communication"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI07",
+        "source_category_name": "Insecure Inter-Agent Communication"
+      },
+      "title": "Protocol pinning and version enforcement",
+      "description": "Define and enforce allowed protocol versions (e.g., MCP, A2A, gRPC). Reject downgrade attempts or unrecognized schemas and validate that both peers advertise matching capability and version fingerprints.",
+      "control_family": [
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI07-M7",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 27,
+        "page_end": 29,
+        "section": "ASI07: Insecure Inter-Agent Communication"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI07",
+        "source_category_name": "Insecure Inter-Agent Communication"
+      },
+      "title": "Discovery and routing protection",
+      "description": "Authenticate all discovery and coordination messages using cryptographic identity. Secure directories with access controls and verified reputations, validate identity and intent end-to-end, and monitor for anomalous routing flows.",
+      "control_family": [
+        "audit logging and telemetry",
+        "intent / schema validation",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI07-M8",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 27,
+        "page_end": 29,
+        "section": "ASI07: Insecure Inter-Agent Communication"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI07",
+        "source_category_name": "Insecure Inter-Agent Communication"
+      },
+      "title": "Attested registry and agent verification",
+      "description": "Use registries or marketplaces that provide digital attestation of agent identity, provenance, and descriptor integrity. Require signed agent cards and continuous verification before accepting discovery or coordination messages. Leverage PKI trusted root certificate registries to enable robust agent verification.",
+      "control_family": [
+        "supply chain / provenance",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI07-M9",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 27,
+        "page_end": 29,
+        "section": "ASI07: Insecure Inter-Agent Communication"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI07",
+        "source_category_name": "Insecure Inter-Agent Communication"
+      },
+      "title": "Typed contracts and schema validation",
+      "description": "Use versioned, typed message schemas with explicit per-message audiences. Reject messages that fail validation or attempt schema down-conversion without declared compatibility. Mitigations focus on integrity, provenance, and controlled communication patterns rather than attempting full semantic alignment.",
+      "control_family": [
+        "supply chain / provenance",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI08-M1",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 30,
+        "page_end": 32,
+        "section": "ASI08: Cascading Failures"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI08",
+        "source_category_name": "Cascading Failures"
+      },
+      "title": "Zero-trust model with fault tolerance",
+      "description": "Design system with fault tolerance that assumes availability failure of LLM, agentic function components, and external sources.",
+      "control_family": [
+        "supply chain / provenance"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI08-M2",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 30,
+        "page_end": 32,
+        "section": "ASI08: Cascading Failures"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI08",
+        "source_category_name": "Cascading Failures"
+      },
+      "title": "Isolation and trust boundaries",
+      "description": "Sandbox agents, least privilege, network segmentation, scoped APIs, and mutual auth to contain failure propagation.",
+      "control_family": [
+        "least-privilege / least-agency",
+        "isolation / sandboxing",
+        "egress / network controls"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI08-M3",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 30,
+        "page_end": 32,
+        "section": "ASI08: Cascading Failures"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI08",
+        "source_category_name": "Cascading Failures"
+      },
+      "title": "JIT, one-time tool access with runtime checks",
+      "description": "Issue short-lived, task-scoped credentials for each agent run and validate every high-impact tool invocation against a policy-as-code rule before executing it. This ensures a compromised or drifting agent cannot trigger chain reactions across other agents or systems.",
+      "control_family": [
+        "least-privilege / least-agency",
+        "policy enforcement",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI08-M4",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 30,
+        "page_end": 32,
+        "section": "ASI08: Cascading Failures"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI08",
+        "source_category_name": "Cascading Failures"
+      },
+      "title": "Independent policy enforcement",
+      "description": "Separate planning and execution via an external policy engine to prevent corrupt planning from triggering harmful actions.",
+      "control_family": [
+        "policy enforcement",
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI08-M5",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 30,
+        "page_end": 32,
+        "section": "ASI08: Cascading Failures"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI08",
+        "source_category_name": "Cascading Failures"
+      },
+      "title": "Output validation and human gates",
+      "description": "Checkpoints, governance agents, or human review for high risk before agent outputs are propagated downstream.",
+      "control_family": [
+        "human approval for sensitive actions",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI08-M6",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 30,
+        "page_end": 32,
+        "section": "ASI08: Cascading Failures"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI08",
+        "source_category_name": "Cascading Failures"
+      },
+      "title": "Rate limiting and monitoring",
+      "description": "Detect fast-spreading commands and throttle or pause on anomalies.",
+      "control_family": [
+        "audit logging and telemetry",
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI08-M7",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 30,
+        "page_end": 32,
+        "section": "ASI08: Cascading Failures"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI08",
+        "source_category_name": "Cascading Failures"
+      },
+      "title": "Blast-radius guardrails",
+      "description": "Implement blast-radius guardrails such as quotas, progress caps, and circuit breakers between planner and executor.",
+      "control_family": [
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI08-M8",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 30,
+        "page_end": 32,
+        "section": "ASI08: Cascading Failures"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI08",
+        "source_category_name": "Cascading Failures"
+      },
+      "title": "Behavioral and governance drift detection",
+      "description": "Track decisions vs baselines and alignment; flag gradual degradation.",
+      "control_family": [
+        "general agent governance"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI08-M9",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 30,
+        "page_end": 32,
+        "section": "ASI08: Cascading Failures"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI08",
+        "source_category_name": "Cascading Failures"
+      },
+      "title": "Digital twin replay and policy gating",
+      "description": "Re-run the last week's recorded agent actions in an isolated clone of the production environment to test whether the same sequence would trigger cascading failures. Gate any policy expansion on these replay tests passing predefined blast-radius caps before deployment.",
+      "control_family": [
+        "isolation / sandboxing",
+        "policy enforcement"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI08-M10",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 30,
+        "page_end": 32,
+        "section": "ASI08: Cascading Failures"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI08",
+        "source_category_name": "Cascading Failures"
+      },
+      "title": "Logging and non-repudiation",
+      "description": "Record all inter-agent messages, policy decisions, and execution outcomes in tamper-evident, time-stamped logs bound to cryptographic agent identities. Maintain lineage metadata for every propagated action to support forensic traceability, rollback validation, and accountability during cascades.",
+      "control_family": [
+        "audit logging and telemetry",
+        "policy enforcement",
+        "intent / schema validation",
+        "containment / kill switch"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI09-M1",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 33,
+        "page_end": 35,
+        "section": "ASI09: Human-Agent Trust Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI09",
+        "source_category_name": "Human-Agent Trust Exploitation"
+      },
+      "title": "Explicit confirmations",
+      "description": "Require multi-step approval or 'human in the loop' before accessing extra sensitive data or performing risky actions.",
+      "control_family": [
+        "human approval for sensitive actions"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI09-M2",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 33,
+        "page_end": 35,
+        "section": "ASI09: Human-Agent Trust Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI09",
+        "source_category_name": "Human-Agent Trust Exploitation"
+      },
+      "title": "Immutable logs",
+      "description": "Keep tamper-proof records of user queries and agent actions for audit and forensics.",
+      "control_family": [
+        "audit logging and telemetry"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI09-M3",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 33,
+        "page_end": 35,
+        "section": "ASI09: Human-Agent Trust Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI09",
+        "source_category_name": "Human-Agent Trust Exploitation"
+      },
+      "title": "Behavioral detection",
+      "description": "Monitor sensitive data being exposed in either conversations or Agentic connections, as well as risky action executions over time.",
+      "control_family": [
+        "audit logging and telemetry"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI09-M4",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 33,
+        "page_end": 35,
+        "section": "ASI09: Human-Agent Trust Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI09",
+        "source_category_name": "Human-Agent Trust Exploitation"
+      },
+      "title": "Allow reporting of suspicious interactions",
+      "description": "In user-interactive systems, provide plain-language risk summary (not model-generated rationales) and a clear option for users to flag suspicious or manipulative agent behavior, triggering automated review or a temporary lockdown of agent capabilities.",
+      "control_family": [
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI09-M5",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 33,
+        "page_end": 35,
+        "section": "ASI09: Human-Agent Trust Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI09",
+        "source_category_name": "Human-Agent Trust Exploitation"
+      },
+      "title": "Adaptive Trust Calibration",
+      "description": "Continuously adjust the level of agent autonomy and required human oversight based on contextual risk scoring. Implement confidence-weighted cues (e.g., 'low-certainty' or 'unverified source') that visually prompt users to question high-impact actions, reducing automation bias and blind approval. Develop and continuously maintain appropriate training of human personnel involved in the evolving human oversight of autonomous agentic systems.",
+      "control_family": [
+        "human approval for sensitive actions"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI09-M6",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 33,
+        "page_end": 35,
+        "section": "ASI09: Human-Agent Trust Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI09",
+        "source_category_name": "Human-Agent Trust Exploitation"
+      },
+      "title": "Content provenance and policy enforcement",
+      "description": "Attach verifiable metadata - source identifiers, timestamps, and integrity hashes - to all recommendations and external data. Enforce digital signature validation and runtime policy checks that block actions lacking trusted provenance or exceeding the agent's declared scope.",
+      "control_family": [
+        "supply chain / provenance",
+        "policy enforcement",
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI09-M7",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 33,
+        "page_end": 35,
+        "section": "ASI09: Human-Agent Trust Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI09",
+        "source_category_name": "Human-Agent Trust Exploitation"
+      },
+      "title": "Separate preview from effect",
+      "description": "Block any network or state-changing calls during preview context and display a risk badge with source provenance and expected side effects.",
+      "control_family": [
+        "supply chain / provenance",
+        "egress / network controls",
+        "rate limiting / budget"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI09-M8",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 33,
+        "page_end": 35,
+        "section": "ASI09: Human-Agent Trust Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI09",
+        "source_category_name": "Human-Agent Trust Exploitation"
+      },
+      "title": "Human-factors and UI safeguards",
+      "description": "Visually differentiate high-risk recommendations using cues such as red borders, banners, or confirmation prompts, and periodically remind users of manipulation patterns and agent limitations. Where appropriate, avoid persuasive or emotionally manipulative language in safety-critical flows.",
+      "control_family": [
+        "human approval for sensitive actions"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI09-M9",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 33,
+        "page_end": 35,
+        "section": "ASI09: Human-Agent Trust Exploitation"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI09",
+        "source_category_name": "Human-Agent Trust Exploitation"
+      },
+      "title": "Plan-divergence detection",
+      "description": "Compare agent action sequences against approved workflow baselines and alert when unusual detours, skipped validation steps, or novel tool combinations indicate possible deception or drift.",
+      "control_family": [
+        "intent / schema validation"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI10-M1",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 36,
+        "page_end": 38,
+        "section": "ASI10: Rogue Agents"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI10",
+        "source_category_name": "Rogue Agents"
+      },
+      "title": "Governance and Logging",
+      "description": "Maintain comprehensive, immutable and signed audit logs of all agent actions, tool calls, and inter-agent communication to review for stealth infiltration or unapproved delegation.",
+      "control_family": [
+        "audit logging and telemetry",
+        "supply chain / provenance"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI10-M2",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 36,
+        "page_end": 38,
+        "section": "ASI10: Rogue Agents"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI10",
+        "source_category_name": "Rogue Agents"
+      },
+      "title": "Isolation and Boundaries",
+      "description": "Assign Trust Zones with strict inter-zone communication rules and deploy restricted execution environments (e.g., container sandboxes) with API scopes based on least privilege.",
+      "control_family": [
+        "least-privilege / least-agency",
+        "isolation / sandboxing",
+        "supply chain / provenance"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI10-M3",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 36,
+        "page_end": 38,
+        "section": "ASI10: Rogue Agents"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI10",
+        "source_category_name": "Rogue Agents"
+      },
+      "title": "Monitoring and Detection",
+      "description": "Deploy behavioral detection, such as watchdog agents to validate peer behavior and outputs, focusing on detecting collusion patterns and coordinated false signals. Monitor for anomalies such as excessive or abnormal action executions.",
+      "control_family": [
+        "audit logging and telemetry",
+        "supply chain / provenance"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI10-M4",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 36,
+        "page_end": 38,
+        "section": "ASI10: Rogue Agents"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI10",
+        "source_category_name": "Rogue Agents"
+      },
+      "title": "Containment and Response",
+      "description": "Implement rapid mechanisms like kill-switches and credential revocation to instantly disable rogue agents. Quarantine suspicious agents in sandboxed environments for forensic review.",
+      "control_family": [
+        "isolation / sandboxing",
+        "identity and access management",
+        "containment / kill switch"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI10-M5",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 36,
+        "page_end": 38,
+        "section": "ASI10: Rogue Agents"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI10",
+        "source_category_name": "Rogue Agents"
+      },
+      "title": "Identity Attestation and Behavioral Integrity Enforcement",
+      "description": "Implement per-agent cryptographic identity attestation and enforce behavioral integrity baselines throughout the agent lifecycle. Attach signed behavioral manifests declaring expected capabilities, tools, and goals that are validated by orchestration services before each action. Integrate a behavioral verification layer that continuously monitors tasks for deviations from the declared manifest (e.g., unapproved tool invocations, unexpected data exfiltration attempts).",
+      "control_family": [
+        "audit logging and telemetry",
+        "supply chain / provenance",
+        "rate limiting / budget",
+        "identity and access management"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI10-M6",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 36,
+        "page_end": 38,
+        "section": "ASI10: Rogue Agents"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI10",
+        "source_category_name": "Rogue Agents"
+      },
+      "title": "Periodic behavioral attestation and hardened key management",
+      "description": "Require periodic behavioral attestation: challenge tasks, signed bill of materials for prompts and tools, and per-run ephemeral credentials with one-time audience binding. All signing and attestation mechanisms assume hardened cryptographic key management (e.g., HSM/KMS-backed keys, least-privilege access, rotation and revocation). Keys must never be directly available to agents; instead, orchestrators should mediate signing operations so that a compromised agent cannot simply exfiltrate or misuse long-lived keys.",
+      "control_family": [
+        "least-privilege / least-agency",
+        "supply chain / provenance",
+        "rate limiting / budget",
+        "identity and access management",
+        "containment / kill switch"
+      ],
+      "normalized_tags": []
+    },
+    {
+      "id": "ASI10-M7",
+      "source": {
+        "document_id": "OWASP-AGENTIC-TOP10-2026",
+        "document_title": "OWASP Top 10 For Agentic Applications 2026",
+        "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "version": "2026",
+        "publication_date": "2025-12",
+        "license": "CC BY-SA 4.0",
+        "page_start": 36,
+        "page_end": 38,
+        "section": "ASI10: Rogue Agents"
+      },
+      "applies_to_risk": {
+        "source_category_id": "ASI10",
+        "source_category_name": "Rogue Agents"
+      },
+      "title": "Recovery and Reintegration",
+      "description": "Establish trusted baselines for restoring quarantined or remediated agents. Require fresh attestation, dependency verification, and human approval before reintegration into production networks.",
+      "control_family": [
+        "human approval for sensitive actions",
+        "supply chain / provenance",
+        "egress / network controls",
+        "containment / kill switch"
+      ],
+      "normalized_tags": []
+    }
+  ]
+}

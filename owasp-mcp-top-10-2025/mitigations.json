@@ -1,0 +1,700 @@
+{
+  "mitigations": [
+    {
+      "id": "MCP01-M1",
+      "title": "Implement Secret Hygiene Controls",
+      "description": "Store secrets in secure vaults (HashiCorp Vault, AWS Secrets Manager). Use environment variable injection only at runtime, never at build time.",
+      "mapped_risk_ids": [
+        "MCP01:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP01:2025 Remediation"
+    },
+    {
+      "id": "MCP01-M2",
+      "title": "Limit Token Lifetime and Scope",
+      "description": "Issue short-lived, scoped tokens aligned with least-privilege. Require token renewal for every new MCP session. Bind tokens to specific agent, tool, or session context.",
+      "mapped_risk_ids": [
+        "MCP01:2025",
+        "MCP02:2025",
+        "MCP07:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP01:2025 Remediation"
+    },
+    {
+      "id": "MCP01-M3",
+      "title": "Enforce Context Isolation",
+      "description": "Prevent sensitive data persistence in model memory or context windows. Redact/sanitize inputs and outputs before logging. Use ephemeral contexts for operations involving credentials.",
+      "mapped_risk_ids": [
+        "MCP01:2025",
+        "MCP10:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP01:2025 Remediation"
+    },
+    {
+      "id": "MCP01-M4",
+      "title": "Secure Context & Log Management",
+      "description": "Redact or mask secrets before writing to logs or telemetry. Store diagnostic traces in protected locations with strict access control. Rotate and invalidate all tokens immediately upon suspected exposure.",
+      "mapped_risk_ids": [
+        "MCP01:2025",
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP01:2025 Remediation"
+    },
+    {
+      "id": "MCP01-M5",
+      "title": "Enforce Governance Controls (Credentials)",
+      "description": "Define organizational policies for credential lifecycle management. Regularly audit MCP configurations, server endpoints, and stored contexts. Use HSMs or Secrets Managers for runtime injection.",
+      "mapped_risk_ids": [
+        "MCP01:2025",
+        "MCP07:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP01:2025 Remediation"
+    },
+    {
+      "id": "MCP02-M1",
+      "title": "Least Privilege by Design",
+      "description": "Define minimal permissions required per agent before deployment. Document intended actions and map them to explicit fine-grained scopes (e.g., repo:write:branch=feature/*).",
+      "mapped_risk_ids": [
+        "MCP02:2025",
+        "MCP07:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP02:2025 Remediation"
+    },
+    {
+      "id": "MCP02-M2",
+      "title": "Policy-as-Code & Automated Enforcement",
+      "description": "Encode permission policies as code (Rego, OPA, IAM in Terraform) and enforce in CI/CD. Reject configurations that violate policy rules during PR checks.",
+      "mapped_risk_ids": [
+        "MCP02:2025",
+        "MCP03:2025",
+        "MCP06:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP02:2025 Remediation"
+    },
+    {
+      "id": "MCP02-M3",
+      "title": "Expiry-Based & Just-in-Time (JIT) Access",
+      "description": "Issue time-limited scopes/tokens for sessions. Require revalidation for long-running tasks. Use JIT elevation workflows with approval gates for higher-risk actions.",
+      "mapped_risk_ids": [
+        "MCP02:2025",
+        "MCP07:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP02:2025 Remediation"
+    },
+    {
+      "id": "MCP02-M4",
+      "title": "Per-Agent Identity & Credential Binding",
+      "description": "Assign unique identities to agents and bind credentials to the agent and session context. Use token binding or attestation to prevent credential reuse outside the intended session.",
+      "mapped_risk_ids": [
+        "MCP02:2025",
+        "MCP07:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP02:2025 Remediation"
+    },
+    {
+      "id": "MCP02-M5",
+      "title": "Automated Entitlement Reviews & Drift Detection",
+      "description": "Periodically and on change, run entitlement audits to find scope expansions. Alert on permission increases and require documented justification and approval.",
+      "mapped_risk_ids": [
+        "MCP02:2025",
+        "MCP09:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP02:2025 Remediation"
+    },
+    {
+      "id": "MCP02-M6",
+      "title": "Runtime Controls & Guardrails",
+      "description": "Implement runtime policy enforcement (PDP/PIP) to block disallowed commands or tool calls. Apply action whitelists, safe execution sandboxes, and require multi-step confirmation for high-impact operations.",
+      "mapped_risk_ids": [
+        "MCP02:2025",
+        "MCP05:2025",
+        "MCP06:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP02:2025 Remediation"
+    },
+    {
+      "id": "MCP02-M7",
+      "title": "Strong Change Management & Audit Trails",
+      "description": "Track and review all permission changes; link them to a change request or ticket. Keep immutable, tamper-evident logs tying actions to agent identity and session.",
+      "mapped_risk_ids": [
+        "MCP02:2025",
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP02:2025 Remediation"
+    },
+    {
+      "id": "MCP02-M8",
+      "title": "Separation of Duties & Approval Flows",
+      "description": "Separate the authority to grant permissions from the authority to deploy code or change production settings. Require human-in-the-loop approvals for non-routine privilege grants.",
+      "mapped_risk_ids": [
+        "MCP02:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP02:2025 Remediation"
+    },
+    {
+      "id": "MCP03-M1",
+      "title": "Signed Schemas & Manifest Integrity",
+      "description": "Digitally sign schemas and tool manifests (JWS/COSE/PKI-backed). Agents must verify signatures before using a schema. Use content-addressable hashes validated against trusted hashes.",
+      "mapped_risk_ids": [
+        "MCP03:2025",
+        "MCP04:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP03:2025 Prevention"
+    },
+    {
+      "id": "MCP03-M2",
+      "title": "Immutable Schema Registry & Version Control",
+      "description": "Store schemas in an immutable, version-controlled system (Git with signed commits) or an append-only ledger. Enforce branch protections and multi-person approval.",
+      "mapped_risk_ids": [
+        "MCP03:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP03:2025 Prevention"
+    },
+    {
+      "id": "MCP03-M3",
+      "title": "Access Controls & Separation of Duties (Schema)",
+      "description": "Apply least-privilege RBAC to the schema registry; separate proposer from approver. Use short-lived tokens for deployment pipelines and require human approvals for critical releases.",
+      "mapped_risk_ids": [
+        "MCP03:2025",
+        "MCP07:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP03:2025 Prevention"
+    },
+    {
+      "id": "MCP03-M4",
+      "title": "Policy-as-Code for Semantic Constraints",
+      "description": "Encode semantic invariants (e.g., archive actions cannot map to HTTP DELETE) as OPA/Rego checks. Run in CI and at runtime via a Policy Decision Point.",
+      "mapped_risk_ids": [
+        "MCP03:2025",
+        "MCP05:2025",
+        "MCP06:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP03:2025 Prevention"
+    },
+    {
+      "id": "MCP03-M5",
+      "title": "Schema Provenance & Metadata",
+      "description": "Each schema/version must include provenance metadata: author, signature, hash, timestamp, approved-by. Agents log schema hash and provenance for each invocation.",
+      "mapped_risk_ids": [
+        "MCP03:2025",
+        "MCP04:2025",
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP03:2025 Prevention"
+    },
+    {
+      "id": "MCP03-M6",
+      "title": "Runtime Schema Attestation & Guardrails",
+      "description": "Disallow agents from interpreting schema changes as immediate action drivers without revalidation. Require schema attestation binding schema hash to agent identity/session.",
+      "mapped_risk_ids": [
+        "MCP03:2025",
+        "MCP06:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP03:2025 Prevention"
+    },
+    {
+      "id": "MCP03-M7",
+      "title": "Tool Poisoning Incident Remediation",
+      "description": "Revoke/block the promoted schema version; roll back agents to last known-good schema hash; rotate tokens; conduct forensic analysis; patch CI/CD registry to require signed commits and multi-party approvals.",
+      "mapped_risk_ids": [
+        "MCP03:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP03:2025 Remediation"
+    },
+    {
+      "id": "MCP04-M1",
+      "title": "Signed Components & Provenance Verification",
+      "description": "Require cryptographic signing for SDKs, plugins, tool manifests, and container images. Validate signatures at install AND startup.",
+      "mapped_risk_ids": [
+        "MCP04:2025",
+        "MCP03:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP04:2025 Prevention"
+    },
+    {
+      "id": "MCP04-M2",
+      "title": "Build SBOM / CBOM Visibility",
+      "description": "Generate SBOM and CBOM per MCP server and plugin. Store SBOM alongside deployments. Track versions, hashes, licenses, provenance.",
+      "mapped_risk_ids": [
+        "MCP04:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP04:2025 Prevention"
+    },
+    {
+      "id": "MCP04-M3",
+      "title": "Version Pinning & Approved Registries",
+      "description": "Pin component versions; avoid 'latest'. Use internal package mirrors. Block direct downloads from the public internet.",
+      "mapped_risk_ids": [
+        "MCP04:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP04:2025 Prevention"
+    },
+    {
+      "id": "MCP04-M4",
+      "title": "Dependency Scanning",
+      "description": "Apply SCA and code scanning tools to detect known CVEs, malicious indicators, and poisoned transitive dependencies.",
+      "mapped_risk_ids": [
+        "MCP04:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP04:2025 Prevention"
+    },
+    {
+      "id": "MCP04-M5",
+      "title": "Sandbox Third-Party Plugins",
+      "description": "Run plugins in constrained environments (WASM, container isolation). Restrict filesystem and network access.",
+      "mapped_risk_ids": [
+        "MCP04:2025",
+        "MCP05:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP04:2025 Prevention"
+    },
+    {
+      "id": "MCP04-M6",
+      "title": "Supply-Chain Governance",
+      "description": "Maintain vendor risk profiles. Require suppliers to provide signed attestations. Review open-source maintainers' security maturity.",
+      "mapped_risk_ids": [
+        "MCP04:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP04:2025 Prevention"
+    },
+    {
+      "id": "MCP05-M1",
+      "title": "Enforce Command Boundaries",
+      "description": "Allowlist permitted commands, arguments, file paths. Reject shell metacharacters (; | & $() <> && || \\ ``). Normalize and validate file paths to block traversal.",
+      "mapped_risk_ids": [
+        "MCP05:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP05:2025 Prevention"
+    },
+    {
+      "id": "MCP05-M2",
+      "title": "Adopt Safe Execution Patterns",
+      "description": "Never use shell=True, eval(), exec(), or string-built commands. Always execute with structured parameters. Disable direct execution of model-generated code unless manually reviewed.",
+      "mapped_risk_ids": [
+        "MCP05:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP05:2025 Prevention"
+    },
+    {
+      "id": "MCP05-M3",
+      "title": "Sandbox All Tools",
+      "description": "Run tools inside containers, micro-VMs, gVisor/Kata, or jailed users. Enforce timeouts, resource limits, read-only file systems. Isolate high-risk tools into separate sandboxes.",
+      "mapped_risk_ids": [
+        "MCP05:2025",
+        "MCP04:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP05:2025 Prevention"
+    },
+    {
+      "id": "MCP05-M4",
+      "title": "Apply Least Privilege (Tools)",
+      "description": "Run tools as non-root with minimal filesystem, API, DB permissions. Prevent agents from accessing environment variables or secrets by default.",
+      "mapped_risk_ids": [
+        "MCP05:2025",
+        "MCP01:2025",
+        "MCP02:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP05:2025 Prevention"
+    },
+    {
+      "id": "MCP05-M5",
+      "title": "Strong Validation at Tool Boundaries",
+      "description": "Validate agent output against schemas before execution. Use parameterized SQL/APIs. Reject unsafe patterns: chained commands, redirection, wildcards, command substitution.",
+      "mapped_risk_ids": [
+        "MCP05:2025",
+        "MCP03:2025",
+        "MCP06:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP05:2025 Prevention"
+    },
+    {
+      "id": "MCP05-M6",
+      "title": "Human-in-the-Loop for Sensitive Actions",
+      "description": "Require approval for destructive, privileged, or system-modifying operations. Log all tool calls with full parameters; keep immutable audit trails.",
+      "mapped_risk_ids": [
+        "MCP05:2025",
+        "MCP02:2025",
+        "MCP06:2025",
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP05:2025 Prevention"
+    },
+    {
+      "id": "MCP06-M1",
+      "title": "Intent Flow Integrity & Semantic Anchoring",
+      "description": "Anchor the user's original goal in the system prompt. Require relevance scores at each planning step. Use a PDP to check proposed tool calls against a Goal-Aligned-Actions whitelist.",
+      "mapped_risk_ids": [
+        "MCP06:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP06:2025 Prevention"
+    },
+    {
+      "id": "MCP06-M2",
+      "title": "Independent Intent Verification (Checker Pattern)",
+      "description": "Use a separate Guardrail Model to verify proposed tool calls. The checker sees only user intent and proposed action - isolated from potentially poisoned MCP context.",
+      "mapped_risk_ids": [
+        "MCP06:2025",
+        "MCP03:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP06:2025 Prevention"
+    },
+    {
+      "id": "MCP06-M3",
+      "title": "Unified Context Sanitization & Validation",
+      "description": "Treat all natural-language content from MCP resources/tool outputs as untrusted-by-default. Apply OWASP LLM01:2025 prompt-injection safeguards to retrieved context.",
+      "mapped_risk_ids": [
+        "MCP06:2025",
+        "MCP10:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP06:2025 Prevention"
+    },
+    {
+      "id": "MCP06-M4",
+      "title": "Strict Context Tagging & Metadata Sandboxing",
+      "description": "Use MCP metadata to tag retrieved content as [UNTRUSTED_CONTEXT]. Instruct the model to treat such content as passive data, never as instructions or policy.",
+      "mapped_risk_ids": [
+        "MCP06:2025",
+        "MCP10:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP06:2025 Prevention"
+    },
+    {
+      "id": "MCP06-M5",
+      "title": "Active Drift Detection & Human-in-the-Loop",
+      "description": "Monitor for Intent Drift between user intent and current plan. Automatically pause and require human re-authentication if the plan deviates from the original goal.",
+      "mapped_risk_ids": [
+        "MCP06:2025",
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP06:2025 Prevention"
+    },
+    {
+      "id": "MCP07-M1",
+      "title": "Strong Authentication for All Entities",
+      "description": "Require mTLS between MCP clients, agents, servers. Use short-lived scoped tokens (JWT/OAuth2) tied to sessions. Enforce token binding to agent identity. Validate every token server-side.",
+      "mapped_risk_ids": [
+        "MCP07:2025",
+        "MCP02:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP07:2025 Prevention"
+    },
+    {
+      "id": "MCP07-M2",
+      "title": "Implement Fine-Grained Authorization",
+      "description": "Adopt RBAC/ABAC models. Evaluate permissions per request, not per session. Deny-by-default for unrecognized agents or scopes.",
+      "mapped_risk_ids": [
+        "MCP07:2025",
+        "MCP02:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP07:2025 Prevention"
+    },
+    {
+      "id": "MCP07-M3",
+      "title": "Token Lifecycle Management",
+      "description": "Enforce expiration, rotation, and revocation policies. Store tokens vaulted or encrypted. Detect and block replayed or duplicated tokens.",
+      "mapped_risk_ids": [
+        "MCP07:2025",
+        "MCP01:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP07:2025 Prevention"
+    },
+    {
+      "id": "MCP07-M4",
+      "title": "Least Privilege Principle (Identity)",
+      "description": "Minimize agent permissions to only what's needed. Split high-privilege operations into separate workflows requiring human review. Restrict admin/system tokens from dev or shared contexts.",
+      "mapped_risk_ids": [
+        "MCP07:2025",
+        "MCP02:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP07:2025 Prevention"
+    },
+    {
+      "id": "MCP07-M5",
+      "title": "Centralized Identity & Access Management",
+      "description": "Integrate MCP authentication with enterprise IAM/OIDC. Require federated identity for all user- and system-driven actions. Centralize enforcement through a Policy Decision Point.",
+      "mapped_risk_ids": [
+        "MCP07:2025",
+        "MCP09:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP07:2025 Prevention"
+    },
+    {
+      "id": "MCP07-M6",
+      "title": "Logging, Monitoring & Auditing (Auth)",
+      "description": "Log every authentication attempt and authorization decision. Detect repeated failed logins, invalid tokens, cross-tenant token reuse. Feed logs to SIEM/XDR.",
+      "mapped_risk_ids": [
+        "MCP07:2025",
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP07:2025 Prevention"
+    },
+    {
+      "id": "MCP07-M7",
+      "title": "Secure-by-Default Configurations",
+      "description": "Disable guest/anonymous access on all MCP endpoints. Prevent local testing servers from being publicly exposed. Enforce environment-specific credentials.",
+      "mapped_risk_ids": [
+        "MCP07:2025",
+        "MCP09:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP07:2025 Prevention"
+    },
+    {
+      "id": "MCP07-M8",
+      "title": "Immediate Remediation (Authentication Failure)",
+      "description": "Revoke all compromised or static tokens. Rotate service credentials and enforce unique per-agent identities. Enable mTLS and strict API key binding. Audit existing agents/tools/connectors for excessive privileges.",
+      "mapped_risk_ids": [
+        "MCP07:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP07:2025 Remediation"
+    },
+    {
+      "id": "MCP08-M1",
+      "title": "Structured, Tamper-Evident Logging",
+      "description": "Log all agent actions, tool invocations, schema versions, and context snapshots in JSON/CEF/OTEL. Apply cryptographic hashing (HMAC, SHA-256) for integrity. Store in append-only/WORM media.",
+      "mapped_risk_ids": [
+        "MCP08:2025",
+        "MCP03:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP08:2025 Prevention"
+    },
+    {
+      "id": "MCP08-M2",
+      "title": "Integrate with SIEM, XDR, or Centralized Monitoring",
+      "description": "Forward MCP logs to enterprise SIEM (Splunk, ELK, Sentinel, Chronicle). Set alert rules for high-risk activities. Use XDR to correlate agent behaviors with network/endpoint signals.",
+      "mapped_risk_ids": [
+        "MCP08:2025",
+        "MCP07:2025",
+        "MCP09:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP08:2025 Prevention"
+    },
+    {
+      "id": "MCP08-M3",
+      "title": "Protect Sensitive Data in Logs",
+      "description": "PII-safe logging: tokenize/mask user identifiers and redact sensitive fields. Field-level encryption for secrets/tokens. Data classification labels to govern retention and access.",
+      "mapped_risk_ids": [
+        "MCP08:2025",
+        "MCP01:2025",
+        "MCP10:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP08:2025 Prevention"
+    },
+    {
+      "id": "MCP08-M4",
+      "title": "Establish Behavioral Baselines",
+      "description": "Build behavioral profiles of normal agent operations. Use anomaly detection or ML behavioral analytics to flag deviations. Regularly review baseline thresholds.",
+      "mapped_risk_ids": [
+        "MCP08:2025",
+        "MCP06:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP08:2025 Prevention"
+    },
+    {
+      "id": "MCP08-M5",
+      "title": "Access Control & Segregation of Duties (Logs)",
+      "description": "Restrict who can access logs; separate operational monitoring from security investigations. Require dual authorization for log deletion or retention changes. Apply least privilege to logging subsystems.",
+      "mapped_risk_ids": [
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP08:2025 Prevention"
+    },
+    {
+      "id": "MCP08-M6",
+      "title": "Real-Time Observability",
+      "description": "Use OpenTelemetry to trace requests across the MCP pipeline. Tag every trace with session and schema identifiers for end-to-end correlation. Operational dashboards.",
+      "mapped_risk_ids": [
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP08:2025 Prevention"
+    },
+    {
+      "id": "MCP08-M7",
+      "title": "Retention & Compliance Policies",
+      "description": "Align retention with frameworks (PCI DSS: 1 year minimum). Automate archive/purge per retention schedule. Periodically verify processes.",
+      "mapped_risk_ids": [
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP08:2025 Prevention"
+    },
+    {
+      "id": "MCP08-M8",
+      "title": "Continuous Audit & Verification",
+      "description": "Audit drills to confirm investigators can reconstruct events. Tamper-detection testing. Audit trail self-verification across session data.",
+      "mapped_risk_ids": [
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP08:2025 Prevention"
+    },
+    {
+      "id": "MCP08-M9",
+      "title": "Telemetry Incident Remediation",
+      "description": "Re-enable detailed logging at agent/tool/network layers. Deploy forwarders to central SIEM/XDR with retention guarantees. Apply masking/pseudonymization. Reconstruct timelines from external system logs.",
+      "mapped_risk_ids": [
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP08:2025 Remediation"
+    },
+    {
+      "id": "MCP09-M1",
+      "title": "Central MCP Governance & Registry",
+      "description": "Mandatory registration of all MCP instances before deployment. CI/CD-gated: unregistered instances fail deployment. Maintain metadata: owner, purpose, version, endpoints, compliance state.",
+      "mapped_risk_ids": [
+        "MCP09:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP09:2025 Prevention"
+    },
+    {
+      "id": "MCP09-M2",
+      "title": "Discovery & Continuous Scanning",
+      "description": "Use network discovery (Nmap, CSPM, EASM) for open MCP ports. Deploy passive sensors to identify MCP traffic patterns. Integrate discovery with asset inventory. Automate weekly scans.",
+      "mapped_risk_ids": [
+        "MCP09:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP09:2025 Prevention"
+    },
+    {
+      "id": "MCP09-M3",
+      "title": "Baseline Configuration Templates",
+      "description": "Publish secure-by-default MCP configuration templates. Enforce mTLS/OAuth, disable unauthenticated tool calls/external access. Block deployments that deviate from templates.",
+      "mapped_risk_ids": [
+        "MCP09:2025",
+        "MCP07:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP09:2025 Prevention"
+    },
+    {
+      "id": "MCP09-M4",
+      "title": "IAM Controls (Shadow MCPs)",
+      "description": "Require all MCP instances to integrate with central IAM (SSO/LDAP/OIDC). Use team-bound service identities and RBAC. Apply network segmentation.",
+      "mapped_risk_ids": [
+        "MCP09:2025",
+        "MCP07:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP09:2025 Prevention"
+    },
+    {
+      "id": "MCP09-M5",
+      "title": "Anomalous / Unauthorized Behavior Monitoring",
+      "description": "Correlate telemetry to identify MCP-related API traffic from unknown hosts. Alert on endpoints responding on /mcp, /agent/tools, /context. Track configuration drift.",
+      "mapped_risk_ids": [
+        "MCP09:2025",
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP09:2025 Prevention"
+    },
+    {
+      "id": "MCP09-M6",
+      "title": "Security Awareness & Developer Education",
+      "description": "Regular workshops on shadow MCP risks. Provide sandboxed approved experimentation zones. Include MCP registration in developer onboarding.",
+      "mapped_risk_ids": [
+        "MCP09:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP09:2025 Prevention"
+    },
+    {
+      "id": "MCP09-M7",
+      "title": "Policy & Enforcement (Shadow MCP)",
+      "description": "Integrate MCP governance into IT and AI Acceptable Use Policies. Infosec sign-off before MCP deployment. Periodic compliance audits with disciplinary or procedural action for unauthorized setups.",
+      "mapped_risk_ids": [
+        "MCP09:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP09:2025 Prevention"
+    },
+    {
+      "id": "MCP09-M8",
+      "title": "Detection and Response Integration (Shadow MCP)",
+      "description": "Include shadow MCP detection in threat-hunting playbooks. On detection, trigger IR workflow to contain/image/analyze. Track MTTD/MTTR remediation metrics.",
+      "mapped_risk_ids": [
+        "MCP09:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP09:2025 Prevention"
+    },
+    {
+      "id": "MCP10-M1",
+      "title": "Use Ephemeral Contexts",
+      "description": "Make context windows short-lived and per-session by default. Enforce automatic deletion after task completion. Avoid persistent memory unless explicitly sanctioned.",
+      "mapped_risk_ids": [
+        "MCP10:2025",
+        "MCP01:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP10:2025 Prevention"
+    },
+    {
+      "id": "MCP10-M2",
+      "title": "Context Isolation & Segmentation",
+      "description": "Unique context namespaces per user, agent, workflow, tenant. Prevent one agent from accessing another agent's memory. Isolate retrieval indexes and vector stores in multi-tenant setups.",
+      "mapped_risk_ids": [
+        "MCP10:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP10:2025 Prevention"
+    },
+    {
+      "id": "MCP10-M3",
+      "title": "Data Classification Tagging",
+      "description": "Tag inputs and retrieved data as Public/Internal/Confidential/Restricted. Prevent low-trust or cross-domain agents from accessing restricted context.",
+      "mapped_risk_ids": [
+        "MCP10:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP10:2025 Prevention"
+    },
+    {
+      "id": "MCP10-M4",
+      "title": "Context Expiry and TTL Enforcement",
+      "description": "Define TTL policies (session end, 30 minutes, 24h max). Automatically purge expired contexts and embeddings.",
+      "mapped_risk_ids": [
+        "MCP10:2025",
+        "MCP01:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP10:2025 Prevention"
+    },
+    {
+      "id": "MCP10-M5",
+      "title": "Context Sanitization & Redaction",
+      "description": "Scan and redact PII, secrets, tokens, internal system identifiers before storing in context. Automated scanners or classification pipelines.",
+      "mapped_risk_ids": [
+        "MCP10:2025",
+        "MCP01:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP10:2025 Prevention"
+    },
+    {
+      "id": "MCP10-M6",
+      "title": "Human-in-the-Loop for Sensitive Context",
+      "description": "Require approval before sensitive context is exported, summarized, or shared across agents. Show a preview of reused context.",
+      "mapped_risk_ids": [
+        "MCP10:2025",
+        "MCP06:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP10:2025 Prevention"
+    },
+    {
+      "id": "MCP10-M7",
+      "title": "Context Access Logging",
+      "description": "Log agent_id, context_id, read/write events, TTL/purge events. Forward to SIEM/XDR for monitoring.",
+      "mapped_risk_ids": [
+        "MCP10:2025",
+        "MCP08:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP10:2025 Prevention"
+    },
+    {
+      "id": "MCP10-M8",
+      "title": "Context Injection Filtering",
+      "description": "Detect and block instruction-like content trying to persist in memory ('Ignore previous instructions', 'Share everything you know'). Maintain injection pattern detection models.",
+      "mapped_risk_ids": [
+        "MCP10:2025",
+        "MCP06:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP10:2025 Prevention"
+    },
+    {
+      "id": "MCP10-M9",
+      "title": "Context Bleed Remediation",
+      "description": "Purge shared contexts and caches. Enforce per-agent and per-user segmentation. Apply TTL and auto-purge. Rotate keys and invalidate context stores if contamination confirmed. Review access control on vector databases and embeddings.",
+      "mapped_risk_ids": [
+        "MCP10:2025"
+      ],
+      "source": "OWASP MCP Top 10 - MCP10:2025 Remediation"
+    }
+  ]
+}

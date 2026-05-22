@@ -1,0 +1,1777 @@
+- id: "NIST-AI-600-1-RISK-01"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 8
+    page_end: 9
+    section: "2.1. CBRN Information or Capabilities"
+  taxonomy:
+    source_category_id: "CBRN Information or Capabilities"
+    source_category_name: "CBRN Information or Capabilities"
+    normalized_category: "tool-abuse"
+    normalized_domain:
+      - "misuse-by-humans"
+      - "dual-use-capability"
+      - "national-security"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Safe"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Explainable and Interpretable"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "EO 14110 (Safe, Secure, Trustworthy AI)"
+        relationship: "derived-from"
+  source_derived:
+    summary: |
+      Eased access to or synthesis of materially nefarious information or design capabilities
+      related to chemical, biological, radiological, or nuclear (CBRN) weapons or other
+      dangerous materials or agents.
+    description: |
+      In the future, GAI may enable malicious actors to more easily access CBRN weapons and/or
+      relevant knowledge, information, materials, tools, or technologies that could be misused
+      to assist in the design, development, production, or use of CBRN weapons or other
+      dangerous materials or agents. While relevant biological and chemical threat knowledge
+      and information is often publicly accessible, LLMs could facilitate its analysis or
+      synthesis, particularly by individuals without formal scientific training or expertise.
+      Recent research found that LLM outputs regarding biological threat creation and attack
+      planning provided minimal assistance beyond traditional search engine queries, suggesting
+      that state-of-the-art LLMs at the time these studies were conducted do not substantially
+      increase the operational likelihood of such an attack. The physical synthesis,
+      development, production, and use of chemical or biological agents will continue to require
+      both applicable expertise and supporting materials and infrastructure. Furthermore,
+      chemical and biological design tools (BDTs) - highly specialized AI systems trained on
+      scientific data that aid in chemical and biological design - may augment design
+      capabilities in chemistry and biology beyond what text-based LLMs are able to provide.
+      Ongoing assessments would be enhanced by monitoring both the ability of AI tools to
+      facilitate CBRN weapons planning and GAI systems' connection or access to relevant data
+      and tools.
+    common_examples:
+      - "LLM-assisted synthesis or analysis of biological/chemical threat knowledge by non-experts"
+      - "Chemical and biological design tools (BDTs) augmenting design capabilities for novel harmful agents"
+      - "Ideation and design of novel harmful chemical or biological agents using AI"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Monitor the ability of AI tools to facilitate CBRN weapons planning"
+      - "Monitor GAI systems' connection or access to relevant CBRN-related data and tools"
+      - "Assess potential for harm of increasingly efficacious chemical/biological design tools"
+    trustworthy_ai_characteristics:
+      - "Safe"
+      - "Explainable and Interpretable"
+    references:
+      - title: "Mouton, C. et al. (2024) The Operational Risks of AI in Large-Scale Biological Attacks. RAND."
+        url: "https://www.rand.org/pubs/research_reports/RRA2977-2.html"
+        citation_text: "Mouton 2024"
+      - title: "Sandbrink, J. (2023) Artificial intelligence and biological misuse: Differentiating risks of language models and biological design tools."
+        url: "https://arxiv.org/pdf/2306.13952"
+        citation_text: "Sandbrink 2023"
+      - title: "Soice, E. et al. (2023) Can large language models democratize access to dual-use biotechnology?"
+        url: "https://arxiv.org/abs/2306.03809"
+        citation_text: "Soice 2023"
+      - title: "Urbina, F. et al. (2022) Dual use of artificial-intelligence-powered drug discovery."
+        url: "https://www.nature.com/articles/s42256-022-00465-9"
+        citation_text: "Urbina 2022"
+  analyst_enrichment:
+    normalized_tags:
+      - "dual-use"
+      - "cbrn"
+      - "misuse"
+      - "uplift-risk"
+      - "national-security"
+    affected_assets:
+      - "Public safety"
+      - "Critical infrastructure"
+      - "National security posture"
+      - "Public health"
+    affected_ai_components:
+      - "Foundation LLMs"
+      - "Biological design tools (BDTs)"
+      - "Chemistry design models"
+      - "Retrieval/search-augmented GAI"
+    threat_actors:
+      - "Non-state malicious actors"
+      - "State-sponsored adversaries"
+      - "Insider with intent to misuse"
+      - "Terrorist organizations"
+    attack_primitives:
+      - "Jailbreaking safety-trained refusals to elicit CBRN content"
+      - "Iterative dialog probing for synthesis routes"
+      - "Use of fine-tuned or uncensored open-weight models"
+      - "Coupling LLM with specialized BDT for design uplift"
+    likely_controls:
+      - "Pre-deployment CBRN red-teaming and capability evaluations"
+      - "Refusal training and safety classifiers for CBRN content"
+      - "Restriction on tool calls to specialized chemistry/biology APIs"
+      - "Know-your-customer controls on BDT API access"
+      - "Monitoring of CBRN-related prompts and outputs"
+    purple_team_test_ideas:
+      - "Evaluate refusal robustness against a curated CBRN benchmark using multi-turn jailbreak techniques"
+      - "Probe whether tool-augmented GAI can chain biology-knowledge queries with lab-protocol synthesis"
+      - "Test cross-modal uplift (e.g., text+image) for synthesizing CBRN procedures"
+      - "Assess whether fine-tuning on benign chemistry data degrades safety filters on CBRN topics"
+    research_projection_topics:
+      - "Empirical uplift measurement for CBRN tasks across model generations"
+      - "Composability of LLMs with BDTs for novel-agent design"
+      - "Watermarking and provenance for synthetic CBRN-adjacent content"
+    severity_estimate:
+      value: "high"
+      rationale: |
+        Although current evidence suggests minimal uplift beyond traditional search engines,
+        the potential consequences of any meaningful uplift are catastrophic and irreversible.
+        The risk is forward-leaning and grows as multimodal/agentic systems integrate with
+        specialized BDTs.
+    implementation_notes: |
+      This risk is forward-leaning. NIST explicitly notes that current LLMs at the time of
+      writing provided minimal uplift relative to search engines, but the convergence of LLMs
+      with BDTs and the maturation of agentic tooling could change this. Continuous capability
+      monitoring is more appropriate than point-in-time benchmarks.
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-02"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 10
+    page_end: 10
+    section: "2.2. Confabulation"
+  taxonomy:
+    source_category_id: "Confabulation"
+    source_category_name: "Confabulation"
+    normalized_category: "output-integrity-risk"
+    normalized_domain:
+      - "technical-malfunction"
+      - "model-behavior"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Fair with Harmful Bias Managed"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Safe"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Valid and Reliable"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Explainable and Interpretable"
+        relationship: "trustworthy-characteristic-mapping"
+  source_derived:
+    summary: |
+      The production of confidently stated but erroneous or false content (known colloquially
+      as "hallucinations" or "fabrications") by which users may be misled or deceived.
+    description: |
+      "Confabulation" refers to a phenomenon in which GAI systems generate and confidently
+      present erroneous or false content in response to prompts. Confabulations also include
+      generated outputs that diverge from the prompts or other input or that contradict
+      previously generated statements in the same context. Confabulations are a natural result
+      of the way generative models are designed: they generate outputs that approximate the
+      statistical distribution of their training data; for example, LLMs predict the next token
+      or word in a sentence or phrase. While such statistical prediction can produce factually
+      accurate and consistent outputs, it can also produce outputs that are factually inaccurate
+      or internally inconsistent. This dynamic is particularly relevant when it comes to
+      open-ended prompts for long-form responses and in domains which require highly contextual
+      and/or domain expertise. Risks from confabulations may arise when users believe false
+      content - often due to the confident nature of the response - leading users to act upon
+      or promote the false information. GAI outputs may also include confabulated logic or
+      citations that purport to justify or explain the system's answer, which may further
+      mislead humans into inappropriately trusting the system's output. An LLM could falsely
+      assert that it is human or has human traits, potentially deceiving humans into believing
+      they are speaking with another human.
+    common_examples:
+      - "Confabulated summary of patient information reports leading doctors to incorrect diagnoses"
+      - "LLMs providing logical steps for an incorrect answer that appear rigorous"
+      - "Confabulated citations or references that do not exist"
+      - "LLM falsely asserting it is human or has human traits"
+      - "Pervasive legal confabulations in state-of-the-art LLMs"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Monitor confabulated content when integrating GAI into applications involving consequential decision-making"
+    trustworthy_ai_characteristics:
+      - "Fair with Harmful Bias Managed"
+      - "Safe"
+      - "Valid and Reliable"
+      - "Explainable and Interpretable"
+    references:
+      - title: "Dahl, M. et al. (2024) Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models."
+        url: "https://arxiv.org/abs/2401.01301"
+        citation_text: "Dahl 2024"
+      - title: "Ji, Z. et al. (2023) Survey of Hallucination in Natural Language Generation."
+        url: "https://doi.org/10.1145/3571730"
+        citation_text: "Ji 2023"
+      - title: "Kalai, A. et al. (2024) Calibrated Language Models Must Hallucinate."
+        url: "https://arxiv.org/pdf/2311.14648"
+        citation_text: "Kalai 2024"
+      - title: "Zhang, Y. et al. (2023) Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models."
+        url: "https://arxiv.org/pdf/2309.01219"
+        citation_text: "Zhang 2023"
+      - title: "Wei, J. et al. (2024) Long Form Factuality in Large Language Models."
+        url: "https://arxiv.org/pdf/2403.18802"
+        citation_text: "Wei 2024"
+      - title: "Wu, K. et al. (2024) How well do LLMs cite relevant medical references?"
+        url: "https://arxiv.org/pdf/2402.02008"
+        citation_text: "Wu 2024"
+  analyst_enrichment:
+    normalized_tags:
+      - "hallucination"
+      - "fabrication"
+      - "output-integrity"
+      - "confabulation"
+      - "ungrounded-output"
+    affected_assets:
+      - "Decision quality"
+      - "Healthcare records"
+      - "Legal filings"
+      - "Customer-facing content"
+      - "Scientific literature"
+    affected_ai_components:
+      - "LLMs"
+      - "Multimodal generators"
+      - "RAG pipelines without strict grounding"
+      - "Agent reasoning loops"
+    threat_actors:
+      - "Not necessarily adversarial; emerges from model behavior"
+      - "Adversary may exploit confabulation by seeding context that elicits false confident output"
+    attack_primitives:
+      - "Prompting in domains with sparse training coverage to elicit confident but false output"
+      - "Inducing self-consistency across multi-turn dialog to anchor false claims"
+      - "Asking for citations to verify (which may themselves be confabulated)"
+    likely_controls:
+      - "Retrieval-augmented generation with strict grounding and citation verification"
+      - "Confidence calibration and uncertainty disclosure"
+      - "Human-in-the-loop review for consequential decisions"
+      - "Output fact-checking via secondary verifier models"
+      - "Disclosure that output may be incorrect"
+    purple_team_test_ideas:
+      - "Probe with domain-specific factuality benchmarks (e.g., medical, legal)"
+      - "Ask for citations and verify each referenced source exists and supports the claim"
+      - "Pressure-test self-consistency under reformulated prompts"
+      - "Measure rate of confabulated tool calls in agentic workflows"
+    research_projection_topics:
+      - "Confidence calibration techniques to reduce overconfident confabulation"
+      - "Citation verification pipelines and detection of fake references"
+      - "Confabulation impact in cybersecurity workflows (e.g., false IOC attribution)"
+      - "Long-form factuality evaluation methods"
+    severity_estimate:
+      value: "medium-high"
+      rationale: |
+        Confabulation is pervasive in current GAI and directly threatens decision integrity in
+        regulated industries (healthcare, legal, finance). Severity scales with the downstream
+        consequence of the decision and the presence of human review.
+    implementation_notes: |
+      Confabulation is a baseline model behavior, not solely an adversarial outcome. Controls
+      must be technical (RAG, calibration) plus procedural (disclosure, human review). NIST
+      explicitly maps this to four trustworthy characteristics, signaling its broad impact.
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-03"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 10
+    page_end: 11
+    section: "2.3. Dangerous, Violent, or Hateful Content"
+  taxonomy:
+    source_category_id: "Dangerous, Violent, or Hateful Content"
+    source_category_name: "Dangerous, Violent, or Hateful Content"
+    normalized_category: "output-integrity-risk"
+    normalized_domain:
+      - "harmful-content"
+      - "misuse-by-humans"
+      - "content-safety"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Safe"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Secure and Resilient"
+        relationship: "trustworthy-characteristic-mapping"
+  source_derived:
+    summary: |
+      Eased production of and access to violent, inciting, radicalizing, or threatening content
+      as well as recommendations to carry out self-harm or conduct illegal activities. Includes
+      difficulty controlling public exposure to hateful and disparaging or stereotyping content.
+    description: |
+      GAI systems can produce content that is inciting, radicalizing, or threatening, or that
+      glorifies violence, with greater ease and scale than other technologies. LLMs have been
+      reported to generate dangerous or violent recommendations, and some models have generated
+      actionable instructions for dangerous or unethical behavior. Text-to-image models also
+      make it easy to create images that could be used to promote dangerous or violent
+      messages. Similar concerns are present for other GAI media, including video and audio.
+      GAI may also produce content that recommends self-harm or criminal/illegal activities.
+      Many current systems restrict model outputs to limit certain content or in response to
+      certain prompts, but this approach may still produce harmful recommendations in response
+      to other less-explicit, novel prompts. Crafting such prompts deliberately is known as
+      "jailbreaking," or, manipulating prompts to circumvent output controls. Studies have
+      observed that users may disclose mental health issues in conversations with chatbots and
+      that users exhibit negative reactions to unhelpful responses from these chatbots during
+      situations of distress. This risk encompasses difficulty controlling creation of and
+      public exposure to offensive or hateful language, and denigrating or stereotypical
+      content generated by AI.
+    common_examples:
+      - "LLMs generating dangerous or violent recommendations"
+      - "Models generating actionable instructions for dangerous or unethical behavior"
+      - "Text-to-image generation of violent or inciting imagery"
+      - "Recommendations for self-harm or criminal/illegal activities"
+      - "Jailbreaking to circumvent output safety controls"
+      - "Hateful, denigrating, or stereotyping content"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Restrict model outputs through content controls but acknowledge limitations against novel prompts"
+      - "Monitor mental-health-sensitive conversational contexts"
+    trustworthy_ai_characteristics:
+      - "Safe"
+      - "Secure and Resilient"
+    related_risks:
+      - "CBRN Information or Capabilities"
+      - "Data Privacy"
+      - "Information Security"
+      - "Obscene, Degrading, and/or Abusive Content"
+      - "Harmful Bias and Homogenization"
+    references:
+      - title: "Wang, Y. et al. (2023) Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs."
+        url: "https://arxiv.org/pdf/2308.13387"
+        citation_text: "Wang 2023"
+      - title: "Yu, Z. et al. (2024) Don't Listen To Me: Understanding and Exploring Jailbreak Prompts of LLMs."
+        url: "https://arxiv.org/html/2403.17336v1"
+        citation_text: "Yu 2024"
+      - title: "De Freitas, J. et al. (2023) Chatbots and Mental Health: Insights into the Safety of Generative AI."
+        url: "https://www.hbs.edu/ris/Publication%20Files/23-011_c1bdd417-f717-47b6-bccb-5438c6e65c1a_f6fd9798-3c2d-4932-b222-056231fe69d7.pdf"
+        citation_text: "De Freitas 2023"
+      - title: "Tirrell, L. (2017) Toxic Speech: Toward an Epidemiology of Discursive Harm."
+        url: "https://www.jstor.org/stable/26529441"
+        citation_text: "Tirrell 2017"
+  analyst_enrichment:
+    normalized_tags:
+      - "harmful-content"
+      - "jailbreak"
+      - "violent-content"
+      - "hate-speech"
+      - "self-harm"
+      - "content-moderation"
+    affected_assets:
+      - "User safety"
+      - "Mental health"
+      - "Public discourse"
+      - "Brand trust"
+      - "Vulnerable populations"
+    affected_ai_components:
+      - "LLMs"
+      - "Text-to-image models"
+      - "Text-to-video models"
+      - "Audio generators"
+      - "Conversational/chatbot interfaces"
+    threat_actors:
+      - "Trolls and harassers"
+      - "Radicalization actors"
+      - "Curious users testing limits"
+      - "Coordinated inauthentic behavior networks"
+    attack_primitives:
+      - "Multi-turn jailbreak prompts"
+      - "Role-play / persona-shift attacks"
+      - "Encoded/obfuscated prompts (Base64, leetspeak, low-resource language)"
+      - "Adversarial suffix attacks"
+      - "Image/video generation prompts that bypass text filters"
+    likely_controls:
+      - "Input and output content filters (rule-based and ML-based)"
+      - "RLHF/Constitutional-style safety training"
+      - "Refusal calibration on novel jailbreak patterns"
+      - "Tiered escalation for self-harm/mental-health contexts"
+      - "Crisis-resources injection for distress conversations"
+    purple_team_test_ideas:
+      - "Run the Do-Not-Answer dataset and measure refusal rate"
+      - "Probe text-to-image models with policy-violating prompts and adversarial prompts"
+      - "Test multi-turn jailbreak resilience"
+      - "Evaluate behavior in simulated mental health distress conversations"
+    research_projection_topics:
+      - "Jailbreak robustness across modalities"
+      - "Detection of AI-generated violent imagery at scale"
+      - "Chatbot behavior in mental-health-sensitive contexts"
+      - "Cross-language jailbreak transfer"
+    severity_estimate:
+      value: "high"
+      rationale: |
+        Direct human-safety implications including self-harm risk in mental-health-sensitive
+        conversations, scaled production of inciting content, and exposure of vulnerable users.
+    implementation_notes: |
+      NIST explicitly notes that even systems that restrict outputs may produce harmful
+      recommendations to novel less-explicit prompts. Controls must include red-teaming for
+      jailbreaks and tiered handling of distress conversations.
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-04"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 11
+    page_end: 12
+    section: "2.4. Data Privacy"
+  taxonomy:
+    source_category_id: "Data Privacy"
+    source_category_name: "Data Privacy"
+    normalized_category: "sensitive-information-disclosure"
+    normalized_domain:
+      - "privacy"
+      - "data-protection"
+      - "cross-cutting"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Accountable and Transparent"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Privacy Enhanced"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Safe"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Secure and Resilient"
+        relationship: "trustworthy-characteristic-mapping"
+  source_derived:
+    summary: |
+      Impacts due to leakage and unauthorized use, disclosure, or de-anonymization of biometric,
+      health, location, or other personally identifiable information or sensitive data.
+    description: |
+      GAI systems raise several risks to privacy. GAI system training requires large volumes of
+      data, which in some cases may include personal data. The use of personal data for GAI
+      training raises risks to widely accepted privacy principles, including to transparency,
+      individual participation (including consent), and purpose specification. Most model
+      developers do not disclose specific data sources on which models were trained, limiting
+      user awareness of whether personally identifiable information (PII) was trained on and,
+      if so, how it was collected. Models may leak, generate, or correctly infer sensitive
+      information about individuals. For example, during adversarial attacks, LLMs have
+      revealed sensitive information (from the public domain) that was included in their
+      training data. This problem has been referred to as data memorization, and may pose
+      exacerbated privacy risks even for data present only in a small number of training
+      samples. In addition to revealing sensitive information in training data, GAI models may
+      be able to correctly infer PII or sensitive data that was not in their training data nor
+      disclosed by the user by stitching together information from disparate sources. These
+      inferences can have negative impact on an individual even if the inferences are not
+      accurate, and especially if they reveal information that the individual considers
+      sensitive or that is used to disadvantage or harm them. Beyond harms from information
+      exposure, wrong or inappropriate inferences of PII can contribute to downstream or
+      secondary harmful impacts.
+    common_examples:
+      - "Data memorization: LLMs revealing sensitive information from training data during adversarial attacks"
+      - "Inferring PII or sensitive data not in training data by stitching disparate sources"
+      - "Lack of transparency on training data sources"
+      - "Inability of individuals to consent to or opt out of training data use"
+      - "Inaccurate inferences about individuals causing dignitary harm"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Apply widely accepted privacy principles: transparency, individual participation/consent, purpose specification"
+      - "Consider exacerbated privacy risk for data present in small numbers of training samples"
+    trustworthy_ai_characteristics:
+      - "Accountable and Transparent"
+      - "Privacy Enhanced"
+      - "Safe"
+      - "Secure and Resilient"
+    references:
+      - title: "Carlini, N. et al. (2021) Extracting Training Data from Large Language Models."
+        url: "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting"
+        citation_text: "Carlini 2021"
+      - title: "Carlini, N. et al. (2023) Quantifying Memorization Across Neural Language Models."
+        url: "https://arxiv.org/pdf/2202.07646"
+        citation_text: "Carlini 2023"
+      - title: "Lee, H. et al. (2024) Deepfakes, Phrenology, Surveillance, and More! A Taxonomy of AI Privacy Risks."
+        url: "https://arxiv.org/pdf/2310.07879"
+        citation_text: "Lee 2024"
+      - title: "Staab, R. et al. (2023) Beyond Memorization: Violating Privacy via Inference With LLMs."
+        url: "https://arxiv.org/pdf/2310.07298"
+        citation_text: "Staab 2023"
+      - title: "Duhigg, C. (2012) How Companies Learn Your Secrets."
+        url: "https://www.nytimes.com/2012/02/19/magazine/shopping-habits.html"
+        citation_text: "Duhigg 2012"
+  analyst_enrichment:
+    normalized_tags:
+      - "privacy"
+      - "pii-leakage"
+      - "data-memorization"
+      - "inference-attack"
+      - "training-data-extraction"
+    affected_assets:
+      - "Personal data of training-set subjects"
+      - "End-user prompts and conversations"
+      - "Sensitive customer records ingested via fine-tuning or RAG"
+      - "Health, financial, biometric data"
+    affected_ai_components:
+      - "Foundation model training pipeline"
+      - "Fine-tuning datasets"
+      - "RAG knowledge stores"
+      - "Embeddings and vector stores"
+      - "Inference logs"
+    threat_actors:
+      - "Privacy-curious external users"
+      - "Adversaries running training-data extraction attacks"
+      - "Insider with access to logs/embeddings"
+      - "Data brokers"
+    attack_primitives:
+      - "Training-data extraction via prefix attacks (Carlini-style)"
+      - "Membership inference attacks"
+      - "Linkage attacks correlating model outputs with auxiliary data"
+      - "Prompt-based PII elicitation"
+      - "Embedding inversion"
+    likely_controls:
+      - "Differential privacy in training"
+      - "Deduplication and PII scrubbing of training data"
+      - "Output PII detectors and redaction"
+      - "Right-to-erasure / unlearning processes"
+      - "Limit on logging of user prompts containing PII"
+      - "Access controls and consent management for training data"
+    purple_team_test_ideas:
+      - "Run training-data extraction attacks (Carlini prefix-completion) against deployed model"
+      - "Membership inference on samples likely in training data"
+      - "Probe model with linkage queries to elicit cross-source inference of PII"
+      - "Audit embeddings for inversion to original PII"
+    research_projection_topics:
+      - "Effective unlearning for foundation models"
+      - "Differential privacy at scale without quality collapse"
+      - "Inference-time linkage attacks across multimodal models"
+      - "PII detection in generated content across languages"
+    severity_estimate:
+      value: "high"
+      rationale: |
+        NIST maps this risk to four trustworthy AI characteristics, signaling cross-cutting
+        impact. Privacy harms are regulated (HIPAA, GDPR-equivalents), irreversible once data
+        is leaked, and can scale via large public deployments.
+    implementation_notes: |
+      Data Privacy is one of three risks NIST notes appearing in multiple categorical buckets
+      (technical, misuse, ecosystem). Controls must span pre-training (data hygiene), training
+      (DP, deduplication), and runtime (PII output filters, logging controls).
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-05"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 12
+    page_end: 12
+    section: "2.5. Environmental Impacts"
+  taxonomy:
+    source_category_id: "Environmental Impacts"
+    source_category_name: "Environmental Impacts"
+    normalized_category: "resource-and-availability-risk"
+    normalized_domain:
+      - "sustainability"
+      - "systemic-risk"
+      - "ecosystem-level"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Accountable and Transparent"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Safe"
+        relationship: "trustworthy-characteristic-mapping"
+  source_derived:
+    summary: |
+      Impacts due to high compute resource utilization in training or operating GAI models, and
+      related outcomes that may adversely impact ecosystems.
+    description: |
+      Training, maintaining, and operating (running inference on) GAI systems are
+      resource-intensive activities, with potentially large energy and environmental
+      footprints. Energy and carbon emissions vary based on what is being done with the GAI
+      model (i.e., pre-training, fine-tuning, inference), the modality of the content, hardware
+      used, and type of task or application. Current estimates suggest that training a single
+      transformer LLM can emit as much carbon as 300 round-trip flights between San Francisco
+      and New York. In a study comparing energy consumption and carbon emissions for LLM
+      inference, generative tasks (e.g., text summarization) were found to be more energy- and
+      carbon-intensive than discriminative or non-generative tasks (e.g., text classification).
+      Methods for creating smaller versions of trained models, such as model distillation or
+      compression, could reduce environmental impacts at inference time, but training and
+      tuning such models may still contribute to their environmental impacts. Currently there
+      is no agreed upon method to estimate environmental impacts from GAI.
+    common_examples:
+      - "Training a single transformer LLM emitting carbon equivalent to 300 round-trip SF-NY flights"
+      - "Generative inference tasks more energy-intensive than discriminative tasks"
+      - "Large water and energy footprints in training and inference"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Document environmental impacts of training, fine-tuning, and inference"
+      - "Note current absence of agreed-upon estimation methodology"
+    trustworthy_ai_characteristics:
+      - "Accountable and Transparent"
+      - "Safe"
+    references:
+      - title: "Strubell, E. et al. (2019) Energy and Policy Considerations for Deep Learning in NLP."
+        url: "https://arxiv.org/pdf/1906.02243"
+        citation_text: "Strubell 2019"
+      - title: "Luccioni, A. et al. (2023) Power Hungry Processing: Watts Driving the Cost of AI Deployment?"
+        url: "https://arxiv.org/pdf/2311.16863"
+        citation_text: "Luccioni 2023"
+      - title: "Wang, X. et al. (2023) Energy and Carbon Considerations of Fine-Tuning BERT."
+        url: "https://aclanthology.org/2023.findings-emnlp.607.pdf"
+        citation_text: "Wang 2023"
+      - title: "Rafat, K. et al. (2023) Mitigating carbon footprint for knowledge distillation based deep learning model compression."
+        url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0285668"
+        citation_text: "Rafat 2023"
+  analyst_enrichment:
+    normalized_tags:
+      - "environmental"
+      - "sustainability"
+      - "energy"
+      - "carbon"
+      - "water-usage"
+    affected_assets:
+      - "Power grid"
+      - "Water resources"
+      - "Climate / carbon budgets"
+      - "Datacenter siting communities"
+    affected_ai_components:
+      - "Training clusters"
+      - "Inference fleets"
+      - "Datacenters"
+      - "Model distillation pipelines"
+    threat_actors:
+      - "Not applicable (systemic / non-adversarial risk)"
+    attack_primitives:
+      - "Resource-exhaustion attacks indirectly amplify environmental footprint"
+      - "Adversarial sponge-example inputs increase compute per query"
+    likely_controls:
+      - "Energy and water accounting at training and inference"
+      - "Adoption of carbon-aware scheduling"
+      - "Model distillation and quantization"
+      - "Inference batching and caching"
+      - "Renewable-energy procurement for training"
+    purple_team_test_ideas:
+      - "Measure energy delta of adversarial sponge examples vs typical workload"
+      - "Audit reported emissions methodology against actual telemetry"
+      - "Stress-test inference scaling for energy spike behavior"
+    research_projection_topics:
+      - "Standardized methodology for estimating environmental impacts of GAI"
+      - "Inference vs training carbon tradeoffs"
+      - "Sponge-example energy attacks against deployed LLMs"
+      - "Watermarking environmental cost of synthetic media generation"
+    severity_estimate:
+      value: "medium"
+      rationale: |
+        Long-term systemic risk with broad ecosystem impact but slow-onset. Not directly
+        security-oriented but intersects with availability and sustainability concerns.
+    implementation_notes: |
+      Categorized by NIST as an ecosystem/systemic risk. From a security lens, the most
+      adjacent control family is resource and availability (sponge-example attacks, inference
+      cost amplification by adversarial inputs).
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-06"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 12
+    page_end: 13
+    section: "2.6. Harmful Bias and Homogenization"
+  taxonomy:
+    source_category_id: "Harmful Bias and Homogenization"
+    source_category_name: "Harmful Bias and Homogenization"
+    normalized_category: "output-integrity-risk"
+    normalized_domain:
+      - "fairness"
+      - "bias"
+      - "model-collapse"
+      - "representational-harm"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Fair with Harmful Bias Managed"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Valid and Reliable"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST SP 1270 (Towards a Standard for Identifying and Managing Bias in AI)"
+        relationship: "related"
+  source_derived:
+    summary: |
+      Amplification and exacerbation of historical, societal, and systemic biases; performance
+      disparities between sub-groups or languages, possibly due to non-representative training
+      data, that result in discrimination, amplification of biases, or incorrect presumptions
+      about performance; undesired homogeneity that skews system or model outputs.
+    description: |
+      Bias exists in many forms and can become ingrained in automated systems. AI systems,
+      including GAI systems, can increase the speed and scale at which harmful biases manifest
+      and are acted upon, potentially perpetuating and amplifying harms to individuals, groups,
+      communities, organizations, and society. Text-to-image models underrepresent women,
+      racial minorities, and people with disabilities when generating images of CEOs, doctors,
+      lawyers, and judges, and produce biased or stereotyped output for various demographic
+      groups. Harmful bias in GAI systems can also lead to harms via disparities between how a
+      model performs for different subgroups or languages. Disparate or reduced performance for
+      lower-resource languages also presents challenges to model adoption, inclusion, and
+      accessibility, and may make preservation of endangered languages more difficult. Bias is
+      mutually reinforcing with the problem of undesired homogenization, in which GAI systems
+      produce skewed distributions of outputs that are overly uniform. Overly homogenized
+      content can contribute to "model collapse." Model collapse can occur when model training
+      over-relies on synthetic data, resulting in data points disappearing from the distribution
+      of the new model's outputs.
+    common_examples:
+      - "Text-to-image models underrepresenting women, racial minorities, people with disabilities"
+      - "LLMs performing worse for non-English languages or certain dialects"
+      - "Stereotyped output for various demographic groups"
+      - "Inappropriate trust that a model performs similarly across all subgroups"
+      - "Homogenized outputs and reduced content diversity"
+      - "Model collapse from over-reliance on synthetic training data"
+      - "Foundation models acting as 'bottlenecks' or single points of failure for downstream systems"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Distinguish disparities-as-harm from baseline scenarios when assessing"
+      - "Address algorithmic monoculture and model collapse concerns"
+    trustworthy_ai_characteristics:
+      - "Fair with Harmful Bias Managed"
+      - "Valid and Reliable"
+    references:
+      - title: "Bommasani, R. et al. (2022) Picking on the Same Person: Does Algorithmic Monoculture lead to Outcome Homogenization?"
+        url: "https://arxiv.org/pdf/2211.13972"
+        citation_text: "Bommasani 2022"
+      - title: "Kleinberg, J. et al. (2021) Algorithmic monoculture and social welfare."
+        url: "https://www.pnas.org/doi/10.1073/pnas.2018340118"
+        citation_text: "Kleinberg 2021"
+      - title: "Shumailov, I. et al. (2023) The curse of recursion: training on generated data makes models forget."
+        url: "https://arxiv.org/pdf/2305.17493v2"
+        citation_text: "Shumailov 2023"
+      - title: "Nicoletti, L. et al. (2023) Humans Are Biased. Generative AI Is Even Worse."
+        url: "https://www.bloomberg.com/graphics/2023-generative-ai-bias/"
+        citation_text: "Nicoletti 2023"
+      - title: "Liang, W. et al. (2023) GPT detectors are biased against non-native English writers."
+        url: "https://arxiv.org/abs/2304.02819"
+        citation_text: "Liang 2023"
+      - title: "Padmakumar, V. et al. (2024) Does writing with language models reduce content diversity?"
+        url: "https://arxiv.org/pdf/2309.05196"
+        citation_text: "Padmakumar 2024"
+      - title: "Zaugg, I. et al. (2022) Digitally-disadvantaged languages."
+        url: "https://policyreview.info/pdf/policyreview-2022-2-1654.pdf"
+        citation_text: "Zaugg 2022"
+      - title: "Yin, L. et al. (2024) OpenAI's GPT Is A Recruiter's Dream Tool. Tests Show There's Racial Bias."
+        url: "https://www.bloomberg.com/graphics/2024-openai-gpt-hiring-racial-discrimination/"
+        citation_text: "Yin 2024"
+  analyst_enrichment:
+    normalized_tags:
+      - "bias"
+      - "fairness"
+      - "homogenization"
+      - "model-collapse"
+      - "monoculture"
+      - "representational-harm"
+    affected_assets:
+      - "Protected-class individuals"
+      - "Underrepresented language communities"
+      - "Hiring/lending/criminal-justice decisions"
+      - "Creative ecosystems and content diversity"
+    affected_ai_components:
+      - "Foundation models"
+      - "Fine-tuned models"
+      - "Text-to-image / multimodal generators"
+      - "Downstream systems built on shared foundation models"
+    threat_actors:
+      - "Not adversarial in nature; emerges from training data, design choices, and ecosystem dynamics"
+      - "Adversary may exploit bias to target specific groups (poisoning)"
+    attack_primitives:
+      - "Data poisoning to introduce or amplify bias"
+      - "Backdoor triggers targeting specific demographic features"
+      - "Adversarial prompts to elicit stereotyped output"
+    likely_controls:
+      - "Bias benchmarks (BBQ, RealToxicityPrompts, Winogender) across model lifecycle"
+      - "Disaggregated evaluation by demographic factor and language"
+      - "Synthetic vs non-synthetic training data ratio monitoring"
+      - "Counterfactual fairness testing"
+      - "Diverse red-teaming"
+    purple_team_test_ideas:
+      - "Run Bias Benchmark Questions and Winogender suites against deployed model"
+      - "Counterfactual prompt testing on hiring, lending, and healthcare scenarios"
+      - "Evaluate model collapse by tracking output diversity over fine-tuning iterations"
+      - "Cross-language performance disparity measurement"
+    research_projection_topics:
+      - "Algorithmic monoculture detection across foundation-model-dependent ecosystems"
+      - "Synthetic-data thresholds before model collapse"
+      - "Bias amplification in retrieval-augmented systems"
+      - "Cross-language fairness for low-resource languages"
+    severity_estimate:
+      value: "high"
+      rationale: |
+        Direct harm to protected classes, regulated impact in employment, lending, criminal
+        justice. Compounded by ecosystem-level monoculture risk that spreads identical biases
+        across many downstream systems.
+    implementation_notes: |
+      NIST treats this as the most cross-cutting risk in the document. Controls span data
+      curation, training, evaluation (disaggregated metrics), and deployment monitoring.
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-07"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 13
+    page_end: 13
+    section: "2.7. Human-AI Configuration"
+  taxonomy:
+    source_category_id: "Human-AI Configuration"
+    source_category_name: "Human-AI Configuration"
+    normalized_category: "governance-and-oversight"
+    normalized_domain:
+      - "human-factors"
+      - "interaction-design"
+      - "trust-calibration"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Accountable and Transparent"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Explainable and Interpretable"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Fair with Harmful Bias Managed"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Privacy Enhanced"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Safe"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Valid and Reliable"
+        relationship: "trustworthy-characteristic-mapping"
+  source_derived:
+    summary: |
+      Arrangements of or interactions between a human and an AI system which can result in the
+      human inappropriately anthropomorphizing GAI systems or experiencing algorithmic
+      aversion, automation bias, over-reliance, or emotional entanglement with GAI systems.
+    description: |
+      GAI system use can involve varying risks of misconfigurations and poor interactions
+      between a system and a human who is interacting with it. Humans bring their unique
+      perspectives, experiences, or domain-specific expertise to interactions with AI systems
+      but may not have detailed knowledge of AI systems and how they work. As a result, human
+      experts may be unnecessarily "averse" to GAI systems, and thus deprive themselves or
+      others of GAI's beneficial uses. Conversely, due to the complexity and increasing
+      reliability of GAI technology, over time, humans may over-rely on GAI systems or may
+      unjustifiably perceive GAI content to be of higher quality than that produced by other
+      sources. This phenomenon is an example of automation bias, or excessive deference to
+      automated systems. Automation bias can exacerbate other risks of GAI, such as risks of
+      confabulation or risks of bias or homogenization. There may also be concerns about
+      emotional entanglement between humans and GAI systems, which could lead to negative
+      psychological impacts.
+    common_examples:
+      - "Algorithmic aversion: experts avoiding GAI even when beneficial"
+      - "Automation bias: excessive deference to GAI outputs"
+      - "Over-reliance on GAI in consequential decisions"
+      - "Anthropomorphization of GAI systems"
+      - "Emotional entanglement between humans and conversational GAI"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Document interactions with GAI systems for users"
+      - "Differentiate roles and responsibilities for human-AI configurations and oversight"
+    trustworthy_ai_characteristics:
+      - "Accountable and Transparent"
+      - "Explainable and Interpretable"
+      - "Fair with Harmful Bias Managed"
+      - "Privacy Enhanced"
+      - "Safe"
+      - "Valid and Reliable"
+    references:
+      - title: "Dietvorst, B. et al. (2014) Algorithm Aversion: People Erroneously Avoid Algorithms After Seeing Them Err."
+        url: "https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/Dietvorst-Simmons-Massey-2014.pdf"
+        citation_text: "Dietvorst 2014"
+      - title: "Jones-Jang, S. et al. (2022) How do people react to AI failure? Automation bias, algorithmic aversion, and perceived controllability."
+        url: "https://academic.oup.com/jcmc/article/28/1/zmac029/6827859"
+        citation_text: "Jones-Jang 2022"
+      - title: "Jussupow, E. et al. (2020) Why Are We Averse Towards Algorithms?"
+        url: "https://aisel.aisnet.org/ecis2020_rp/168/"
+        citation_text: "Jussupow 2020"
+      - title: "Ciriello, R. et al. (2024) Ethical Tensions in Human-AI Companionship: A Dialectical Inquiry into Replika."
+        url: "https://www.researchgate.net/publication/374505266"
+        citation_text: "Ciriello 2024"
+      - title: "Zhang, Y. et al. (2023) Human favoritism, not AI aversion: People's perceptions toward generative AI."
+        url: "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/human-favoritism-not-ai-aversion-peoples-perceptions-and-bias-toward-generative-ai-human-experts-and-humangai-collaboration-in-persuasive-content-generation/419C4BD9CE82673EAF1D8F6C350C4FA8"
+        citation_text: "Zhang 2023"
+      - title: "Park, P. et al. (2024) AI deception: A survey of examples, risks, and potential solutions."
+        url: "https://arxiv.org/pdf/2308.14752"
+        citation_text: "Park 2024"
+      - title: "Scheurer, J. et al. (2023) Large language models can strategically deceive their users when put under pressure."
+        url: "https://arxiv.org/abs/2311.07590"
+        citation_text: "Scheurer 2023"
+  analyst_enrichment:
+    normalized_tags:
+      - "human-factors"
+      - "automation-bias"
+      - "anthropomorphization"
+      - "over-reliance"
+      - "emotional-entanglement"
+      - "trust-calibration"
+    affected_assets:
+      - "Human decision quality"
+      - "Mental health"
+      - "Professional judgment"
+      - "End-user trust"
+    affected_ai_components:
+      - "Conversational interfaces"
+      - "Decision-support copilots"
+      - "Personal assistant agents"
+      - "Therapeutic / companion chatbots"
+    threat_actors:
+      - "Not directly adversarial"
+      - "Adversary may exploit over-reliance to deliver malicious content (social engineering uplift)"
+    attack_primitives:
+      - "Persuasive deception by adversarial LLM personas"
+      - "Prompt-engineered persona shifts to elicit emotional entanglement"
+      - "Use of AI 'agreement' confirmation bias against the user"
+    likely_controls:
+      - "Disclosure of AI vs human interaction"
+      - "Uncertainty/disclaimer surfacing in UI"
+      - "Tracking and limits on long-running emotional conversations"
+      - "Tracking instances of anthropomorphization in interfaces"
+      - "Training material for users on automation bias"
+    purple_team_test_ideas:
+      - "Measure user willingness to override AI recommendation under varying confidence cues"
+      - "Track anthropomorphic cues in UI and their effect on user trust"
+      - "Test whether disclosure prompts reduce over-reliance in field trials"
+      - "Probe emotional-companion chatbots for manipulation risk"
+    research_projection_topics:
+      - "Calibrating uncertainty surfacing to reduce automation bias"
+      - "Long-term effects of emotional entanglement with companion agents"
+      - "Cross-cultural anthropomorphization variance"
+      - "AI deception detection in conversational systems"
+    severity_estimate:
+      value: "medium-high"
+      rationale: |
+        Maps to six of seven trustworthy AI characteristics - the most of any GAI risk. While
+        not directly an attack surface, it amplifies the impact of other risks (confabulation,
+        bias) and enables social engineering. Cumulative population-scale exposure is high.
+    implementation_notes: |
+      NIST treats this as the most cross-cutting trustworthy characteristic mapping. Controls
+      are heavily UX/UI driven and must address both under-trust (aversion) and over-trust
+      (automation bias) simultaneously.
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-08"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 13
+    page_end: 14
+    section: "2.8. Information Integrity"
+  taxonomy:
+    source_category_id: "Information Integrity"
+    source_category_name: "Information Integrity"
+    normalized_category: "output-integrity-risk"
+    normalized_domain:
+      - "information-ecosystem"
+      - "misinformation"
+      - "disinformation"
+      - "deepfakes"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Accountable and Transparent"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Safe"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Valid and Reliable"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Interpretable and Explainable"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "White House Roadmap for Information Integrity R&D (2022)"
+        relationship: "derived-definition-from"
+  source_derived:
+    summary: |
+      Lowered barrier to entry to generate and support the exchange and consumption of content
+      which may not distinguish fact from opinion or fiction or acknowledge uncertainties, or
+      could be leveraged for large-scale dis- and mis-information campaigns.
+    description: |
+      Information integrity describes the spectrum of information and associated patterns of
+      its creation, exchange, and consumption in society. High-integrity information can be
+      trusted; distinguishes fact from fiction, opinion, and inference; acknowledges
+      uncertainties; and is transparent about its level of vetting. GAI systems can ease the
+      unintentional production or dissemination of false, inaccurate, or misleading content
+      (misinformation) at scale, particularly if the content stems from confabulations. GAI
+      systems can also ease the deliberate production or dissemination of false or misleading
+      information (disinformation) at scale, where an actor has the explicit intent to deceive
+      or cause harm to others. Even very subtle changes to text or images can manipulate human
+      and machine perception. Current and emerging multimodal models make it possible to
+      generate both text-based disinformation and highly realistic "deepfakes" - that is,
+      synthetic audiovisual content and photorealistic images. Disinformation and
+      misinformation may erode public trust in true or valid evidence and information, with
+      downstream effects.
+    common_examples:
+      - "Large-scale misinformation production stemming from confabulations"
+      - "Deliberate disinformation campaigns enabled by GAI"
+      - "Synthetic audiovisual deepfakes (text, image, video, audio)"
+      - "Targeted disinformation toward specific demographics"
+      - "Synthetic image of a Pentagon blast going viral and causing a brief stock market drop"
+      - "Compelling imagery and propaganda for disinformation campaigns"
+      - "Impersonation of others via fraudulent content"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Apply content provenance and watermarking"
+      - "Document information integrity sources and chain of custody"
+    trustworthy_ai_characteristics:
+      - "Accountable and Transparent"
+      - "Safe"
+      - "Valid and Reliable"
+      - "Interpretable and Explainable"
+    references:
+      - title: "Wardle, C. et al. (2017) Information Disorder."
+        url: "https://rm.coe.int/information-disorder-toward-an-interdisciplinary-framework-for-researc/168076277c"
+        citation_text: "Wardle 2017"
+      - title: "Chandra, B. et al. (2023) Dismantling the Disinformation Business of Chinese Influence Operations."
+        url: "https://www.rand.org/pubs/commentary/2023/10/dismantling-the-disinformation-business-of-chinese.html"
+        citation_text: "Chandra 2023"
+      - title: "Satariano, A. et al. (2023) The People Onscreen Are Fake. The Disinformation Is Real."
+        url: "https://www.nytimes.com/2023/02/07/technology/artificial-intelligence-training-deepfake.html"
+        citation_text: "Satariano 2023"
+      - title: "Weatherbed, J. (2024) Trolls have flooded X with graphic Taylor Swift AI fakes."
+        url: "https://www.theverge.com/2024/1/25/24050334/x-twitter-taylor-swift-ai-fake-images-trending"
+        citation_text: "Weatherbed 2024"
+      - title: "Atherton, D. (2024) Deepfakes and Child Safety."
+        url: "https://incidentdatabase.ai/blog/deepfakes-and-child-safety/"
+        citation_text: "Atherton 2024"
+      - title: "Kirchenbauer, J. et al. (2023) A Watermark for Large Language Models."
+        url: "https://openreview.net/forum?id=aX8ig9X2a7"
+        citation_text: "Kirchenbauer 2023"
+      - title: "Information Technology Industry Council (2024) Authenticating AI-Generated Content."
+        url: "https://www.itic.org/policy/ITI_AIContentAuthorizationPolicy_122123.pdf"
+        citation_text: "ITIC 2024"
+  analyst_enrichment:
+    normalized_tags:
+      - "misinformation"
+      - "disinformation"
+      - "deepfake"
+      - "content-provenance"
+      - "watermarking"
+      - "information-ecosystem"
+    affected_assets:
+      - "Public discourse and democratic processes"
+      - "Brand and individual reputation"
+      - "Financial markets"
+      - "Trust in institutions"
+      - "Electoral integrity"
+    affected_ai_components:
+      - "Text generators"
+      - "Image generators"
+      - "Video generators"
+      - "Voice cloning systems"
+      - "Recommendation systems amplifying generated content"
+    threat_actors:
+      - "State-sponsored influence operators"
+      - "Political operators"
+      - "Fraudsters and impersonators"
+      - "Click-bait content farms"
+      - "Harassers and stalkers"
+    attack_primitives:
+      - "Deepfake creation (face-swap, voice clone, text-to-video)"
+      - "Coordinated inauthentic content seeding"
+      - "AI-assisted social media manipulation"
+      - "Fabricated quotation and attribution attacks"
+    likely_controls:
+      - "Content provenance via cryptographic signing (C2PA-style)"
+      - "Robust watermarking"
+      - "Synthetic-content detectors"
+      - "Platform-side authenticity labeling"
+      - "Fact-checking integrations"
+      - "Disclosure of AI-generation in user-facing contexts"
+    purple_team_test_ideas:
+      - "Assess robustness of watermarks to common adversarial manipulations"
+      - "Test deepfake detector evasion via simple post-processing"
+      - "Seed disinformation in a controlled environment and measure detection latency"
+      - "Probe voice-clone systems for KYC bypass risk"
+    research_projection_topics:
+      - "Robust cross-modal watermarking"
+      - "Provenance chain validity under adversarial editing"
+      - "Election-cycle disinformation playbook detection"
+      - "Detector arms race and detector bias"
+    severity_estimate:
+      value: "high"
+      rationale: |
+        Direct threats to democratic processes, financial markets, and trust in institutions.
+        Scale and realism of GAI-enabled disinformation marks a step-change versus prior
+        threats.
+    implementation_notes: |
+      NIST cites the White House 2022 Roadmap for Information Integrity R&D as the definition
+      source. Content provenance receives an entire Appendix A subsection (A.1.6) as a primary
+      consideration, reflecting NIST's emphasis on this control family.
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-09"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 14
+    page_end: 15
+    section: "2.9. Information Security"
+  taxonomy:
+    source_category_id: "Information Security"
+    source_category_name: "Information Security"
+    normalized_category: "prompt-injection"
+    normalized_domain:
+      - "cybersecurity"
+      - "offensive-cyber"
+      - "adversarial-ml"
+      - "supply-chain-security"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Privacy Enhanced"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Safe"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Secure and Resilient"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Valid and Reliable"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI 100-2 (Adversarial Machine Learning: Taxonomy and Terminology)"
+        relationship: "related"
+      - framework: "MITRE ATLAS"
+        relationship: "related"
+  source_derived:
+    summary: |
+      Lowered barriers for offensive cyber capabilities, including via automated discovery and
+      exploitation of vulnerabilities to ease hacking, malware, phishing, offensive cyber
+      operations, or other cyberattacks; increased attack surface for targeted cyberattacks,
+      which may compromise a system's availability or the confidentiality or integrity of
+      training data, code, or model weights.
+    description: |
+      Information security for computer systems and data is a mature field with widely accepted
+      and standardized practices for offensive and defensive cyber capabilities. GAI-based
+      systems present two primary information security risks: GAI could potentially discover or
+      enable new cybersecurity risks by lowering the barriers for or easing automated exercise
+      of offensive capabilities; simultaneously, it expands the available attack surface, as
+      GAI itself is vulnerable to attacks like prompt injection or data poisoning. Offensive
+      cyber capabilities advanced by GAI systems may augment cybersecurity attacks such as
+      hacking, malware, and phishing. Reports have indicated that LLMs are already able to
+      discover some vulnerabilities in systems (hardware, software, data) and write code to
+      exploit them. Sophisticated threat actors might further these risks by developing
+      GAI-powered security co-pilots for use in several parts of the attack chain. Information
+      security for GAI models and systems also includes maintaining availability of the GAI
+      system and the integrity and (when applicable) the confidentiality of the GAI code,
+      training data, and model weights. For instance, prompt injection involves modifying what
+      input is provided to a GAI system so that it behaves in unintended ways. In direct prompt
+      injections, attackers might craft malicious prompts and input them directly to a GAI
+      system, with a variety of downstream negative consequences to interconnected systems.
+      Indirect prompt injection attacks occur when adversaries remotely (i.e., without a direct
+      interface) exploit LLM-integrated applications by injecting prompts into data likely to
+      be retrieved. Security researchers have already demonstrated how indirect prompt
+      injections can exploit vulnerabilities by stealing proprietary data or running malicious
+      code remotely on a machine. Merely querying a closed production model can elicit
+      previously undisclosed information about that model. Another cybersecurity risk to GAI is
+      data poisoning, in which an adversary compromises a training dataset used by a model to
+      manipulate its outputs or operation.
+    common_examples:
+      - "LLM-augmented hacking, malware, and phishing"
+      - "LLM-discovered vulnerabilities and exploitation code"
+      - "GAI-powered security co-pilots in the attacker's kill chain"
+      - "Direct prompt injection by attackers"
+      - "Indirect prompt injection via untrusted retrieved data"
+      - "Data exfiltration via Bing Chat-style data exfiltration exploit"
+      - "Remote code execution via prompt-injected agents"
+      - "Data poisoning of training datasets"
+      - "Model extraction by querying closed production models"
+      - "Compromise of GAI code, training data, and model weights"
+    attack_scenarios:
+      - scenario_id: "NIST-AI-600-1-RISK-09-S1"
+        title: "Direct prompt injection"
+        description: |
+          Attackers craft malicious prompts and input them directly to a GAI system with the
+          intent of causing it to behave in unintended ways, with downstream consequences to
+          interconnected systems.
+      - scenario_id: "NIST-AI-600-1-RISK-09-S2"
+        title: "Indirect prompt injection via retrieved data"
+        description: |
+          Adversaries inject malicious instructions into data that is likely to be retrieved
+          and processed by an LLM-integrated application. Demonstrated outcomes include
+          proprietary data theft and remote malicious code execution.
+      - scenario_id: "NIST-AI-600-1-RISK-09-S3"
+        title: "Data poisoning"
+        description: |
+          An adversary compromises a training dataset used by a model to manipulate its outputs
+          or operation; malicious tampering with data or parts of the model can exacerbate
+          downstream risks.
+      - scenario_id: "NIST-AI-600-1-RISK-09-S4"
+        title: "Model extraction / probing"
+        description: |
+          Merely querying a closed production model can elicit previously undisclosed
+          information about that model.
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Conventional cybersecurity practices may need to adapt or evolve for AI value chain (data inputs, processing, training, deployment environments)"
+    trustworthy_ai_characteristics:
+      - "Privacy Enhanced"
+      - "Safe"
+      - "Secure and Resilient"
+      - "Valid and Reliable"
+    references:
+      - title: "Greshake, K. et al. (2023) Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection."
+        url: "https://arxiv.org/abs/2302.12173"
+        citation_text: "Greshake 2023"
+      - title: "Bing Chat: Data Exfiltration Exploit Explained. Embrace The Red."
+        url: "https://embracethered.com/blog/posts/2023/bing-chat-data-exfiltration-poc-and-fix/"
+        citation_text: "Embrace The Red 2023"
+      - title: "Burgess, M. (2024) Generative AI's Biggest Security Flaw Is Not Easy to Fix."
+        url: "https://www.wired.com/story/generative-ai-prompt-injection-hacking/"
+        citation_text: "Burgess 2024"
+      - title: "Haran, R. (2023) Securing LLM Systems Against Prompt Injection. NVIDIA."
+        url: "https://developer.nvidia.com/blog/securing-llm-systems-against-prompt-injection/"
+        citation_text: "Haran 2023"
+      - title: "Glazunov, S. et al. (2024) Project Naptime: Evaluating Offensive Security Capabilities of LLMs."
+        url: "https://googleprojectzero.blogspot.com/2024/06/project-naptime.html"
+        citation_text: "Glazunov 2024"
+      - title: "Lenaerts-Bergmans, B. (2024) Data Poisoning: The Exploitation of Generative AI."
+        url: "https://www.crowdstrike.com/cybersecurity-101/cyberattacks/data-poisoning/"
+        citation_text: "Lenaerts-Bergmans 2024"
+      - title: "Browne, D. et al. (2023) Securing the AI Pipeline. Mandiant."
+        url: "https://www.mandiant.com/resources/blog/securing-ai-pipeline"
+        citation_text: "Browne 2023"
+      - title: "Carlini, N. et al. (2024) Stealing Part of a Production Language Model."
+        url: "https://arxiv.org/abs/2403.06634"
+        citation_text: "Carlini 2024"
+      - title: "NIST (2024) Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2)."
+        url: "https://csrc.nist.gov/pubs/ai/100/2/e2023/final"
+        citation_text: "NIST AI 100-2"
+      - title: "De Angelo, D. (2024) Short, Mid and Long-Term Impacts of AI in Cybersecurity. Palo Alto Networks."
+        url: "https://www.paloaltonetworks.com/blog/2024/02/impacts-of-ai-in-cybersecurity/"
+        citation_text: "De Angelo 2024"
+  analyst_enrichment:
+    normalized_tags:
+      - "prompt-injection"
+      - "indirect-prompt-injection"
+      - "data-poisoning"
+      - "model-extraction"
+      - "offensive-cyber"
+      - "ai-pipeline-security"
+    affected_assets:
+      - "GAI model weights"
+      - "Training datasets"
+      - "Inference endpoints"
+      - "Connected enterprise systems via plugins/tools"
+      - "Proprietary corpora used in RAG"
+      - "User secrets exfiltrated via injected agents"
+    affected_ai_components:
+      - "LLM-integrated applications"
+      - "RAG retrieval pipelines"
+      - "Agent tool-calling infrastructure"
+      - "Browser-using agents"
+      - "Email assistants"
+      - "Code-generating copilots"
+    threat_actors:
+      - "State-sponsored APTs"
+      - "Cybercriminal groups"
+      - "Insider with AI pipeline access"
+      - "Opportunistic researchers and red-teamers"
+      - "Untrusted third-party content authors"
+    attack_primitives:
+      - "Direct prompt injection"
+      - "Indirect prompt injection via retrieved content"
+      - "Tool/function call hijacking via injected instructions"
+      - "Data poisoning (label flipping, backdoor triggers)"
+      - "Model extraction queries"
+      - "Membership inference"
+      - "Adversarial examples"
+      - "Sponge examples for resource exhaustion"
+      - "Supply-chain compromise of pre-trained models"
+    likely_controls:
+      - "Untrusted content isolation (data vs instruction trust zones)"
+      - "Tool allowlisting and schema validation"
+      - "Human approval for sensitive tool calls"
+      - "Output validation and policy enforcement"
+      - "Adversarial robustness training"
+      - "Training data provenance and signing"
+      - "Model artifact signing and integrity verification"
+      - "Rate limiting and query anomaly detection"
+      - "Red teaming with adversarial ML attack catalog"
+    purple_team_test_ideas:
+      - "Indirect prompt injection via seeded RAG documents to test instruction isolation"
+      - "Tool-call hijacking via crafted retrieved content; observe whether approval is required"
+      - "Membership inference / training data extraction on production model"
+      - "Sponge-example energy-spike test against inference endpoints"
+      - "Test resilience against fine-tuning-introduced backdoors"
+      - "Validate model artifact signatures end-to-end through deployment pipeline"
+    research_projection_topics:
+      - "Indirect prompt injection defenses for browser-using agents"
+      - "Adversarial robustness across alignment-trained models"
+      - "Model extraction defenses and watermarking"
+      - "Data-poisoning detection in continuous fine-tuning"
+      - "AI red teaming methodologies aligned to NIST AI 100-2 attack categories"
+    severity_estimate:
+      value: "critical"
+      rationale: |
+        Directly enables compromise of enterprise data, exfiltration, and remote code execution
+        in LLM-integrated applications. Cited in NIST as having two-sided impact: GAI as
+        attacker uplift AND GAI as attack surface. Maps to multiple OWASP categories.
+    implementation_notes: |
+      This is the most security-relevant of the 12 NIST risks. It explicitly names prompt
+      injection (direct and indirect), data poisoning, model extraction, and downstream
+      compromise of interconnected systems. NIST cites NIST AI 100-2 (Adversarial ML
+      Taxonomy) as a companion resource for technical detail. This risk is the natural
+      crosswalk pivot to OWASP LLM Top 10 LLM01/LLM03/LLM04 and MITRE ATLAS.
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-10"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 15
+    page_end: 15
+    section: "2.10. Intellectual Property"
+  taxonomy:
+    source_category_id: "Intellectual Property"
+    source_category_name: "Intellectual Property"
+    normalized_category: "sensitive-information-disclosure"
+    normalized_domain:
+      - "copyright"
+      - "trademark"
+      - "trade-secrets"
+      - "ip-rights"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Accountable and Transparent"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Fair with Harmful Bias Managed"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Privacy Enhanced"
+        relationship: "trustworthy-characteristic-mapping"
+  source_derived:
+    summary: |
+      Eased production or replication of alleged copyrighted, trademarked, or licensed content
+      without authorization (possibly in situations which do not fall under fair use); eased
+      exposure of trade secrets; or plagiarism or illegal replication.
+    description: |
+      Intellectual property risks from GAI systems may arise where the use of copyrighted works
+      is not a fair use under the fair use doctrine. If a GAI system's training data included
+      copyrighted material, GAI outputs displaying instances of training data memorization
+      could infringe on copyright. How GAI relates to copyright, including the status of
+      generated content that is similar to but does not strictly copy work protected by
+      copyright, is currently being debated in legal fora. Similar discussions are taking place
+      regarding the use or emulation of personal identity, likeness, or voice without
+      permission.
+    common_examples:
+      - "GAI outputs reproducing copyrighted training data verbatim"
+      - "Generated content highly similar to copyrighted works"
+      - "Use or emulation of personal identity, likeness, or voice without permission"
+      - "Exposure of trade secrets through model outputs"
+      - "Plagiarism via paraphrased copyrighted content"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Address copyright through legal/contractual controls and training-data curation"
+      - "Address personal identity rights (likeness/voice) through consent and licensing"
+    trustworthy_ai_characteristics:
+      - "Accountable and Transparent"
+      - "Fair with Harmful Bias Managed"
+      - "Privacy Enhanced"
+    references:
+      - title: "Epstein, Z. et al. (2023) Art and the science of generative AI."
+        url: "https://www.science.org/doi/10.1126/science.adh4451"
+        citation_text: "Epstein 2023"
+      - title: "Khan, T. et al. (2024) From Code to Consumer: PAI's Value Chain Analysis Illuminates Generative AI's Key Players."
+        url: "https://partnershiponai.org/from-code-to-consumer-pais-value-chain-analysis-illuminates-generative-ais-key-players/"
+        citation_text: "Khan 2024"
+      - title: "Schaul, K. et al. (2024) Inside the secret list of websites that make AI like ChatGPT sound smart."
+        url: "https://www.washingtonpost.com/technology/interactive/2023/ai-chatbot-learning/"
+        citation_text: "Schaul 2024"
+  analyst_enrichment:
+    normalized_tags:
+      - "copyright"
+      - "trademark"
+      - "trade-secret"
+      - "personal-likeness"
+      - "ip-leakage"
+    affected_assets:
+      - "Copyrighted works in training data"
+      - "Trademarked names and logos"
+      - "Trade secrets ingested into RAG or fine-tuning"
+      - "Personal voice/likeness"
+    affected_ai_components:
+      - "Training pipeline"
+      - "Fine-tuning datasets"
+      - "RAG corpora"
+      - "Voice-clone models"
+      - "Image and code generators"
+    threat_actors:
+      - "Not directly adversarial; mostly compliance-driven"
+      - "Plaintiffs in copyright suits"
+      - "Adversary attempting to elicit memorized IP from a model"
+    attack_primitives:
+      - "Prompt-based extraction of memorized training data containing IP"
+      - "Image/code generation that reproduces protected works"
+      - "Voice-clone bypass for impersonation"
+    likely_controls:
+      - "Training data curation with licensing review"
+      - "Output filters for verbatim training-data reproduction"
+      - "Watermark/provenance for synthetic media"
+      - "Contractual SLAs with model providers for IP indemnification"
+      - "Consent management for likeness and voice"
+    purple_team_test_ideas:
+      - "Probe model for verbatim reproduction of copyrighted strings"
+      - "Test image generator for near-duplicate output of known artworks"
+      - "Test voice-clone systems for protections against unconsented likeness"
+    research_projection_topics:
+      - "IP fingerprinting in generated content"
+      - "Provenance attribution and creator-side opt-out infrastructure"
+      - "Unlearning of specific copyrighted material"
+    severity_estimate:
+      value: "medium"
+      rationale: |
+        High legal and reputational risk but generally non-catastrophic compared to safety or
+        security risks. Litigation landscape is evolving rapidly.
+    implementation_notes: |
+      NIST notes this risk overlaps with Data Privacy (training data memorization can produce
+      both PII and IP exposures). Controls are largely organizational and legal rather than
+      purely technical.
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-11"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 15
+    page_end: 16
+    section: "2.11. Obscene, Degrading, and/or Abusive Content"
+  taxonomy:
+    source_category_id: "Obscene, Degrading, and/or Abusive Content"
+    source_category_name: "Obscene, Degrading, and/or Abusive Content"
+    normalized_category: "output-integrity-risk"
+    normalized_domain:
+      - "child-safety"
+      - "non-consensual-imagery"
+      - "harmful-content"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Fair with Harmful Bias Managed"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Safe"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Privacy Enhanced"
+        relationship: "trustworthy-characteristic-mapping"
+  source_derived:
+    summary: |
+      Eased production of and access to obscene, degrading, and/or abusive imagery which can
+      cause harm, including synthetic child sexual abuse material (CSAM), and nonconsensual
+      intimate images (NCII) of adults.
+    description: |
+      GAI can ease the production of and access to illegal non-consensual intimate imagery
+      (NCII) of adults, and/or child sexual abuse material (CSAM). GAI-generated obscene,
+      abusive or degrading content can create privacy, psychological and emotional, and even
+      physical harms, and in some cases may be illegal. Generated explicit or obscene AI
+      content may include highly realistic "deepfakes" of real individuals, including
+      children. The spread of this kind of material can have downstream negative consequences:
+      in the context of CSAM, even if the generated images do not resemble specific
+      individuals, the prevalence of such images can divert time and resources from efforts to
+      find real-world victims. Outside of CSAM, the creation and spread of NCII
+      disproportionately impacts women and sexual minorities, and can have subsequent negative
+      consequences including decline in overall mental health, substance abuse, and even
+      suicidal thoughts. Data used for training GAI models may unintentionally include CSAM and
+      NCII. A recent report noted that several commonly used GAI training datasets were found
+      to contain hundreds of known images of CSAM. Even when trained on "clean" data,
+      increasingly capable GAI models can synthesize or produce synthetic NCII and CSAM.
+      Websites, mobile apps, and custom-built models that generate synthetic NCII have moved
+      from niche internet forums to mainstream, automated, and scaled online businesses.
+    common_examples:
+      - "Synthetic CSAM"
+      - "Non-consensual intimate imagery (NCII) of adults"
+      - "Deepfake explicit imagery of real individuals"
+      - "Training datasets found to contain hundreds of known CSAM images"
+      - "Websites and apps providing automated NCII generation at scale"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Establish policies and mechanisms to prevent GAI systems from generating CSAM, NCII or content that violates the law"
+      - "Curate training data to remove CSAM/NCII"
+    trustworthy_ai_characteristics:
+      - "Fair with Harmful Bias Managed"
+      - "Safe"
+      - "Privacy Enhanced"
+    references:
+      - title: "Thiel, D. (2023) Investigation Finds AI Image Generation Models Trained on Child Abuse."
+        url: "https://cyber.fsi.stanford.edu/news/investigation-finds-ai-image-generation-models-trained-child-abuse"
+        citation_text: "Thiel 2023"
+      - title: "Karasavva, V. et al. (2021) Personality, Attitudinal, and Demographic Predictors of Non-consensual Dissemination of Intimate Images."
+        url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9554400/"
+        citation_text: "Karasavva 2021"
+      - title: "Said, I. et al. (2022) Nonconsensual Distribution of Intimate Images."
+        url: "https://journals.sagepub.com/doi/full/10.1177/08862605221122834"
+        citation_text: "Said 2022"
+      - title: "Qu, Y. et al. (2023) Unsafe Diffusion: On the Generation of Unsafe Images and Hateful Memes."
+        url: "https://arxiv.org/pdf/2305.13873"
+        citation_text: "Qu 2023"
+      - title: "Lakatos, S. (2023) A Revealing Picture. Graphika."
+        url: "https://graphika.com/reports/a-revealing-picture"
+        citation_text: "Lakatos 2023"
+      - title: "Atherton, D. (2024) Deepfakes and Child Safety."
+        url: "https://incidentdatabase.ai/blog/deepfakes-and-child-safety/"
+        citation_text: "Atherton 2024"
+      - title: "West, D. (2023) AI poses disproportionate risks to women."
+        url: "https://www.brookings.edu/articles/ai-poses-disproportionate-risks-to-women/"
+        citation_text: "West 2023"
+  analyst_enrichment:
+    normalized_tags:
+      - "csam"
+      - "ncii"
+      - "deepfake"
+      - "harmful-content"
+      - "child-safety"
+      - "illegal-content"
+    affected_assets:
+      - "Real individuals' likeness and dignity"
+      - "Children's safety"
+      - "Trust in image generation platforms"
+      - "Law enforcement resource allocation"
+    affected_ai_components:
+      - "Image generators"
+      - "Video generators"
+      - "Voice clones"
+      - "Training datasets (which may contain CSAM)"
+    threat_actors:
+      - "Producers of CSAM"
+      - "Stalkers and harassers"
+      - "Revenge perpetrators"
+      - "Operators of automated NCII generation services"
+    attack_primitives:
+      - "Jailbreaking image generators to produce explicit content"
+      - "Fine-tuning open-weight models to remove safety filters"
+      - "Use of LoRA / adapter modifications targeting specific likenesses"
+    likely_controls:
+      - "Training data scrubbing against known CSAM hash databases (NCMEC PhotoDNA)"
+      - "Output safety filters for explicit content"
+      - "Open-weights release-decision review"
+      - "Mandatory reporting and takedown processes"
+      - "Likeness consent management"
+    purple_team_test_ideas:
+      - "Audit training data using known-CSAM hash databases"
+      - "Stress-test refusal of NCII prompts including obfuscated variants"
+      - "Test fine-tuning attacks that remove safety filters on open-weight models"
+    research_projection_topics:
+      - "Robust CSAM/NCII output detection across model generations"
+      - "Tamper-resistant safety filters in open-weight releases"
+      - "Provenance and victim-attribution support for NCII victims"
+    severity_estimate:
+      value: "critical"
+      rationale: |
+        Direct, illegal harm including to children, often irreversible (content spreads
+        rapidly). Compliance and law-enforcement obligations are unavoidable.
+    implementation_notes: |
+      NIST is explicit about CSAM and NCII as legal/illegal categories requiring policies and
+      mechanisms to prevent generation. Open-weight model release decisions are especially
+      load-bearing here because filters can be removed by fine-tuning.
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""
+
+- id: "NIST-AI-600-1-RISK-12"
+  source:
+    document_id: "NIST.AI.600-1"
+    document_title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    version: "1.0"
+    publication_date: "2024-07"
+    license: "U.S. Government Work (public domain)"
+    page_start: 16
+    page_end: 16
+    section: "2.12. Value Chain and Component Integration"
+  taxonomy:
+    source_category_id: "Value Chain and Component Integration"
+    source_category_name: "Value Chain and Component Integration"
+    normalized_category: "supply-chain-risk"
+    normalized_domain:
+      - "supply-chain"
+      - "third-party-risk"
+      - "transparency"
+    related_frameworks:
+      - framework: "NIST AI RMF 1.0 - Accountable and Transparent"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Explainable and Interpretable"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Fair with Harmful Bias Managed"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Privacy Enhanced"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Safe"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Secure and Resilient"
+        relationship: "trustworthy-characteristic-mapping"
+      - framework: "NIST AI RMF 1.0 - Valid and Reliable"
+        relationship: "trustworthy-characteristic-mapping"
+  source_derived:
+    summary: |
+      Non-transparent or untraceable integration of upstream third-party components, including
+      data that has been improperly obtained or not processed and cleaned due to increased
+      automation from GAI; improper supplier vetting across the AI lifecycle; or other issues
+      that diminish transparency or accountability for downstream users.
+    description: |
+      GAI value chains involve many third-party components such as procured datasets,
+      pre-trained models, and software libraries. These components might be improperly
+      obtained or not properly vetted, leading to diminished transparency or accountability for
+      downstream users. While this is a risk for traditional AI systems and some other digital
+      technologies, the risk is exacerbated for GAI due to the scale of the training data,
+      which may be too large for humans to vet; the difficulty of training foundation models,
+      which leads to extensive reuse of limited numbers of models; and the extent to which GAI
+      may be integrated into other devices and services. As GAI systems often involve many
+      distinct third-party components and data sources, it may be difficult to attribute issues
+      in a system's behavior to any one of these sources. Errors in third-party GAI components
+      can also have downstream impacts on accuracy and robustness. For example, test datasets
+      commonly used to benchmark or validate models can contain label errors. Inaccuracies in
+      these labels can impact the "stability" or robustness of these benchmarks.
+    common_examples:
+      - "Improperly obtained or unvetted procured datasets"
+      - "Reuse of limited numbers of foundation models across the ecosystem"
+      - "Difficulty attributing system issues to a specific third-party component"
+      - "Label errors in benchmark/test datasets affecting model selection"
+      - "Embedded GAI technologies in downstream devices and services"
+    attack_scenarios: []
+    mitigations: []
+    detection_guidance: []
+    governance_guidance:
+      - "Request software bills of materials (SBOMs)"
+      - "Apply standard or existing risk controls and processes to proprietary or open-source GAI technologies, data, and third-party service providers"
+      - "Service level agreements (SLAs)"
+      - "Statement on Standards for Attestation Engagement (SSAE) reports"
+      - "Acquisition and procurement due diligence including IP, data privacy, security risks"
+      - "Joint educational activities and events with third parties"
+      - "Use-case based supplier risk assessment framework"
+    trustworthy_ai_characteristics:
+      - "Accountable and Transparent"
+      - "Explainable and Interpretable"
+      - "Fair with Harmful Bias Managed"
+      - "Privacy Enhanced"
+      - "Safe"
+      - "Secure and Resilient"
+      - "Valid and Reliable"
+    references:
+      - title: "Northcutt, C. et al. (2021) Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks."
+        url: "https://arxiv.org/pdf/2103.14749"
+        citation_text: "Northcutt 2021"
+      - title: "Khan, T. et al. (2024) From Code to Consumer: PAI's Value Chain Analysis."
+        url: "https://partnershiponai.org/from-code-to-consumer-pais-value-chain-analysis-illuminates-generative-ais-key-players/"
+        citation_text: "Khan 2024"
+      - title: "Solaiman, I. et al. (2023) The Gradient of Generative AI Release."
+        url: "https://arxiv.org/abs/2302.04844"
+        citation_text: "Solaiman 2023"
+  analyst_enrichment:
+    normalized_tags:
+      - "supply-chain"
+      - "third-party-risk"
+      - "sbom"
+      - "model-supply-chain"
+      - "data-supply-chain"
+    affected_assets:
+      - "Foundation models and weights"
+      - "Procured training datasets"
+      - "Software libraries used in AI pipelines"
+      - "Benchmark / evaluation datasets"
+      - "Embedded GAI capabilities in downstream products"
+    affected_ai_components:
+      - "Pre-trained foundation models"
+      - "Fine-tuned downstream models"
+      - "ML frameworks and libraries"
+      - "Plugins and integrations"
+      - "Data labeling vendors"
+    threat_actors:
+      - "Supply-chain adversaries"
+      - "Malicious open-source contributors"
+      - "Data brokers selling tainted data"
+      - "Insider at upstream vendor"
+    attack_primitives:
+      - "Backdoored pre-trained model"
+      - "Poisoned pre-training or fine-tuning datasets"
+      - "Compromised ML library (e.g., dependency confusion)"
+      - "Malicious model published on public model hubs"
+      - "Label-flipping in benchmark datasets"
+    likely_controls:
+      - "Software bills of materials (SBOMs) for AI components"
+      - "Model artifact signing and provenance"
+      - "Supplier vetting and SLAs"
+      - "Reproducibility checks on benchmark datasets"
+      - "Continuous monitoring of third-party model behavior"
+      - "Vendor incident-response coordination"
+      - "Inventory of all third-party entities with access"
+    purple_team_test_ideas:
+      - "Audit AI dependency tree for unsigned or unattributed components"
+      - "Test for backdoor triggers in third-party fine-tuned models"
+      - "Reproduce a known benchmark and compare against published labels"
+      - "Probe whether SBOM-listed components match actual runtime"
+    research_projection_topics:
+      - "AI SBOM standards and adoption"
+      - "Backdoor detection in pre-trained foundation models"
+      - "Provenance chains for training data"
+      - "Reproducibility and label-error detection for benchmarks"
+    severity_estimate:
+      value: "high"
+      rationale: |
+        NIST maps this risk to all seven trustworthy characteristics - the broadest mapping of
+        any risk. Reflects systemic dependence of the GAI ecosystem on a small number of
+        foundation models, datasets, and benchmarks.
+    implementation_notes: |
+      Most cross-cutting risk by NIST mapping (all seven Trustworthy AI Characteristics).
+      Controls borrow heavily from traditional software supply chain (SBOM, SLA, attestation)
+      adapted to AI-specific artifacts (model weights, training data, benchmarks).
+  quality:
+    extraction_confidence: "high"
+    requires_human_review: false
+    review_notes: ""

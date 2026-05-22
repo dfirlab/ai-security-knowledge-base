@@ -1,0 +1,117 @@
+{
+  "document_id": "OWASP-MCP-TOP10-2025",
+  "document_title": "OWASP Top 10 for Model Context Protocol (MCP) 2025",
+  "short_name": "OWASP MCP Top 10",
+  "publisher": "OWASP Foundation",
+  "url": "https://owasp.org/www-project-mcp-top-10/",
+  "github_repository": "https://github.com/OWASP/www-project-mcp-top-10",
+  "version": "v0.1",
+  "release_phase": "Phase 3 - Beta Release and Pilot Testing",
+  "publication_year": "2025",
+  "publication_date": null,
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "project_leader": "Vandana Verma Sehgal",
+  "content_layout": "Main landing page index + one Markdown subpage per risk in /2025/ directory of the GitHub repo",
+  "risks_count": 10,
+  "risk_id_pattern": "MCP[01-10]:2025",
+  "retrieval": {
+    "retrieved_at": "2026-05-22T12:42:44Z",
+    "retrieval_method": "curl GET to raw.githubusercontent.com main branch (mirrors HTML render at owasp.org)",
+    "source_files": [
+      {
+        "filename": "MCP01-2025-Token-Mismanagement-and-Secret-Exposure.md",
+        "sha256": "75674495cd088c26bb39612c9c507bd6b9eee694b123b21e839a41c0ae639633",
+        "raw_url": "https://raw.githubusercontent.com/OWASP/www-project-mcp-top-10/main/2025/MCP01-2025-Token-Mismanagement-and-Secret-Exposure.md"
+      },
+      {
+        "filename": "MCP02-2025-Privilege-Escalation-via-Scope-Creep.md",
+        "sha256": "1fe5150d9986202c4eb5fb2472982e1c840842c1cf7bb1902ff76986cb500f36",
+        "raw_url": "https://raw.githubusercontent.com/OWASP/www-project-mcp-top-10/main/2025/MCP02-2025%E2%80%93Privilege-Escalation-via-Scope-Creep.md"
+      },
+      {
+        "filename": "MCP03-2025-Tool-Poisoning.md",
+        "sha256": "38e6b38390570a38f1689fb4bc127e0608bb01ca44744400e4e2f555ef3dac42",
+        "raw_url": "https://raw.githubusercontent.com/OWASP/www-project-mcp-top-10/main/2025/MCP03-2025%E2%80%93Tool-Poisoning.md"
+      },
+      {
+        "filename": "MCP04-2025-Software-Supply-Chain-Attacks-Dependency-Tampering.md",
+        "sha256": "89c6921309eda354b795327a7668b2ac0b7851287706443502026f9bfb124b67",
+        "raw_url": "https://raw.githubusercontent.com/OWASP/www-project-mcp-top-10/main/2025/MCP04-2025%E2%80%93Software-Supply-Chain-Attacks%26Dependency-Tampering.md"
+      },
+      {
+        "filename": "MCP05-2025-Command-Injection-Execution.md",
+        "sha256": "fad5d40c1ceaa49ce9baed93b6172fd8b11be2fa86611dab60c8270e46769218",
+        "raw_url": "https://raw.githubusercontent.com/OWASP/www-project-mcp-top-10/main/2025/MCP05-2025%E2%80%93Command-Injection%26Execution.md"
+      },
+      {
+        "filename": "MCP06-2025-Intent-Flow-Subversion.md",
+        "sha256": "b8af55de6ee7c3387a18e0c0538a2076a9151b1fcce109bb048d179f1be276c6",
+        "raw_url": "https://raw.githubusercontent.com/OWASP/www-project-mcp-top-10/main/2025/MCP06-2025%E2%80%93Intent-Flow-Subversion.md"
+      },
+      {
+        "filename": "MCP07-2025-Insufficient-Authentication-Authorization.md",
+        "sha256": "f46951bcad33029fa21fc7ce78298162920bf758a833a94196a99d511fd69870",
+        "raw_url": "https://raw.githubusercontent.com/OWASP/www-project-mcp-top-10/main/2025/MCP07-2025%E2%80%93Insufficient-Authentication%26Authorization.md"
+      },
+      {
+        "filename": "MCP08-2025-Lack-of-Audit-and-Telemetry.md",
+        "sha256": "c038c9e4c4f20d48967920ac5abb4da1221b5d3b9b95cd16ecf92af7395365fc",
+        "raw_url": "https://raw.githubusercontent.com/OWASP/www-project-mcp-top-10/main/2025/MCP08-2025%E2%80%93Lack-of-Audit-and-Telemetry.md"
+      },
+      {
+        "filename": "MCP09-2025-Shadow-MCP-Servers.md",
+        "sha256": "d367653ccb3b3488ea21b0d5e93902030995cb535184b30d354c0e7c3f5ddeb0",
+        "raw_url": "https://raw.githubusercontent.com/OWASP/www-project-mcp-top-10/main/2025/MCP09-2025%E2%80%93Shadow-MCP-Servers.md"
+      },
+      {
+        "filename": "MCP10-2025-Context-Injection-Over-Sharing.md",
+        "sha256": "5566630e6513c428a710143bfa595be02125cd53132449d5041ce986ebd46de1",
+        "raw_url": "https://raw.githubusercontent.com/OWASP/www-project-mcp-top-10/main/2025/MCP10-2025%E2%80%93ContextInjection%26OverSharing.md"
+      }
+    ]
+  },
+  "risk_categories": [
+    {
+      "id": "MCP01:2025",
+      "title": "Token Mismanagement & Secret Exposure"
+    },
+    {
+      "id": "MCP02:2025",
+      "title": "Privilege Escalation via Scope Creep"
+    },
+    {
+      "id": "MCP03:2025",
+      "title": "Tool Poisoning"
+    },
+    {
+      "id": "MCP04:2025",
+      "title": "Software Supply Chain Attacks & Dependency Tampering"
+    },
+    {
+      "id": "MCP05:2025",
+      "title": "Command Injection & Execution"
+    },
+    {
+      "id": "MCP06:2025",
+      "title": "Intent Flow Subversion / Prompt Injection via Contextual Payloads"
+    },
+    {
+      "id": "MCP07:2025",
+      "title": "Insufficient Authentication & Authorization"
+    },
+    {
+      "id": "MCP08:2025",
+      "title": "Lack of Audit and Telemetry"
+    },
+    {
+      "id": "MCP09:2025",
+      "title": "Shadow MCP Servers"
+    },
+    {
+      "id": "MCP10:2025",
+      "title": "Context Injection & Over-Sharing"
+    }
+  ],
+  "notes": "The OWASP MCP Top 10 is in beta (v0.1). Per-risk page content is hosted as\nMarkdown documents in the GitHub repository (OWASP/www-project-mcp-top-10\nunder /2025/) and rendered via the OWASP Jekyll site. Both views were\nconsulted; the Markdown sources are canonical.\n\nThe MCP06 risk is referred to as \"Intent Flow Subversion\" in the main index\nbut the underlying Markdown filename and one source link reference\n\"Prompt-InjectionviaContextual-Payloads\". Both names appear authoritative\nand have been preserved.\n\nNo formal publication date is listed on the project page. The release phase\nis described as \"Phase 3 - Beta Release and Pilot Testing\".\n"
+}

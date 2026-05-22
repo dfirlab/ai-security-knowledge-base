@@ -1,0 +1,95 @@
+{
+  "document_id": "NIST.AI.600-1",
+  "document_title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+  "publisher": "National Institute of Standards and Technology (NIST)",
+  "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+  "doi": "https://doi.org/10.6028/NIST.AI.600-1",
+  "version": "1.0",
+  "publication_date": "2024-07",
+  "approval_date": "2024-07-25",
+  "license": "U.S. Government Work (public domain) - NIST Technical Series",
+  "authors": [
+    "Chloe Autio",
+    "Jesse Dunietz",
+    "Patrick Hall",
+    "Shomik Jain",
+    "Kamie Roberts",
+    "Reva Schwartz",
+    "Martin Stanley",
+    "Elham Tabassi"
+  ],
+  "contributor_group": "NIST Generative AI Public Working Group (GAI PWG)",
+  "contact": "ai-inquiries@nist.gov",
+  "page_count": 64,
+  "file_sha256": "6e73620ab6b64e90ef2c04bf0e0d6246185a2f4b1b13cab0df494496cff89b6a",
+  "retrieval_timestamp": "2026-05-22T08:39:00Z",
+  "parent_framework": "NIST AI Risk Management Framework (AI RMF 1.0), NIST AI 100-1",
+  "policy_basis": [
+    "Executive Order 14110 (Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence, October 2023), Section 4.1(a)(i)(A)"
+  ],
+  "purpose": "Cross-sectoral profile of and companion resource to the AI RMF 1.0 for Generative AI (GAI).\nDefines risks novel to or exacerbated by GAI and provides a set of suggested actions to help\norganizations govern, map, measure, and manage these risks. Implements EO 14110 Section\n4.1(a)(i)(A), which directed NIST to develop a companion resource to NIST AI 100-1 for\ngenerative AI.\n",
+  "scope": "This document focuses on risks for which there is an existing empirical evidence base at the\ntime the profile was written; speculative risks that may potentially arise in more advanced,\nfuture GAI systems are not considered. The GAI PWG focused on four primary considerations\nrelevant to GAI: Governance, Content Provenance, Pre-deployment Testing, and Incident\nDisclosure (further described in Appendix A). As such, the suggested actions primarily\naddress these considerations and not every AI RMF subcategory is included.\n",
+  "gai_definition_used": "From EO 14110: \"the class of AI models that emulate the structure and characteristics of\ninput data in order to generate derived synthetic content. This can include images, videos,\naudio, text, and other digital content.\" For purposes of this document, GAI generally refers\nto generative foundation models.\n",
+  "risk_dimensions": [
+    "Stage of the AI lifecycle (design, development, deployment, operation, decommissioning)",
+    "Scope (model/system, application, ecosystem)",
+    "Source of risk (model design/training/operation, inputs, outputs, human behavior, human-AI interaction)",
+    "Time scale (abrupt vs extended)"
+  ],
+  "ai_rmf_functions": [
+    {
+      "id": "GV",
+      "name": "Govern"
+    },
+    {
+      "id": "MP",
+      "name": "Map"
+    },
+    {
+      "id": "MS",
+      "name": "Measure"
+    },
+    {
+      "id": "MG",
+      "name": "Manage"
+    }
+  ],
+  "trustworthy_ai_characteristics": [
+    "Safe",
+    "Secure and Resilient",
+    "Explainable and Interpretable",
+    "Privacy-Enhanced",
+    "Fair with Harmful Bias Managed",
+    "Accountable and Transparent",
+    "Valid and Reliable"
+  ],
+  "gai_risk_count": 12,
+  "section_map": [
+    {
+      "section": "1. Introduction",
+      "page_start": 5,
+      "page_end": 6
+    },
+    {
+      "section": "2. Overview of Risks Unique to or Exacerbated by GAI",
+      "page_start": 6,
+      "page_end": 12
+    },
+    {
+      "section": "3. Suggested Actions to Manage GAI Risks",
+      "page_start": 12,
+      "page_end": 46
+    },
+    {
+      "section": "Appendix A. Primary GAI Considerations",
+      "page_start": 47,
+      "page_end": 53
+    },
+    {
+      "section": "Appendix B. References",
+      "page_start": 54,
+      "page_end": 60
+    }
+  ],
+  "notes": "Document explicitly states it is for voluntary use. It is not a binding regulation.\nSome risks identified are cross-cutting (e.g., Data Privacy appears in technical/model,\nmisuse-by-humans, and ecosystem categories).\n"
+}

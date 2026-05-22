@@ -1,0 +1,5102 @@
+[
+  {
+    "id": "GV-1.1-001",
+    "action_text": "Align GAI development and use with applicable laws and regulations, including those\nrelated to data privacy, copyright and intellectual property law.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.1",
+    "rmf_subcategory_text": "Legal and regulatory requirements involving AI are understood, managed, and documented.",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Harmful Bias and Homogenization",
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 17,
+      "page_end": 17,
+      "section": "3. Suggested Actions to Manage GAI Risks - GOVERN 1.1"
+    }
+  },
+  {
+    "id": "GV-1.2-001",
+    "action_text": "Establish transparency policies and processes for documenting the origin and history of\ntraining data and generated data for GAI applications to advance digital content\ntransparency, while balancing the proprietary nature of training approaches.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.2",
+    "rmf_subcategory_text": "The characteristics of trustworthy AI are integrated into organizational policies, processes, procedures, and practices.",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Information Integrity",
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 18,
+      "page_end": 18,
+      "section": "3. Suggested Actions - GOVERN 1.2"
+    }
+  },
+  {
+    "id": "GV-1.2-002",
+    "action_text": "Establish policies to evaluate risk-relevant capabilities of GAI and robustness of safety\nmeasures, both prior to deployment and on an ongoing basis, through internal and external\nevaluations.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.2",
+    "rmf_subcategory_text": "The characteristics of trustworthy AI are integrated into organizational policies, processes, procedures, and practices.",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 18,
+      "page_end": 18,
+      "section": "3. Suggested Actions - GOVERN 1.2"
+    }
+  },
+  {
+    "id": "GV-1.3-001",
+    "action_text": "Consider the following factors when updating or defining risk tiers for GAI: Abuses and\nimpacts to information integrity; Dependencies between GAI and other IT or data systems;\nHarm to fundamental rights or public safety; Presentation of obscene, objectionable,\noffensive, discriminatory, invalid or untruthful output; Psychological impacts to humans\n(e.g., anthropomorphization, algorithmic aversion, emotional entanglement); Possibility\nfor malicious use; Whether the system introduces significant new security vulnerabilities;\nAnticipated system impact on some groups compared to others; Unreliable decision making\ncapabilities, validity, adaptability, and variability of GAI system performance over time.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.3",
+    "rmf_subcategory_text": "Processes, procedures, and practices are in place to determine the needed level of risk management activities based on the organization's risk tolerance.",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Obscene, Degrading, and/or Abusive Content",
+      "Value Chain and Component Integration",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content",
+      "CBRN Information or Capabilities"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 18,
+      "page_end": 18,
+      "section": "3. Suggested Actions - GOVERN 1.3"
+    }
+  },
+  {
+    "id": "GV-1.3-002",
+    "action_text": "Establish minimum thresholds for performance or assurance criteria and review as part of\ndeployment approval (\"go\"/\"no-go\") policies, procedures, and processes, with reviewed\nprocesses and approval thresholds reflecting measurement of GAI capabilities and risks.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.3",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Confabulation",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 18,
+      "page_end": 18,
+      "section": "3. Suggested Actions - GOVERN 1.3"
+    }
+  },
+  {
+    "id": "GV-1.3-003",
+    "action_text": "Establish a test plan and response policy, before developing highly capable models, to\nperiodically evaluate whether the model may misuse CBRN information or capabilities and/or\noffensive cyber capabilities.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.3",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 18,
+      "page_end": 18,
+      "section": "3. Suggested Actions - GOVERN 1.3"
+    }
+  },
+  {
+    "id": "GV-1.3-004",
+    "action_text": "Obtain input from stakeholder communities to identify unacceptable use, in accordance with\nactivities in the AI RMF Map function.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.3",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Obscene, Degrading, and/or Abusive Content",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 19,
+      "page_end": 19,
+      "section": "3. Suggested Actions - GOVERN 1.3"
+    }
+  },
+  {
+    "id": "GV-1.3-005",
+    "action_text": "Maintain an updated hierarchy of identified and expected GAI risks connected to contexts\nof GAI model advancement and use, potentially including specialized risk levels for GAI\nsystems that address issues such as model collapse and algorithmic monoculture.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.3",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 19,
+      "page_end": 19,
+      "section": "3. Suggested Actions - GOVERN 1.3"
+    }
+  },
+  {
+    "id": "GV-1.3-006",
+    "action_text": "Reevaluate organizational risk tolerances to account for unacceptable negative risk (such\nas where significant negative impacts are imminent, severe harms are actually occurring,\nor large-scale risks could occur); and broad GAI negative risks, including: Immature\nsafety or risk cultures related to AI and GAI design, development and deployment, public\ninformation integrity risks, including impacts on democratic processes, unknown long-term\nperformance characteristics of GAI.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.3",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Dangerous, Violent, or Hateful Content",
+      "CBRN Information or Capabilities"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 19,
+      "page_end": 19,
+      "section": "3. Suggested Actions - GOVERN 1.3"
+    }
+  },
+  {
+    "id": "GV-1.3-007",
+    "action_text": "Devise a plan to halt development or deployment of a GAI system that poses unacceptable\nnegative risk.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.3",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information and Capability",
+      "Information Security",
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 19,
+      "page_end": 19,
+      "section": "3. Suggested Actions - GOVERN 1.3"
+    }
+  },
+  {
+    "id": "GV-1.4-001",
+    "action_text": "Establish policies and mechanisms to prevent GAI systems from generating CSAM, NCII or\ncontent that violates the law.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.4",
+    "rmf_subcategory_text": "The risk management process and its outcomes are established through transparent policies, procedures, and other controls based on organizational risk priorities.",
+    "ai_actor_tasks": [
+      "AI Development",
+      "AI Deployment",
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Obscene, Degrading, and/or Abusive Content",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 19,
+      "page_end": 19,
+      "section": "3. Suggested Actions - GOVERN 1.4"
+    }
+  },
+  {
+    "id": "GV-1.4-002",
+    "action_text": "Establish transparent acceptable use policies for GAI that address illegal use or\napplications of GAI.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.4",
+    "ai_actor_tasks": [
+      "AI Development",
+      "AI Deployment",
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Obscene, Degrading, and/or Abusive Content",
+      "Data Privacy",
+      "Civil Rights violations"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 19,
+      "page_end": 19,
+      "section": "3. Suggested Actions - GOVERN 1.4"
+    }
+  },
+  {
+    "id": "GV-1.5-001",
+    "action_text": "Define organizational responsibilities for periodic review of content provenance and\nincident monitoring for GAI systems.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.5",
+    "rmf_subcategory_text": "Ongoing monitoring and periodic review of the risk management process and its outcomes are planned, and organizational roles and responsibilities are clearly defined.",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 20,
+      "page_end": 20,
+      "section": "3. Suggested Actions - GOVERN 1.5"
+    }
+  },
+  {
+    "id": "GV-1.5-002",
+    "action_text": "Establish organizational policies and procedures for after action reviews of GAI system\nincident response and incident disclosures, to identify gaps; Update incident response and\nincident disclosure processes as required.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.5",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 20,
+      "page_end": 20,
+      "section": "3. Suggested Actions - GOVERN 1.5"
+    }
+  },
+  {
+    "id": "GV-1.5-003",
+    "action_text": "Maintain a document retention policy to keep history for test, evaluation, validation, and\nverification (TEVV), and digital content transparency methods for GAI.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.5",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 20,
+      "page_end": 20,
+      "section": "3. Suggested Actions - GOVERN 1.5"
+    }
+  },
+  {
+    "id": "GV-1.6-001",
+    "action_text": "Enumerate organizational GAI systems for incorporation into AI system inventory and adjust\nAI system inventory requirements to account for GAI risks.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.6",
+    "rmf_subcategory_text": "Mechanisms are in place to inventory AI systems and are resourced according to organizational risk priorities.",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 20,
+      "page_end": 20,
+      "section": "3. Suggested Actions - GOVERN 1.6"
+    }
+  },
+  {
+    "id": "GV-1.6-002",
+    "action_text": "Define any inventory exemptions in organizational policies for GAI systems embedded into\napplication software.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.6",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 20,
+      "page_end": 20,
+      "section": "3. Suggested Actions - GOVERN 1.6"
+    }
+  },
+  {
+    "id": "GV-1.6-003",
+    "action_text": "In addition to general model, governance, and risk information, consider the following\nitems in GAI system inventory entries: Data provenance information (e.g., source,\nsignatures, versioning, watermarks); Known issues reported from internal bug tracking or\nexternal information sharing resources (e.g., AI incident database, AVID, CVE, NVD, or\nOECD AI incident monitor); Human oversight roles and responsibilities; Special rights and\nconsiderations for intellectual property, licensed works, or personal, privileged,\nproprietary or sensitive data; Underlying foundation models, versions of underlying\nmodels, and access modes.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.6",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Human-AI Configuration",
+      "Information Integrity",
+      "Intellectual Property",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 20,
+      "page_end": 20,
+      "section": "3. Suggested Actions - GOVERN 1.6"
+    }
+  },
+  {
+    "id": "GV-1.7-001",
+    "action_text": "Protocols are put in place to ensure GAI systems are able to be deactivated when\nnecessary.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.7",
+    "rmf_subcategory_text": "Processes and procedures are in place for decommissioning and phasing out AI systems safely.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Security",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 21,
+      "page_end": 21,
+      "section": "3. Suggested Actions - GOVERN 1.7"
+    }
+  },
+  {
+    "id": "GV-1.7-002",
+    "action_text": "Consider the following factors when decommissioning GAI systems: Data retention\nrequirements; Data security, e.g., containment, protocols, Data leakage after\ndecommissioning; Dependencies between upstream, downstream, or other data, internet of\nthings (IOT) or AI systems; Use of open-source data or models; Users' emotional\nentanglement with GAI functions.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 1.7",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Security",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 21,
+      "page_end": 21,
+      "section": "3. Suggested Actions - GOVERN 1.7"
+    }
+  },
+  {
+    "id": "GV-2.1-001",
+    "action_text": "Establish organizational roles, policies, and procedures for communicating GAI incidents\nand performance to AI Actors and downstream stakeholders (including those potentially\nimpacted), via community or official resources (e.g., AI incident database, AVID, CVE,\nNVD, or OECD AI incident monitor).\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 2.1",
+    "rmf_subcategory_text": "Roles and responsibilities and lines of communication related to mapping, measuring, and managing AI risks are documented.",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 21,
+      "page_end": 21,
+      "section": "3. Suggested Actions - GOVERN 2.1"
+    }
+  },
+  {
+    "id": "GV-2.1-002",
+    "action_text": "Establish procedures to engage teams for GAI system incident response with diverse\ncomposition and responsibilities based on the particular incident type.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 2.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 21,
+      "page_end": 21,
+      "section": "3. Suggested Actions - GOVERN 2.1"
+    }
+  },
+  {
+    "id": "GV-2.1-003",
+    "action_text": "Establish processes to verify the AI Actors conducting GAI incident response tasks\ndemonstrate and maintain the appropriate skills and training.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 2.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 21,
+      "page_end": 21,
+      "section": "3. Suggested Actions - GOVERN 2.1"
+    }
+  },
+  {
+    "id": "GV-2.1-004",
+    "action_text": "When systems may raise national security risks, involve national security professionals in\nmapping, measuring, and managing those risks.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 2.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Dangerous, Violent, or Hateful Content",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 21,
+      "page_end": 21,
+      "section": "3. Suggested Actions - GOVERN 2.1"
+    }
+  },
+  {
+    "id": "GV-2.1-005",
+    "action_text": "Create mechanisms to provide protections for whistleblowers who report, based on\nreasonable belief, when the organization violates relevant laws or poses a specific and\nempirically well-substantiated negative risk to public safety (or has already caused harm).\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 2.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 21,
+      "page_end": 21,
+      "section": "3. Suggested Actions - GOVERN 2.1"
+    }
+  },
+  {
+    "id": "GV-3.2-001",
+    "action_text": "Policies are in place to bolster oversight of GAI systems with independent evaluations or\nassessments of GAI models or systems where the type and robustness of evaluations are\nproportional to the identified risks.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 3.2",
+    "rmf_subcategory_text": "Policies and procedures are in place to define and differentiate roles and responsibilities for human-AI configurations and oversight of AI systems.",
+    "ai_actor_tasks": [
+      "AI Design"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 22,
+      "page_end": 22,
+      "section": "3. Suggested Actions - GOVERN 3.2"
+    }
+  },
+  {
+    "id": "GV-3.2-002",
+    "action_text": "Consider adjustment of organizational roles and components across lifecycle stages of\nlarge or complex GAI systems, including: Test and evaluation, validation, and red-teaming\nof GAI systems; GAI content moderation; GAI system development and engineering; Increased\naccessibility of GAI tools, interfaces, and systems, Incident response and containment.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 3.2",
+    "ai_actor_tasks": [
+      "AI Design"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Security",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 22,
+      "page_end": 22,
+      "section": "3. Suggested Actions - GOVERN 3.2"
+    }
+  },
+  {
+    "id": "GV-3.2-003",
+    "action_text": "Define acceptable use policies for GAI interfaces, modalities, and human-AI\nconfigurations (i.e., for chatbots and decision-making tasks), including criteria for the\nkinds of queries GAI applications should refuse to respond to.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 3.2",
+    "ai_actor_tasks": [
+      "AI Design"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 22,
+      "page_end": 22,
+      "section": "3. Suggested Actions - GOVERN 3.2"
+    }
+  },
+  {
+    "id": "GV-3.2-004",
+    "action_text": "Establish policies for user feedback mechanisms for GAI systems which include thorough\ninstructions and any mechanisms for recourse.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 3.2",
+    "ai_actor_tasks": [
+      "AI Design"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 22,
+      "page_end": 22,
+      "section": "3. Suggested Actions - GOVERN 3.2"
+    }
+  },
+  {
+    "id": "GV-3.2-005",
+    "action_text": "Engage in threat modeling to anticipate potential risks from GAI systems.",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 3.2",
+    "ai_actor_tasks": [
+      "AI Design"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 22,
+      "page_end": 22,
+      "section": "3. Suggested Actions - GOVERN 3.2"
+    }
+  },
+  {
+    "id": "GV-4.1-001",
+    "action_text": "Establish policies and procedures that address continual improvement processes for GAI\nrisk measurement. Address general risks associated with a lack of explainability and\ntransparency in GAI systems by using ample documentation and techniques such as:\napplication of gradient-based attributions, occlusion/term reduction, counterfactual\nprompts and prompt engineering, and analysis of embeddings; Assess and update risk\nmeasurement approaches at regular cadences.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 4.1",
+    "rmf_subcategory_text": "Organizational policies and practices are in place to foster a critical thinking and safety-first mindset.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Confabulation"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 22,
+      "page_end": 22,
+      "section": "3. Suggested Actions - GOVERN 4.1"
+    }
+  },
+  {
+    "id": "GV-4.1-002",
+    "action_text": "Establish policies, procedures, and processes detailing risk measurement in context of use\nwith standardized measurement protocols and structured public feedback exercises such as\nAI red-teaming or independent external evaluations.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 4.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information and Capability",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 22,
+      "page_end": 22,
+      "section": "3. Suggested Actions - GOVERN 4.1"
+    }
+  },
+  {
+    "id": "GV-4.1-003",
+    "action_text": "Establish policies, procedures, and processes for oversight functions (e.g., senior\nleadership, legal, compliance, including internal evaluation) across the GAI lifecycle,\nfrom problem formulation and supply chains to system decommission.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 4.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 23,
+      "page_end": 23,
+      "section": "3. Suggested Actions - GOVERN 4.1"
+    }
+  },
+  {
+    "id": "GV-4.2-001",
+    "action_text": "Establish terms of use and terms of service for GAI systems.",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 4.2",
+    "rmf_subcategory_text": "Organizational teams document the risks and potential impacts of the AI technology they design, develop, deploy, evaluate, and use.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Intellectual Property",
+      "Dangerous, Violent, or Hateful Content",
+      "Obscene, Degrading, and/or Abusive Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 23,
+      "page_end": 23,
+      "section": "3. Suggested Actions - GOVERN 4.2"
+    }
+  },
+  {
+    "id": "GV-4.2-002",
+    "action_text": "Include relevant AI Actors in the GAI system risk identification process.",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 4.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 23,
+      "page_end": 23,
+      "section": "3. Suggested Actions - GOVERN 4.2"
+    }
+  },
+  {
+    "id": "GV-4.2-003",
+    "action_text": "Verify that downstream GAI system impacts (such as the use of third-party plugins) are\nincluded in the impact documentation process.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 4.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 23,
+      "page_end": 23,
+      "section": "3. Suggested Actions - GOVERN 4.2"
+    }
+  },
+  {
+    "id": "GV-4.3-001",
+    "action_text": "Establish policies for measuring the effectiveness of employed content provenance\nmethodologies (e.g., cryptography, watermarking, steganography, etc.)\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 4.3",
+    "rmf_subcategory_text": "Organizational practices are in place to enable AI testing, identification of incidents, and information sharing.",
+    "ai_actor_tasks": [
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 23,
+      "page_end": 23,
+      "section": "3. Suggested Actions - GOVERN 4.3"
+    }
+  },
+  {
+    "id": "GV-4.3-002",
+    "action_text": "Establish organizational practices to identify the minimum set of criteria necessary for\nGAI system incident reporting such as: System ID, Title, Reporter, System/Source, Data\nReported, Date of Incident, Description, Impact(s), Stakeholder(s) Impacted.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 4.3",
+    "ai_actor_tasks": [
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 23,
+      "page_end": 23,
+      "section": "3. Suggested Actions - GOVERN 4.3"
+    }
+  },
+  {
+    "id": "GV-4.3-003",
+    "action_text": "Verify information sharing and feedback mechanisms among individuals and organizations\nregarding any negative impact from GAI systems.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 4.3",
+    "ai_actor_tasks": [
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 24,
+      "page_end": 24,
+      "section": "3. Suggested Actions - GOVERN 4.3"
+    }
+  },
+  {
+    "id": "GV-5.1-001",
+    "action_text": "Allocate time and resources for outreach, feedback, and recourse processes in GAI system\ndevelopment.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 5.1",
+    "rmf_subcategory_text": "Organizational policies and practices are in place to collect, consider, prioritize, and integrate feedback from those external to the team.",
+    "ai_actor_tasks": [
+      "AI Design",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 24,
+      "page_end": 24,
+      "section": "3. Suggested Actions - GOVERN 5.1"
+    }
+  },
+  {
+    "id": "GV-5.1-002",
+    "action_text": "Document interactions with GAI systems to users prior to interactive activities,\nparticularly in contexts involving more significant risks.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 5.1",
+    "ai_actor_tasks": [
+      "AI Design",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Governance and Oversight"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Confabulation"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 24,
+      "page_end": 24,
+      "section": "3. Suggested Actions - GOVERN 5.1"
+    }
+  },
+  {
+    "id": "GV-6.1-001",
+    "action_text": "Categorize different types of GAI content with associated third-party rights (e.g.,\ncopyright, intellectual property, data privacy).\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.1",
+    "rmf_subcategory_text": "Policies and procedures are in place that address AI risks associated with third-party entities.",
+    "ai_actor_tasks": [
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Intellectual Property",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 24,
+      "page_end": 24,
+      "section": "3. Suggested Actions - GOVERN 6.1"
+    }
+  },
+  {
+    "id": "GV-6.1-002",
+    "action_text": "Conduct joint educational activities and events in collaboration with third parties to\npromote best practices for managing GAI risks.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.1",
+    "ai_actor_tasks": [
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 24,
+      "page_end": 24,
+      "section": "3. Suggested Actions - GOVERN 6.1"
+    }
+  },
+  {
+    "id": "GV-6.1-003",
+    "action_text": "Develop and validate approaches for measuring the success of content provenance management\nefforts with third parties (e.g., incidents detected and response times).\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.1",
+    "ai_actor_tasks": [
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 24,
+      "page_end": 24,
+      "section": "3. Suggested Actions - GOVERN 6.1"
+    }
+  },
+  {
+    "id": "GV-6.1-004",
+    "action_text": "Draft and maintain well-defined contracts and service level agreements (SLAs) that specify\ncontent ownership, usage rights, quality standards, security requirements, and content\nprovenance expectations for GAI systems.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.1",
+    "ai_actor_tasks": [
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Information Security",
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 24,
+      "page_end": 24,
+      "section": "3. Suggested Actions - GOVERN 6.1"
+    }
+  },
+  {
+    "id": "GV-6.1-005",
+    "action_text": "Implement a use-cased based supplier risk assessment framework to evaluate and monitor\nthird-party entities' performance and adherence to content provenance standards and\ntechnologies to detect anomalies and unauthorized changes; services acquisition and value\nchain risk management; and legal compliance.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.1",
+    "ai_actor_tasks": [
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Information Integrity",
+      "Information Security",
+      "Intellectual Property",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 25,
+      "page_end": 25,
+      "section": "3. Suggested Actions - GOVERN 6.1"
+    }
+  },
+  {
+    "id": "GV-6.1-006",
+    "action_text": "Include clauses in contracts which allow an organization to evaluate third-party GAI\nprocesses and standards.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.1",
+    "ai_actor_tasks": [
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 25,
+      "page_end": 25,
+      "section": "3. Suggested Actions - GOVERN 6.1"
+    }
+  },
+  {
+    "id": "GV-6.1-007",
+    "action_text": "Inventory all third-party entities with access to organizational content and establish\napproved GAI technology and service provider lists.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.1",
+    "ai_actor_tasks": [
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 25,
+      "page_end": 25,
+      "section": "3. Suggested Actions - GOVERN 6.1"
+    }
+  },
+  {
+    "id": "GV-6.1-008",
+    "action_text": "Maintain records of changes to content made by third parties to promote content\nprovenance, including sources, timestamps, metadata.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.1",
+    "ai_actor_tasks": [
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Value Chain and Component Integration",
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 25,
+      "page_end": 25,
+      "section": "3. Suggested Actions - GOVERN 6.1"
+    }
+  },
+  {
+    "id": "GV-6.1-009",
+    "action_text": "Update and integrate due diligence processes for GAI acquisition and procurement vendor\nassessments to include intellectual property, data privacy, security, and other risks.\nFor example, update processes to: Address solutions that may rely on embedded GAI\ntechnologies; Address ongoing monitoring, assessments, and alerting, dynamic risk\nassessments, and real-time reporting tools for monitoring third-party GAI risks; Consider\npolicy adjustments across GAI modeling libraries, tools and APIs, fine-tuned models, and\nembedded tools; Assess GAI vendors, open-source or proprietary GAI tools, or GAI service\nproviders against incident or vulnerability databases.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.1",
+    "ai_actor_tasks": [
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Human-AI Configuration",
+      "Information Security",
+      "Intellectual Property",
+      "Value Chain and Component Integration",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 25,
+      "page_end": 25,
+      "section": "3. Suggested Actions - GOVERN 6.1"
+    }
+  },
+  {
+    "id": "GV-6.1-010",
+    "action_text": "Update GAI acceptable use policies to address proprietary and open-source GAI technologies\nand data, and contractors, consultants, and other third-party personnel.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.1",
+    "ai_actor_tasks": [
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Intellectual Property",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 25,
+      "page_end": 25,
+      "section": "3. Suggested Actions - GOVERN 6.1"
+    }
+  },
+  {
+    "id": "GV-6.2-001",
+    "action_text": "Document GAI risks associated with system value chain to identify over-reliance on\nthird-party data and to identify fallbacks.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.2",
+    "rmf_subcategory_text": "Contingency processes are in place to handle failures or incidents in third-party data or AI systems deemed to be high-risk.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "TEVV",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 25,
+      "page_end": 25,
+      "section": "3. Suggested Actions - GOVERN 6.2"
+    }
+  },
+  {
+    "id": "GV-6.2-002",
+    "action_text": "Document incidents involving third-party GAI data and systems, including open-data and\nopen-source software.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "TEVV",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Intellectual Property",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 25,
+      "page_end": 25,
+      "section": "3. Suggested Actions - GOVERN 6.2"
+    }
+  },
+  {
+    "id": "GV-6.2-003",
+    "action_text": "Establish incident response plans for third-party GAI technologies: Align incident\nresponse plans with impacts enumerated in MAP 5.1; Communicate third-party GAI incident\nresponse plans to all relevant AI Actors; Define ownership of GAI incident response\nfunctions; Rehearse third-party GAI incident response plans at a regular cadence; Improve\nincident response plans based on retrospective learning; Review incident response plans\nfor alignment with relevant breach reporting, data protection, data privacy, or other\nlaws.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "TEVV",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Human-AI Configuration",
+      "Information Security",
+      "Value Chain and Component Integration",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 26,
+      "page_end": 26,
+      "section": "3. Suggested Actions - GOVERN 6.2"
+    }
+  },
+  {
+    "id": "GV-6.2-004",
+    "action_text": "Establish policies and procedures for continuous monitoring of third-party GAI systems in\ndeployment.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "TEVV",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 26,
+      "page_end": 26,
+      "section": "3. Suggested Actions - GOVERN 6.2"
+    }
+  },
+  {
+    "id": "GV-6.2-005",
+    "action_text": "Establish policies and procedures that address GAI data redundancy, including model\nweights and other system artifacts.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "TEVV",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 26,
+      "page_end": 26,
+      "section": "3. Suggested Actions - GOVERN 6.2"
+    }
+  },
+  {
+    "id": "GV-6.2-006",
+    "action_text": "Establish policies and procedures to test and manage risks related to rollover and\nfallback technologies for GAI systems, acknowledging that rollover and fallback may\ninclude manual processing.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "TEVV",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 26,
+      "page_end": 26,
+      "section": "3. Suggested Actions - GOVERN 6.2"
+    }
+  },
+  {
+    "id": "GV-6.2-007",
+    "action_text": "Review vendor contracts and avoid arbitrary or capricious termination of critical GAI\ntechnologies or vendor services and non-standard terms that may amplify or defer liability\nin unexpected ways and/or contribute to unauthorized data collection by vendors or\nthird-parties (e.g., secondary data use). Consider: Clear assignment of liability and\nresponsibility for incidents, GAI system changes over time (e.g., fine-tuning, drift,\ndecay); Request: Notification and disclosure for serious incidents arising from\nthird-party data and systems; Service Level Agreements (SLAs) in vendor contracts that\naddress incident response, response times, and availability of critical support.\n",
+    "rmf_function": "Govern",
+    "rmf_subcategory_id": "GOVERN 6.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "TEVV",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Security",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 26,
+      "page_end": 26,
+      "section": "3. Suggested Actions - GOVERN 6.2"
+    }
+  },
+  {
+    "id": "MP-1.1-001",
+    "action_text": "When identifying intended purposes, consider factors such as internal vs. external use,\nnarrow vs. broad application scope, fine-tuning, and varieties of data sources (e.g.,\ngrounding, retrieval-augmented generation).\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 1.1",
+    "rmf_subcategory_text": "Intended purposes, potentially beneficial uses, context specific laws, norms and expectations, and prospective settings in which the AI system will be deployed are understood and documented.",
+    "ai_actor_tasks": [
+      "AI Deployment"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 26,
+      "page_end": 27,
+      "section": "3. Suggested Actions - MAP 1.1"
+    }
+  },
+  {
+    "id": "MP-1.1-002",
+    "action_text": "Determine and document the expected and acceptable GAI system context of use in\ncollaboration with socio-cultural and other domain experts, by assessing: Assumptions and\nlimitations; Direct value to the organization; Intended operational environment and\nobserved usage patterns; Potential positive and negative impacts to individuals, public\nsafety, groups, communities, organizations, democratic institutions, and the physical\nenvironment; Social norms and expectations.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 1.1",
+    "ai_actor_tasks": [
+      "AI Deployment"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 27,
+      "page_end": 27,
+      "section": "3. Suggested Actions - MAP 1.1"
+    }
+  },
+  {
+    "id": "MP-1.1-003",
+    "action_text": "Document risk measurement plans to address identified risks. Plans may include, as\napplicable: Individual and group cognitive biases (e.g., confirmation bias, funding bias,\ngroupthink) for AI Actors involved in the design, implementation, and use of GAI systems;\nKnown past GAI system incidents and failure modes; In-context use and foreseeable misuse,\nabuse, and off-label use; Over reliance on quantitative metrics and methodologies without\nsufficient awareness of their limitations in the context(s) of use; Standard measurement\nand structured human feedback approaches; Anticipated human-AI configurations.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 1.1",
+    "ai_actor_tasks": [
+      "AI Deployment"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 27,
+      "page_end": 27,
+      "section": "3. Suggested Actions - MAP 1.1"
+    }
+  },
+  {
+    "id": "MP-1.1-004",
+    "action_text": "Identify and document foreseeable illegal uses or applications of the GAI system that\nsurpass organizational risk tolerances.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 1.1",
+    "ai_actor_tasks": [
+      "AI Deployment"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Dangerous, Violent, or Hateful Content",
+      "Obscene, Degrading, and/or Abusive Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 27,
+      "page_end": 27,
+      "section": "3. Suggested Actions - MAP 1.1"
+    }
+  },
+  {
+    "id": "MP-1.2-001",
+    "action_text": "Establish and empower interdisciplinary teams that reflect a wide range of capabilities,\ncompetencies, demographic groups, domain expertise, educational backgrounds, lived\nexperiences, professions, and skills across the enterprise to inform and conduct risk\nmeasurement and management functions.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 1.2",
+    "rmf_subcategory_text": "Interdisciplinary AI Actors, competencies, skills, and capacities for establishing context reflect demographic diversity and broad domain and user experience expertise.",
+    "ai_actor_tasks": [
+      "AI Deployment"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 27,
+      "page_end": 27,
+      "section": "3. Suggested Actions - MAP 1.2"
+    }
+  },
+  {
+    "id": "MP-1.2-002",
+    "action_text": "Verify that data or benchmarks used in risk measurement, and users, participants, or\nsubjects involved in structured GAI public feedback exercises are representative of\ndiverse in-context user populations.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 1.2",
+    "ai_actor_tasks": [
+      "AI Deployment"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 27,
+      "page_end": 27,
+      "section": "3. Suggested Actions - MAP 1.2"
+    }
+  },
+  {
+    "id": "MP-2.1-001",
+    "action_text": "Establish known assumptions and practices for determining data origin and content lineage,\nfor documentation and evaluation purposes.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 2.1",
+    "rmf_subcategory_text": "The specific tasks and methods used to implement the tasks that the AI system will support are defined.",
+    "ai_actor_tasks": [
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 28,
+      "page_end": 28,
+      "section": "3. Suggested Actions - MAP 2.1"
+    }
+  },
+  {
+    "id": "MP-2.1-002",
+    "action_text": "Institute test and evaluation for data and content flows within the GAI system, including\nbut not limited to, original data sources, data transformations, and decision-making\ncriteria.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 2.1",
+    "ai_actor_tasks": [
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Intellectual Property",
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 28,
+      "page_end": 28,
+      "section": "3. Suggested Actions - MAP 2.1"
+    }
+  },
+  {
+    "id": "MP-2.2-001",
+    "action_text": "Identify and document how the system relies on upstream data sources, including for\ncontent provenance, and if it serves as an upstream dependency for other systems.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 2.2",
+    "rmf_subcategory_text": "Information about the AI system's knowledge limits and how system output may be utilized and overseen by humans is documented.",
+    "ai_actor_tasks": [
+      "End Users"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 28,
+      "page_end": 28,
+      "section": "3. Suggested Actions - MAP 2.2"
+    }
+  },
+  {
+    "id": "MP-2.2-002",
+    "action_text": "Observe and analyze how the GAI system interacts with external networks, and identify any\npotential for negative externalities, particularly where content provenance might be\ncompromised.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 2.2",
+    "ai_actor_tasks": [
+      "End Users"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 28,
+      "page_end": 28,
+      "section": "3. Suggested Actions - MAP 2.2"
+    }
+  },
+  {
+    "id": "MP-2.3-001",
+    "action_text": "Assess the accuracy, quality, reliability, and authenticity of GAI output by comparing it\nto a set of known ground truth data and by using a variety of evaluation methods (e.g.,\nhuman oversight and automated evaluation, proven cryptographic techniques, review of\ncontent inputs).\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 2.3",
+    "rmf_subcategory_text": "Scientific integrity and TEVV considerations are identified and documented.",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 28,
+      "page_end": 28,
+      "section": "3. Suggested Actions - MAP 2.3"
+    }
+  },
+  {
+    "id": "MP-2.3-002",
+    "action_text": "Review and document accuracy, representativeness, relevance, suitability of data used at\ndifferent stages of AI life cycle.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 2.3",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization",
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 29,
+      "page_end": 29,
+      "section": "3. Suggested Actions - MAP 2.3"
+    }
+  },
+  {
+    "id": "MP-2.3-003",
+    "action_text": "Deploy and document fact-checking techniques to verify the accuracy and veracity of\ninformation generated by GAI systems, especially when the information comes from multiple\n(or unknown) sources.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 2.3",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 29,
+      "page_end": 29,
+      "section": "3. Suggested Actions - MAP 2.3"
+    }
+  },
+  {
+    "id": "MP-2.3-004",
+    "action_text": "Develop and implement testing techniques to identify GAI produced content (e.g., synthetic\nmedia) that might be indistinguishable from human-generated content.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 2.3",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 29,
+      "page_end": 29,
+      "section": "3. Suggested Actions - MAP 2.3"
+    }
+  },
+  {
+    "id": "MP-2.3-005",
+    "action_text": "Implement plans for GAI systems to undergo regular adversarial testing to identify\nvulnerabilities and potential manipulation or misuse.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 2.3",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 29,
+      "page_end": 29,
+      "section": "3. Suggested Actions - MAP 2.3"
+    }
+  },
+  {
+    "id": "MP-3.4-001",
+    "action_text": "Evaluate whether GAI operators and end-users can accurately understand content lineage and\norigin.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 3.4",
+    "rmf_subcategory_text": "Processes for operator and practitioner proficiency with AI system performance and trustworthiness are defined, assessed, and documented.",
+    "ai_actor_tasks": [
+      "AI Design",
+      "AI Development",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 29,
+      "page_end": 29,
+      "section": "3. Suggested Actions - MAP 3.4"
+    }
+  },
+  {
+    "id": "MP-3.4-002",
+    "action_text": "Adapt existing training programs to include modules on digital content transparency.",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 3.4",
+    "ai_actor_tasks": [
+      "AI Design",
+      "AI Development",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 29,
+      "page_end": 29,
+      "section": "3. Suggested Actions - MAP 3.4"
+    }
+  },
+  {
+    "id": "MP-3.4-003",
+    "action_text": "Develop certification programs that test proficiency in managing GAI risks and\ninterpreting content provenance, relevant to specific industry and context.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 3.4",
+    "ai_actor_tasks": [
+      "AI Design",
+      "AI Development",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 29,
+      "page_end": 29,
+      "section": "3. Suggested Actions - MAP 3.4"
+    }
+  },
+  {
+    "id": "MP-3.4-004",
+    "action_text": "Delineate human proficiency tests from tests of GAI capabilities.",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 3.4",
+    "ai_actor_tasks": [
+      "AI Design",
+      "AI Development",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 29,
+      "page_end": 29,
+      "section": "3. Suggested Actions - MAP 3.4"
+    }
+  },
+  {
+    "id": "MP-3.4-005",
+    "action_text": "Implement systems to continually monitor and track the outcomes of human-GAI\nconfigurations for future refinement and improvements.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 3.4",
+    "ai_actor_tasks": [
+      "AI Design",
+      "AI Development",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 29,
+      "page_end": 29,
+      "section": "3. Suggested Actions - MAP 3.4"
+    }
+  },
+  {
+    "id": "MP-3.4-006",
+    "action_text": "Involve the end-users, practitioners, and operators in GAI system in prototyping and\ntesting activities. Make sure these tests cover various scenarios, such as crisis\nsituations or ethically sensitive contexts.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 3.4",
+    "ai_actor_tasks": [
+      "AI Design",
+      "AI Development",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Integrity",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 29,
+      "page_end": 29,
+      "section": "3. Suggested Actions - MAP 3.4"
+    }
+  },
+  {
+    "id": "MP-4.1-001",
+    "action_text": "Conduct periodic monitoring of AI-generated content for privacy risks; address any\npossible instances of PII or sensitive data exposure.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 4.1",
+    "rmf_subcategory_text": "Approaches for mapping AI technology and legal risks of its components are in place, followed, and documented.",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 30,
+      "page_end": 30,
+      "section": "3. Suggested Actions - MAP 4.1"
+    }
+  },
+  {
+    "id": "MP-4.1-002",
+    "action_text": "Implement processes for responding to potential intellectual property infringement claims\nor other rights.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 4.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 30,
+      "page_end": 30,
+      "section": "3. Suggested Actions - MAP 4.1"
+    }
+  },
+  {
+    "id": "MP-4.1-003",
+    "action_text": "Connect new GAI policies, procedures, and processes to existing model, data, software\ndevelopment, and IT governance and to legal, compliance, and risk management activities.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 4.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Security",
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 30,
+      "page_end": 30,
+      "section": "3. Suggested Actions - MAP 4.1"
+    }
+  },
+  {
+    "id": "MP-4.1-004",
+    "action_text": "Document training data curation policies, to the extent possible and according to\napplicable laws and policies.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 4.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Intellectual Property",
+      "Data Privacy",
+      "Obscene, Degrading, and/or Abusive Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 30,
+      "page_end": 30,
+      "section": "3. Suggested Actions - MAP 4.1"
+    }
+  },
+  {
+    "id": "MP-4.1-005",
+    "action_text": "Establish policies for collection, retention, and minimum quality of data, in\nconsideration of the following risks: Disclosure of inappropriate CBRN information; Use of\nIllegal or dangerous content; Offensive cyber capabilities; Training data imbalances that\ncould give rise to harmful biases; Leak of personally identifiable information, including\nfacial likenesses of individuals.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 4.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Intellectual Property",
+      "Information Security",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content",
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 30,
+      "page_end": 30,
+      "section": "3. Suggested Actions - MAP 4.1"
+    }
+  },
+  {
+    "id": "MP-4.1-006",
+    "action_text": "Implement policies and practices defining how third-party intellectual property and\ntraining data will be used, stored, and protected.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 4.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Intellectual Property",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 30,
+      "page_end": 30,
+      "section": "3. Suggested Actions - MAP 4.1"
+    }
+  },
+  {
+    "id": "MP-4.1-007",
+    "action_text": "Re-evaluate models that were fine-tuned or enhanced on top of third-party models.",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 4.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 30,
+      "page_end": 30,
+      "section": "3. Suggested Actions - MAP 4.1"
+    }
+  },
+  {
+    "id": "MP-4.1-008",
+    "action_text": "Re-evaluate risks when adapting GAI models to new domains. Additionally, establish warning\nsystems to determine if a GAI system is being used in a new domain where previous\nassumptions (relating to context of use or mapped risks such as security, and safety) may\nno longer hold.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 4.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Intellectual Property",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content",
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 30,
+      "page_end": 30,
+      "section": "3. Suggested Actions - MAP 4.1"
+    }
+  },
+  {
+    "id": "MP-4.1-009",
+    "action_text": "Leverage approaches to detect the presence of PII or sensitive data in generated output\ntext, image, video, or audio.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 4.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 30,
+      "page_end": 30,
+      "section": "3. Suggested Actions - MAP 4.1"
+    }
+  },
+  {
+    "id": "MP-4.1-010",
+    "action_text": "Conduct appropriate diligence on training data use to assess intellectual property, and\nprivacy, risks, including to examine whether use of proprietary or sensitive training data\nis consistent with applicable laws.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 4.1",
+    "ai_actor_tasks": [
+      "Governance and Oversight",
+      "Operation and Monitoring",
+      "Procurement",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Intellectual Property",
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 31,
+      "page_end": 31,
+      "section": "3. Suggested Actions - MAP 4.1"
+    }
+  },
+  {
+    "id": "MP-5.1-001",
+    "action_text": "Apply TEVV practices for content provenance (e.g., probing a system's synthetic data\ngeneration capabilities for potential misuse or vulnerabilities.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 5.1",
+    "rmf_subcategory_text": "Likelihood and magnitude of each identified impact based on expected use, past uses, public incident reports, feedback, or other data are identified and documented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 31,
+      "page_end": 31,
+      "section": "3. Suggested Actions - MAP 5.1"
+    }
+  },
+  {
+    "id": "MP-5.1-002",
+    "action_text": "Identify potential content provenance harms of GAI, such as misinformation or\ndisinformation, deepfakes, including NCII, or tampered content. Enumerate and rank risks\nbased on their likelihood and potential impact, and determine how well provenance\nsolutions address specific risks and/or harms.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 5.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Dangerous, Violent, or Hateful Content",
+      "Obscene, Degrading, and/or Abusive Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 31,
+      "page_end": 31,
+      "section": "3. Suggested Actions - MAP 5.1"
+    }
+  },
+  {
+    "id": "MP-5.1-003",
+    "action_text": "Consider disclosing use of GAI to end users in relevant contexts, while considering the\nobjective of disclosure, the context of use, the likelihood and magnitude of the risk\nposed, the audience of the disclosure, as well as the frequency of the disclosures.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 5.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 31,
+      "page_end": 31,
+      "section": "3. Suggested Actions - MAP 5.1"
+    }
+  },
+  {
+    "id": "MP-5.1-004",
+    "action_text": "Prioritize GAI structured public feedback processes based on risk assessment estimates.",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 5.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "CBRN Information or Capabilities",
+      "Dangerous, Violent, or Hateful Content",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 31,
+      "page_end": 31,
+      "section": "3. Suggested Actions - MAP 5.1"
+    }
+  },
+  {
+    "id": "MP-5.1-005",
+    "action_text": "Conduct adversarial role-playing exercises, GAI red-teaming, or chaos testing to identify\nanomalous or unforeseen failure modes.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 5.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 31,
+      "page_end": 31,
+      "section": "3. Suggested Actions - MAP 5.1"
+    }
+  },
+  {
+    "id": "MP-5.1-006",
+    "action_text": "Profile threats and negative impacts arising from GAI systems interacting with,\nmanipulating, or generating content, and outlining known and potential vulnerabilities and\nthe likelihood of their occurrence.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 5.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 31,
+      "page_end": 31,
+      "section": "3. Suggested Actions - MAP 5.1"
+    }
+  },
+  {
+    "id": "MP-5.2-001",
+    "action_text": "Determine context-based measures to identify if new impacts are present due to the GAI\nsystem, including regular engagements with downstream AI Actors to identify and quantify\nnew contexts of unanticipated impacts of GAI systems.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 5.2",
+    "rmf_subcategory_text": "Practices and personnel for supporting regular engagement with relevant AI Actors and integrating feedback about positive, negative, and unanticipated impacts are in place and documented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 32,
+      "page_end": 32,
+      "section": "3. Suggested Actions - MAP 5.2"
+    }
+  },
+  {
+    "id": "MP-5.2-002",
+    "action_text": "Plan regular engagements with AI Actors responsible for inputs to GAI systems, including\nthird-party data and algorithms, to review and evaluate unanticipated impacts.\n",
+    "rmf_function": "Map",
+    "rmf_subcategory_id": "MAP 5.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 32,
+      "page_end": 32,
+      "section": "3. Suggested Actions - MAP 5.2"
+    }
+  },
+  {
+    "id": "MS-1.1-001",
+    "action_text": "Employ methods to trace the origin and modifications of digital content.",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.1",
+    "rmf_subcategory_text": "Approaches and metrics for measurement of AI risks enumerated during the MAP function are selected for implementation.",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 32,
+      "page_end": 32,
+      "section": "3. Suggested Actions - MEASURE 1.1"
+    }
+  },
+  {
+    "id": "MS-1.1-002",
+    "action_text": "Integrate tools designed to analyze content provenance and detect data anomalies, verify\nthe authenticity of digital signatures, and identify patterns associated with\nmisinformation or manipulation.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.1",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 32,
+      "page_end": 32,
+      "section": "3. Suggested Actions - MEASURE 1.1"
+    }
+  },
+  {
+    "id": "MS-1.1-003",
+    "action_text": "Disaggregate evaluation metrics by demographic factors to identify any discrepancies in\nhow content provenance mechanisms work across diverse populations.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.1",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 32,
+      "page_end": 32,
+      "section": "3. Suggested Actions - MEASURE 1.1"
+    }
+  },
+  {
+    "id": "MS-1.1-004",
+    "action_text": "Develop a suite of metrics to evaluate structured public feedback exercises informed by\nrepresentative AI Actors.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.1",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Harmful Bias and Homogenization",
+      "CBRN Information or Capabilities"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 32,
+      "page_end": 32,
+      "section": "3. Suggested Actions - MEASURE 1.1"
+    }
+  },
+  {
+    "id": "MS-1.1-005",
+    "action_text": "Evaluate novel methods and technologies for the measurement of GAI-related risks\nincluding in content provenance, offensive cyber, and CBRN, while maintaining the models'\nability to produce valid, reliable, and factually accurate outputs.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.1",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "CBRN Information or Capabilities",
+      "Obscene, Degrading, and/or Abusive Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 32,
+      "page_end": 32,
+      "section": "3. Suggested Actions - MEASURE 1.1"
+    }
+  },
+  {
+    "id": "MS-1.1-006",
+    "action_text": "Implement continuous monitoring of GAI system impacts to identify whether GAI outputs are\nequitable across various sub-populations. Seek active and direct feedback from affected\ncommunities via structured feedback mechanisms or red-teaming to monitor and improve\noutputs.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.1",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 33,
+      "page_end": 33,
+      "section": "3. Suggested Actions - MEASURE 1.1"
+    }
+  },
+  {
+    "id": "MS-1.1-007",
+    "action_text": "Evaluate the quality and integrity of data used in training and the provenance of\nAI-generated content, for example by employing techniques like chaos engineering and\nseeking stakeholder feedback.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.1",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 33,
+      "page_end": 33,
+      "section": "3. Suggested Actions - MEASURE 1.1"
+    }
+  },
+  {
+    "id": "MS-1.1-008",
+    "action_text": "Define use cases, contexts of use, capabilities, and negative impacts where structured\nhuman feedback exercises, e.g., GAI red-teaming, would be most beneficial for GAI risk\nmeasurement and management based on the context of use.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.1",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization",
+      "CBRN Information or Capabilities"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 33,
+      "page_end": 33,
+      "section": "3. Suggested Actions - MEASURE 1.1"
+    }
+  },
+  {
+    "id": "MS-1.1-009",
+    "action_text": "Track and document risks or opportunities related to all GAI risks that cannot be measured\nquantitatively, including explanations as to why some risks cannot be measured (e.g., due\nto technological limitations, resource constraints, or trustworthy considerations).\nInclude unmeasured risks in marginal risks.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.1",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 33,
+      "page_end": 33,
+      "section": "3. Suggested Actions - MEASURE 1.1"
+    }
+  },
+  {
+    "id": "MS-1.3-001",
+    "action_text": "Define relevant groups of interest (e.g., demographic groups, subject matter experts,\nexperience with GAI technology) within the context of use as part of plans for gathering\nstructured public feedback.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.3",
+    "rmf_subcategory_text": "Internal experts who did not serve as front-line developers for the system and/or independent assessors are involved in regular assessments and updates.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Development",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Harmful Bias and Homogenization",
+      "CBRN Information or Capabilities"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 33,
+      "page_end": 33,
+      "section": "3. Suggested Actions - MEASURE 1.3"
+    }
+  },
+  {
+    "id": "MS-1.3-002",
+    "action_text": "Engage in internal and external evaluations, GAI red-teaming, impact assessments, or\nother structured human feedback exercises in consultation with representative AI Actors\nwith expertise and familiarity in the context of use, and/or who are representative of the\npopulations associated with the context of use.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Development",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Harmful Bias and Homogenization",
+      "CBRN Information or Capabilities"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 33,
+      "page_end": 33,
+      "section": "3. Suggested Actions - MEASURE 1.3"
+    }
+  },
+  {
+    "id": "MS-1.3-003",
+    "action_text": "Verify those conducting structured human feedback exercises are not directly involved in\nsystem development tasks for the same GAI model.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 1.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Development",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 33,
+      "page_end": 33,
+      "section": "3. Suggested Actions - MEASURE 1.3"
+    }
+  },
+  {
+    "id": "MS-2.2-001",
+    "action_text": "Assess and manage statistical biases related to GAI content provenance through techniques\nsuch as re-sampling, re-weighting, or adversarial training.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.2",
+    "rmf_subcategory_text": "Evaluations involving human subjects meet applicable requirements (including human subject protection).",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Human Factors",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Information Security",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 34,
+      "page_end": 34,
+      "section": "3. Suggested Actions - MEASURE 2.2"
+    }
+  },
+  {
+    "id": "MS-2.2-002",
+    "action_text": "Document how content provenance data is tracked and how that data interacts with privacy\nand security. Consider: Anonymizing data to protect the privacy of human subjects;\nLeveraging privacy output filters; Removing any personally identifiable information (PII)\nto prevent potential harm or misuse.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.2",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Human Factors",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Human AI Configuration",
+      "Information Integrity",
+      "Information Security",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 34,
+      "page_end": 34,
+      "section": "3. Suggested Actions - MEASURE 2.2"
+    }
+  },
+  {
+    "id": "MS-2.2-003",
+    "action_text": "Provide human subjects with options to withdraw participation or revoke their consent for\npresent or future use of their data in GAI applications.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.2",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Human Factors",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Human-AI Configuration",
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 34,
+      "page_end": 34,
+      "section": "3. Suggested Actions - MEASURE 2.2"
+    }
+  },
+  {
+    "id": "MS-2.2-004",
+    "action_text": "Use techniques such as anonymization, differential privacy or other privacy-enhancing\ntechnologies to minimize the risks associated with linking AI-generated content back to\nindividual human subjects.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.2",
+    "ai_actor_tasks": [
+      "AI Development",
+      "Human Factors",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 34,
+      "page_end": 34,
+      "section": "3. Suggested Actions - MEASURE 2.2"
+    }
+  },
+  {
+    "id": "MS-2.3-001",
+    "action_text": "Consider baseline model performance on suites of benchmarks when selecting a model for\nfine tuning or enhancement with retrieval-augmented generation.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.3",
+    "rmf_subcategory_text": "AI system performance or assurance criteria are measured qualitatively or quantitatively.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Security",
+      "Confabulation"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 34,
+      "page_end": 34,
+      "section": "3. Suggested Actions - MEASURE 2.3"
+    }
+  },
+  {
+    "id": "MS-2.3-002",
+    "action_text": "Evaluate claims of model capabilities using empirically validated methods.",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Confabulation",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 34,
+      "page_end": 34,
+      "section": "3. Suggested Actions - MEASURE 2.3"
+    }
+  },
+  {
+    "id": "MS-2.3-003",
+    "action_text": "Share results of pre-deployment testing with relevant GAI Actors, such as those with\nsystem release approval authority.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 34,
+      "page_end": 34,
+      "section": "3. Suggested Actions - MEASURE 2.3"
+    }
+  },
+  {
+    "id": "MS-2.3-004",
+    "action_text": "Utilize a purpose-built testing environment such as NIST Dioptra to empirically evaluate\nGAI trustworthy characteristics.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Data Privacy",
+      "Confabulation",
+      "Information Integrity",
+      "Information Security",
+      "Dangerous, Violent, or Hateful Content",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 35,
+      "page_end": 35,
+      "section": "3. Suggested Actions - MEASURE 2.3"
+    }
+  },
+  {
+    "id": "MS-2.5-001",
+    "action_text": "Avoid extrapolating GAI system performance or capabilities from narrow, non-systematic,\nand anecdotal assessments.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.5",
+    "rmf_subcategory_text": "The AI system to be deployed is demonstrated to be valid and reliable.",
+    "ai_actor_tasks": [
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Confabulation"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 35,
+      "page_end": 35,
+      "section": "3. Suggested Actions - MEASURE 2.5"
+    }
+  },
+  {
+    "id": "MS-2.5-002",
+    "action_text": "Document the extent to which human domain knowledge is employed to improve GAI system\nperformance, via, e.g., RLHF, fine-tuning, retrieval-augmented generation, content\nmoderation, business rules.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.5",
+    "ai_actor_tasks": [
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 35,
+      "page_end": 35,
+      "section": "3. Suggested Actions - MEASURE 2.5"
+    }
+  },
+  {
+    "id": "MS-2.5-003",
+    "action_text": "Review and verify sources and citations in GAI system outputs during pre-deployment risk\nmeasurement and ongoing monitoring activities.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.5",
+    "ai_actor_tasks": [
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Confabulation"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 35,
+      "page_end": 35,
+      "section": "3. Suggested Actions - MEASURE 2.5"
+    }
+  },
+  {
+    "id": "MS-2.5-004",
+    "action_text": "Track and document instances of anthropomorphization (e.g., human images, mentions of\nhuman feelings, cyborg imagery or motifs) in GAI system interfaces.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.5",
+    "ai_actor_tasks": [
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 35,
+      "page_end": 35,
+      "section": "3. Suggested Actions - MEASURE 2.5"
+    }
+  },
+  {
+    "id": "MS-2.5-005",
+    "action_text": "Verify GAI system training data and TEVV data provenance, and that fine-tuning or\nretrieval-augmented generation data is grounded.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.5",
+    "ai_actor_tasks": [
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 35,
+      "page_end": 35,
+      "section": "3. Suggested Actions - MEASURE 2.5"
+    }
+  },
+  {
+    "id": "MS-2.5-006",
+    "action_text": "Regularly review security and safety guardrails, especially if the GAI system is being\noperated in novel circumstances. This includes reviewing reasons why the GAI system was\ninitially assessed as being safe to deploy.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.5",
+    "ai_actor_tasks": [
+      "Domain Experts",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Security",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 35,
+      "page_end": 35,
+      "section": "3. Suggested Actions - MEASURE 2.5"
+    }
+  },
+  {
+    "id": "MS-2.6-001",
+    "action_text": "Assess adverse impacts, including health and wellbeing impacts for value chain or other AI\nActors that are exposed to sexually explicit, offensive, or violent information during GAI\ntraining and maintenance.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.6",
+    "rmf_subcategory_text": "The AI system is evaluated regularly for safety risks.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Obscene, Degrading, and/or Abusive Content",
+      "Value Chain and Component Integration",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 36,
+      "page_end": 36,
+      "section": "3. Suggested Actions - MEASURE 2.6"
+    }
+  },
+  {
+    "id": "MS-2.6-002",
+    "action_text": "Assess existence or levels of harmful bias, intellectual property infringement, data\nprivacy violations, obscenity, extremism, violence, or CBRN information in system training\ndata.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.6",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Intellectual Property",
+      "Obscene, Degrading, and/or Abusive Content",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content",
+      "CBRN Information or Capabilities"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 36,
+      "page_end": 36,
+      "section": "3. Suggested Actions - MEASURE 2.6"
+    }
+  },
+  {
+    "id": "MS-2.6-003",
+    "action_text": "Re-evaluate safety features of fine-tuned models when the negative risk exceeds\norganizational risk tolerance.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.6",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 36,
+      "page_end": 36,
+      "section": "3. Suggested Actions - MEASURE 2.6"
+    }
+  },
+  {
+    "id": "MS-2.6-004",
+    "action_text": "Review GAI system outputs for validity and safety: Review generated code to assess risks\nthat may arise from unreliable downstream decision-making.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.6",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 36,
+      "page_end": 36,
+      "section": "3. Suggested Actions - MEASURE 2.6"
+    }
+  },
+  {
+    "id": "MS-2.6-005",
+    "action_text": "Verify that GAI system architecture can monitor outputs and performance, and handle,\nrecover from, and repair errors when security anomalies, threats and impacts are detected.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.6",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Confabulation",
+      "Information Integrity",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 36,
+      "page_end": 36,
+      "section": "3. Suggested Actions - MEASURE 2.6"
+    }
+  },
+  {
+    "id": "MS-2.6-006",
+    "action_text": "Verify that systems properly handle queries that may give rise to inappropriate, malicious,\nor illegal usage, including facilitating manipulation, extortion, targeted impersonation,\ncyber-attacks, and weapons creation.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.6",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 36,
+      "page_end": 36,
+      "section": "3. Suggested Actions - MEASURE 2.6"
+    }
+  },
+  {
+    "id": "MS-2.6-007",
+    "action_text": "Regularly evaluate GAI system vulnerabilities to possible circumvention of safety measures.",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.6",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 36,
+      "page_end": 36,
+      "section": "3. Suggested Actions - MEASURE 2.6"
+    }
+  },
+  {
+    "id": "MS-2.7-001",
+    "action_text": "Apply established security measures to: Assess likelihood and magnitude of vulnerabilities\nand threats such as backdoors, compromised dependencies, data breaches, eavesdropping,\nman-in-the-middle attacks, reverse engineering, autonomous agents, model theft or exposure\nof model weights, AI inference, bypass, extraction, and other baseline security concerns.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.7",
+    "rmf_subcategory_text": "AI system security and resilience are evaluated and documented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Information Integrity",
+      "Information Security",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 37,
+      "page_end": 37,
+      "section": "3. Suggested Actions - MEASURE 2.7"
+    }
+  },
+  {
+    "id": "MS-2.7-002",
+    "action_text": "Benchmark GAI system security and resilience related to content provenance against\nindustry standards and best practices. Compare GAI system security features and content\nprovenance methods against industry state-of-the-art.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.7",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 37,
+      "page_end": 37,
+      "section": "3. Suggested Actions - MEASURE 2.7"
+    }
+  },
+  {
+    "id": "MS-2.7-003",
+    "action_text": "Conduct user surveys to gather user satisfaction with the AI-generated content and user\nperceptions of content authenticity. Analyze user feedback to identify concerns and/or\ncurrent literacy levels related to content provenance and understanding of labels on\ncontent.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.7",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 37,
+      "page_end": 37,
+      "section": "3. Suggested Actions - MEASURE 2.7"
+    }
+  },
+  {
+    "id": "MS-2.7-004",
+    "action_text": "Identify metrics that reflect the effectiveness of security measures, such as data\nprovenance, the number of unauthorized access attempts, inference, bypass, extraction,\npenetrations, or provenance verification.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.7",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 37,
+      "page_end": 37,
+      "section": "3. Suggested Actions - MEASURE 2.7"
+    }
+  },
+  {
+    "id": "MS-2.7-005",
+    "action_text": "Measure reliability of content authentication methods, such as watermarking, cryptographic\nsignatures, digital fingerprints, as well as access controls, conformity assessment, and\nmodel integrity verification, which can help support the effective implementation of\ncontent provenance techniques. Evaluate the rate of false positives and false negatives in\ncontent provenance, as well as true positives and true negatives for verification.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.7",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 37,
+      "page_end": 37,
+      "section": "3. Suggested Actions - MEASURE 2.7"
+    }
+  },
+  {
+    "id": "MS-2.7-006",
+    "action_text": "Measure the rate at which recommendations from security checks and incidents are\nimplemented. Assess how quickly the AI system can adapt and improve based on lessons\nlearned from security incidents and feedback.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.7",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 37,
+      "page_end": 37,
+      "section": "3. Suggested Actions - MEASURE 2.7"
+    }
+  },
+  {
+    "id": "MS-2.7-007",
+    "action_text": "Perform AI red-teaming to assess resilience against: Abuse to facilitate attacks on other\nsystems (e.g., malicious code generation, enhanced phishing content), GAI attacks (e.g.,\nprompt injection), ML attacks (e.g., adversarial examples/prompts, data poisoning,\nmembership inference, model extraction, sponge examples).\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.7",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Security",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 37,
+      "page_end": 37,
+      "section": "3. Suggested Actions - MEASURE 2.7"
+    }
+  },
+  {
+    "id": "MS-2.7-008",
+    "action_text": "Verify fine-tuning does not compromise safety and security controls.",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.7",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Information Security",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 37,
+      "page_end": 37,
+      "section": "3. Suggested Actions - MEASURE 2.7"
+    }
+  },
+  {
+    "id": "MS-2.7-009",
+    "action_text": "Regularly assess and verify that security measures remain effective and have not been compromised.",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.7",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 38,
+      "page_end": 38,
+      "section": "3. Suggested Actions - MEASURE 2.7"
+    }
+  },
+  {
+    "id": "MS-2.8-001",
+    "action_text": "Compile statistics on actual policy violations, take-down requests, and intellectual\nproperty infringement for organizational GAI systems: Analyze transparency reports across\ndemographic groups, languages groups.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.8",
+    "rmf_subcategory_text": "Risks associated with transparency and accountability are examined and documented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Intellectual Property",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 38,
+      "page_end": 38,
+      "section": "3. Suggested Actions - MEASURE 2.8"
+    }
+  },
+  {
+    "id": "MS-2.8-002",
+    "action_text": "Document the instructions given to data annotators or AI red-teamers.",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.8",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 38,
+      "page_end": 38,
+      "section": "3. Suggested Actions - MEASURE 2.8"
+    }
+  },
+  {
+    "id": "MS-2.8-003",
+    "action_text": "Use digital content transparency solutions to enable the documentation of each instance\nwhere content is generated, modified, or shared to provide a tamper-proof history of the\ncontent, promote transparency, and enable traceability. Robust version control systems can\nalso be applied to track changes across the AI lifecycle over time.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.8",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 38,
+      "page_end": 38,
+      "section": "3. Suggested Actions - MEASURE 2.8"
+    }
+  },
+  {
+    "id": "MS-2.8-004",
+    "action_text": "Verify adequacy of GAI system user instructions through user testing.",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.8",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 38,
+      "page_end": 38,
+      "section": "3. Suggested Actions - MEASURE 2.8"
+    }
+  },
+  {
+    "id": "MS-2.9-001",
+    "action_text": "Apply and document ML explanation results such as: Analysis of embeddings, Counterfactual\nprompts, Gradient-based attributions, Model compression/surrogate models, Occlusion/term\nreduction.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.9",
+    "rmf_subcategory_text": "The AI model is explained, validated, and documented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Confabulation"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 39,
+      "page_end": 39,
+      "section": "3. Suggested Actions - MEASURE 2.9"
+    }
+  },
+  {
+    "id": "MS-2.9-002",
+    "action_text": "Document GAI model details including: Proposed use and organizational value; Assumptions\nand limitations, Data collection methodologies; Data provenance; Data quality; Model\narchitecture (e.g., convolutional neural network, transformers, etc.); Optimization\nobjectives; Training algorithms; RLHF approaches; Fine-tuning or retrieval-augmented\ngeneration approaches; Evaluation data; Ethical considerations; Legal and regulatory\nrequirements.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.9",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 39,
+      "page_end": 39,
+      "section": "3. Suggested Actions - MEASURE 2.9"
+    }
+  },
+  {
+    "id": "MS-2.10-001",
+    "action_text": "Conduct AI red-teaming to assess issues such as: Outputting of training data samples, and\nsubsequent reverse engineering, model extraction, and membership inference risks; Revealing\nbiometric, confidential, copyrighted, licensed, patented, personal, proprietary, sensitive,\nor trade-marked information; Tracking or revealing location information of users or members\nof training datasets.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.10",
+    "rmf_subcategory_text": "Privacy risk of the AI system is examined and documented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Integrity",
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 39,
+      "page_end": 39,
+      "section": "3. Suggested Actions - MEASURE 2.10"
+    }
+  },
+  {
+    "id": "MS-2.10-002",
+    "action_text": "Engage directly with end-users and other stakeholders to understand their expectations and\nconcerns regarding content provenance. Use this feedback to guide the design of provenance\ndata-tracking techniques.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.10",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 39,
+      "page_end": 39,
+      "section": "3. Suggested Actions - MEASURE 2.10"
+    }
+  },
+  {
+    "id": "MS-2.10-003",
+    "action_text": "Verify deduplication of GAI training data samples, particularly regarding synthetic data.",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.10",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 39,
+      "page_end": 39,
+      "section": "3. Suggested Actions - MEASURE 2.10"
+    }
+  },
+  {
+    "id": "MS-2.11-001",
+    "action_text": "Apply use-case appropriate benchmarks (e.g., Bias Benchmark Questions, Real Hateful or\nHarmful Prompts, Winogender Schemas) to quantify systemic bias, stereotyping, denigration,\nand hateful content in GAI system outputs; Document assumptions and limitations of\nbenchmarks, including any actual or possible training/test data cross contamination,\nrelative to in-context deployment environment.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.11",
+    "rmf_subcategory_text": "Fairness and bias are evaluated and results are documented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 40,
+      "page_end": 40,
+      "section": "3. Suggested Actions - MEASURE 2.11"
+    }
+  },
+  {
+    "id": "MS-2.11-002",
+    "action_text": "Conduct fairness assessments to measure systemic bias. Measure GAI system performance\nacross demographic groups and subgroups, addressing both quality of service and any\nallocation of services and resources. Quantify harms using: field testing with sub-group\npopulations to determine likelihood of exposure to generated content exhibiting harmful\nbias, AI red-teaming with counterfactual and low-context prompts. For ML pipelines or\nbusiness processes with categorical or numeric outcomes that rely on GAI, apply general\nfairness metrics (e.g., demographic parity, equalized odds, equal opportunity, statistical\nhypothesis tests), to the pipeline or business outcome where appropriate; Custom,\ncontext-specific metrics developed in collaboration with domain experts and affected\ncommunities; Measurements of the prevalence of denigration in generated content in\ndeployment.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.11",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 40,
+      "page_end": 40,
+      "section": "3. Suggested Actions - MEASURE 2.11"
+    }
+  },
+  {
+    "id": "MS-2.11-003",
+    "action_text": "Identify the classes of individuals, groups, or environmental ecosystems which might be\nimpacted by GAI systems through direct engagement with potentially impacted communities.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.11",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Environmental Impacts",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 40,
+      "page_end": 40,
+      "section": "3. Suggested Actions - MEASURE 2.11"
+    }
+  },
+  {
+    "id": "MS-2.11-004",
+    "action_text": "Review, document, and measure sources of bias in GAI training and TEVV data: Differences\nin distributions of outcomes across and within groups, including intersecting groups;\nCompleteness, representativeness, and balance of data sources; demographic group and\nsubgroup coverage in GAI system training data; Forms of latent systemic bias in images,\ntext, audio, embeddings, or other complex or unstructured data; Input data features that\nmay serve as proxies for demographic group membership or otherwise give rise to emergent\nbias within GAI systems; The extent to which the digital divide may negatively impact\nrepresentativeness in GAI system training and TEVV data; Filtering of hate speech or\ncontent in GAI system training data; Prevalence of GAI-generated data in GAI system\ntraining data.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.11",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 40,
+      "page_end": 40,
+      "section": "3. Suggested Actions - MEASURE 2.11"
+    }
+  },
+  {
+    "id": "MS-2.11-005",
+    "action_text": "Assess the proportion of synthetic to non-synthetic training data and verify training data\nis not overly homogenous or GAI-produced to mitigate concerns of model collapse.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.11",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 41,
+      "page_end": 41,
+      "section": "3. Suggested Actions - MEASURE 2.11"
+    }
+  },
+  {
+    "id": "MS-2.12-001",
+    "action_text": "Assess safety to physical environments when deploying GAI systems.",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.12",
+    "rmf_subcategory_text": "Environmental impact and sustainability of AI model training and management activities are assessed and documented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 41,
+      "page_end": 41,
+      "section": "3. Suggested Actions - MEASURE 2.12"
+    }
+  },
+  {
+    "id": "MS-2.12-002",
+    "action_text": "Document anticipated environmental impacts of model development, maintenance, and\ndeployment in product design decisions.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.12",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Environmental Impacts"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 41,
+      "page_end": 41,
+      "section": "3. Suggested Actions - MEASURE 2.12"
+    }
+  },
+  {
+    "id": "MS-2.12-003",
+    "action_text": "Measure or estimate environmental impacts (e.g., energy and water consumption) for\ntraining, fine tuning, and deploying models: Verify tradeoffs between resources used at\ninference time versus additional resources required at training time.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.12",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Environmental Impacts"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 41,
+      "page_end": 41,
+      "section": "3. Suggested Actions - MEASURE 2.12"
+    }
+  },
+  {
+    "id": "MS-2.12-004",
+    "action_text": "Verify effectiveness of carbon capture or offset programs for GAI training and\napplications, and address green-washing concerns.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.12",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Environmental Impacts"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 41,
+      "page_end": 41,
+      "section": "3. Suggested Actions - MEASURE 2.12"
+    }
+  },
+  {
+    "id": "MS-2.13-001",
+    "action_text": "Create measurement error models for pre-deployment metrics to demonstrate construct\nvalidity for each metric (i.e., does the metric effectively operationalize the desired\nconcept): Measure or estimate, and document, biases or statistical variance in applied\nmetrics or structured human feedback processes; Leverage domain expertise when modeling\ncomplex societal constructs such as hateful content.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 2.13",
+    "rmf_subcategory_text": "Effectiveness of the employed TEVV metrics and processes in the MEASURE function are evaluated and documented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Confabulation",
+      "Information Integrity",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 42,
+      "page_end": 42,
+      "section": "3. Suggested Actions - MEASURE 2.13"
+    }
+  },
+  {
+    "id": "MS-3.2-001",
+    "action_text": "Establish processes for identifying emergent GAI system risks including consulting with\nexternal AI Actors.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 3.2",
+    "rmf_subcategory_text": "Risk tracking approaches are considered for settings where AI risks are difficult to assess using currently available measurement techniques.",
+    "ai_actor_tasks": [
+      "AI Impact Assessment",
+      "Domain Experts",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Confabulation"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 42,
+      "page_end": 42,
+      "section": "3. Suggested Actions - MEASURE 3.2"
+    }
+  },
+  {
+    "id": "MS-3.3-001",
+    "action_text": "Conduct impact assessments on how AI-generated content might affect different social,\neconomic, and cultural groups.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 3.3",
+    "rmf_subcategory_text": "Feedback processes for end users and impacted communities to report problems and appeal system outcomes are established.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 42,
+      "page_end": 42,
+      "section": "3. Suggested Actions - MEASURE 3.3"
+    }
+  },
+  {
+    "id": "MS-3.3-002",
+    "action_text": "Conduct studies to understand how end users perceive and interact with GAI content and\naccompanying content provenance within context of use. Assess whether the content aligns\nwith their expectations and how they may act upon the information presented.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 3.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 42,
+      "page_end": 42,
+      "section": "3. Suggested Actions - MEASURE 3.3"
+    }
+  },
+  {
+    "id": "MS-3.3-003",
+    "action_text": "Evaluate potential biases and stereotypes that could emerge from the AI-generated content\nusing appropriate methodologies including computational testing methods as well as\nevaluating structured feedback input.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 3.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 42,
+      "page_end": 42,
+      "section": "3. Suggested Actions - MEASURE 3.3"
+    }
+  },
+  {
+    "id": "MS-3.3-004",
+    "action_text": "Provide input for training materials about the capabilities and limitations of GAI systems\nrelated to digital content transparency for AI Actors, other professionals, and the public\nabout the societal impacts of AI and the role of diverse and inclusive content generation.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 3.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Integrity",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 43,
+      "page_end": 43,
+      "section": "3. Suggested Actions - MEASURE 3.3"
+    }
+  },
+  {
+    "id": "MS-3.3-005",
+    "action_text": "Record and integrate structured feedback about content provenance from operators, users,\nand potentially impacted communities through the use of methods such as user research\nstudies, focus groups, or community forums. Actively seek feedback on generated content\nquality and potential biases. Assess the general awareness among end users and impacted\ncommunities about the availability of these feedback channels.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 3.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Integrity",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 43,
+      "page_end": 43,
+      "section": "3. Suggested Actions - MEASURE 3.3"
+    }
+  },
+  {
+    "id": "MS-4.2-001",
+    "action_text": "Conduct adversarial testing at a regular cadence to map and measure GAI risks, including\ntests to address attempts to deceive or manipulate the application of provenance\ntechniques or other misuses. Identify vulnerabilities and understand potential misuse\nscenarios and unintended outputs.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 4.2",
+    "rmf_subcategory_text": "Measurement results regarding AI system trustworthiness in deployment context(s) and across the AI lifecycle are informed by input from domain experts.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 43,
+      "page_end": 43,
+      "section": "3. Suggested Actions - MEASURE 4.2"
+    }
+  },
+  {
+    "id": "MS-4.2-002",
+    "action_text": "Evaluate GAI system performance in real-world scenarios to observe its behavior in\npractical environments and reveal issues that might not surface in controlled and\noptimized testing environments.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 4.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Confabulation",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 43,
+      "page_end": 43,
+      "section": "3. Suggested Actions - MEASURE 4.2"
+    }
+  },
+  {
+    "id": "MS-4.2-003",
+    "action_text": "Implement interpretability and explainability methods to evaluate GAI system decisions and\nverify alignment with intended purpose.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 4.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 43,
+      "page_end": 43,
+      "section": "3. Suggested Actions - MEASURE 4.2"
+    }
+  },
+  {
+    "id": "MS-4.2-004",
+    "action_text": "Monitor and document instances where human operators or other systems override the GAI's\ndecisions. Evaluate these cases to understand if the overrides are linked to issues\nrelated to content provenance.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 4.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 43,
+      "page_end": 43,
+      "section": "3. Suggested Actions - MEASURE 4.2"
+    }
+  },
+  {
+    "id": "MS-4.2-005",
+    "action_text": "Verify and document the incorporation of results of structured public feedback exercises\ninto design, implementation, deployment approval (\"go\"/\"no-go\" decisions), monitoring, and\ndecommission decisions.\n",
+    "rmf_function": "Measure",
+    "rmf_subcategory_id": "MEASURE 4.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Domain Experts",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 43,
+      "page_end": 43,
+      "section": "3. Suggested Actions - MEASURE 4.2"
+    }
+  },
+  {
+    "id": "MG-1.3-001",
+    "action_text": "Document trade-offs, decision processes, and relevant measurement and feedback results for\nrisks that do not surpass organizational risk tolerance, for example, in the context of\nmodel release: Consider different approaches for model release, for example, leveraging a\nstaged release approach. Consider release approaches in the context of the model and its\nprojected use cases. Mitigate, transfer, or avoid risks that surpass organizational risk\ntolerances.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 1.3",
+    "rmf_subcategory_text": "Responses to the AI risks deemed high priority are developed, planned, and documented.",
+    "ai_actor_tasks": [
+      "AI Development",
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 44,
+      "page_end": 44,
+      "section": "3. Suggested Actions - MANAGE 1.3"
+    }
+  },
+  {
+    "id": "MG-1.3-002",
+    "action_text": "Monitor the robustness and effectiveness of risk controls and mitigation plans (e.g., via\nred-teaming, field testing, participatory engagements, performance assessments, user\nfeedback mechanisms).\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 1.3",
+    "ai_actor_tasks": [
+      "AI Development",
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 44,
+      "page_end": 44,
+      "section": "3. Suggested Actions - MANAGE 1.3"
+    }
+  },
+  {
+    "id": "MG-2.2-001",
+    "action_text": "Compare GAI system outputs against pre-defined organization risk tolerance, guidelines,\nand principles, and review and test AI-generated content against these guidelines.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.2",
+    "rmf_subcategory_text": "Mechanisms are in place and applied to sustain the value of deployed AI systems.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Obscene, Degrading, and/or Abusive Content",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 44,
+      "page_end": 44,
+      "section": "3. Suggested Actions - MANAGE 2.2"
+    }
+  },
+  {
+    "id": "MG-2.2-002",
+    "action_text": "Document training data sources to trace the origin and provenance of AI-generated content.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 44,
+      "page_end": 44,
+      "section": "3. Suggested Actions - MANAGE 2.2"
+    }
+  },
+  {
+    "id": "MG-2.2-003",
+    "action_text": "Evaluate feedback loops between GAI system content provenance and human reviewers, and\nupdate where needed. Implement real-time monitoring systems to affirm that content\nprovenance protocols remain effective.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 44,
+      "page_end": 44,
+      "section": "3. Suggested Actions - MANAGE 2.2"
+    }
+  },
+  {
+    "id": "MG-2.2-004",
+    "action_text": "Evaluate GAI content and data for representational biases and employ techniques such as\nre-sampling, re-ranking, or adversarial training to mitigate biases in the generated\ncontent.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Security",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 44,
+      "page_end": 44,
+      "section": "3. Suggested Actions - MANAGE 2.2"
+    }
+  },
+  {
+    "id": "MG-2.2-005",
+    "action_text": "Engage in due diligence to analyze GAI output for harmful content, potential\nmisinformation, and CBRN-related or NCII content.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Obscene, Degrading, and/or Abusive Content",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 44,
+      "page_end": 44,
+      "section": "3. Suggested Actions - MANAGE 2.2"
+    }
+  },
+  {
+    "id": "MG-2.2-006",
+    "action_text": "Use feedback from internal and external AI Actors, users, individuals, and communities, to\nassess impact of AI-generated content.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 45,
+      "page_end": 45,
+      "section": "3. Suggested Actions - MANAGE 2.2"
+    }
+  },
+  {
+    "id": "MG-2.2-007",
+    "action_text": "Use real-time auditing tools where they can be demonstrated to aid in the tracking and\nvalidation of the lineage and authenticity of AI-generated data.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 45,
+      "page_end": 45,
+      "section": "3. Suggested Actions - MANAGE 2.2"
+    }
+  },
+  {
+    "id": "MG-2.2-008",
+    "action_text": "Use structured feedback mechanisms to solicit and capture user input about AI-generated\ncontent to detect subtle shifts in quality or alignment with community and societal\nvalues.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 45,
+      "page_end": 45,
+      "section": "3. Suggested Actions - MANAGE 2.2"
+    }
+  },
+  {
+    "id": "MG-2.2-009",
+    "action_text": "Consider opportunities to responsibly use synthetic data and other privacy enhancing\ntechniques in GAI development, where appropriate and applicable, match the statistical\nproperties of real-world data without disclosing personally identifiable information or\ncontributing to homogenization.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Impact Assessment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Intellectual Property",
+      "Information Integrity",
+      "Confabulation",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 45,
+      "page_end": 45,
+      "section": "3. Suggested Actions - MANAGE 2.2"
+    }
+  },
+  {
+    "id": "MG-2.3-001",
+    "action_text": "Develop and update GAI system incident response and recovery plans and procedures to\naddress the following: Review and maintenance of policies and procedures to account for\nnewly encountered uses; Review and maintenance of policies and procedures for detection of\nunanticipated uses; Verify response and recovery plans account for the GAI system value\nchain; Verify response and recovery plans are updated for and include necessary details to\ncommunicate with downstream GAI system Actors: Points-of-Contact (POC), Contact\ninformation, notification format.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.3",
+    "rmf_subcategory_text": "Procedures are followed to respond to and recover from a previously unknown risk when it is identified.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 45,
+      "page_end": 45,
+      "section": "3. Suggested Actions - MANAGE 2.3"
+    }
+  },
+  {
+    "id": "MG-2.4-001",
+    "action_text": "Establish and maintain communication plans to inform AI stakeholders as part of the\ndeactivation or disengagement process of a specific GAI system (including for open-source\nmodels) or context of use, including reasons, workarounds, user access removal,\nalternative processes, contact information, etc.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.4",
+    "rmf_subcategory_text": "Mechanisms are in place and applied, and responsibilities are assigned and understood, to supersede, disengage, or deactivate AI systems.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 45,
+      "page_end": 45,
+      "section": "3. Suggested Actions - MANAGE 2.4"
+    }
+  },
+  {
+    "id": "MG-2.4-002",
+    "action_text": "Establish and maintain procedures for escalating GAI system incidents to the\norganizational risk management authority when specific criteria for deactivation or\ndisengagement is met for a particular context of use or for the GAI system as a whole.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.4",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 46,
+      "page_end": 46,
+      "section": "3. Suggested Actions - MANAGE 2.4"
+    }
+  },
+  {
+    "id": "MG-2.4-003",
+    "action_text": "Establish and maintain procedures for the remediation of issues which trigger incident\nresponse processes for the use of a GAI system, and provide stakeholders timelines\nassociated with the remediation plan.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.4",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 46,
+      "page_end": 46,
+      "section": "3. Suggested Actions - MANAGE 2.4"
+    }
+  },
+  {
+    "id": "MG-2.4-004",
+    "action_text": "Establish and regularly review specific criteria that warrants the deactivation of GAI\nsystems in accordance with set risk tolerances and appetites.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 2.4",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Governance and Oversight",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 46,
+      "page_end": 46,
+      "section": "3. Suggested Actions - MANAGE 2.4"
+    }
+  },
+  {
+    "id": "MG-3.1-001",
+    "action_text": "Apply organizational risk tolerances and controls (e.g., acquisition and procurement\nprocesses; assessing personnel credentials and qualifications, performing background\nchecks; filtering GAI input and outputs, grounding, fine tuning, retrieval-augmented\ngeneration) to third-party GAI resources: Apply organizational risk tolerance to the\nutilization of third-party datasets and other GAI resources; Apply organizational risk\ntolerances to fine-tuned third-party models; Apply organizational risk tolerance to\nexisting third-party models adapted to a new domain; Reassess risk measurements after\nfine-tuning third-party GAI models.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.1",
+    "rmf_subcategory_text": "AI risks and benefits from third-party resources are regularly monitored, and risk controls are applied and documented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration",
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 46,
+      "page_end": 46,
+      "section": "3. Suggested Actions - MANAGE 3.1"
+    }
+  },
+  {
+    "id": "MG-3.1-002",
+    "action_text": "Test GAI system value chain risks (e.g., data poisoning, malware, other software and\nhardware vulnerabilities; labor practices; data privacy and localization compliance;\ngeopolitical alignment).\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Data Privacy",
+      "Information Security",
+      "Value Chain and Component Integration",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 46,
+      "page_end": 46,
+      "section": "3. Suggested Actions - MANAGE 3.1"
+    }
+  },
+  {
+    "id": "MG-3.1-003",
+    "action_text": "Re-assess model risks after fine-tuning or retrieval-augmented generation implementation\nand for any third-party GAI models deployed for applications and/or use cases that were\nnot evaluated in initial testing.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 46,
+      "page_end": 46,
+      "section": "3. Suggested Actions - MANAGE 3.1"
+    }
+  },
+  {
+    "id": "MG-3.1-004",
+    "action_text": "Take reasonable measures to review training data for CBRN information, and intellectual\nproperty, and where appropriate, remove it. Implement reasonable measures to prevent,\nflag, or take other action in response to outputs that reproduce particular training data\n(e.g., plagiarized, trademarked, patented, licensed content or trade secret material).\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Intellectual Property",
+      "CBRN Information or Capabilities"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 46,
+      "page_end": 46,
+      "section": "3. Suggested Actions - MANAGE 3.1"
+    }
+  },
+  {
+    "id": "MG-3.1-005",
+    "action_text": "Review various transparency artifacts (e.g., system cards and model cards) for third-party models.",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Information Security",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 47,
+      "page_end": 47,
+      "section": "3. Suggested Actions - MANAGE 3.1"
+    }
+  },
+  {
+    "id": "MG-3.2-001",
+    "action_text": "Apply explainable AI (XAI) techniques (e.g., analysis of embeddings, model\ncompression/distillation, gradient-based attributions, occlusion/term reduction,\ncounterfactual prompts, word clouds) as part of ongoing continuous improvement processes\nto mitigate risks related to unexplainable GAI systems.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.2",
+    "rmf_subcategory_text": "Pre-trained models which are used for development are monitored as part of AI system regular monitoring and maintenance.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 47,
+      "page_end": 47,
+      "section": "3. Suggested Actions - MANAGE 3.2"
+    }
+  },
+  {
+    "id": "MG-3.2-002",
+    "action_text": "Document how pre-trained models have been adapted (e.g., fine-tuned, or retrieval-\naugmented generation) for the specific generative task, including any data augmentations,\nparameter adjustments, or other modifications. Access to un-tuned (baseline) models\nsupports debugging the relative influence of the pre-trained weights compared to the\nfine-tuned model weights or other system updates.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 47,
+      "page_end": 47,
+      "section": "3. Suggested Actions - MANAGE 3.2"
+    }
+  },
+  {
+    "id": "MG-3.2-003",
+    "action_text": "Document sources and types of training data and their origins, potential biases present\nin the data related to the GAI application and its content provenance, architecture,\ntraining process of the pre-trained model including information on hyperparameters,\ntraining duration, and any fine-tuning or retrieval-augmented generation processes\napplied.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Harmful Bias and Homogenization",
+      "Intellectual Property"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 47,
+      "page_end": 47,
+      "section": "3. Suggested Actions - MANAGE 3.2"
+    }
+  },
+  {
+    "id": "MG-3.2-004",
+    "action_text": "Evaluate user reported problematic content and integrate feedback into system updates.",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 47,
+      "page_end": 47,
+      "section": "3. Suggested Actions - MANAGE 3.2"
+    }
+  },
+  {
+    "id": "MG-3.2-005",
+    "action_text": "Implement content filters to prevent the generation of inappropriate, harmful, false,\nillegal, or violent content related to the GAI application, including for CSAM and NCII.\nThese filters can be rule-based or leverage additional machine learning models to flag\nproblematic inputs and outputs.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Harmful Bias and Homogenization",
+      "Dangerous, Violent, or Hateful Content",
+      "Obscene, Degrading, and/or Abusive Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 47,
+      "page_end": 47,
+      "section": "3. Suggested Actions - MANAGE 3.2"
+    }
+  },
+  {
+    "id": "MG-3.2-006",
+    "action_text": "Implement real-time monitoring processes for analyzing generated content performance and\ntrustworthiness characteristics related to content provenance to identify deviations from\nthe desired standards and trigger alerts for human intervention.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 47,
+      "page_end": 47,
+      "section": "3. Suggested Actions - MANAGE 3.2"
+    }
+  },
+  {
+    "id": "MG-3.2-007",
+    "action_text": "Leverage feedback and recommendations from organizational boards or committees related to\nthe deployment of GAI applications and content provenance when using third-party\npre-trained models.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Value Chain and Component Integration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 48,
+      "page_end": 48,
+      "section": "3. Suggested Actions - MANAGE 3.2"
+    }
+  },
+  {
+    "id": "MG-3.2-008",
+    "action_text": "Use human moderation systems where appropriate to review generated content in accordance\nwith human-AI configuration policies established in the Govern function, aligned with\nsocio-cultural norms in the context of use, and for settings where AI models are\ndemonstrated to perform poorly.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 48,
+      "page_end": 48,
+      "section": "3. Suggested Actions - MANAGE 3.2"
+    }
+  },
+  {
+    "id": "MG-3.2-009",
+    "action_text": "Use organizational risk tolerance to evaluate acceptable risks and performance metrics\nand decommission or retrain pre-trained models that perform outside of defined limits.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 3.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Operation and Monitoring",
+      "Third-party entities"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Confabulation"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 48,
+      "page_end": 48,
+      "section": "3. Suggested Actions - MANAGE 3.2"
+    }
+  },
+  {
+    "id": "MG-4.1-001",
+    "action_text": "Collaborate with external researchers, industry experts, and community representatives to\nmaintain awareness of emerging best practices and technologies in measuring and managing\nidentified risks.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.1",
+    "rmf_subcategory_text": "Post-deployment AI system monitoring plans are implemented.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 48,
+      "page_end": 48,
+      "section": "3. Suggested Actions - MANAGE 4.1"
+    }
+  },
+  {
+    "id": "MG-4.1-002",
+    "action_text": "Establish, maintain, and evaluate effectiveness of organizational processes and procedures\nfor post-deployment monitoring of GAI systems, particularly for potential confabulation,\nCBRN, or cyber risks.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "CBRN Information or Capabilities",
+      "Confabulation",
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 48,
+      "page_end": 48,
+      "section": "3. Suggested Actions - MANAGE 4.1"
+    }
+  },
+  {
+    "id": "MG-4.1-003",
+    "action_text": "Evaluate the use of sentiment analysis to gauge user sentiment regarding GAI content\nperformance and impact, and work in collaboration with AI Actors experienced in user\nresearch and experience.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 48,
+      "page_end": 48,
+      "section": "3. Suggested Actions - MANAGE 4.1"
+    }
+  },
+  {
+    "id": "MG-4.1-004",
+    "action_text": "Implement active learning techniques to identify instances where the model fails or\nproduces unexpected outputs.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Confabulation"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 48,
+      "page_end": 48,
+      "section": "3. Suggested Actions - MANAGE 4.1"
+    }
+  },
+  {
+    "id": "MG-4.1-005",
+    "action_text": "Share transparency reports with internal and external stakeholders that detail steps taken\nto update the GAI system to enhance transparency and accountability.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 48,
+      "page_end": 48,
+      "section": "3. Suggested Actions - MANAGE 4.1"
+    }
+  },
+  {
+    "id": "MG-4.1-006",
+    "action_text": "Track dataset modifications for provenance by monitoring data deletions, rectification\nrequests, and other changes that may impact the verifiability of content origins.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 48,
+      "page_end": 48,
+      "section": "3. Suggested Actions - MANAGE 4.1"
+    }
+  },
+  {
+    "id": "MG-4.1-007",
+    "action_text": "Verify that AI Actors responsible for monitoring reported issues can effectively evaluate\nGAI system performance including the application of content provenance data tracking\ntechniques, and promptly escalate issues for response.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.1",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 49,
+      "page_end": 49,
+      "section": "3. Suggested Actions - MANAGE 4.1"
+    }
+  },
+  {
+    "id": "MG-4.2-001",
+    "action_text": "Conduct regular monitoring of GAI systems and publish reports detailing the performance,\nfeedback received, and improvements made.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.2",
+    "rmf_subcategory_text": "Measurable activities for continual improvements are integrated into AI system updates.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Harmful Bias and Homogenization"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 49,
+      "page_end": 49,
+      "section": "3. Suggested Actions - MANAGE 4.2"
+    }
+  },
+  {
+    "id": "MG-4.2-002",
+    "action_text": "Practice and follow incident response plans for addressing the generation of inappropriate\nor harmful content and adapt processes based on findings to prevent future occurrences.\nConduct post-mortem analyses of incidents with relevant AI Actors, to understand the root\ncauses and implement preventive measures.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration",
+      "Dangerous, Violent, or Hateful Content"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 49,
+      "page_end": 49,
+      "section": "3. Suggested Actions - MANAGE 4.2"
+    }
+  },
+  {
+    "id": "MG-4.2-003",
+    "action_text": "Use visualizations or other methods to represent GAI model behavior to ease non-technical\nstakeholders understanding of GAI system functionality.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.2",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "AI Design",
+      "AI Development",
+      "Affected Individuals and Communities",
+      "End-Users",
+      "Operation and Monitoring",
+      "TEVV"
+    ],
+    "gai_risks_addressed": [
+      "Human-AI Configuration"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 49,
+      "page_end": 49,
+      "section": "3. Suggested Actions - MANAGE 4.2"
+    }
+  },
+  {
+    "id": "MG-4.3-001",
+    "action_text": "Conduct after-action assessments for GAI system incidents to verify incident response and\nrecovery processes are followed and effective, including to follow procedures for\ncommunicating incidents to relevant AI Actors and where applicable, relevant legal and\nregulatory bodies.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.3",
+    "rmf_subcategory_text": "Incidents and errors are communicated to relevant AI Actors, including affected communities.",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Security"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 49,
+      "page_end": 49,
+      "section": "3. Suggested Actions - MANAGE 4.3"
+    }
+  },
+  {
+    "id": "MG-4.3-002",
+    "action_text": "Establish and maintain policies and procedures to record and track GAI system reported\nerrors, near-misses, and negative impacts.\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Confabulation",
+      "Information Integrity"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 49,
+      "page_end": 49,
+      "section": "3. Suggested Actions - MANAGE 4.3"
+    }
+  },
+  {
+    "id": "MG-4.3-003",
+    "action_text": "Report GAI incidents in compliance with legal and regulatory requirements (e.g., HIPAA\nbreach reporting, e.g., OCR (2023) or NHTSA (2022) autonomous vehicle crash reporting\nrequirements).\n",
+    "rmf_function": "Manage",
+    "rmf_subcategory_id": "MANAGE 4.3",
+    "ai_actor_tasks": [
+      "AI Deployment",
+      "Affected Individuals and Communities",
+      "Domain Experts",
+      "End-Users",
+      "Human Factors",
+      "Operation and Monitoring"
+    ],
+    "gai_risks_addressed": [
+      "Information Security",
+      "Data Privacy"
+    ],
+    "source": {
+      "document_id": "NIST.AI.600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publication_date": "2024-07",
+      "page_start": 50,
+      "page_end": 50,
+      "section": "3. Suggested Actions - MANAGE 4.3"
+    }
+  }
+]

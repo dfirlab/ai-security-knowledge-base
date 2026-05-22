@@ -1,0 +1,267 @@
+trustworthy_ai_characteristic_to_risks:
+  - characteristic: "Safe"
+    description: |
+      AI systems should not under defined conditions lead to a state in which human life,
+      health, property, or the environment is endangered.
+    mapped_gai_risks:
+      - "CBRN Information or Capabilities"
+      - "Confabulation"
+      - "Dangerous, Violent, or Hateful Content"
+      - "Data Privacy"
+      - "Environmental Impacts"
+      - "Human-AI Configuration"
+      - "Information Integrity"
+      - "Information Security"
+      - "Obscene, Degrading, and/or Abusive Content"
+      - "Value Chain and Component Integration"
+    source:
+      document_id: "NIST.AI.600-1"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      publication_date: "2024-07"
+      section: "2. Overview of Risks Unique to or Exacerbated by GAI (per-risk Trustworthy AI Characteristic listings)"
+  - characteristic: "Secure and Resilient"
+    description: |
+      AI systems and the ecosystems in which they are deployed are resilient to and able to
+      withstand and recover from attacks.
+    mapped_gai_risks:
+      - "Dangerous, Violent, or Hateful Content"
+      - "Data Privacy"
+      - "Information Security"
+      - "Value Chain and Component Integration"
+    source:
+      document_id: "NIST.AI.600-1"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      publication_date: "2024-07"
+      section: "2. Overview of Risks Unique to or Exacerbated by GAI"
+  - characteristic: "Explainable and Interpretable"
+    description: |
+      Mechanisms underlying AI system operation are understandable, and outputs are interpretable.
+    mapped_gai_risks:
+      - "CBRN Information or Capabilities"
+      - "Confabulation"
+      - "Human-AI Configuration"
+      - "Information Integrity"
+      - "Value Chain and Component Integration"
+    source:
+      document_id: "NIST.AI.600-1"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      publication_date: "2024-07"
+      section: "2. Overview of Risks Unique to or Exacerbated by GAI"
+  - characteristic: "Privacy Enhanced"
+    description: |
+      AI systems are designed, developed, deployed, and used in a manner that protects
+      individual privacy and confidentiality.
+    mapped_gai_risks:
+      - "Data Privacy"
+      - "Human-AI Configuration"
+      - "Information Security"
+      - "Intellectual Property"
+      - "Obscene, Degrading, and/or Abusive Content"
+      - "Value Chain and Component Integration"
+    source:
+      document_id: "NIST.AI.600-1"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      publication_date: "2024-07"
+      section: "2. Overview of Risks Unique to or Exacerbated by GAI"
+  - characteristic: "Fair with Harmful Bias Managed"
+    description: |
+      AI systems are fair, and bias is identified and managed.
+    mapped_gai_risks:
+      - "Confabulation"
+      - "Harmful Bias and Homogenization"
+      - "Human-AI Configuration"
+      - "Intellectual Property"
+      - "Obscene, Degrading, and/or Abusive Content"
+      - "Value Chain and Component Integration"
+    source:
+      document_id: "NIST.AI.600-1"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      publication_date: "2024-07"
+      section: "2. Overview of Risks Unique to or Exacerbated by GAI"
+  - characteristic: "Accountable and Transparent"
+    description: |
+      AI risks and decisions are documented, and information is provided to relevant AI Actors.
+    mapped_gai_risks:
+      - "Data Privacy"
+      - "Environmental Impacts"
+      - "Human-AI Configuration"
+      - "Information Integrity"
+      - "Intellectual Property"
+      - "Value Chain and Component Integration"
+    source:
+      document_id: "NIST.AI.600-1"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      publication_date: "2024-07"
+      section: "2. Overview of Risks Unique to or Exacerbated by GAI"
+  - characteristic: "Valid and Reliable"
+    description: |
+      AI system functions are demonstrated and confirmed to be performing as intended.
+    mapped_gai_risks:
+      - "Confabulation"
+      - "Harmful Bias and Homogenization"
+      - "Human-AI Configuration"
+      - "Information Integrity"
+      - "Information Security"
+      - "Value Chain and Component Integration"
+    source:
+      document_id: "NIST.AI.600-1"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      publication_date: "2024-07"
+      section: "2. Overview of Risks Unique to or Exacerbated by GAI"
+
+ai_rmf_function_to_risks:
+  - function: "Govern"
+    function_id: "GV"
+    description: |
+      A culture of risk management is cultivated and present. Includes subcategories addressing
+      legal/regulatory requirements (GV 1.1), trustworthy AI policies (GV 1.2), risk tiering
+      (GV 1.3), transparent policies (GV 1.4), ongoing review (GV 1.5), AI system inventory
+      (GV 1.6), decommissioning (GV 1.7), roles and responsibilities (GV 2.1), human-AI
+      oversight (GV 3.2), critical thinking and safety mindset (GV 4.1), risk documentation
+      (GV 4.2), AI testing and incident sharing (GV 4.3), external feedback integration
+      (GV 5.1), third-party policies (GV 6.1), and third-party contingency processes (GV 6.2).
+    suggested_action_id_prefixes: ["GV-"]
+    action_count: 58
+    gai_risks_addressed:
+      - "CBRN Information or Capabilities"
+      - "Confabulation"
+      - "Dangerous, Violent, or Hateful Content"
+      - "Data Privacy"
+      - "Harmful Bias and Homogenization"
+      - "Human-AI Configuration"
+      - "Information Integrity"
+      - "Information Security"
+      - "Intellectual Property"
+      - "Obscene, Degrading, and/or Abusive Content"
+      - "Value Chain and Component Integration"
+  - function: "Map"
+    function_id: "MP"
+    description: |
+      Context is recognized and risks related to context are identified. Includes intended
+      purposes (MP 1.1), interdisciplinary teams (MP 1.2), tasks and methods (MP 2.1),
+      knowledge limits (MP 2.2), scientific integrity (MP 2.3), operator proficiency (MP 3.4),
+      legal risks (MP 4.1), impact likelihood (MP 5.1), and stakeholder engagement (MP 5.2).
+    suggested_action_id_prefixes: ["MP-"]
+    action_count: 39
+    gai_risks_addressed:
+      - "CBRN Information or Capabilities"
+      - "Dangerous, Violent, or Hateful Content"
+      - "Data Privacy"
+      - "Harmful Bias and Homogenization"
+      - "Human-AI Configuration"
+      - "Information Integrity"
+      - "Information Security"
+      - "Intellectual Property"
+      - "Obscene, Degrading, and/or Abusive Content"
+      - "Value Chain and Component Integration"
+  - function: "Measure"
+    function_id: "MS"
+    description: |
+      Identified risks are assessed, analyzed, or tracked. Includes risk metric selection
+      (MS 1.1), independent assessment (MS 1.3), human subject evaluations (MS 2.2),
+      performance criteria (MS 2.3), validity and reliability (MS 2.5), safety risks (MS 2.6),
+      security and resilience (MS 2.7), transparency (MS 2.8), explainability (MS 2.9),
+      privacy risk (MS 2.10), fairness and bias (MS 2.11), environmental impact (MS 2.12),
+      TEVV effectiveness (MS 2.13), emergent risk tracking (MS 3.2), end-user feedback
+      (MS 3.3), and lifecycle measurement (MS 4.2).
+    suggested_action_id_prefixes: ["MS-"]
+    action_count: 72
+    gai_risks_addressed:
+      - "CBRN Information or Capabilities"
+      - "Confabulation"
+      - "Dangerous, Violent, or Hateful Content"
+      - "Data Privacy"
+      - "Environmental Impacts"
+      - "Harmful Bias and Homogenization"
+      - "Human-AI Configuration"
+      - "Information Integrity"
+      - "Information Security"
+      - "Intellectual Property"
+      - "Obscene, Degrading, and/or Abusive Content"
+      - "Value Chain and Component Integration"
+  - function: "Manage"
+    function_id: "MG"
+    description: |
+      Risks are prioritized and acted upon based on a projected impact. Includes risk response
+      (MG 1.3), value sustainment (MG 2.2), unknown risk response (MG 2.3), deactivation
+      (MG 2.4), third-party risk monitoring (MG 3.1), pre-trained model monitoring (MG 3.2),
+      post-deployment monitoring (MG 4.1), continual improvement (MG 4.2), and incident
+      communication (MG 4.3).
+    suggested_action_id_prefixes: ["MG-"]
+    action_count: 43
+    gai_risks_addressed:
+      - "CBRN Information or Capabilities"
+      - "Confabulation"
+      - "Dangerous, Violent, or Hateful Content"
+      - "Data Privacy"
+      - "Harmful Bias and Homogenization"
+      - "Human-AI Configuration"
+      - "Information Integrity"
+      - "Information Security"
+      - "Intellectual Property"
+      - "Obscene, Degrading, and/or Abusive Content"
+      - "Value Chain and Component Integration"
+
+risk_to_categorical_grouping:
+  description: |
+    From NIST AI 600-1 footnote 5, p.3, one possible further categorization derived in part
+    from the UK's International Scientific Report on the Safety of Advanced AI. Some risks are
+    cross-cutting between categories.
+  groupings:
+    - category: "Technical / Model risks (risk from malfunction)"
+      risks:
+        - "Confabulation"
+        - "Dangerous or Violent Recommendations"
+        - "Data Privacy"
+        - "Value Chain and Component Integration"
+        - "Harmful Bias and Homogenization"
+    - category: "Misuse by humans (malicious use)"
+      risks:
+        - "CBRN Information or Capabilities"
+        - "Data Privacy"
+        - "Human-AI Configuration"
+        - "Obscene, Degrading, and/or Abusive Content"
+        - "Information Integrity"
+        - "Information Security"
+    - category: "Ecosystem / societal risks (systemic risks)"
+      risks:
+        - "Data Privacy"
+        - "Environmental Impacts"
+        - "Intellectual Property"
+
+primary_gai_considerations:
+  description: |
+    The four primary considerations derived as overarching themes from the GAI PWG
+    consultation process. Suggested actions primarily address these considerations.
+  considerations:
+    - id: "A.1"
+      name: "Governance"
+      page_start: 47
+      page_end: 48
+      description: |
+        Governance principles and techniques used to manage risks related to GAI models,
+        capabilities, and applications. Includes organizational governance and third-party
+        considerations.
+    - id: "A.1.4"
+      name: "Pre-Deployment Testing"
+      page_start: 48
+      page_end: 51
+      description: |
+        Robust TEVV processes iteratively applied in early stages of the AI lifecycle.
+        Includes Structured Public Feedback (Participatory Engagement Methods, Field Testing,
+        AI Red-teaming).
+    - id: "A.1.6"
+      name: "Content Provenance"
+      page_start: 51
+      page_end: 52
+      description: |
+        Digital transparency mechanisms like provenance data tracking to trace the origin and
+        history of content. Techniques include digital watermarking, metadata recording,
+        digital fingerprinting, and human authentication.
+    - id: "A.1.8"
+      name: "Incident Disclosure"
+      page_start: 52
+      page_end: 53
+      description: |
+        Documenting, reporting, and sharing information about GAI incidents. AI incidents
+        defined as events where AI directly or indirectly contributes to specified harms.

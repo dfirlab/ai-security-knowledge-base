@@ -1,0 +1,28 @@
+{
+  "document_id": "MITRE-ATLAS",
+  "document_title": "MITRE ATLAS (Adversarial Threat Landscape for AI Systems)",
+  "publisher": "MITRE",
+  "url": "https://atlas.mitre.org/",
+  "version": "5.6.0",
+  "release_tag": "v5.6.0",
+  "publication_date": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/mitre-atlas/atlas-data/blob/main/LICENSE",
+  "retrieval_url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/ATLAS.yaml",
+  "retrieval_timestamp_utc": "2026-05-22T12:58:54.339533+00:00",
+  "retrieval_sha256": "8a5693df51135721796607b8f29cba8ed33d745d5592ed80efbaaab0fba978f2",
+  "retrieval_size_bytes": 452932,
+  "source_format": "yaml",
+  "canonical_repository": "https://github.com/mitre-atlas/atlas-data",
+  "matrix_id": "ATLAS",
+  "matrix_name": "ATLAS Matrix",
+  "counts": {
+    "tactics": 16,
+    "techniques_total": 170,
+    "parent_techniques": 101,
+    "sub_techniques": 69,
+    "mitigations": 35,
+    "case_studies": 57
+  },
+  "extraction_notes": "Primary structured source is the ATLAS YAML bundle at https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/ATLAS.yaml. The STIX JSON path referenced in the build plan (https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/stix-atlas.json) no longer exists in the upstream repository for v5.6.0; the YAML bundle is now the only canonical machine-readable dist artifact."
+}

@@ -1,0 +1,161 @@
+{
+  "document_id": "OWASP-AGENTIC-TOP10-2026",
+  "document_title": "OWASP Top 10 For Agentic Applications 2026",
+  "short_name": "OWASP Agentic Top 10",
+  "publisher": "OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)",
+  "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+  "download_url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+  "version": "2026",
+  "publication_date": "2025-12",
+  "publication_year": "2025",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+  "project_leaders": [
+    {
+      "name": "John Sotiropoulos",
+      "affiliation": "Deep Cyber",
+      "role": "OWASP GenAI Security Project Board Member, ASI Co-lead, Agentic Top 10 Chair"
+    },
+    {
+      "name": "Keren Katz",
+      "affiliation": "Tenable",
+      "role": "Agentic Top 10 Lead, OWASP GenAI Security Project - ASI Core Team"
+    },
+    {
+      "name": "Ron F. Del Rosario",
+      "affiliation": "SAP",
+      "role": "OWASP GenAI Security Project Core Team Member, ASI Co-lead"
+    }
+  ],
+  "content_layout": "Single PDF (8 pages of risks + 4 appendices). Each risk has Description, Common Examples of the Vulnerability, Example Attack Scenarios, Prevention and Mitigation Guidelines, and References sections.",
+  "risks_count": 10,
+  "risk_id_pattern": "ASI[01-10]",
+  "note_on_risk_id_form": "The document uses the bare form 'ASI01' through 'ASI10' throughout headings and\ndiagrams. The cross-mapping appendix occasionally uses spaced 'ASI 01' form.\nNo ':2026' suffix is used by the document. Source_category_id values therefore\nfollow the 'ASI01' bare form as in the document.\n",
+  "retrieval": {
+    "retrieved_at": "2026-05-22T12:47:00Z",
+    "retrieval_method": "WebFetch tool fetched the PDF (initial direct curl was blocked by site rate-limit/anti-bot). Companion GitHub markdown drafts (template only) were also retrieved for cross-check.",
+    "source_files": [
+      {
+        "filename": "owasp-agentic-top-10-2026.pdf",
+        "sha256": "a2db94cd00b08e0b3a5e5b619afe024bdbcd74503111085705e4f3dd886fcb5c",
+        "bytes": 1274186,
+        "page_count": 57,
+        "retrieval_url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+        "pdf_metadata": {
+          "title": "Microsoft Word - OWASP Top 10 for Agentic Applications 2026 12.6.docx",
+          "producer": "macOS Version 12.7.6 (Build 21H1320) Quartz PDFContext",
+          "creator": "Word",
+          "creation_date": "2025-12-10T00:11:24Z"
+        }
+      }
+    ]
+  },
+  "risk_categories": [
+    {
+      "id": "ASI01",
+      "title": "Agent Goal Hijack",
+      "page_start": 9
+    },
+    {
+      "id": "ASI02",
+      "title": "Tool Misuse and Exploitation",
+      "page_start": 12
+    },
+    {
+      "id": "ASI03",
+      "title": "Identity and Privilege Abuse",
+      "page_start": 15
+    },
+    {
+      "id": "ASI04",
+      "title": "Agentic Supply Chain Vulnerabilities",
+      "page_start": 18
+    },
+    {
+      "id": "ASI05",
+      "title": "Unexpected Code Execution (RCE)",
+      "page_start": 21
+    },
+    {
+      "id": "ASI06",
+      "title": "Memory & Context Poisoning",
+      "page_start": 24
+    },
+    {
+      "id": "ASI07",
+      "title": "Insecure Inter-Agent Communication",
+      "page_start": 27
+    },
+    {
+      "id": "ASI08",
+      "title": "Cascading Failures",
+      "page_start": 30
+    },
+    {
+      "id": "ASI09",
+      "title": "Human-Agent Trust Exploitation",
+      "page_start": 33
+    },
+    {
+      "id": "ASI10",
+      "title": "Rogue Agents",
+      "page_start": 36
+    }
+  ],
+  "appendices": [
+    {
+      "id": "Appendix A",
+      "title": "OWASP Agentic AI Security Mapping Matrix",
+      "description": "Cross-mapping the ASI Top 10, OWASP LLM Top 10 (2025), Agentic AI Threats & Mitigations (T-codes), and AIVSS Core Risks",
+      "page_start": 39
+    },
+    {
+      "id": "Appendix B",
+      "title": "Relationship to OWASP CycloneDX and AIBOM",
+      "page_start": 41
+    },
+    {
+      "id": "Appendix C",
+      "title": "Mapping Between OWASP Non-Human Identities Top 10 (2025) and OWASP Agentic AI Top 10",
+      "page_start": 42
+    },
+    {
+      "id": "Appendix D",
+      "title": "ASI Agentic Exploits & Incidents Tracker",
+      "page_start": 44
+    },
+    {
+      "id": "Appendix E",
+      "title": "Abbreviations",
+      "page_start": 50
+    }
+  ],
+  "related_owasp_projects": [
+    {
+      "name": "OWASP Agentic AI - Threats and Mitigations",
+      "relationship": "Foundational taxonomy; ASI entries reference T-codes (T1-T17)."
+    },
+    {
+      "name": "OWASP Agentic Threat Modelling Guide"
+    },
+    {
+      "name": "OWASP Securing Agentic Applications"
+    },
+    {
+      "name": "OWASP State of Agentic AI Security and Governance"
+    },
+    {
+      "name": "OWASP Top 10 for Large Language Model Applications 2025"
+    },
+    {
+      "name": "OWASP CycloneDX (SBOM, ML-BOM, AI-BOM)"
+    },
+    {
+      "name": "OWASP Non-Human Identities Top 10 (2025)"
+    },
+    {
+      "name": "OWASP AI Vulnerability Scoring System (AIVSS)"
+    }
+  ],
+  "notes": "The document is published as version \"2026\" with a December 2025 publication\ndate (PDF creation date 2025-12-10). It is released under CC BY-SA 4.0 with\nrequired attribution to the project name and asset.\n\nThree OWASP cross-mapping appendices are included (OWASP LLM Top 10 2025,\nAgentic AI Threats & Mitigations, AIVSS, Non-Human Identities Top 10). No\ndirect mappings to MITRE ATLAS or NIST AI 600-1 are included; those mappings\nshould be added during the normalize/crosswalk phase rather than treated as\npart of the source document.\n\nThe PDF contains diagrams (page 8 'Agentic Top 10 At A Glance') that were\nextracted only as text labels; their visual layout is not captured.\n\nAn initial direct download attempt via curl returned HTTP 429 (rate-limited)\neven with browser User-Agent and referer headers. The PDF was successfully\nretrieved via the WebFetch tool, which downloaded the raw bytes.\n"
+}

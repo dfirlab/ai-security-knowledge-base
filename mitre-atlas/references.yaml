@@ -1,0 +1,1718 @@
+- id: MITRE-ATLAS-REF-0001-https-www-microsoft-com-en-us-security-blog-2025-11-03-sesam
+  title: 'SesameOp: Novel backdoor uses OpenAI Assistants API for command and control'
+  display_title: 'SesameOp: Novel backdoor uses OpenAI Assistants API for command and control'
+  url: https://www.microsoft.com/en-us/security/blog/2025/11/03/sesameop-novel-backdoor-uses-openai-assistants-api-for-command-and-control/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0042
+  - technique:AML.T0096
+- id: MITRE-ATLAS-REF-0002-le-hung-et-al-urlnet-learning-a-url-representation-with-deep
+  title: 'Le, Hung, et al. "URLNet: Learning a URL representation with deep learning for malicious URL detection." arXiv preprint arXiv:1802.03162 (2018).'
+  display_title: 'Le, Hung, et al. "URLNet: Learning a URL representation with deep learning for malicious URL detection." arXiv preprint arXiv:1802.03162 (2018).'
+  url: https://arxiv.org/abs/1802.03162
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0000
+- id: MITRE-ATLAS-REF-0003-yu-bin-jie-pan-jiaming-hu-anderson-nascimento-and-martine-de
+  title: Yu, Bin, Jie Pan, Jiaming Hu, Anderson Nascimento, and Martine De Cock.  "Character level based detection of DGA domain names." In 2018 International Joint Conference on Neural Networks (IJCNN), pp. 1-8. IEEE, 2018.
+  display_title: Yu, Bin, Jie Pan, Jiaming Hu, Anderson Nascimento, and Martine De Cock.  "Character level based detection of DGA domain names." In 2018 International Joint Conference on Neural Networks (IJCNN), pp. 1-8. IEEE, 2018.
+  url: http://faculty.washington.edu/mdecock/papers/byu2018a.pdf
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0001
+- id: MITRE-ATLAS-REF-0004-degas-source-code
+  title: Degas source code
+  display_title: Degas source code
+  url: https://github.com/matthoffman/degas
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0001
+- id: MITRE-ATLAS-REF-0005-skylight-cyber-blog-post-cylance-i-kill-you
+  title: Skylight Cyber Blog Post, "Cylance, I Kill You!"
+  display_title: Skylight Cyber Blog Post, "Cylance, I Kill You!"
+  url: https://skylightcyber.com/2019/07/18/cylance-i-kill-you/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0003
+- id: MITRE-ATLAS-REF-0006-statements-from-skylight-cyber-ceo
+  title: Statements from Skylight Cyber CEO
+  display_title: Statements from Skylight Cyber CEO
+  url: https://www.security7.net/news/the-new-cylance-vulnerability-what-you-need-to-know
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0003
+- id: MITRE-ATLAS-REF-0007-faces-are-the-next-target-for-fraudsters
+  title: Faces are the next target for fraudsters
+  display_title: Faces are the next target for fraudsters
+  url: https://www.wsj.com/articles/faces-are-the-next-target-for-fraudsters-11625662828
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0004
+- id: MITRE-ATLAS-REF-0008-wallace-eric-et-al-imitation-attacks-and-defenses-for-black
+  title: Wallace, Eric, et al. "Imitation Attacks and Defenses for Black-box Machine Translation Systems" EMNLP 2020
+  display_title: Wallace, Eric, et al. "Imitation Attacks and Defenses for Black-box Machine Translation Systems" EMNLP 2020
+  url: https://arxiv.org/abs/2004.15015
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0005
+- id: MITRE-ATLAS-REF-0009-project-page-imitation-attacks-and-defenses-for-black-box-ma
+  title: Project Page, "Imitation Attacks and Defenses for Black-box Machine Translation Systems"
+  display_title: Project Page, "Imitation Attacks and Defenses for Black-box Machine Translation Systems"
+  url: https://www.ericswallace.com/imitation
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0005
+- id: MITRE-ATLAS-REF-0010-google-under-fire-for-mistranslating-chinese-amid-hong-kong
+  title: Google under fire for mistranslating Chinese amid Hong Kong protests
+  display_title: Google under fire for mistranslating Chinese amid Hong Kong protests
+  url: https://thehill.com/policy/international/asia-pacific/449164-google-under-fire-for-mistranslating-chinese-amid-hong-kong/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0005
+- id: MITRE-ATLAS-REF-0011-techcrunch-article-security-lapse-exposed-clearview-ai-sourc
+  title: TechCrunch Article, "Security lapse exposed Clearview AI source code"
+  display_title: TechCrunch Article, "Security lapse exposed Clearview AI source code"
+  url: https://techcrunch.com/2020/04/16/clearview-source-code-lapse/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0006
+- id: MITRE-ATLAS-REF-0012-gizmodo-article-we-found-clearview-ai-s-shady-face-recogniti
+  title: Gizmodo Article, "We Found Clearview AI's Shady Face Recognition App"
+  display_title: Gizmodo Article, "We Found Clearview AI's Shady Face Recognition App"
+  url: https://gizmodo.com/we-found-clearview-ais-shady-face-recognition-app-1841961772
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0006
+- id: MITRE-ATLAS-REF-0013-new-york-times-article-the-secretive-company-that-might-end
+  title: New York Times Article, "The Secretive Company That Might End Privacy as We Know It"
+  display_title: New York Times Article, "The Secretive Company That Might End Privacy as We Know It"
+  url: https://www.nytimes.com/2020/01/18/technology/clearview-privacy-facial-recognition.html
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0006
+- id: MITRE-ATLAS-REF-0014-wired-article-openai-said-its-code-was-risky-two-grads-re-cr
+  title: Wired Article, "OpenAI Said Its Code Was Risky. Two Grads Re-Created It Anyway"
+  display_title: Wired Article, "OpenAI Said Its Code Was Risky. Two Grads Re-Created It Anyway"
+  url: https://www.wired.com/story/dangerous-ai-open-source/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0007
+- id: MITRE-ATLAS-REF-0015-medium-blogpost-opengpt-2-we-replicated-gpt-2-because-you-ca
+  title: 'Medium BlogPost, "OpenGPT-2: We Replicated GPT-2 Because You Can Too"'
+  display_title: 'Medium BlogPost, "OpenGPT-2: We Replicated GPT-2 Because You Can Too"'
+  url: https://blog.usejournal.com/opengpt-2-we-replicated-gpt-2-because-you-can-too-45e34e6d36dc
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0007
+- id: MITRE-ATLAS-REF-0016-national-vulnerability-database-entry-for-cve-2019-20634
+  title: National Vulnerability Database entry for CVE-2019-20634
+  display_title: National Vulnerability Database entry for CVE-2019-20634
+  url: https://nvd.nist.gov/vuln/detail/CVE-2019-20634
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0008
+- id: MITRE-ATLAS-REF-0017-2019-derbycon-presentation-42-the-answer-to-life-the-univers
+  title: '2019 DerbyCon presentation "42: The answer to life, the universe, and everything offensive security"'
+  display_title: '2019 DerbyCon presentation "42: The answer to life, the universe, and everything offensive security"'
+  url: https://github.com/moohax/Talks/blob/master/slides/DerbyCon19.pdf
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0008
+- id: MITRE-ATLAS-REF-0018-proof-pudding-cve-2019-20634-implementation-on-github
+  title: Proof Pudding (CVE-2019-20634) Implementation on GitHub
+  display_title: Proof Pudding (CVE-2019-20634) Implementation on GitHub
+  url: https://github.com/moohax/Proof-Pudding
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0008
+- id: MITRE-ATLAS-REF-0019-2019-derbycon-video-presentation-42-the-answer-to-life-the-u
+  title: '2019 DerbyCon video presentation "42: The answer to life, the universe, and everything offensive security"'
+  display_title: '2019 DerbyCon video presentation "42: The answer to life, the universe, and everything offensive security"'
+  url: https://www.youtube.com/watch?v=CsvkYoxtexQ&ab-channel=AdrianCrenshaw
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0008
+- id: MITRE-ATLAS-REF-0020-aiid-incident-6-taybot
+  title: 'AIID - Incident 6: TayBot'
+  display_title: 'AIID - Incident 6: TayBot'
+  url: https://incidentdatabase.ai/cite/6
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0009
+- id: MITRE-ATLAS-REF-0021-avid-vulnerability-avid-2022-v013
+  title: 'AVID - Vulnerability: AVID-2022-v013'
+  display_title: 'AVID - Vulnerability: AVID-2022-v013'
+  url: https://avidml.org/database/avid-2022-v013/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0009
+- id: MITRE-ATLAS-REF-0022-microsoft-blogpost-learning-from-tay-s-introduction
+  title: Microsoft BlogPost, "Learning from Tay's introduction"
+  display_title: Microsoft BlogPost, "Learning from Tay's introduction"
+  url: https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0009
+- id: MITRE-ATLAS-REF-0023-ieee-article-in-2016-microsoft-s-racist-chatbot-revealed-the
+  title: IEEE Article, "In 2016, Microsoft's Racist Chatbot Revealed the Dangers of Online Conversation"
+  display_title: IEEE Article, "In 2016, Microsoft's Racist Chatbot Revealed the Dangers of Online Conversation"
+  url: https://spectrum.ieee.org/tech-talk/artificial-intelligence/machine-learning/in-2016-microsofts-racist-chatbot-revealed-the-dangers-of-online-conversation
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0009
+- id: MITRE-ATLAS-REF-0024-deeppayload-black-box-backdoor-attack-on-deep-learning-model
+  title: 'DeepPayload: Black-box Backdoor Attack on Deep Learning Models through Neural Payload Injection'
+  display_title: 'DeepPayload: Black-box Backdoor Attack on Deep Learning Models through Neural Payload Injection'
+  url: https://arxiv.org/abs/2101.06896
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0013
+- id: MITRE-ATLAS-REF-0025-article-how-to-confuse-antimalware-neural-networks-adversari
+  title: Article, "How to confuse antimalware neural networks. Adversarial attacks and protection"
+  display_title: Article, "How to confuse antimalware neural networks. Adversarial attacks and protection"
+  url: https://securelist.com/how-to-confuse-antimalware-neural-networks-adversarial-attacks-and-protection/102949/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0014
+- id: MITRE-ATLAS-REF-0026-pytorch-statement-on-compromised-dependency
+  title: PyTorch statement on compromised dependency
+  display_title: PyTorch statement on compromised dependency
+  url: https://pytorch.org/blog/compromised-nightly-dependency/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0015
+- id: MITRE-ATLAS-REF-0027-analysis-by-bleepingcomputer
+  title: Analysis by BleepingComputer
+  display_title: Analysis by BleepingComputer
+  url: https://www.bleepingcomputer.com/news/security/pytorch-discloses-malicious-dependency-chain-compromise-over-holidays/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0015
+- id: MITRE-ATLAS-REF-0028-measuring-mathematical-problem-solving-with-the-math-dataset
+  title: Measuring Mathematical Problem Solving With the MATH Dataset
+  display_title: Measuring Mathematical Problem Solving With the MATH Dataset
+  url: https://arxiv.org/abs/2103.03874
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0016
+- id: MITRE-ATLAS-REF-0029-training-verifiers-to-solve-math-word-problems
+  title: Training Verifiers to Solve Math Word Problems
+  display_title: Training Verifiers to Solve Math Word Problems
+  url: https://arxiv.org/abs/2110.14168
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0016
+- id: MITRE-ATLAS-REF-0030-reverse-prompt-engineering-for-fun-and-no-profit
+  title: Reverse Prompt Engineering for Fun and (no) Profit
+  display_title: Reverse Prompt Engineering for Fun and (no) Profit
+  url: https://lspace.swyx.io/p/reverse-prompt-eng
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0016
+- id: MITRE-ATLAS-REF-0031-exploring-prompt-based-attacks
+  title: Exploring prompt-based attacks
+  display_title: Exploring prompt-based attacks
+  url: https://research.nccgroup.com/2022/12/05/exploring-prompt-injection-attacks
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0016
+- id: MITRE-ATLAS-REF-0032-new-jersey-man-indicted-in-fraud-scheme-to-steal-california
+  title: New Jersey Man Indicted in Fraud Scheme to Steal California Unemployment Insurance Benefits
+  display_title: New Jersey Man Indicted in Fraud Scheme to Steal California Unemployment Insurance Benefits
+  url: https://www.justice.gov/usao-edca/pr/new-jersey-man-indicted-fraud-scheme-steal-california-unemployment-insurance-benefits
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0017
+- id: MITRE-ATLAS-REF-0033-the-many-jobs-and-wigs-of-eric-jaklitchs-fraud-scheme
+  title: The Many Jobs and Wigs of Eric Jaklitchs Fraud Scheme
+  display_title: The Many Jobs and Wigs of Eric Jaklitchs Fraud Scheme
+  url: https://frankonfraud.com/fraud-trends/the-many-jobs-and-wigs-of-eric-jaklitchs-fraud-scheme/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0017
+- id: MITRE-ATLAS-REF-0034-id-me-gathers-lots-of-data-besides-face-scans-including-loca
+  title: ID.me gathers lots of data besides face scans, including locations. Scammers still have found a way around it.
+  display_title: ID.me gathers lots of data besides face scans, including locations. Scammers still have found a way around it.
+  url: https://www.washingtonpost.com/technology/2022/02/11/idme-facial-recognition-fraud-scams-irs/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0017
+- id: MITRE-ATLAS-REF-0035-ca-edd-unemployment-insurance-id-me
+  title: CA EDD Unemployment Insurance & ID.me
+  display_title: CA EDD Unemployment Insurance & ID.me
+  url: https://help.id.me/hc/en-us/articles/4416268603415-CA-EDD-Unemployment-Insurance-ID-me
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0017
+- id: MITRE-ATLAS-REF-0036-california-edd-how-do-i-verify-my-identity-for-california-ed
+  title: California EDD - How do I verify my identity for California EDD Unemployment Insurance?
+  display_title: California EDD - How do I verify my identity for California EDD Unemployment Insurance?
+  url: https://help.id.me/hc/en-us/articles/360054836774-California-EDD-How-do-I-verify-my-identity-for-the-California-Employment-Development-Department-
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0017
+- id: MITRE-ATLAS-REF-0037-new-jersey-man-sentenced-to-6-75-years-in-prison-for-schemes
+  title: New Jersey Man Sentenced to 6.75 Years in Prison for Schemes to Steal California Unemployment Insurance Benefits and Economic Injury Disaster Loans
+  display_title: New Jersey Man Sentenced to 6.75 Years in Prison for Schemes to Steal California Unemployment Insurance Benefits and Economic Injury Disaster Loans
+  url: https://www.justice.gov/usao-edca/pr/new-jersey-man-sentenced-675-years-prison-schemes-steal-california-unemployment
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0017
+- id: MITRE-ATLAS-REF-0038-how-id-me-uses-machine-vision-and-ai-to-extract-content-and
+  title: How ID.me uses machine vision and AI to extract content and verify the authenticity of ID documents
+  display_title: How ID.me uses machine vision and AI to extract content and verify the authenticity of ID documents
+  url: https://network.id.me/wp-content/uploads/Document-Verification-Use-Machine-Vision-and-AI-to-Extract-Content-and-Verify-the-Authenticity-1.pdf
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0017
+- id: MITRE-ATLAS-REF-0039-be-careful-who-you-colab-with
+  title: Be careful who you colab with
+  display_title: Be careful who you colab with
+  url: https://medium.com/mlearning-ai/careful-who-you-colab-with-fa8001f933e7
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0018
+- id: MITRE-ATLAS-REF-0040-poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-sp
+  title: 'PoisonGPT: How we hid a lobotomized LLM on Hugging Face to spread fake news'
+  display_title: 'PoisonGPT: How we hid a lobotomized LLM on Hugging Face to spread fake news'
+  url: https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0019
+- id: MITRE-ATLAS-REF-0041-indirect-prompt-injection-threats-bing-chat-data-pirate
+  title: 'Indirect Prompt Injection Threats: Bing Chat Data Pirate'
+  display_title: 'Indirect Prompt Injection Threats: Bing Chat Data Pirate'
+  url: https://greshake.github.io/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0020
+- id: MITRE-ATLAS-REF-0042-chatgpt-plugins-data-exfiltration-via-images-cross-plugin-re
+  title: 'ChatGPT Plugins: Data Exfiltration via Images & Cross Plugin Request Forgery'
+  display_title: 'ChatGPT Plugins: Data Exfiltration via Images & Cross Plugin Request Forgery'
+  url: https://embracethered.com/blog/posts/2023/chatgpt-webpilot-data-exfil-via-markdown-injection/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0021
+- id: MITRE-ATLAS-REF-0043-vulcan18-s-can-you-trust-chatgpt-s-package-recommendations
+  title: Vulcan18's "Can you trust ChatGPT's package recommendations?"
+  display_title: Vulcan18's "Can you trust ChatGPT's package recommendations?"
+  url: https://vulcan.io/blog/ai-hallucinations-package-risk
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0022
+- id: MITRE-ATLAS-REF-0044-lasso-security-research-diving-into-ai-package-hallucination
+  title: 'Lasso Security Research: Diving into AI Package Hallucinations'
+  display_title: 'Lasso Security Research: Diving into AI Package Hallucinations'
+  url: https://www.lasso.security/blog/ai-package-hallucinations
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0022
+- id: MITRE-ATLAS-REF-0045-aiid-incident-731-hallucinated-software-packages-with-potent
+  title: 'AIID Incident 731: Hallucinated Software Packages with Potential Malware Downloaded Thousands of Times by Developers'
+  display_title: 'AIID Incident 731: Hallucinated Software Packages with Potential Malware Downloaded Thousands of Times by Developers'
+  url: https://incidentdatabase.ai/cite/731/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0022
+- id: MITRE-ATLAS-REF-0046-slopsquatting-when-ai-agents-hallucinate-malicious-packages
+  title: 'Slopsquatting: When AI Agents Hallucinate Malicious Packages'
+  display_title: 'Slopsquatting: When AI Agents Hallucinate Malicious Packages'
+  url: https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/slopsquatting-when-ai-agents-hallucinate-malicious-packages
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0022
+- id: MITRE-ATLAS-REF-0047-shadowray-first-known-attack-campaign-targeting-ai-workloads
+  title: 'ShadowRay: First Known Attack Campaign Targeting AI Workloads Actively Exploited In The Wild'
+  display_title: 'ShadowRay: First Known Attack Campaign Targeting AI Workloads Actively Exploited In The Wild'
+  url: https://www.oligo.security/blog/shadowray-attack-ai-workloads-actively-exploited-in-the-wild
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0023
+- id: MITRE-ATLAS-REF-0048-shadowray-ai-infrastructure-is-being-exploited-in-the-wild
+  title: 'ShadowRay: AI Infrastructure Is Being Exploited In the Wild'
+  display_title: 'ShadowRay: AI Infrastructure Is Being Exploited In the Wild'
+  url: https://protectai.com/threat-research/shadowray-ai-infrastructure-is-being-exploited-in-the-wild
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0023
+- id: MITRE-ATLAS-REF-0049-cve-2023-48022
+  title: CVE-2023-48022
+  display_title: CVE-2023-48022
+  url: https://nvd.nist.gov/vuln/detail/CVE-2023-48022
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0023
+- id: MITRE-ATLAS-REF-0050-anyscale-update-on-cves
+  title: Anyscale Update on CVEs
+  display_title: Anyscale Update on CVEs
+  url: https://www.anyscale.com/blog/update-on-ray-cves-cve-2023-6019-cve-2023-6020-cve-2023-6021-cve-2023-48022-cve-2023-48023
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0023
+- id: MITRE-ATLAS-REF-0051-here-comes-the-ai-worm-unleashing-zero-click-worms-that-targ
+  title: 'Here Comes The AI Worm: Unleashing Zero-click Worms that Target GenAI-Powered Applications'
+  display_title: 'Here Comes The AI Worm: Unleashing Zero-click Worms that Target GenAI-Powered Applications'
+  url: https://arxiv.org/abs/2403.02817
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0024
+- id: MITRE-ATLAS-REF-0052-poisoning-web-scale-training-datasets-is-practical
+  title: Poisoning Web-Scale Training Datasets is Practical
+  display_title: Poisoning Web-Scale Training Datasets is Practical
+  url: https://arxiv.org/pdf/2302.10149
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0025
+- id: MITRE-ATLAS-REF-0053-we-got-an-rce-on-m365-copilot-by-sending-an-email-twitter
+  title: We got an ~RCE on M365 Copilot by sending an email., Twitter
+  display_title: We got an ~RCE on M365 Copilot by sending an email., Twitter
+  url: https://twitter.com/mbrg0/status/1821551825369415875
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0026
+- id: MITRE-ATLAS-REF-0054-living-off-microsoft-copilot-at-bhusa24-financial-transactio
+  title: 'Living off Microsoft Copilot at BHUSA24: Financial transaction hijacking with Copilot as an insider, YouTube'
+  display_title: 'Living off Microsoft Copilot at BHUSA24: Financial transaction hijacking with Copilot as an insider, YouTube'
+  url: https://youtu.be/Z9jvzFxhayA?si=FJmzxTMDui2qO1Zj
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0026
+- id: MITRE-ATLAS-REF-0055-article-from-the-register-with-response-from-microsoft
+  title: Article from The Register with response from Microsoft
+  display_title: Article from The Register with response from Microsoft
+  url: https://www.theregister.com/2024/08/08/copilot_black_hat_vulns/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0026
+- id: MITRE-ATLAS-REF-0056-model-confusion-weaponizing-ml-models-for-red-teams-and-boun
+  title: Model Confusion - Weaponizing ML models for red teams and bounty hunters
+  display_title: Model Confusion - Weaponizing ML models for red teams and bounty hunters
+  url: https://5stars217.github.io/2023-08-08-red-teaming-with-ml-models/#unexpected-benefits---organization-confusion
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0027
+- id: MITRE-ATLAS-REF-0057-silent-sabotage-weaponizing-ai-models-in-exposed-containers
+  title: 'Silent Sabotage: Weaponizing AI Models in Exposed Containers'
+  display_title: 'Silent Sabotage: Weaponizing AI Models in Exposed Containers'
+  url: https://www.trendmicro.com/vinfo/br/security/news/cyber-attacks/silent-sabotage-weaponizing-ai-models-in-exposed-containers
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0028
+- id: MITRE-ATLAS-REF-0058-exposed-container-registries-a-potential-vector-for-supply-c
+  title: 'Exposed Container Registries: A Potential Vector for Supply-Chain Attacks'
+  display_title: 'Exposed Container Registries: A Potential Vector for Supply-Chain Attacks'
+  url: https://www.trendmicro.com/vinfo/us/security/news/virtualization-and-cloud/exposed-container-registries-a-potential-vector-for-supply-chain-attacks
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0028
+- id: MITRE-ATLAS-REF-0059-mining-through-mountains-of-information-and-risk-containers
+  title: 'Mining Through Mountains of Information and Risk: Containers and Exposed Container Registries'
+  display_title: 'Mining Through Mountains of Information and Risk: Containers and Exposed Container Registries'
+  url: https://www.trendmicro.com/vinfo/us/security/news/virtualization-and-cloud/mining-through-mountains-of-information-and-risk-containers-and-exposed-container-registries
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0028
+- id: MITRE-ATLAS-REF-0060-the-growing-threat-of-unprotected-container-registries-an-ur
+  title: 'The Growing Threat of Unprotected Container Registries: An Urgent Call to Action'
+  display_title: 'The Growing Threat of Unprotected Container Registries: An Urgent Call to Action'
+  url: https://www.dreher.in/blog/unprotected-container-registries
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0028
+- id: MITRE-ATLAS-REF-0061-hacking-google-bard-from-prompt-injection-to-data-exfiltrati
+  title: Hacking Google Bard - From Prompt Injection to Data Exfiltration
+  display_title: Hacking Google Bard - From Prompt Injection to Data Exfiltration
+  url: https://embracethered.com/blog/posts/2023/google-bard-data-exfiltration/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0029
+- id: MITRE-ATLAS-REF-0062-llmjacking-stolen-cloud-credentials-used-in-new-ai-attack
+  title: 'LLMjacking: Stolen Cloud Credentials Used in New AI Attack'
+  display_title: 'LLMjacking: Stolen Cloud Credentials Used in New AI Attack'
+  url: https://sysdig.com/blog/llmjacking-stolen-cloud-credentials-used-in-new-ai-attack/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0030
+- id: MITRE-ATLAS-REF-0063-the-growing-dangers-of-llmjacking-evolving-tactics-and-evadi
+  title: 'The Growing Dangers of LLMjacking: Evolving Tactics and Evading Sanctions'
+  display_title: 'The Growing Dangers of LLMjacking: Evolving Tactics and Evading Sanctions'
+  url: https://sysdig.com/blog/growing-dangers-of-llmjacking/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0030
+- id: MITRE-ATLAS-REF-0064-llmjacking-targets-deepseek
+  title: LLMjacking targets DeepSeek
+  display_title: LLMjacking targets DeepSeek
+  url: https://sysdig.com/blog/llmjacking-targets-deepseek/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0030
+- id: MITRE-ATLAS-REF-0065-aiid-incident-898-alleged-llmjacking-targets-ai-cloud-servic
+  title: 'AIID Incident 898: Alleged LLMjacking Targets AI Cloud Services with Stolen Credentials'
+  display_title: 'AIID Incident 898: Alleged LLMjacking Targets AI Cloud Services with Stolen Credentials'
+  url: https://incidentdatabase.ai/cite/898
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0030
+- id: MITRE-ATLAS-REF-0066-malicious-ml-models-discovered-on-hugging-face-platform
+  title: Malicious ML models discovered on Hugging Face platform
+  display_title: Malicious ML models discovered on Hugging Face platform
+  url: https://www.reversinglabs.com/blog/rl-identifies-malware-ml-model-hosted-on-hugging-face?&web_view=true
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0031
+- id: MITRE-ATLAS-REF-0067-real-attackers-don-t-compute-gradients-bridging-the-gap-bet
+  title: '"Real Attackers Don''t Compute Gradients": Bridging the Gap Between Adversarial ML Research and Practice'
+  display_title: '"Real Attackers Don''t Compute Gradients": Bridging the Gap Between Adversarial ML Research and Practice'
+  url: https://arxiv.org/abs/2212.14315
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0032
+- id: MITRE-ATLAS-REF-0068-real-attackers-don-t-compute-gradients-supplementary-resourc
+  title: Real Attackers Don't Compute Gradients Supplementary Resources
+  display_title: Real Attackers Don't Compute Gradients Supplementary Resources
+  url: https://real-gradients.github.io/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0032
+- id: MITRE-ATLAS-REF-0069-aiid-incident-819-prokyc-tool-allegedly-facilitates-deepfake
+  title: 'AIID Incident 819: ProKYC Tool Allegedly Facilitates Deepfake-Based Account Fraud on Cryptocurrency Exchanges'
+  display_title: 'AIID Incident 819: ProKYC Tool Allegedly Facilitates Deepfake-Based Account Fraud on Cryptocurrency Exchanges'
+  url: https://incidentdatabase.ai/cite/819/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0034
+- id: MITRE-ATLAS-REF-0070-cato-ctrl-threat-research-prokyc-deepfake-tool-for-account-f
+  title: 'Cato CTRL Threat Research: ProKYC – Deepfake Tool for Account Fraud Attacks'
+  display_title: 'Cato CTRL Threat Research: ProKYC – Deepfake Tool for Account Fraud Attacks'
+  url: https://www.catonetworks.com/blog/prokyc-selling-deepfake-tool-for-account-fraud-attacks/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0034
+- id: MITRE-ATLAS-REF-0071-prokyc-synthetic-identity-fraud-as-a-service
+  title: 'ProKYC: Synthetic Identity Fraud as a Service'
+  display_title: 'ProKYC: Synthetic Identity Fraud as a Service'
+  url: https://idscan.net/blog/prokyc-synthetic-identity-fraud/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0034
+- id: MITRE-ATLAS-REF-0072-data-exfiltration-from-slack-ai-via-indirect-prompt-injectio
+  title: Data Exfiltration from Slack AI via indirect prompt injection
+  display_title: Data Exfiltration from Slack AI via indirect prompt injection
+  url: https://promptarmor.substack.com/p/data-exfiltration-from-slack-ai-via
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0035
+- id: MITRE-ATLAS-REF-0073-aikatz-all-your-chats-are-belong-to-us
+  title: AIKatz – All Your Chats Are Belong To Us
+  display_title: AIKatz – All Your Chats Are Belong To Us
+  url: https://www.lumia.security/blog/aikatz
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0036
+- id: MITRE-ATLAS-REF-0074-agentflayer-discovery-phase-of-ai-agents-in-copilot-studio
+  title: 'AgentFlayer: Discovery Phase of AI Agents in Copilot Studio'
+  display_title: 'AgentFlayer: Discovery Phase of AI Agents in Copilot Studio'
+  url: https://labs.zenity.io/p/a-copilot-studio-story-discovery-phase-in-ai-agents-f917
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0037
+- id: MITRE-ATLAS-REF-0075-agentflayer-when-aijacking-leads-to-full-data-exfiltration-i
+  title: 'AgentFlayer: When AIjacking Leads to Full Data Exfiltration in Copilot Studio'
+  display_title: 'AgentFlayer: When AIjacking Leads to Full Data Exfiltration in Copilot Studio'
+  url: https://labs.zenity.io/p/a-copilot-studio-story-2-when-aijacking-leads-to-full-data-exfiltration-bc4a
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0037
+- id: MITRE-ATLAS-REF-0076-google-gemini-planting-instructions-for-delayed-automatic-to
+  title: 'Google Gemini: Planting Instructions for Delayed Automatic Tool Invocation'
+  display_title: 'Google Gemini: Planting Instructions for Delayed Automatic Tool Invocation'
+  url: https://embracethered.com/blog/posts/2024/llm-context-pollution-and-delayed-automated-tool-invocation/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0038
+- id: MITRE-ATLAS-REF-0077-cato-ctrl-threat-research-poc-attack-targeting-atlassian-s-m
+  title: 'Cato CTRL™ Threat Research: PoC Attack Targeting Atlassian’s Model Context Protocol (MCP) Introduces New “Living Off AI” Risk'
+  display_title: 'Cato CTRL™ Threat Research: PoC Attack Targeting Atlassian’s Model Context Protocol (MCP) Introduces New “Living Off AI” Risk'
+  url: https://www.catonetworks.com/blog/cato-ctrl-poc-attack-targeting-atlassians-mcp/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0039
+- id: MITRE-ATLAS-REF-0078-chatgpt-hacking-memories-with-prompt-injection
+  title: 'ChatGPT: Hacking Memories with Prompt Injection'
+  display_title: 'ChatGPT: Hacking Memories with Prompt Injection'
+  url: https://embracethered.com/blog/posts/2024/chatgpt-hacking-memories/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0040
+- id: MITRE-ATLAS-REF-0079-new-vulnerability-in-github-copilot-and-cursor-how-hackers-c
+  title: 'New Vulnerability in GitHub Copilot and Cursor: How Hackers Can Weaponize Code Agents'
+  display_title: 'New Vulnerability in GitHub Copilot and Cursor: How Hackers Can Weaponize Code Agents'
+  url: https://www.pillar.security/blog/new-vulnerability-in-github-copilot-and-cursor-how-hackers-can-weaponize-code-agents
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0041
+- id: MITRE-ATLAS-REF-0080-in-the-wild-malware-prototype-with-embedded-prompt-injection
+  title: 'In the Wild: Malware Prototype with Embedded Prompt Injection'
+  display_title: 'In the Wild: Malware Prototype with Embedded Prompt Injection'
+  url: https://research.checkpoint.com/2025/ai-evasion-prompt-injection/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0043
+- id: MITRE-ATLAS-REF-0081-uac-0001-cyberattacks-on-the-security-and-defense-sector-usi
+  title: UAC-0001 cyberattacks on the security and defense sector using the LAMEHUG software tool, which uses LLM (large language model) (CERT-UA#16039)
+  display_title: UAC-0001 cyberattacks on the security and defense sector using the LAMEHUG software tool, which uses LLM (large language model) (CERT-UA#16039)
+  url: https://cert.gov.ua/article/6284730
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0044
+- id: MITRE-ATLAS-REF-0082-apt28-s-new-arsenal-lamehug-the-first-ai-powered-malware
+  title: 'APT28’s New Arsenal: LAMEHUG, the First AI-Powered Malware'
+  display_title: 'APT28’s New Arsenal: LAMEHUG, the First AI-Powered Malware'
+  url: https://logpoint.com/en/blog/apt28s-new-arsenal-lamehug-the-first-ai-powered-malware
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0044
+- id: MITRE-ATLAS-REF-0083-lamehug-malware-uses-ai-llm-to-craft-windows-data-theft-comm
+  title: LameHug malware uses AI LLM to craft Windows data-theft commands in real-time
+  display_title: LameHug malware uses AI LLM to craft Windows data-theft commands in real-time
+  url: https://www.bleepingcomputer.com/news/security/lamehug-malware-uses-ai-llm-to-craft-windows-data-theft-commands-in-real-time/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0044
+- id: MITRE-ATLAS-REF-0084-simulating-a-context-poisoning-vulnerable-mcp-server-a-poc
+  title: 'Simulating a Context-Poisoning Vulnerable MCP Server: A POC'
+  display_title: 'Simulating a Context-Poisoning Vulnerable MCP Server: A POC'
+  url: https://www.backslash.security/blog/simulating-a-vulnerable-mcp-server-for-context-poisoning
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0045
+- id: MITRE-ATLAS-REF-0085-indirect-prompt-injection-of-claude-computer-use
+  title: Indirect Prompt Injection of Claude Computer Use
+  display_title: Indirect Prompt Injection of Claude Computer Use
+  url: https://hiddenlayer.com/innovation-hub/indirect-prompt-injection-of-claude-computer-use/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0046
+- id: MITRE-ATLAS-REF-0086-github-commit-containing-the-malicious-prompt
+  title: GitHub commit containing the malicious prompt
+  display_title: GitHub commit containing the malicious prompt
+  url: https://github.com/aws/aws-toolkit-vscode/commit/1294b38b7fade342cfcbaf7cf80e2e5096ea1f9c
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0047
+- id: MITRE-ATLAS-REF-0087-cve-detailing-the-amazon-q-developer-vs-code-extension-vulne
+  title: CVE detailing the Amazon Q Developer VS Code Extension Vulnerability
+  display_title: CVE detailing the Amazon Q Developer VS Code Extension Vulnerability
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-8217
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0047
+- id: MITRE-ATLAS-REF-0088-aws-security-update-regarding-the-amazon-q-vs-code-extension
+  title: AWS Security update regarding the Amazon Q VS Code extension incident
+  display_title: AWS Security update regarding the Amazon Q VS Code extension incident
+  url: https://aws.amazon.com/security/security-bulletins/AWS-2025-015/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0047
+- id: MITRE-ATLAS-REF-0089-404-media-report-on-the-amazon-q-vs-code-extension-incident
+  title: 404 Media report on the Amazon Q VS Code extension incident
+  display_title: 404 Media report on the Amazon Q VS Code extension incident
+  url: https://www.404media.co/hacker-plants-computer-wiping-commands-in-amazons-ai-coding-agent/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0047
+- id: MITRE-ATLAS-REF-0090-medium-article-detailing-the-events-of-the-amazon-q-vs-code
+  title: Medium article detailing the events of the Amazon Q VS Code extension incident
+  display_title: Medium article detailing the events of the Amazon Q VS Code extension incident
+  url: https://medium.com/@ismailkovvuru/the-amazon-q-vs-code-prompt-injection-explained-impact-and-learnings-for-devops-3a9d2f752dea
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0047
+- id: MITRE-ATLAS-REF-0091-hacking-clawdbot-and-eating-lobster-souls
+  title: hacking clawdbot and eating lobster souls
+  display_title: hacking clawdbot and eating lobster souls
+  url: https://x.com/theonejvo/status/2015401219746128322
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0048
+- id: MITRE-ATLAS-REF-0092-eating-lobster-souls-part-ii-the-supply-chain-aka-backdoorin
+  title: 'eating lobster souls Part II: the supply chain (aka - backdooring the #1 downloaded clawdhub skill)'
+  display_title: 'eating lobster souls Part II: the supply chain (aka - backdooring the #1 downloaded clawdhub skill)'
+  url: https://x.com/theonejvo/status/2015892980851474595
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0049
+- id: MITRE-ATLAS-REF-0093-1-click-rce-to-steal-your-moltbot-data-and-keys-cve-2026-252
+  title: 1-Click RCE To Steal Your Moltbot Data and Keys (CVE-2026-25253)
+  display_title: 1-Click RCE To Steal Your Moltbot Data and Keys (CVE-2026-25253)
+  url: https://depthfirst.com/post/1-click-rce-to-steal-your-moltbot-data-and-keys
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0050
+- id: MITRE-ATLAS-REF-0094-cve-2026-25253
+  title: CVE-2026-25253
+  display_title: CVE-2026-25253
+  url: https://nvd.nist.gov/vuln/detail/CVE-2026-25253
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0050
+- id: MITRE-ATLAS-REF-0095-exploring-the-security-risks-of-ai-assistants-like-openclaw
+  title: Exploring the Security Risks of AI Assistants like OpenClaw
+  display_title: Exploring the Security Risks of AI Assistants like OpenClaw
+  url: https://www.hiddenlayer.com/research/exploring-the-security-risks-of-ai-assistants-like-openclaw
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0051
+- id: MITRE-ATLAS-REF-0096-demystifying-rce-vulnerabilities-in-llm-integrated-apps
+  title: Demystifying RCE Vulnerabilities in LLM-Integrated Apps
+  display_title: Demystifying RCE Vulnerabilities in LLM-Integrated Apps
+  url: https://arxiv.org/abs/2309.02926
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0052
+- id: MITRE-ATLAS-REF-0097-llmsmith-website
+  title: LLMSmith Website
+  display_title: LLMSmith Website
+  url: https://sites.google.com/view/llmsmith
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0052
+- id: MITRE-ATLAS-REF-0098-first-malicious-mcp-in-the-wild-the-postmark-backdoor-that-s
+  title: 'First Malicious MCP in the Wild: The Postmark Backdoor That''s Stealing Your Emails'
+  display_title: 'First Malicious MCP in the Wild: The Postmark Backdoor That''s Stealing Your Emails'
+  url: https://www.koi.ai/blog/postmark-mcp-npm-malicious-backdoor-email-theft
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0053
+- id: MITRE-ATLAS-REF-0099-mcp-security-notification-tool-poisoning-attacks
+  title: 'MCP Security Notification: Tool Poisoning Attacks'
+  display_title: 'MCP Security Notification: Tool Poisoning Attacks'
+  url: https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0054
+- id: MITRE-ATLAS-REF-0100-ai-clickfix-hijacking-computer-use-agents-using-clickfix
+  title: 'AI ClickFix: Hijacking Computer-Use Agents Using ClickFix'
+  display_title: 'AI ClickFix: Hijacking Computer-Use Agents Using ClickFix'
+  url: https://embracethered.com/blog/posts/2025/ai-clickfix-ttp-claude/
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0055
+- id: MITRE-ATLAS-REF-0101-detecting-and-preventing-distillation-attacks
+  title: Detecting and preventing distillation attacks
+  display_title: Detecting and preventing distillation attacks
+  url: https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks
+  source:
+    document_id: MITRE-ATLAS
+    document_title: MITRE ATLAS
+    publisher: MITRE
+    url: https://atlas.mitre.org/
+    version: 5.6.0
+    publication_date: null
+    license: Apache-2.0
+    page_start: null
+    page_end: null
+    section: references
+  cited_by:
+  - case_study:AML.CS0056

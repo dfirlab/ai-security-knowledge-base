@@ -1,0 +1,416 @@
+references:
+- id: ref-ASI01-01
+  source: &id001
+    document_id: OWASP-AGENTIC-TOP10-2026
+    document_title: OWASP Top 10 For Agentic Applications 2026
+    publisher: OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    version: '2026'
+    publication_date: 2025-12
+    license: CC BY-SA 4.0
+    page_start: 9
+    page_end: 11
+    section: 'ASI01: Agent Goal Hijack'
+  title: Security Advisory - ChatGPT Crawler Reflective DDOS Vulnerability
+  url: null
+  citation_text: Security advisory detailing the vulnerability
+  cited_by_risks:
+  - ASI01
+- id: ref-ASI01-01
+  source: *id001
+  title: AIM Echoleak Blog Post
+  url: null
+  citation_text: Blog post describing the vulnerability
+  cited_by_risks:
+  - ASI01
+- id: ref-ASI01-01
+  source: *id001
+  title: 'ChatGPT Plugin Exploit Explained: From Prompt Injection to Accessing Private Data'
+  url: null
+  citation_text: 'ChatGPT Plugin Exploit Explained: From Prompt Injection to Accessing Private Data'
+  cited_by_risks:
+  - ASI01
+- id: ref-ASI01-01
+  source: *id001
+  title: 'AgentFlayer: 0click inception attack on ChatGPT users'
+  url: null
+  citation_text: 'AgentFlayer: 0click inception attack on ChatGPT users'
+  cited_by_risks:
+  - ASI01
+- id: ref-ASI02-01
+  source: &id002
+    document_id: OWASP-AGENTIC-TOP10-2026
+    document_title: OWASP Top 10 For Agentic Applications 2026
+    publisher: OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    version: '2026'
+    publication_date: 2025-12
+    license: CC BY-SA 4.0
+    page_start: 12
+    page_end: 14
+    section: 'ASI02: Tool Misuse and Exploitation'
+  title: 'Progent: Programmable Privilege Control for LLM Agents'
+  url: null
+  citation_text: 'Progent: Programmable Privilege Control for LLM Agents'
+  cited_by_risks:
+  - ASI02
+- id: ref-ASI02-01
+  source: *id002
+  title: AutoGPT - Make Auto-GPT aware of it's running cost
+  url: null
+  citation_text: Early AutoGPT failure case demonstrating how agents with unbounded filesystem and execution permissions can perform unintended destructive actions.
+  cited_by_risks:
+  - ASI02
+- id: ref-ASI02-01
+  source: *id002
+  title: 'Building AI Agents with Python: From LangChain to AutoGPT'
+  url: null
+  citation_text: Introductory agent-building tutorial that illustrates the risks of unconstrained tools, identity-less execution, and overly permissive agent capabilities.
+  cited_by_risks:
+  - ASI02
+- id: ref-ASI02-01
+  source: *id002
+  title: 'AgentFlayer: 0click Exploit Leading to Data Exfiltration from Microsoft Copilot Studio'
+  url: null
+  citation_text: 'AgentFlayer: 0click Exploit Leading to Data Exfiltration from Microsoft Copilot Studio'
+  cited_by_risks:
+  - ASI02
+- id: ref-ASI02-01
+  source: *id002
+  title: 'Amazon Q Developer: Secrets Leaked via DNS and Prompt Injection'
+  url: null
+  citation_text: 'Amazon Q Developer: Secrets Leaked via DNS and Prompt Injection'
+  cited_by_risks:
+  - ASI02
+- id: ref-ASI03-01
+  source: &id003
+    document_id: OWASP-AGENTIC-TOP10-2026
+    document_title: OWASP Top 10 For Agentic Applications 2026
+    publisher: OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    version: '2026'
+    publication_date: 2025-12
+    license: CC BY-SA 4.0
+    page_start: 15
+    page_end: 17
+    section: 'ASI03: Identity and Privilege Abuse'
+  title: Agentic AI Cybersecurity (AIMultiple Research)
+  url: https://research.aimultiple.com/agentic-ai-cybersecurity/
+  citation_text: https://research.aimultiple.com/agentic-ai-cybersecurity/
+  cited_by_risks:
+  - ASI03
+- id: ref-ASI03-01
+  source: *id003
+  title: 'MCP Horror Stories: GitHub Prompt Injection'
+  url: https://www.docker.com/blog/mcp-horror-stories-github-prompt-injection/
+  citation_text: https://www.docker.com/blog/mcp-horror-stories-github-prompt-injection/
+  cited_by_risks:
+  - ASI03
+- id: ref-ASI03-01
+  source: *id003
+  title: The Confused Deputy Problem (MIT 6.858)
+  url: https://css.csail.mit.edu/6.858/2015/readings/confused-deputy.html
+  citation_text: https://css.csail.mit.edu/6.858/2015/readings/confused-deputy.html
+  cited_by_risks:
+  - ASI03
+- id: ref-ASI03-01
+  source: *id003
+  title: 15 Ways to Break Your Copilot, BHUSA 2024
+  url: null
+  citation_text: 15 Ways to Break Your Copilot, BHUSA 2024
+  cited_by_risks:
+  - ASI03
+- id: ref-ASI03-01
+  source: *id003
+  title: NVD - CVE-2025-31491
+  url: null
+  citation_text: NVD - cve-2025-31491
+  cited_by_risks:
+  - ASI03
+- id: ref-ASI04-01
+  source: &id004
+    document_id: OWASP-AGENTIC-TOP10-2026
+    document_title: OWASP Top 10 For Agentic Applications 2026
+    publisher: OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    version: '2026'
+    publication_date: 2025-12
+    license: CC BY-SA 4.0
+    page_start: 18
+    page_end: 20
+    section: 'ASI04: Agentic Supply Chain Vulnerabilities'
+  title: Amazon AI coding agent hacked to inject data wiping commands
+  url: https://www.bleepingcomputer.com/news/security/amazon-ai-coding-agent-hacked-to-inject-data-wiping-commands/
+  citation_text: https://www.bleepingcomputer.com/news/security/amazon-ai-coding-agent-hacked-to-inject-data-wiping-commands/
+  cited_by_risks:
+  - ASI04
+- id: ref-ASI04-01
+  source: *id004
+  title: 'Invariant Labs: MCP GitHub vulnerability'
+  url: https://invariantlabs.ai/blog/mcp-github-vulnerability
+  citation_text: https://invariantlabs.ai/blog/mcp-github-vulnerability
+  cited_by_risks:
+  - ASI04
+- id: ref-ASI04-01
+  source: *id004
+  title: Reconstructing a timeline for Amazon Q prompt infection
+  url: null
+  citation_text: Reconstructing a timeline for Amazon Q prompt infection
+  cited_by_risks:
+  - ASI04
+- id: ref-ASI04-01
+  source: *id004
+  title: 'Agent-in-the-Middle: Abusing Agent Cards in the Agent2Agent Protocol'
+  url: https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/agent-in-the-middle-abusing-agent-cards-in-the-agent-2-agent-protocol-to-win-all-the-tasks/
+  citation_text: https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/agent-in-the-middle-abusing-agent-cards-in-the-agent-2-agent-protocol-to-win-all-the-tasks/
+  cited_by_risks:
+  - ASI04
+- id: ref-ASI04-01
+  source: *id004
+  title: How an AI Agent Vulnerability in LangSmith Could Lead to Stolen API Keys
+  url: null
+  citation_text: How an AI Agent Vulnerability in LangSmith Could Lead to Stolen API Keys and Hijacked LLM Responses - Noma Security
+  cited_by_risks:
+  - ASI04
+- id: ref-ASI05-01
+  source: &id005
+    document_id: OWASP-AGENTIC-TOP10-2026
+    document_title: OWASP Top 10 For Agentic Applications 2026
+    publisher: OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    version: '2026'
+    publication_date: 2025-12
+    license: CC BY-SA 4.0
+    page_start: 21
+    page_end: 23
+    section: 'ASI05: Unexpected Code Execution (RCE)'
+  title: Cole Murray's demonstration of RCE via Waclaude memory exploitation
+  url: null
+  citation_text: Cole Murray's demonstration of RCE via Waclaude memory exploitation
+  cited_by_risks:
+  - ASI05
+- id: ref-ASI05-01
+  source: *id005
+  title: 'GitHub Copilot: Remote Code Execution via Prompt Injection'
+  url: null
+  citation_text: 'GitHub Copilot: Remote Code Execution via Prompt Injection'
+  cited_by_risks:
+  - ASI05
+- id: ref-ASI05-01
+  source: *id005
+  title: RCE + container escape (Positive Security / Auto-GPT)
+  url: https://positive.security/blog/auto-gpt-rce
+  citation_text: https://positive.security/blog/auto-gpt-rce
+  cited_by_risks:
+  - ASI05
+- id: ref-ASI06-01
+  source: &id006
+    document_id: OWASP-AGENTIC-TOP10-2026
+    document_title: OWASP Top 10 For Agentic Applications 2026
+    publisher: OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    version: '2026'
+    publication_date: 2025-12
+    license: CC BY-SA 4.0
+    page_start: 24
+    page_end: 26
+    section: 'ASI06: Memory & Context Poisoning'
+  title: New hack uses prompt injection to corrupt Gemini's long-term memory
+  url: https://arstechnica.com/security/2025/02/new-hack-uses-prompt-injection-to-corrupt-geminis-long-term-memory/
+  citation_text: https://arstechnica.com/security/2025/02/new-hack-uses-prompt-injection-to-corrupt-geminis-long-term-memory/
+  cited_by_risks:
+  - ASI06
+- id: ref-ASI06-01
+  source: *id006
+  title: Attackers Can Manipulate AI Memory to Spread Lies
+  url: https://www.bankinfosecurity.com/attackers-manipulate-ai-memory-to-spread-lies-a-27699
+  citation_text: https://www.bankinfosecurity.com/attackers-manipulate-ai-memory-to-spread-lies-a-27699
+  cited_by_risks:
+  - ASI06
+- id: ref-ASI06-01
+  source: *id006
+  title: Poisoned RAG
+  url: https://arxiv.org/pdf/2402.07867
+  citation_text: https://arxiv.org/pdf/2402.07867
+  cited_by_risks:
+  - ASI06
+- id: ref-ASI06-01
+  source: *id006
+  title: 'AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases'
+  url: https://arxiv.org/abs/2407.12784
+  citation_text: https://arxiv.org/abs/2407.12784
+  cited_by_risks:
+  - ASI06
+- id: ref-ASI06-01
+  source: *id006
+  title: 'Securing Agentic AI: A Comprehensive Threat Model and Mitigation Framework for Generative AI Agents'
+  url: https://arxiv.org/pdf/2504.19956
+  citation_text: https://arxiv.org/pdf/2504.19956
+  cited_by_risks:
+  - ASI06
+- id: ref-ASI06-01
+  source: *id006
+  title: 'Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory'
+  url: https://arxiv.org/abs/2504.07952v1
+  citation_text: https://arxiv.org/abs/2504.07952v1
+  cited_by_risks:
+  - ASI06
+- id: ref-ASI06-01
+  source: *id006
+  title: 'Memento: Fine-tuning LLM Agents without Fine-tuning LLMs'
+  url: https://arxiv.org/abs/2508.16153
+  citation_text: https://arxiv.org/abs/2508.16153
+  cited_by_risks:
+  - ASI06
+- id: ref-ASI06-01
+  source: *id006
+  title: 'AgentFlayer: persistent 0click exploit on ChatGPT'
+  url: null
+  citation_text: 'AgentFlayer: persistent 0click exploit on ChatGPT'
+  cited_by_risks:
+  - ASI06
+- id: ref-ASI06-01
+  source: *id006
+  title: Hacker plants false memories in ChatGPT to steal user data in perpetuity
+  url: null
+  citation_text: Hacker plants false memories in ChatGPT to steal user data in perpetuity
+  cited_by_risks:
+  - ASI06
+- id: ref-ASI06-01
+  source: *id006
+  title: 'The Trifecta: How Three New Gemini Vulnerabilities in Cloud Assist, Search Model, and Browsing Allowed Private Data Exfiltration'
+  url: null
+  citation_text: 'The Trifecta: How Three New Gemini Vulnerabilities in Cloud Assist, Search Model, and Browsing Allowed Private Data Exfiltration'
+  cited_by_risks:
+  - ASI06
+- id: ref-ASI07-01
+  source: &id007
+    document_id: OWASP-AGENTIC-TOP10-2026
+    document_title: OWASP Top 10 For Agentic Applications 2026
+    publisher: OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    version: '2026'
+    publication_date: 2025-12
+    license: CC BY-SA 4.0
+    page_start: 27
+    page_end: 29
+    section: 'ASI07: Insecure Inter-Agent Communication'
+  title: Local Model Poisoning Attacks to Byzantine-Robust Federated Learning
+  url: null
+  citation_text: Local Model Poisoning Attacks to Byzantine-Robust Federated Learning - USENIX Security 2020
+  cited_by_risks:
+  - ASI07
+- id: ref-ASI07-01
+  source: *id007
+  title: 'Manipulating the Byzantine: Optimizing Model Poisoning Attacks and Defenses for Federated Learning'
+  url: null
+  citation_text: 'Manipulating the Byzantine: Optimizing Model Poisoning Attacks and Defenses for Federated Learning - NDSS'
+  cited_by_risks:
+  - ASI07
+- id: ref-ASI07-01
+  source: *id007
+  title: Resilient Consensus Control for Multi-Agent Systems
+  url: null
+  citation_text: Resilient Consensus Control for Multi-Agent Systems - MDPI / PMC
+  cited_by_risks:
+  - ASI07
+- id: ref-ASI08-01
+  source: &id008
+    document_id: OWASP-AGENTIC-TOP10-2026
+    document_title: OWASP Top 10 For Agentic Applications 2026
+    publisher: OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    version: '2026'
+    publication_date: 2025-12
+    license: CC BY-SA 4.0
+    page_start: 30
+    page_end: 32
+    section: 'ASI08: Cascading Failures'
+  title: 'Google SRE Book: Addressing Cascading Failures'
+  url: https://sre.google/sre-book/addressing-cascading-failures/
+  citation_text: https://sre.google/sre-book/addressing-cascading-failures/
+  cited_by_risks:
+  - ASI08
+- id: ref-ASI08-01
+  source: *id008
+  title: 'CWE-400: Uncontrolled Resource Consumption'
+  url: https://cwe.mitre.org/data/definitions/400.html
+  citation_text: https://cwe.mitre.org/data/definitions/400.html
+  cited_by_risks:
+  - ASI08
+- id: ref-ASI09-01
+  source: &id009
+    document_id: OWASP-AGENTIC-TOP10-2026
+    document_title: OWASP Top 10 For Agentic Applications 2026
+    publisher: OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    version: '2026'
+    publication_date: 2025-12
+    license: CC BY-SA 4.0
+    page_start: 33
+    page_end: 35
+    section: 'ASI09: Human-Agent Trust Exploitation'
+  title: Zero-click AI vulnerability exposes (Hacker News)
+  url: https://thehackernews.com/2025/06/zero-click-ai-vulnerability-exposes.html
+  citation_text: https://thehackernews.com/2025/06/zero-click-ai-vulnerability-exposes.html
+  cited_by_risks:
+  - ASI09
+- id: ref-ASI09-01
+  source: *id009
+  title: ScienceDirect article on AI trust
+  url: https://www.sciencedirect.com/science/article/pii/S266638992400103X
+  citation_text: https://www.sciencedirect.com/science/article/pii/S266638992400103X
+  cited_by_risks:
+  - ASI09
+- id: ref-ASI09-01
+  source: *id009
+  title: Anthropic Sleeper Agents (arXiv 2401.05566)
+  url: https://arxiv.org/abs/2401.05566
+  citation_text: https://arxiv.org/abs/2401.05566
+  cited_by_risks:
+  - ASI09
+- id: ref-ASI09-01
+  source: *id009
+  title: 'AISI: Why human-AI relationships need socioaffective alignment'
+  url: https://www.aisi.gov.uk/research/why-human-ai-relationships-need-socioaffective-alignment-2
+  citation_text: https://www.aisi.gov.uk/research/why-human-ai-relationships-need-socioaffective-alignment-2
+  cited_by_risks:
+  - ASI09
+- id: ref-ASI09-01
+  source: *id009
+  title: AI & Society article
+  url: https://doi.org/10.1007/s00146-025-02422-7
+  citation_text: https://doi.org/10.1007/s00146-025-02422-7
+  cited_by_risks:
+  - ASI09
+- id: ref-ASI09-01
+  source: *id009
+  title: M365 Copilot manipulated to influence users to bad an ill-advised wire transfer
+  url: null
+  citation_text: M365 Copilot manipulated to influence users to bad an ill-advised wire transfer.
+  cited_by_risks:
+  - ASI09
+- id: ref-ASI10-01
+  source: &id010
+    document_id: OWASP-AGENTIC-TOP10-2026
+    document_title: OWASP Top 10 For Agentic Applications 2026
+    publisher: OWASP Foundation - OWASP GenAI Security Project (Agentic Security Initiative)
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    version: '2026'
+    publication_date: 2025-12
+    license: CC BY-SA 4.0
+    page_start: 36
+    page_end: 38
+    section: 'ASI10: Rogue Agents'
+  title: Multi-Agent Systems Execute Arbitrary Malicious Code (arXiv)
+  url: https://arxiv.org/abs/2503.12188
+  citation_text: https://arxiv.org/abs/2503.12188
+  cited_by_risks:
+  - ASI10
+- id: ref-ASI10-01
+  source: *id010
+  title: Preventing Rogue Agents Improves Multi-Agent Collaboration (arXiv)
+  url: https://arxiv.org/abs/2502.05986
+  citation_text: https://arxiv.org/abs/2502.05986
+  cited_by_risks:
+  - ASI10

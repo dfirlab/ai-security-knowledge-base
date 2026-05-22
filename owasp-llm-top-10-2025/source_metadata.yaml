@@ -1,0 +1,54 @@
+document_id: OWASP-LLM-TOP10-2025
+document_title: OWASP Top 10 for Large Language Model Applications 2025
+publisher: OWASP (Open Worldwide Application Security Project) GenAI Security Project
+version: '2025'
+publication_date: '2024-11-18'
+url: https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf
+project_page_url: https://owasp.org/www-project-top-10-for-large-language-model-applications/
+license: CC BY-SA 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+project_leads:
+- name: Steve Wilson
+  role: Project Lead
+- name: Ads Dawson
+  role: Technical Lead & Vulnerability Entries Lead
+revision_history:
+- date: '2023-08-01'
+  version: '1.0'
+  note: Release
+- date: '2023-10-16'
+  version: '1.1'
+  note: Release
+- date: '2024-11-18'
+  version: '2025'
+  note: Release
+retrieval:
+  retrieved_at: '2026-05-22T00:00:00Z'
+  retrieved_from: https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf
+  sha256: d8596f2c6b3384081574d392619ee3e9065c4f86e5b1fed1bb56be78de2ce382
+  size_bytes: 10716216
+  content_type: application/pdf
+  page_count: 45
+categories:
+- id: LLM01:2025
+  name: Prompt Injection
+- id: LLM02:2025
+  name: Sensitive Information Disclosure
+- id: LLM03:2025
+  name: Supply Chain
+- id: LLM04:2025
+  name: Data and Model Poisoning
+- id: LLM05:2025
+  name: Improper Output Handling
+- id: LLM06:2025
+  name: Excessive Agency
+- id: LLM07:2025
+  name: System Prompt Leakage
+- id: LLM08:2025
+  name: Vector and Embedding Weaknesses
+- id: LLM09:2025
+  name: Misinformation
+- id: LLM10:2025
+  name: Unbounded Consumption
+notes: 'OWASP project ID LLM04 in the PDF table-of-contents text reads ''LLM04: Data and Model Poisoning'' without the '':2025''
+  suffix; per the OWASP project website and the project page, the canonical ID is LLM04:2025, used here for consistency.'

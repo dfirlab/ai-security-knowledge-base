@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "LLM01-M1",
+    "title": "Constrain model behavior",
+    "description": "Provide specific instructions about the model's role, capabilities, and limitations within the system prompt. Enforce strict context adherence, limit responses to specific tasks or topics, and instruct the model to ignore attempts to modify core instructions.",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 7,
+      "page_end": 10,
+      "section": "LLM01:2025 Prompt Injection"
+    }
+  },
+  {
+    "id": "LLM01-M2",
+    "title": "Define and validate expected output formats",
+    "description": "Specify clear output formats, request detailed reasoning and source citations, and use deterministic code to validate adherence to these formats.",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 7,
+      "page_end": 10,
+      "section": "LLM01:2025 Prompt Injection"
+    }
+  },
+  {
+    "id": "LLM01-M3",
+    "title": "Implement input and output filtering",
+    "description": "Define sensitive categories and construct rules for identifying and handling such content. Apply semantic filters and use string-checking to scan for non-allowed content. Evaluate responses using the RAG Triad: Assess context relevance, groundedness, and question/answer relevance to identify potentially malicious outputs.",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 7,
+      "page_end": 10,
+      "section": "LLM01:2025 Prompt Injection"
+    }
+  },
+  {
+    "id": "LLM01-M4",
+    "title": "Enforce privilege control and least privilege access",
+    "description": "Provide the application with its own API tokens for extensible functionality, and handle these functions in code rather than providing them to the model. Restrict the model's access privileges to the minimum necessary for its intended operations.",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 7,
+      "page_end": 10,
+      "section": "LLM01:2025 Prompt Injection"
+    }
+  },
+  {
+    "id": "LLM01-M5",
+    "title": "Require human approval for high-risk actions",
+    "description": "Implement human-in-the-loop controls for privileged operations to prevent unauthorized actions.",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 7,
+      "page_end": 10,
+      "section": "LLM01:2025 Prompt Injection"
+    }
+  },
+  {
+    "id": "LLM01-M6",
+    "title": "Segregate and identify external content",
+    "description": "Separate and clearly denote untrusted content to limit its influence on user prompts.",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 7,
+      "page_end": 10,
+      "section": "LLM01:2025 Prompt Injection"
+    }
+  },
+  {
+    "id": "LLM01-M7",
+    "title": "Conduct adversarial testing and attack simulations",
+    "description": "Perform regular penetration testing and breach simulations, treating the model as an untrusted user to test the effectiveness of trust boundaries and access controls.",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 7,
+      "page_end": 10,
+      "section": "LLM01:2025 Prompt Injection"
+    }
+  },
+  {
+    "id": "LLM02-M1",
+    "title": "Integrate Data Sanitization Techniques",
+    "description": "Implement data sanitization to prevent user data from entering the training model. This includes scrubbing or masking sensitive content before it is used in training.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M2",
+    "title": "Robust Input Validation",
+    "description": "Apply strict input validation methods to detect and filter out potentially harmful or sensitive data inputs, ensuring they do not compromise the model.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M3",
+    "title": "Enforce Strict Access Controls",
+    "description": "Limit access to sensitive data based on the principle of least privilege. Only grant access to data that is necessary for the specific user or process.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M4",
+    "title": "Restrict Data Sources",
+    "description": "Limit model access to external data sources, and ensure runtime data orchestration is securely managed to avoid unintended data leakage.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M5",
+    "title": "Utilize Federated Learning",
+    "description": "Train models using decentralized data stored across multiple servers or devices. This approach minimizes the need for centralized data collection and reduces exposure risks.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M6",
+    "title": "Incorporate Differential Privacy",
+    "description": "Apply techniques that add noise to the data or outputs, making it difficult for attackers to reverse-engineer individual data points.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M7",
+    "title": "Educate Users on Safe LLM Usage",
+    "description": "Provide guidance on avoiding the input of sensitive information. Offer training on best practices for interacting with LLMs securely.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M8",
+    "title": "Ensure Transparency in Data Usage",
+    "description": "Maintain clear policies about data retention, usage, and deletion. Allow users to opt out of having their data included in training processes.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M9",
+    "title": "Conceal System Preamble",
+    "description": "Limit the ability for users to override or access the system's initial settings, reducing the risk of exposure to internal configurations.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M10",
+    "title": "Reference Security Misconfiguration Best Practices",
+    "description": "Follow guidelines like 'OWASP API8:2023 Security Misconfiguration' to prevent leaking sensitive information through error messages or configuration details.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M11",
+    "title": "Homomorphic Encryption",
+    "description": "Use homomorphic encryption to enable secure data analysis and privacy-preserving machine learning. This ensures data remains confidential while being processed by the model.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM02-M12",
+    "title": "Tokenization and Redaction",
+    "description": "Implement tokenization to preprocess and sanitize sensitive information. Techniques like pattern matching can detect and redact confidential content before processing.",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 11,
+      "page_end": 14,
+      "section": "LLM02:2025 Sensitive Information Disclosure"
+    }
+  },
+  {
+    "id": "LLM03-M1",
+    "title": "Vet data sources and suppliers",
+    "description": "Carefully vet data sources and suppliers, including T&Cs and their privacy policies, only using trusted suppliers. Regularly review and audit supplier Security and Access, ensuring no changes in their security posture or T&Cs.",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 15,
+      "page_end": 19,
+      "section": "LLM03:2025 Supply Chain"
+    }
+  },
+  {
+    "id": "LLM03-M2",
+    "title": "Apply OWASP A06:2021 controls to AI components",
+    "description": "Understand and apply the mitigations found in the OWASP Top Ten's 'A06:2021 – Vulnerable and Outdated Components.' This includes vulnerability scanning, management, and patching components. For development environments with access to sensitive data, apply these controls in those environments, too.",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 15,
+      "page_end": 19,
+      "section": "LLM03:2025 Supply Chain"
+    }
+  },
+  {
+    "id": "LLM03-M3",
+    "title": "AI Red Teaming and Evaluations of third-party models",
+    "description": "Apply comprehensive AI Red Teaming and Evaluations when selecting a third-party model. Decoding Trust is an example of a Trustworthy AI benchmark for LLMs but models can be fine-tuned to bypass published benchmarks. Use extensive AI Red Teaming to evaluate the model, especially in the use cases you plan to use the model for.",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 15,
+      "page_end": 19,
+      "section": "LLM03:2025 Supply Chain"
+    }
+  },
+  {
+    "id": "LLM03-M4",
+    "title": "Maintain SBOM / AI BOM / ML SBOM",
+    "description": "Maintain an up-to-date inventory of components using a Software Bill of Materials (SBOM) to ensure you have an up-to-date, accurate, and signed inventory, preventing tampering with deployed packages. SBOMs can be used to detect and alert for new zero-day vulnerabilities quickly. AI BOMs and ML SBOMs are emerging — evaluate options starting with OWASP CycloneDX.",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 15,
+      "page_end": 19,
+      "section": "LLM03:2025 Supply Chain"
+    }
+  },
+  {
+    "id": "LLM03-M5",
+    "title": "License inventory and compliance",
+    "description": "To mitigate AI licensing risks, create an inventory of all types of licenses involved using BOMs and conduct regular audits of all software, tools, and datasets, ensuring compliance and transparency through BOMs. Use automated license management tools for real-time monitoring and train teams on licensing models. Maintain detailed licensing documentation in BOMs.",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 15,
+      "page_end": 19,
+      "section": "LLM03:2025 Supply Chain"
+    }
+  },
+  {
+    "id": "LLM03-M6",
+    "title": "Verifiable model sources and signed artifacts",
+    "description": "Only use models from verifiable sources and use third-party model integrity checks with signing and file hashes to compensate for the lack of strong model provenance. Similarly, use code signing for externally supplied code.",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 15,
+      "page_end": 19,
+      "section": "LLM03:2025 Supply Chain"
+    }
+  },
+  {
+    "id": "LLM03-M7",
+    "title": "Monitor collaborative model development environments",
+    "description": "Implement strict monitoring and auditing practices for collaborative model development environments to prevent and quickly detect any abuse. 'HuggingFace SF_Convertbot Scanner' is an example of automated scripts to use.",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 15,
+      "page_end": 19,
+      "section": "LLM03:2025 Supply Chain"
+    }
+  },
+  {
+    "id": "LLM03-M8",
+    "title": "Anomaly detection and adversarial robustness tests on models and data",
+    "description": "Anomaly detection and adversarial robustness tests on supplied models and data can help detect tampering and poisoning as discussed in 'LLM04 Data and Model Poisoning'; ideally, this should be part of MLOps and LLM pipelines; however, these are emerging techniques and may be easier to implement as part of red teaming exercises.",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 15,
+      "page_end": 19,
+      "section": "LLM03:2025 Supply Chain"
+    }
+  },
+  {
+    "id": "LLM03-M9",
+    "title": "Patching policy for AI components",
+    "description": "Implement a patching policy to mitigate vulnerable or outdated components. Ensure the application relies on a maintained version of APIs and underlying model.",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 15,
+      "page_end": 19,
+      "section": "LLM03:2025 Supply Chain"
+    }
+  },
+  {
+    "id": "LLM03-M10",
+    "title": "Encrypt edge models and use vendor attestation",
+    "description": "Encrypt models deployed at AI edge with integrity checks and use vendor attestation APIs to prevent tampered apps and models and terminate applications of unrecognized firmware.",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 15,
+      "page_end": 19,
+      "section": "LLM03:2025 Supply Chain"
+    }
+  },
+  {
+    "id": "LLM04-M1",
+    "title": "Track data origins and transformations",
+    "description": "Track data origins and transformations using tools like OWASP CycloneDX or ML-BOM. Verify data legitimacy during all model development stages.",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "LLM04: Data and Model Poisoning"
+    }
+  },
+  {
+    "id": "LLM04-M2",
+    "title": "Vet data vendors and validate outputs",
+    "description": "Vet data vendors rigorously, and validate model outputs against trusted sources to detect signs of poisoning.",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "LLM04: Data and Model Poisoning"
+    }
+  },
+  {
+    "id": "LLM04-M3",
+    "title": "Sandbox model exposure to unverified data",
+    "description": "Implement strict sandboxing to limit model exposure to unverified data sources. Use anomaly detection techniques to filter out adversarial data.",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "LLM04: Data and Model Poisoning"
+    }
+  },
+  {
+    "id": "LLM04-M4",
+    "title": "Tailor models with specific datasets",
+    "description": "Tailor models for different use cases by using specific datasets for fine-tuning. This helps produce more accurate outputs based on defined goals.",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "LLM04: Data and Model Poisoning"
+    }
+  },
+  {
+    "id": "LLM04-M5",
+    "title": "Infrastructure controls on data sources",
+    "description": "Ensure sufficient infrastructure controls to prevent the model from accessing unintended data sources.",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "LLM04: Data and Model Poisoning"
+    }
+  },
+  {
+    "id": "LLM04-M6",
+    "title": "Data version control (DVC)",
+    "description": "Use data version control (DVC) to track changes in datasets and detect manipulation. Versioning is crucial for maintaining model integrity.",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "LLM04: Data and Model Poisoning"
+    }
+  },
+  {
+    "id": "LLM04-M7",
+    "title": "Store user-supplied information in a vector database",
+    "description": "Store user-supplied information in a vector database, allowing adjustments without re-training the entire model.",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "LLM04: Data and Model Poisoning"
+    }
+  },
+  {
+    "id": "LLM04-M8",
+    "title": "Red team campaigns and adversarial techniques",
+    "description": "Test model robustness with red team campaigns and adversarial techniques, such as federated learning, to minimize the impact of data perturbations.",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "LLM04: Data and Model Poisoning"
+    }
+  },
+  {
+    "id": "LLM04-M9",
+    "title": "Monitor training loss and behavior",
+    "description": "Monitor training loss and analyze model behavior for signs of poisoning. Use thresholds to detect anomalous outputs.",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "LLM04: Data and Model Poisoning"
+    }
+  },
+  {
+    "id": "LLM04-M10",
+    "title": "Use RAG and grounding at inference",
+    "description": "During inference, integrate Retrieval-Augmented Generation (RAG) and grounding techniques to reduce risks of hallucinations.",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "LLM04: Data and Model Poisoning"
+    }
+  },
+  {
+    "id": "LLM05-M1",
+    "title": "Zero-trust model output",
+    "description": "Treat the model as any other user, adopting a zero-trust approach, and apply proper input validation on responses coming from the model to backend functions.",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 23,
+      "page_end": 25,
+      "section": "LLM05:2025 Improper Output Handling"
+    }
+  },
+  {
+    "id": "LLM05-M2",
+    "title": "Follow OWASP ASVS guidelines",
+    "description": "Follow the OWASP ASVS (Application Security Verification Standard) guidelines to ensure effective input validation and sanitization.",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 23,
+      "page_end": 25,
+      "section": "LLM05:2025 Improper Output Handling"
+    }
+  },
+  {
+    "id": "LLM05-M3",
+    "title": "Output encoding to users",
+    "description": "Encode model output back to users to mitigate undesired code execution by JavaScript or Markdown. OWASP ASVS provides detailed guidance on output encoding.",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 23,
+      "page_end": 25,
+      "section": "LLM05:2025 Improper Output Handling"
+    }
+  },
+  {
+    "id": "LLM05-M4",
+    "title": "Context-aware output encoding",
+    "description": "Implement context-aware output encoding based on where the LLM output will be used (e.g., HTML encoding for web content, SQL escaping for database queries).",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 23,
+      "page_end": 25,
+      "section": "LLM05:2025 Improper Output Handling"
+    }
+  },
+  {
+    "id": "LLM05-M5",
+    "title": "Parameterized queries / prepared statements",
+    "description": "Use parameterized queries or prepared statements for all database operations involving LLM output.",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 23,
+      "page_end": 25,
+      "section": "LLM05:2025 Improper Output Handling"
+    }
+  },
+  {
+    "id": "LLM05-M6",
+    "title": "Strict Content Security Policies (CSP)",
+    "description": "Employ strict Content Security Policies (CSP) to mitigate the risk of XSS attacks from LLM-generated content.",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 23,
+      "page_end": 25,
+      "section": "LLM05:2025 Improper Output Handling"
+    }
+  },
+  {
+    "id": "LLM05-M7",
+    "title": "Robust logging and monitoring of LLM outputs",
+    "description": "Implement robust logging and monitoring systems to detect unusual patterns in LLM outputs that might indicate exploitation attempts.",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 23,
+      "page_end": 25,
+      "section": "LLM05:2025 Improper Output Handling"
+    }
+  },
+  {
+    "id": "LLM06-M1",
+    "title": "Minimize extensions",
+    "description": "Limit the extensions that LLM agents are allowed to call to only the minimum necessary. For example, if an LLM-based system does not require the ability to fetch the contents of a URL then such an extension should not be offered to the LLM agent.",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 26,
+      "page_end": 29,
+      "section": "LLM06:2025 Excessive Agency"
+    }
+  },
+  {
+    "id": "LLM06-M2",
+    "title": "Minimize extension functionality",
+    "description": "Limit the functions that are implemented in LLM extensions to the minimum necessary. For example, an extension that accesses a user's mailbox to summarise emails may only require the ability to read emails, so the extension should not contain other functionality such as deleting or sending messages.",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 26,
+      "page_end": 29,
+      "section": "LLM06:2025 Excessive Agency"
+    }
+  },
+  {
+    "id": "LLM06-M3",
+    "title": "Avoid open-ended extensions",
+    "description": "Avoid the use of open-ended extensions where possible (e.g., run a shell command, fetch a URL) and use extensions with more granular functionality. A more secure alternative is to build a specific file-writing extension that only implements that specific functionality.",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 26,
+      "page_end": 29,
+      "section": "LLM06:2025 Excessive Agency"
+    }
+  },
+  {
+    "id": "LLM06-M4",
+    "title": "Minimize extension permissions",
+    "description": "Limit the permissions that LLM extensions are granted to other systems to the minimum necessary in order to limit the scope of undesirable actions. Enforce via appropriate database/system permissions for the identity that the LLM extension uses.",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 26,
+      "page_end": 29,
+      "section": "LLM06:2025 Excessive Agency"
+    }
+  },
+  {
+    "id": "LLM06-M5",
+    "title": "Execute extensions in user's context",
+    "description": "Track user authorization and security scope to ensure actions taken on behalf of a user are executed on downstream systems in the context of that specific user, and with the minimum privileges necessary. Use OAuth with minimum scope.",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 26,
+      "page_end": 29,
+      "section": "LLM06:2025 Excessive Agency"
+    }
+  },
+  {
+    "id": "LLM06-M6",
+    "title": "Require user approval for high-impact actions",
+    "description": "Utilise human-in-the-loop control to require a human to approve high-impact actions before they are taken. This may be implemented in a downstream system (outside the scope of the LLM application) or within the LLM extension itself.",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 26,
+      "page_end": 29,
+      "section": "LLM06:2025 Excessive Agency"
+    }
+  },
+  {
+    "id": "LLM06-M7",
+    "title": "Complete mediation",
+    "description": "Implement authorization in downstream systems rather than relying on an LLM to decide if an action is allowed or not. Enforce the complete-mediation principle so that all requests made to downstream systems via extensions are validated against security policies.",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 26,
+      "page_end": 29,
+      "section": "LLM06:2025 Excessive Agency"
+    }
+  },
+  {
+    "id": "LLM06-M8",
+    "title": "Sanitise LLM inputs and outputs",
+    "description": "Follow secure coding best practice, such as applying OWASP's recommendations in ASVS (Application Security Verification Standard), with a particularly strong focus on input sanitisation. Use SAST and DAST/IAST in development pipelines.",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 26,
+      "page_end": 29,
+      "section": "LLM06:2025 Excessive Agency"
+    }
+  },
+  {
+    "id": "LLM06-M9",
+    "title": "Log and monitor LLM extension activity",
+    "description": "Log and monitor the activity of LLM extensions and downstream systems to identify where undesirable actions are taking place, and respond accordingly. (Limits damage but does not prevent Excessive Agency.)",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 26,
+      "page_end": 29,
+      "section": "LLM06:2025 Excessive Agency"
+    }
+  },
+  {
+    "id": "LLM06-M10",
+    "title": "Rate limiting on sensitive actions",
+    "description": "Implement rate limiting to reduce the number of undesirable actions that can take place within a given time period, increasing the opportunity to discover undesirable actions through monitoring before significant damage can occur.",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 26,
+      "page_end": 29,
+      "section": "LLM06:2025 Excessive Agency"
+    }
+  },
+  {
+    "id": "LLM07-M1",
+    "title": "Separate sensitive data from system prompts",
+    "description": "Avoid embedding any sensitive information (e.g., API keys, auth keys, database names, user roles, permission structure of the application) directly in the system prompts. Instead, externalize such information to the systems that the model does not directly access.",
+    "mapped_risk_ids": [
+      "LLM07:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 30,
+      "page_end": 32,
+      "section": "LLM07:2025 System Prompt Leakage"
+    }
+  },
+  {
+    "id": "LLM07-M2",
+    "title": "Avoid reliance on system prompts for strict behavior control",
+    "description": "Since LLMs are susceptible to other attacks like prompt injections which can alter the system prompt, it is recommended to avoid using system prompts to control the model behavior where possible. Instead, rely on systems outside of the LLM to ensure this behavior.",
+    "mapped_risk_ids": [
+      "LLM07:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 30,
+      "page_end": 32,
+      "section": "LLM07:2025 System Prompt Leakage"
+    }
+  },
+  {
+    "id": "LLM07-M3",
+    "title": "Implement guardrails",
+    "description": "Implement a system of guardrails outside of the LLM itself. While training particular behavior into a model can be effective, such as training it not to reveal its system prompt, it is not a guarantee that the model will always adhere to this. An independent system that can inspect the output to determine if the model is in compliance with expectations is preferable to system-prompt instructions.",
+    "mapped_risk_ids": [
+      "LLM07:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 30,
+      "page_end": 32,
+      "section": "LLM07:2025 System Prompt Leakage"
+    }
+  },
+  {
+    "id": "LLM07-M4",
+    "title": "Enforce security controls independently from the LLM",
+    "description": "Critical controls such as privilege separation, authorization bounds checks, and similar must not be delegated to the LLM, either through the system prompt or otherwise. These controls need to occur in a deterministic, auditable manner. In cases where an agent is performing tasks, if those tasks require different levels of access, then multiple agents should be used, each configured with the least privileges needed.",
+    "mapped_risk_ids": [
+      "LLM07:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 30,
+      "page_end": 32,
+      "section": "LLM07:2025 System Prompt Leakage"
+    }
+  },
+  {
+    "id": "LLM08-M1",
+    "title": "Permission and access control",
+    "description": "Implement fine-grained access controls and permission-aware vector and embedding stores. Ensure strict logical and access partitioning of datasets in the vector database to prevent unauthorized access between different classes of users or different groups.",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 33,
+      "page_end": 35,
+      "section": "LLM08:2025 Vector and Embedding Weaknesses"
+    }
+  },
+  {
+    "id": "LLM08-M2",
+    "title": "Data validation & source authentication",
+    "description": "Implement robust data validation pipelines for knowledge sources. Regularly audit and validate the integrity of the knowledge base for hidden codes and data poisoning. Accept data only from trusted and verified sources.",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 33,
+      "page_end": 35,
+      "section": "LLM08:2025 Vector and Embedding Weaknesses"
+    }
+  },
+  {
+    "id": "LLM08-M3",
+    "title": "Data review for combination & classification",
+    "description": "When combining data from different sources, thoroughly review the combined dataset. Tag and classify data within the knowledge base to control access levels and prevent data mismatch errors.",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 33,
+      "page_end": 35,
+      "section": "LLM08:2025 Vector and Embedding Weaknesses"
+    }
+  },
+  {
+    "id": "LLM08-M4",
+    "title": "Monitoring and logging",
+    "description": "Maintain detailed immutable logs of retrieval activities to detect and respond promptly to suspicious behavior.",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 33,
+      "page_end": 35,
+      "section": "LLM08:2025 Vector and Embedding Weaknesses"
+    }
+  },
+  {
+    "id": "LLM09-M1",
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "description": "Use Retrieval-Augmented Generation to enhance the reliability of model outputs by retrieving relevant and verified information from trusted external databases during response generation. This helps mitigate the risk of hallucinations and misinformation.",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 36,
+      "page_end": 38,
+      "section": "LLM09:2025 Misinformation"
+    }
+  },
+  {
+    "id": "LLM09-M2",
+    "title": "Model fine-tuning",
+    "description": "Enhance the model with fine-tuning or embeddings to improve output quality. Techniques such as parameter-efficient tuning (PET) and chain-of-thought prompting can help reduce the incidence of misinformation.",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 36,
+      "page_end": 38,
+      "section": "LLM09:2025 Misinformation"
+    }
+  },
+  {
+    "id": "LLM09-M3",
+    "title": "Cross-verification and human oversight",
+    "description": "Encourage users to cross-check LLM outputs with trusted external sources to ensure the accuracy of the information. Implement human oversight and fact-checking processes, especially for critical or sensitive information. Ensure that human reviewers are properly trained to avoid overreliance on AI-generated content.",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 36,
+      "page_end": 38,
+      "section": "LLM09:2025 Misinformation"
+    }
+  },
+  {
+    "id": "LLM09-M4",
+    "title": "Automatic validation mechanisms",
+    "description": "Implement tools and processes to automatically validate key outputs, especially output from high-stakes environments.",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 36,
+      "page_end": 38,
+      "section": "LLM09:2025 Misinformation"
+    }
+  },
+  {
+    "id": "LLM09-M5",
+    "title": "Risk communication",
+    "description": "Identify the risks and possible harms associated with LLM-generated content, then clearly communicate these risks and limitations to users, including the potential for misinformation.",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 36,
+      "page_end": 38,
+      "section": "LLM09:2025 Misinformation"
+    }
+  },
+  {
+    "id": "LLM09-M6",
+    "title": "Secure coding practices",
+    "description": "Establish secure coding practices to prevent the integration of vulnerabilities due to incorrect code suggestions.",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 36,
+      "page_end": 38,
+      "section": "LLM09:2025 Misinformation"
+    }
+  },
+  {
+    "id": "LLM09-M7",
+    "title": "User interface design",
+    "description": "Design APIs and user interfaces that encourage responsible use of LLMs, such as integrating content filters, clearly labeling AI-generated content, and informing users on limitations of reliability and accuracy. Be specific about the intended field-of-use limitations.",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 36,
+      "page_end": 38,
+      "section": "LLM09:2025 Misinformation"
+    }
+  },
+  {
+    "id": "LLM09-M8",
+    "title": "Training and education",
+    "description": "Provide comprehensive training for users on the limitations of LLMs, the importance of independent verification of generated content, and the need for critical thinking. In specific contexts, offer domain-specific training to ensure users can effectively evaluate LLM outputs within their field of expertise.",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 36,
+      "page_end": 38,
+      "section": "LLM09:2025 Misinformation"
+    }
+  },
+  {
+    "id": "LLM10-M1",
+    "title": "Input validation",
+    "description": "Implement strict input validation to ensure that inputs do not exceed reasonable size limits.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M2",
+    "title": "Limit exposure of logits and logprobs",
+    "description": "Restrict or obfuscate the exposure of `logit_bias` and `logprobs` in API responses. Provide only the necessary information without revealing detailed probabilities.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M3",
+    "title": "Rate limiting",
+    "description": "Apply rate limiting and user quotas to restrict the number of requests a single source entity can make in a given time period.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M4",
+    "title": "Resource allocation management",
+    "description": "Monitor and manage resource allocation dynamically to prevent any single user or request from consuming excessive resources.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M5",
+    "title": "Timeouts and throttling",
+    "description": "Set timeouts and throttle processing for resource-intensive operations to prevent prolonged resource consumption.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M6",
+    "title": "Sandbox techniques",
+    "description": "Restrict the LLM's access to network resources, internal services, and APIs. This is particularly significant for all common scenarios as it encompasses insider risks and threats. Furthermore, it governs the extent of access the LLM application has to data and resources, thereby serving as a crucial control mechanism to mitigate or prevent side-channel attacks.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M7",
+    "title": "Comprehensive logging, monitoring, and anomaly detection",
+    "description": "Continuously monitor resource usage and implement logging to detect and respond to unusual patterns of resource consumption.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M8",
+    "title": "Watermarking",
+    "description": "Implement watermarking frameworks to embed and detect unauthorized use of LLM outputs.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M9",
+    "title": "Graceful degradation",
+    "description": "Design the system to degrade gracefully under heavy load, maintaining partial functionality rather than complete failure.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M10",
+    "title": "Limit queued actions and scale robustly",
+    "description": "Implement restrictions on the number of queued actions and total actions, while incorporating dynamic scaling and load balancing to handle varying demands and ensure consistent system performance.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M11",
+    "title": "Adversarial robustness training",
+    "description": "Train models to detect and mitigate adversarial queries and extraction attempts.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M12",
+    "title": "Glitch token filtering",
+    "description": "Build lists of known glitch tokens and scan output before adding it to the model's context window.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M13",
+    "title": "Access controls",
+    "description": "Implement strong access controls, including role-based access control (RBAC) and the principle of least privilege, to limit unauthorized access to LLM model repositories and training environments.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M14",
+    "title": "Centralized ML model inventory",
+    "description": "Use a centralized ML model inventory or registry for models used in production, ensuring proper governance and access control.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  },
+  {
+    "id": "LLM10-M15",
+    "title": "Automated MLOps deployment",
+    "description": "Implement automated MLOps deployment with governance, tracking, and approval workflows to tighten access and deployment controls within the infrastructure.",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "document_title": "OWASP Top 10 for Large Language Model Applications 2025",
+      "publisher": "OWASP (Open Worldwide Application Security Project) GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf",
+      "version": "2025",
+      "publication_date": "2024-11-18",
+      "license": "CC BY-SA 4.0",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "LLM10:2025 Unbounded Consumption"
+    }
+  }
+]

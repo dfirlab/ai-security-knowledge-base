@@ -1,0 +1,3460 @@
+[
+  {
+    "id": "AML.M0000",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0000"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0000",
+      "mitigation_name": "Limit Public Release of Information",
+      "object_type": "mitigation",
+      "categories": [
+        "Policy"
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0000",
+      "source_category_name": "Limit Public Release of Information",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Limit the public release of technical information about the AI stack used in an organization's products or services. Technical knowledge of how AI is used can be leveraged by adversaries to perform targeting and tailor attacks to the target system.",
+      "description": "Limit the public release of technical information about the AI stack used in an organization's products or services. Technical knowledge of how AI is used can be leveraged by adversaries to perform targeting and tailor attacks to the target system. Additionally, consider limiting the release of organizational information - including physical locations, researcher names, and department structures - from which technical details such as AI techniques, model architectures, or datasets may be inferred.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0000",
+          "use": "Limit the connection between publicly disclosed approaches and the data, models, and algorithms used in production."
+        },
+        {
+          "technique_id": "AML.T0003",
+          "use": "Restrict release of technical information on ML-enabled products and organizational information on the teams supporting ML-enabled products."
+        },
+        {
+          "technique_id": "AML.T0002",
+          "use": "Limit the release of sensitive information in the metadata of deployed systems and publicly available applications."
+        },
+        {
+          "technique_id": "AML.T0004",
+          "use": "Limit the release of sensitive information in the metadata of deployed systems and publicly available applications."
+        },
+        {
+          "technique_id": "AML.T0005",
+          "use": "Limiting release of technical information about a model and training data can reduce an adversary's ability to create an accurate proxy model."
+        },
+        {
+          "technique_id": "AML.T0005.000",
+          "use": "Limiting release of technical information about a model and training data can reduce an adversary's ability to create an accurate proxy model."
+        },
+        {
+          "technique_id": "AML.T0005.002",
+          "use": "Limiting release of technical information about a model and training data can reduce an adversary's ability to create an accurate proxy model."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding"
+      ],
+      "categories": [
+        "Policy"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-policy"
+      ],
+      "control_family": [
+        "policy"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0001",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0001"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0001",
+      "mitigation_name": "Limit Model Artifact Release",
+      "object_type": "mitigation",
+      "categories": [
+        "Policy"
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0001",
+      "source_category_name": "Limit Model Artifact Release",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Limit public release of technical project details including data, algorithms, model architectures, and model checkpoints that are used in production, or that are representative of those used in production.",
+      "description": "Limit public release of technical project details including data, algorithms, model architectures, and model checkpoints that are used in production, or that are representative of those used in production.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0002.000",
+          "use": "Limiting the release of datasets can reduce an adversary's ability to target production models trained on the same or similar data."
+        },
+        {
+          "technique_id": "AML.T0002.001",
+          "use": "Limiting the release of model architectures and checkpoints can reduce an adversary's ability to target those models."
+        },
+        {
+          "technique_id": "AML.T0020",
+          "use": "Published datasets can be a target for poisoning attacks."
+        },
+        {
+          "technique_id": "AML.T0005",
+          "use": "Limiting the release of model artifacts can reduce an adversary's ability to create an accurate proxy model."
+        },
+        {
+          "technique_id": "AML.T0035",
+          "use": "Limiting the release of artifacts can reduce an adversary's ability to collect model artifacts"
+        },
+        {
+          "technique_id": "AML.T0005.000",
+          "use": "Limiting the release of model artifacts can reduce an adversary's ability to create an accurate proxy model."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Deployment"
+      ],
+      "categories": [
+        "Policy"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-policy"
+      ],
+      "control_family": [
+        "policy"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0002",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0002"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0002",
+      "mitigation_name": "Passive AI Output Obfuscation",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment",
+        "ML Model Evaluation"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0002",
+      "source_category_name": "Passive AI Output Obfuscation",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Decreasing the fidelity of model outputs provided to the end user can reduce an adversary's ability to extract information about the model and optimize attacks for the model.",
+      "description": "Decreasing the fidelity of model outputs provided to the end user can reduce an adversary's ability to extract information about the model and optimize attacks for the model.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0013",
+          "use": "Suggested approaches:\n  - Restrict the number of results shown\n  - Limit specificity of output class ontology\n  - Use randomized smoothing techniques\n  - Reduce the precision of numerical outputs"
+        },
+        {
+          "technique_id": "AML.T0014",
+          "use": "Suggested approaches:\n  - Restrict the number of results shown\n  - Limit specificity of output class ontology\n  - Use randomized smoothing techniques\n  - Reduce the precision of numerical outputs"
+        },
+        {
+          "technique_id": "AML.T0043.001",
+          "use": "Suggested approaches:\n  - Restrict the number of results shown\n  - Limit specificity of output class ontology\n  - Use randomized smoothing techniques\n  - Reduce the precision of numerical outputs"
+        },
+        {
+          "technique_id": "AML.T0024.000",
+          "use": "Suggested approaches:\n  - Restrict the number of results shown\n  - Limit specificity of output class ontology\n  - Use randomized smoothing techniques\n  - Reduce the precision of numerical outputs"
+        },
+        {
+          "technique_id": "AML.T0024.001",
+          "use": "Suggested approaches:\n  - Restrict the number of results shown\n  - Limit specificity of output class ontology\n  - Use randomized smoothing techniques\n  - Reduce the precision of numerical outputs"
+        },
+        {
+          "technique_id": "AML.T0024.002",
+          "use": "Suggested approaches:\n  - Restrict the number of results shown\n  - Limit specificity of output class ontology\n  - Use randomized smoothing techniques\n  - Reduce the precision of numerical outputs"
+        },
+        {
+          "technique_id": "AML.T0043",
+          "use": "Obfuscating model outputs reduces an adversary's ability to generate effective adversarial data."
+        },
+        {
+          "technique_id": "AML.T0043.001",
+          "use": "Obfuscating model outputs reduces an adversary's ability to create effective adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0005",
+          "use": "Obfuscating model outputs can reduce an adversary's ability to produce an accurate proxy model."
+        },
+        {
+          "technique_id": "AML.T0042",
+          "use": "Obfuscating model outputs reduces an adversary's ability to verify the efficacy of an attack."
+        },
+        {
+          "technique_id": "AML.T0005.001",
+          "use": "Obfuscating model outputs restricts an adversary's ability to create an accurate proxy model by querying a model and observing its outputs."
+        },
+        {
+          "technique_id": "AML.T0063",
+          "use": "Obfuscating model outputs can prevent adversaries from collecting sensitive information about the model outputs."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment",
+        "ML Model Evaluation"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0003",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0003"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0003",
+      "mitigation_name": "Model Hardening",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "Data Preparation",
+        "ML Model Engineering"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0003",
+      "source_category_name": "Model Hardening",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Use techniques to make AI models robust to adversarial inputs such as adversarial training or network distillation.",
+      "description": "Use techniques to make AI models robust to adversarial inputs such as adversarial training or network distillation.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0015",
+          "use": "Hardened models are more difficult to evade."
+        },
+        {
+          "technique_id": "AML.T0031",
+          "use": "Hardened models are less susceptible to integrity attacks."
+        },
+        {
+          "technique_id": "AML.T0043",
+          "use": "Hardened models are more robust to adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0043.001",
+          "use": "Hardened models are more robust to adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0043.002",
+          "use": "Hardened models are more robust to adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0043.003",
+          "use": "Hardened models are more robust to adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0043.000",
+          "use": "Hardened models are more robust to adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0043.004",
+          "use": "Hardened models are more robust to adversarial inputs."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Data Preparation",
+        "ML Model Engineering"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0004",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0004"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0004",
+      "mitigation_name": "Restrict Number of AI Model Queries",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0004",
+      "source_category_name": "Restrict Number of AI Model Queries",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Limit the total number and rate of queries a user can perform.",
+      "description": "Limit the total number and rate of queries a user can perform.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0034",
+          "use": "Limit the number of queries users can perform in a given interval to hinder an attacker's ability to send computationally expensive inputs"
+        },
+        {
+          "technique_id": "AML.T0013",
+          "use": "Limit the amount of information an attacker can learn about a model's ontology through API queries."
+        },
+        {
+          "technique_id": "AML.T0014",
+          "use": "Limit the amount of information an attacker can learn about a model's ontology through API queries."
+        },
+        {
+          "technique_id": "AML.T0024",
+          "use": "Limit the volume of API queries in a given period of time to regulate the amount and fidelity of potentially sensitive information an attacker can learn."
+        },
+        {
+          "technique_id": "AML.T0024.000",
+          "use": "Limit the volume of API queries in a given period of time to regulate the amount and fidelity of potentially sensitive information an attacker can learn."
+        },
+        {
+          "technique_id": "AML.T0024.001",
+          "use": "Limit the volume of API queries in a given period of time to regulate the amount and fidelity of potentially sensitive information an attacker can learn."
+        },
+        {
+          "technique_id": "AML.T0024.002",
+          "use": "Limit the volume of API queries in a given period of time to regulate the amount and fidelity of potentially sensitive information an attacker can learn."
+        },
+        {
+          "technique_id": "AML.T0043.001",
+          "use": "Limit the number of queries users can perform in a given interval to shrink the attack surface for black-box attacks."
+        },
+        {
+          "technique_id": "AML.T0029",
+          "use": "Limit the number of queries users can perform in a given interval to prevent a denial of service."
+        },
+        {
+          "technique_id": "AML.T0046",
+          "use": "Limit the number of queries users can perform in a given interval to protect the system from chaff data spam."
+        },
+        {
+          "technique_id": "AML.T0043",
+          "use": "Restricting the number of model queries can reduce an adversary's ability to refine and evaluate adversarial queries."
+        },
+        {
+          "technique_id": "AML.T0043.001",
+          "use": "Restricting the number of queries to the model limits or slows an adversary's ability to perform black-box optimization attacks."
+        },
+        {
+          "technique_id": "AML.T0043.003",
+          "use": "Restricting the number of model queries can reduce an adversary's ability to refine manually crafted adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0005",
+          "use": "Restricting the number of queries to the model decreases an adversary's ability to replicate an accurate proxy model."
+        },
+        {
+          "technique_id": "AML.T0005.001",
+          "use": "Restricting the number of queries to the model decreases an adversary's ability to replicate an accurate proxy model."
+        },
+        {
+          "technique_id": "AML.T0042",
+          "use": "Restricting the number of queries to the model decreases an adversary's ability to verify the efficacy of an attack."
+        },
+        {
+          "technique_id": "AML.T0062",
+          "use": "Restricting number of model queries limits or slows an adversary's ability to identify possible hallucinations."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0005",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0005"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0005",
+      "mitigation_name": "Control Access to AI Models and Data at Rest",
+      "object_type": "mitigation",
+      "categories": [
+        "Policy"
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "ML Model Evaluation",
+        "ML Model Engineering"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0005",
+      "source_category_name": "Control Access to AI Models and Data at Rest",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Establish access controls on internal model registries and limit internal access to production models. Limit access to training data only to approved users.",
+      "description": "Establish access controls on internal model registries and limit internal access to production models. Limit access to training data only to approved users.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0010.002",
+          "use": "Access controls can prevent tampering with ML artifacts and prevent unauthorized copying."
+        },
+        {
+          "technique_id": "AML.T0020",
+          "use": "Access controls can prevent tampering with ML artifacts and prevent unauthorized copying."
+        },
+        {
+          "technique_id": "AML.T0018.000",
+          "use": "Access controls can prevent tampering with ML artifacts and prevent unauthorized copying."
+        },
+        {
+          "technique_id": "AML.T0018.001",
+          "use": "Access controls can prevent tampering with ML artifacts and prevent unauthorized copying."
+        },
+        {
+          "technique_id": "AML.T0010.003",
+          "use": "Access controls can prevent tampering with ML artifacts and prevent unauthorized copying."
+        },
+        {
+          "technique_id": "AML.T0025",
+          "use": "Access controls can prevent exfiltration."
+        },
+        {
+          "technique_id": "AML.T0048.004",
+          "use": "Access controls can prevent theft of intellectual property."
+        },
+        {
+          "technique_id": "AML.T0018",
+          "use": "Access controls can prevent tampering with AI artifacts and prevent unauthorized modification."
+        },
+        {
+          "technique_id": "AML.T0043.000",
+          "use": "Access controls can reduce unnecessary access to AI models and prevent an adversary from achieving white-box access."
+        },
+        {
+          "technique_id": "AML.T0007",
+          "use": "Access controls can limit an adversary's ability to identify AI models, datasets, and other artifacts on a system."
+        },
+        {
+          "technique_id": "AML.T0044",
+          "use": "Access controls on models and data at rest can help prevent full model access."
+        },
+        {
+          "technique_id": "AML.T0035",
+          "use": "Access controls can prevent or limit the collection of AI artifacts on the victim system."
+        },
+        {
+          "technique_id": "AML.T0042",
+          "use": "Access controls on models at rest can prevent an adversary's ability to verify attack efficacy."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "ML Model Evaluation",
+        "ML Model Engineering"
+      ],
+      "categories": [
+        "Policy"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-policy"
+      ],
+      "control_family": [
+        "policy"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0006",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0006"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0006",
+      "mitigation_name": "Use Ensemble Methods",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0006",
+      "source_category_name": "Use Ensemble Methods",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Use an ensemble of models for inference to increase robustness to adversarial inputs. Some attacks may effectively evade one model or model family but be ineffective against others.",
+      "description": "Use an ensemble of models for inference to increase robustness to adversarial inputs. Some attacks may effectively evade one model or model family but be ineffective against others.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0031",
+          "use": "Using multiple different models increases robustness to attack."
+        },
+        {
+          "technique_id": "AML.T0010.001",
+          "use": "Using multiple different models ensures minimal performance loss if security flaw is found in tool for one model or family."
+        },
+        {
+          "technique_id": "AML.T0010.003",
+          "use": "Using multiple different models ensures minimal performance loss if security flaw is found in tool for one model or family."
+        },
+        {
+          "technique_id": "AML.T0015",
+          "use": "Using multiple different models increases robustness to attack."
+        },
+        {
+          "technique_id": "AML.T0014",
+          "use": "Use multiple different models to fool adversaries of which type of model is used and how the model used."
+        },
+        {
+          "technique_id": "AML.T0043.000",
+          "use": "Using an ensemble of models increases the difficulty of crafting effective adversarial data and improves overall robustness."
+        },
+        {
+          "technique_id": "AML.T0043.001",
+          "use": "Using an ensemble of models increases the difficulty of crafting effective adversarial data and improves overall robustness."
+        },
+        {
+          "technique_id": "AML.T0043.002",
+          "use": "Using an ensemble of models increases the difficulty of crafting effective adversarial data and improves overall robustness."
+        },
+        {
+          "technique_id": "AML.T0043.004",
+          "use": "Using an ensemble of models increases the difficulty of crafting effective adversarial data and improves overall robustness."
+        },
+        {
+          "technique_id": "AML.T0043.003",
+          "use": "Using an ensemble of models increases the difficulty of crafting effective adversarial data and improves overall robustness."
+        },
+        {
+          "technique_id": "AML.T0043",
+          "use": "Using an ensemble of models increases the difficulty of crafting effective adversarial data and improves overall robustness."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0007",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0007"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0007",
+      "mitigation_name": "Sanitize Training Data",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "Monitoring and Maintenance"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0007",
+      "source_category_name": "Sanitize Training Data",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Detect and remove or remediate poisoned training data.  Training data should be sanitized prior to model training and recurrently for an active learning model.",
+      "description": "Detect and remove or remediate poisoned training data.  Training data should be sanitized prior to model training and recurrently for an active learning model.\n\nImplement a filter to limit ingested training data.  Establish a content policy that would remove unwanted content such as certain explicit or offensive language from being used.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0010.002",
+          "use": "Detect and remove or remediate poisoned data to avoid adversarial model drift or backdoor attacks."
+        },
+        {
+          "technique_id": "AML.T0020",
+          "use": "Detect modification of data and labels which may cause adversarial model drift or backdoor attacks."
+        },
+        {
+          "technique_id": "AML.T0018.000",
+          "use": "Prevent attackers from leveraging poisoned datasets to launch backdoor attacks against a model."
+        },
+        {
+          "technique_id": "AML.T0059",
+          "use": "Remediating poisoned data can re-establish dataset integrity."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "Monitoring and Maintenance"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0008",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0008"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0008",
+      "mitigation_name": "Validate AI Model",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Evaluation",
+        "Monitoring and Maintenance"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0008",
+      "source_category_name": "Validate AI Model",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Validate that AI models perform as intended by testing for backdoor triggers, potential for data leakage, or adversarial influence.",
+      "description": "Validate that AI models perform as intended by testing for backdoor triggers, potential for data leakage, or adversarial influence.\nMonitor AI model for concept drift and training data drift, which may indicate data tampering and poisoning.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0010.003",
+          "use": "Ensure that acquired models do not respond to potential backdoor triggers or adversarial influence."
+        },
+        {
+          "technique_id": "AML.T0018.000",
+          "use": "Ensure that trained models do not respond to potential backdoor triggers or adversarial influence."
+        },
+        {
+          "technique_id": "AML.T0018.001",
+          "use": "Ensure that acquired models do not respond to potential backdoor triggers or adversarial influence."
+        },
+        {
+          "technique_id": "AML.T0018",
+          "use": "Validating an AI model against a wide range of adversarial inputs can help increase confidence that the model has not been manipulated."
+        },
+        {
+          "technique_id": "AML.T0043.004",
+          "use": "Validating that an AI model does not respond to backdoor triggers can help increase confidence that the model has not been poisoned."
+        },
+        {
+          "technique_id": "AML.T0020",
+          "use": "Robust evaluation of an AI model can help increase confidence that the model has not been poisoned."
+        },
+        {
+          "technique_id": "AML.T0057",
+          "use": "Robust evaluation of an AI model can be used to detect privacy concerns, data leakage, and potential for revealing sensitive information."
+        },
+        {
+          "technique_id": "AML.T0043",
+          "use": "Validating an AI model against adversarial data can ensure the model is performing as intended and is robust to adversarial inputs."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Evaluation",
+        "Monitoring and Maintenance"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0009",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0009"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0009",
+      "mitigation_name": "Use Multi-Modal Sensors",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "ML Model Engineering"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0009",
+      "source_category_name": "Use Multi-Modal Sensors",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Incorporate multiple sensors to integrate varying perspectives and modalities to avoid a single point of failure susceptible to physical attacks.",
+      "description": "Incorporate multiple sensors to integrate varying perspectives and modalities to avoid a single point of failure susceptible to physical attacks.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0041",
+          "use": "Using a variety of sensors can make it more difficult for an attacker with physical access to compromise and produce malicious results."
+        },
+        {
+          "technique_id": "AML.T0015",
+          "use": "Using a variety of sensors can make it more difficult for an attacker to compromise and produce malicious results."
+        },
+        {
+          "technique_id": "AML.T0088",
+          "use": "Using a variety of sensors, such as IR depth cameras, can aid in detecting deepfakes."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "ML Model Engineering"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0010",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0010"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0010",
+      "mitigation_name": "Input Restoration",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "Data Preparation",
+        "ML Model Evaluation",
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0010",
+      "source_category_name": "Input Restoration",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Preprocess all inference data to nullify or reverse potential adversarial perturbations.",
+      "description": "Preprocess all inference data to nullify or reverse potential adversarial perturbations.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0043.001",
+          "use": "Input restoration adds an extra layer of unknowns and randomness when an adversary evaluates the input-output relationship."
+        },
+        {
+          "technique_id": "AML.T0015",
+          "use": "Preprocessing model inputs can prevent malicious data from going through the machine learning pipeline."
+        },
+        {
+          "technique_id": "AML.T0031",
+          "use": "Preprocessing model inputs can prevent malicious data from going through the machine learning pipeline."
+        },
+        {
+          "technique_id": "AML.T0043",
+          "use": "Input restoration can help remediate adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0043.002",
+          "use": "Input restoration can help remediate adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0043.004",
+          "use": "Input restoration can help remediate adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0043.000",
+          "use": "Input restoration can help remediate adversarial inputs."
+        },
+        {
+          "technique_id": "AML.T0043.003",
+          "use": "Input restoration can help remediate adversarial inputs."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Data Preparation",
+        "ML Model Evaluation",
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0011",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0011"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0011",
+      "mitigation_name": "Restrict Library Loading",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "attck_reference": {
+        "id": "M1044",
+        "url": "https://attack.mitre.org/mitigations/M1044/"
+      },
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0011",
+      "source_category_name": "Restrict Library Loading",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": [
+        {
+          "framework": "MITRE ATT&CK",
+          "relationship": "mitigation-alignment",
+          "id": "M1044",
+          "url": "https://attack.mitre.org/mitigations/M1044/"
+        }
+      ]
+    },
+    "source_derived": {
+      "summary": "Prevent abuse of library loading mechanisms in the operating system and software to load untrusted code by configuring appropriate library loading mechanisms and investigating potential vulnerable software.",
+      "description": "Prevent abuse of library loading mechanisms in the operating system and software to load untrusted code by configuring appropriate library loading mechanisms and investigating potential vulnerable software.\n\nFile formats such as pickle files that are commonly used to store AI models can contain exploits that allow for loading of malicious libraries.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0011.000",
+          "use": "Restrict library loading by ML artifacts."
+        },
+        {
+          "technique_id": "AML.T0011.001",
+          "use": "Restricting packages from loading external libraries can limit their ability to execute malicious code."
+        },
+        {
+          "technique_id": "AML.T0011",
+          "use": "Restricting binaries from loading external libraries can limit their ability to execute malicious code."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0012",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0012"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0012",
+      "mitigation_name": "Encrypt Sensitive Information",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Data Preparation",
+        "ML Model Engineering",
+        "Deployment"
+      ],
+      "attck_reference": {
+        "id": "M1041",
+        "url": "https://attack.mitre.org/mitigations/M1041/"
+      },
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0012",
+      "source_category_name": "Encrypt Sensitive Information",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": [
+        {
+          "framework": "MITRE ATT&CK",
+          "relationship": "mitigation-alignment",
+          "id": "M1041",
+          "url": "https://attack.mitre.org/mitigations/M1041/"
+        }
+      ]
+    },
+    "source_derived": {
+      "summary": "Encrypt sensitive data such as AI models to protect against adversaries attempting to access sensitive data.",
+      "description": "Encrypt sensitive data such as AI models to protect against adversaries attempting to access sensitive data.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0035",
+          "use": "Protect machine learning artifacts with encryption."
+        },
+        {
+          "technique_id": "AML.T0048.004",
+          "use": "Protect machine learning artifacts with encryption."
+        },
+        {
+          "technique_id": "AML.T0007",
+          "use": "Encrypting AI artifacts can protect against adversary attempts to discover sensitive information."
+        },
+        {
+          "technique_id": "AML.T0063",
+          "use": "Encrypting model outputs can prevent adversaries from discovering sensitive information about the AI-enabled system or its operations."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Data Preparation",
+        "ML Model Engineering",
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0013",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0013"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0013",
+      "mitigation_name": "Code Signing",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "attck_reference": {
+        "id": "M1045",
+        "url": "https://attack.mitre.org/mitigations/M1045/"
+      },
+      "created_date": "2023-04-12",
+      "modified_date": "2026-03-19"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0013",
+      "source_category_name": "Code Signing",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": [
+        {
+          "framework": "MITRE ATT&CK",
+          "relationship": "mitigation-alignment",
+          "id": "M1045",
+          "url": "https://attack.mitre.org/mitigations/M1045/"
+        }
+      ]
+    },
+    "source_derived": {
+      "summary": "Enforce binary and application integrity with digital signature verification to prevent untrusted code from executing. Adversaries can embed malicious code in AI software or models.",
+      "description": "Enforce binary and application integrity with digital signature verification to prevent untrusted code from executing. Adversaries can embed malicious code in AI software or models. Developers should also cryptographically sign SBOM and AIBOM components that track model or data provenance. Enforcement of code signing can prevent the compromise of the AI supply chain and prevent execution of malicious code.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0011.000",
+          "use": "Prevent execution of ML artifacts that are not properly signed."
+        },
+        {
+          "technique_id": "AML.T0010.001",
+          "use": "Enforce properly signed drivers and ML software frameworks."
+        },
+        {
+          "technique_id": "AML.T0010.003",
+          "use": "Enforce properly signed model files."
+        },
+        {
+          "technique_id": "AML.T0018",
+          "use": "Code signing provides a guarantee that the model has not been manipulated after signing took place."
+        },
+        {
+          "technique_id": "AML.T0018.000",
+          "use": "Code signing provides a guarantee that the model has not been manipulated after signing took place."
+        },
+        {
+          "technique_id": "AML.T0018.001",
+          "use": "Code signing provides a guarantee that the model has not been manipulated after signing took place."
+        },
+        {
+          "technique_id": "AML.T0018.002",
+          "use": "Code signing provides a guarantee that the model has not been manipulated after signing took place."
+        },
+        {
+          "technique_id": "AML.T0011.001",
+          "use": "Code signing provides a guarantee that the software package has not been manipulated after signing took place."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0014",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0014"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0014",
+      "mitigation_name": "Verify AI Artifacts",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "ML Model Engineering"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0014",
+      "source_category_name": "Verify AI Artifacts",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Verify the cryptographic checksum of all AI artifacts to verify that the file was not modified by an attacker.",
+      "description": "Verify the cryptographic checksum of all AI artifacts to verify that the file was not modified by an attacker.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0019",
+          "use": "Determine validity of published data in order to avoid using poisoned data that introduces vulnerabilities."
+        },
+        {
+          "technique_id": "AML.T0011.000",
+          "use": "Introduce proper checking of signatures to ensure that unsafe AI artifacts will not be executed in the system."
+        },
+        {
+          "technique_id": "AML.T0010",
+          "use": "Introduce proper checking of signatures to ensure that unsafe AI artifacts will not be introduced to the system."
+        },
+        {
+          "technique_id": "AML.T0010.002",
+          "use": "Introduce proper checking of signatures to ensure that unsafe AI data will not be introduced to the system."
+        },
+        {
+          "technique_id": "AML.T0002.001",
+          "use": "Introduce proper checking of signatures to ensure that unsafe AI models will not be introduced to the system."
+        },
+        {
+          "technique_id": "AML.T0011",
+          "use": "Introduce proper checking of signatures to ensure that unsafe AI artifacts will not be executed in the system."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "ML Model Engineering"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0015",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0015"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0015",
+      "mitigation_name": "Adversarial Input Detection",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "Data Preparation",
+        "ML Model Engineering",
+        "ML Model Evaluation",
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0015",
+      "source_category_name": "Adversarial Input Detection",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Detect and block adversarial inputs or atypical queries that deviate from known benign behavior, exhibit behavior patterns observed in previous attacks or that come from potentially malicious IPs.",
+      "description": "Detect and block adversarial inputs or atypical queries that deviate from known benign behavior, exhibit behavior patterns observed in previous attacks or that come from potentially malicious IPs.\nIncorporate adversarial detection algorithms into the AI system prior to the AI model.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0015",
+          "use": "Prevent an attacker from introducing adversarial data into the system."
+        },
+        {
+          "technique_id": "AML.T0043.001",
+          "use": "Monitor queries and query patterns to the target model, block access if suspicious queries are detected."
+        },
+        {
+          "technique_id": "AML.T0029",
+          "use": "Assess queries before inference call or enforce timeout policy for queries which consume excessive resources."
+        },
+        {
+          "technique_id": "AML.T0031",
+          "use": "Incorporate adversarial input detection into the pipeline before inputs reach the model."
+        },
+        {
+          "technique_id": "AML.T0043",
+          "use": "Incorporate adversarial input detection to block malicious inputs at inference time."
+        },
+        {
+          "technique_id": "AML.T0043.000",
+          "use": "Incorporate adversarial input detection to block malicious inputs at inference time."
+        },
+        {
+          "technique_id": "AML.T0043.002",
+          "use": "Incorporate adversarial input detection to block malicious inputs at inference time."
+        },
+        {
+          "technique_id": "AML.T0043.004",
+          "use": "Incorporate adversarial input detection to block malicious inputs at inference time."
+        },
+        {
+          "technique_id": "AML.T0043.003",
+          "use": "Incorporate adversarial input detection to block malicious inputs at inference time."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Data Preparation",
+        "ML Model Engineering",
+        "ML Model Evaluation",
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0016",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0016"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0016",
+      "mitigation_name": "Vulnerability Scanning",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering",
+        "Data Preparation"
+      ],
+      "attck_reference": {
+        "id": "M1016",
+        "url": "https://attack.mitre.org/mitigations/M1016/"
+      },
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0016",
+      "source_category_name": "Vulnerability Scanning",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": [
+        {
+          "framework": "MITRE ATT&CK",
+          "relationship": "mitigation-alignment",
+          "id": "M1016",
+          "url": "https://attack.mitre.org/mitigations/M1016/"
+        }
+      ]
+    },
+    "source_derived": {
+      "summary": "Vulnerability scanning is used to find potentially exploitable software vulnerabilities to remediate them.",
+      "description": "Vulnerability scanning is used to find potentially exploitable software vulnerabilities to remediate them.\n\nFile formats such as pickle files that are commonly used to store AI models can contain exploits that allow for arbitrary code execution.\nThese files should be scanned for potentially unsafe calls, which could be used to execute code, create new processes, or establish networking capabilities.\nAdversaries may embed malicious code in model corrupt model files, so scanners should be capable of working with models that cannot be fully de-serialized.\nModel artifacts, downstream products produced by models, and external software dependencies should be scanned for known vulnerabilities.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0011.000",
+          "use": "Vulnerability scanning can help identify malicious AI artifacts, such as models or data, and prevent user execution."
+        },
+        {
+          "technique_id": "AML.T0011.001",
+          "use": "Vulnerability scanning can help identify malicious packages and prevent user execution."
+        },
+        {
+          "technique_id": "AML.T0011",
+          "use": "Vulnerability scanning can help identify malicious binaries and prevent user execution."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering",
+        "Data Preparation"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0017",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0017"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0017",
+      "mitigation_name": "AI Model Distribution Methods",
+      "object_type": "mitigation",
+      "categories": [
+        "Policy"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2023-04-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0017",
+      "source_category_name": "AI Model Distribution Methods",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Deploying AI models to edge devices can increase the attack surface of the system.",
+      "description": "Deploying AI models to edge devices can increase the attack surface of the system.\nConsider serving models in the cloud to reduce the level of access the adversary has to the model.\nAlso consider computing features in the cloud to prevent gray-box attacks, where an adversary has access to the model preprocessing methods.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0044",
+          "use": "Not distributing the model in software to edge devices, can limit an adversary's ability to gain full access to the model."
+        },
+        {
+          "technique_id": "AML.T0043.000",
+          "use": "With full access to the model, an adversary could perform white-box attacks."
+        },
+        {
+          "technique_id": "AML.T0010.003",
+          "use": "An adversary could repackage the application with a malicious version of the model."
+        },
+        {
+          "technique_id": "AML.T0048.004",
+          "use": "Avoiding  the deployment of models to edge devices reduces an adversary's potential access to models or AI artifacts."
+        },
+        {
+          "technique_id": "AML.T0035",
+          "use": "Avoiding the deployment of models to edge devices reduces the attack surface and can prevent adversary artifact collection."
+        },
+        {
+          "technique_id": "AML.T0063",
+          "use": "Avoiding the deployment of models to edge devices reduces an adversary's ability to collect sensitive information about the model outputs."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "categories": [
+        "Policy"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-policy"
+      ],
+      "control_family": [
+        "policy"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0018",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0018"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0018",
+      "mitigation_name": "User Training",
+      "object_type": "mitigation",
+      "categories": [
+        "Policy"
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "ML Model Engineering",
+        "ML Model Evaluation",
+        "Deployment",
+        "Monitoring and Maintenance",
+        {
+          "id": "AML.T0052.001",
+          "use": "Train users on deepfake threats, including how to recognize synthetic voice, video, and text. Recommend verification through independent channels (e.g. known call-back number) before processing sensitive requests or providing sensitive information via voice or video calls."
+        }
+      ],
+      "attck_reference": {
+        "id": "M1017",
+        "url": "https://attack.mitre.org/mitigations/M1017/"
+      },
+      "created_date": "2023-04-12",
+      "modified_date": "2026-04-22"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0018",
+      "source_category_name": "User Training",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": [
+        {
+          "framework": "MITRE ATT&CK",
+          "relationship": "mitigation-alignment",
+          "id": "M1017",
+          "url": "https://attack.mitre.org/mitigations/M1017/"
+        }
+      ]
+    },
+    "source_derived": {
+      "summary": "Educate AI model developers to on AI supply chain risks and potentially malicious AI artifacts.",
+      "description": "Educate AI model developers to on AI supply chain risks and potentially malicious AI artifacts.\nEducate users on how to identify deepfakes and phishing attempts.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0011",
+          "use": "Training users to be able to identify attempts at manipulation will make them less susceptible to performing techniques that cause the execution of malicious code."
+        },
+        {
+          "technique_id": "AML.T0011.000",
+          "use": "Train users to identify attempts of manipulation to prevent them from running unsafe code which when executed could develop unsafe artifacts. These artifacts may have a detrimental effect on the system."
+        },
+        {
+          "technique_id": "AML.T0052",
+          "use": "Train users to identify phishing attempts by an adversary to reduce the risk of successful spearphishing, social engineering, and other techniques that involve user interaction."
+        },
+        {
+          "technique_id": "AML.T0052.000",
+          "use": "Train users to identify phishing attempts and understand that AI can be used to generate targeted and convincing messages."
+        },
+        {
+          "technique_id": "AML.T0011.001",
+          "use": "Train users to identify attempts of manipulation to prevent them from running unsafe code from external packages."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "ML Model Engineering",
+        "ML Model Evaluation",
+        "Deployment",
+        "Monitoring and Maintenance",
+        {
+          "id": "AML.T0052.001",
+          "use": "Train users on deepfake threats, including how to recognize synthetic voice, video, and text. Recommend verification through independent channels (e.g. known call-back number) before processing sensitive requests or providing sensitive information via voice or video calls."
+        }
+      ],
+      "categories": [
+        "Policy"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-policy"
+      ],
+      "control_family": [
+        "policy"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0019",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0019"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0019",
+      "mitigation_name": "Control Access to AI Models and Data in Production",
+      "object_type": "mitigation",
+      "categories": [
+        "Policy"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "attck_reference": null,
+      "created_date": "2024-01-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0019",
+      "source_category_name": "Control Access to AI Models and Data in Production",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Require users to verify their identities before accessing a production model.",
+      "description": "Require users to verify their identities before accessing a production model.\nRequire authentication for API endpoints and monitor production model queries to ensure compliance with usage policies and to prevent model misuse.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0040",
+          "use": "Adversaries can use unrestricted API access to gain information about a production system, stage attacks, and introduce malicious data to the system."
+        },
+        {
+          "technique_id": "AML.T0024",
+          "use": "Adversaries can use unrestricted API access to build a proxy training dataset and reveal private information."
+        },
+        {
+          "technique_id": "AML.T0034",
+          "use": "Access controls can limit API access and prevent cost harvesting."
+        },
+        {
+          "technique_id": "AML.T0043",
+          "use": "Access controls on model APIs can restricts an adversary's access required to generate adversarial data."
+        },
+        {
+          "technique_id": "AML.T0043.001",
+          "use": "Access controls on model APIs can deny adversaries the access required for black-box optimization methods."
+        },
+        {
+          "technique_id": "AML.T0005",
+          "use": "Access controls on models APIs can reduce an adversary's ability to produce an accurate proxy model."
+        },
+        {
+          "technique_id": "AML.T0029",
+          "use": "Access controls on model APIs can prevent an adversary from excessively querying and disabling the system."
+        },
+        {
+          "technique_id": "AML.T0051",
+          "use": "Use access controls in production to prevent adversaries from injecting malicious prompts."
+        },
+        {
+          "technique_id": "AML.T0046",
+          "use": "Authentication on production models can help prevent anonymous chaff data spam."
+        },
+        {
+          "technique_id": "AML.T0042",
+          "use": "Use access controls in production to prevent adversary's ability to verify attack efficacy."
+        },
+        {
+          "technique_id": "AML.T0063",
+          "use": "Controlling access to the model in production can help prevent adversaries from inferring information from the model outputs."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "categories": [
+        "Policy"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-policy"
+      ],
+      "control_family": [
+        "policy"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0020",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0020"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0020",
+      "mitigation_name": "Generative AI Guardrails",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering",
+        "ML Model Evaluation",
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-03-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0020",
+      "source_category_name": "Generative AI Guardrails",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Guardrails are safety controls that are placed between a generative AI model and the output shared with the user to prevent undesired inputs and outputs.",
+      "description": "Guardrails are safety controls that are placed between a generative AI model and the output shared with the user to prevent undesired inputs and outputs.\nGuardrails can take the form of validators such as filters, rule-based logic, or regular expressions, as well as AI-based approaches, such as classifiers and utilizing LLMs, or named entity recognition (NER) to evaluate the safety of the prompt or response. Domain specific methods can be employed to reduce risks in a variety of areas such as etiquette, brand damage, jailbreaking, false information, code exploits, SQL injections, and data leakage.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0054",
+          "use": "Guardrails can prevent harmful inputs that can lead to a jailbreak."
+        },
+        {
+          "technique_id": "AML.T0056",
+          "use": "Guardrails can prevent harmful inputs that can lead to meta prompt extraction."
+        },
+        {
+          "technique_id": "AML.T0053",
+          "use": "Guardrails can prevent harmful inputs that can lead to plugin compromise, and they can detect PII in model outputs."
+        },
+        {
+          "technique_id": "AML.T0051",
+          "use": "Guardrails can prevent harmful inputs that can lead to prompt injection."
+        },
+        {
+          "technique_id": "AML.T0057",
+          "use": "Guardrails can detect sensitive data and PII in model outputs."
+        },
+        {
+          "technique_id": "AML.T0010",
+          "use": "Guardrails can detect harmful code in model outputs."
+        },
+        {
+          "technique_id": "AML.T0061",
+          "use": "Guardrails can help prevent replication attacks in model inputs and outputs."
+        },
+        {
+          "technique_id": "AML.T0062",
+          "use": "Guardrails can help block hallucinated content that appears in model output."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering",
+        "ML Model Evaluation",
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0021",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0021"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0021",
+      "mitigation_name": "Generative AI Guidelines",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering",
+        "ML Model Evaluation",
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-03-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0021",
+      "source_category_name": "Generative AI Guidelines",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Guidelines are safety controls that are placed between user-provided input and a generative AI model to help direct the model to produce desired outputs and prevent undesired outputs.",
+      "description": "Guidelines are safety controls that are placed between user-provided input and a generative AI model to help direct the model to produce desired outputs and prevent undesired outputs.\n\nGuidelines can be implemented as instructions appended to all user prompts or as part of the instructions in the system prompt. They can define the goal(s), role, and voice of the system, as well as outline safety and security parameters.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0054",
+          "use": "Model guidelines can instruct the model to refuse a response to unsafe inputs."
+        },
+        {
+          "technique_id": "AML.T0056",
+          "use": "Model guidelines can instruct the model to refuse a response to unsafe inputs."
+        },
+        {
+          "technique_id": "AML.T0053",
+          "use": "Model guidelines can instruct the model to refuse a response to unsafe inputs."
+        },
+        {
+          "technique_id": "AML.T0051",
+          "use": "Model guidelines can instruct the model to refuse a response to unsafe inputs."
+        },
+        {
+          "technique_id": "AML.T0057",
+          "use": "Model guidelines can instruct the model to refuse a response to unsafe inputs."
+        },
+        {
+          "technique_id": "AML.T0061",
+          "use": "Guidelines can help instruct the model to produce more secure output, preventing the model from generating self-replicating outputs."
+        },
+        {
+          "technique_id": "AML.T0062",
+          "use": "Guidelines can instruct the model to avoid producing hallucinated content."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering",
+        "ML Model Evaluation",
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0022",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0022"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0022",
+      "mitigation_name": "Generative AI Model Alignment",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering",
+        "ML Model Evaluation",
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-03-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0022",
+      "source_category_name": "Generative AI Model Alignment",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "When training or fine-tuning a generative AI model it is important to utilize techniques that improve model alignment with safety, security, and content policies.",
+      "description": "When training or fine-tuning a generative AI model it is important to utilize techniques that improve model alignment with safety, security, and content policies.\n\nThe fine-tuning process can potentially remove built-in safety mechanisms in a generative AI model, but utilizing techniques such as Supervised Fine-Tuning, Reinforcement Learning from Human Feedback or AI Feedback, and Targeted Safety Context Distillation can improve the safety and alignment of the model.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0054",
+          "use": "Model alignment can improve the parametric safety of a model by guiding it away from unsafe prompts and responses."
+        },
+        {
+          "technique_id": "AML.T0056",
+          "use": "Model alignment can improve the parametric safety of a model by guiding it away from unsafe prompts and responses."
+        },
+        {
+          "technique_id": "AML.T0053",
+          "use": "Model alignment can improve the parametric safety of a model by guiding it away from unsafe prompts and responses."
+        },
+        {
+          "technique_id": "AML.T0051",
+          "use": "Model alignment can improve the parametric safety of a model by guiding it away from unsafe prompts and responses."
+        },
+        {
+          "technique_id": "AML.T0057",
+          "use": "Model alignment can improve the parametric safety of a model by guiding it away from unsafe prompts and responses."
+        },
+        {
+          "technique_id": "AML.T0061",
+          "use": "Model alignment can increase the security of models to self replicating prompt attacks."
+        },
+        {
+          "technique_id": "AML.T0062",
+          "use": "Model alignment can help steer the model away from hallucinated content."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering",
+        "ML Model Evaluation",
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0023",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0023"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0023",
+      "mitigation_name": "AI Bill of Materials",
+      "object_type": "mitigation",
+      "categories": [
+        "Policy"
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "ML Model Engineering"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-03-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0023",
+      "source_category_name": "AI Bill of Materials",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "An AI Bill of Materials (AI BOM) contains a full listing of artifacts and resources that were used in building the AI. The AI BOM can help mitigate supply chain risks and enable rapid response to reported vulnerabilities.",
+      "description": "An AI Bill of Materials (AI BOM) contains a full listing of artifacts and resources that were used in building the AI. The AI BOM can help mitigate supply chain risks and enable rapid response to reported vulnerabilities.\n\nThis can include maintaining dataset provenance, i.e. a detailed history of datasets used for AI applications. The history can include information about the dataset source as well as well as a complete record of any modifications.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0011.000",
+          "use": "An AI BOM can help users identify untrustworthy model artifacts."
+        },
+        {
+          "technique_id": "AML.T0019",
+          "use": "An AI BOM can help users identify untrustworthy model artifacts."
+        },
+        {
+          "technique_id": "AML.T0020",
+          "use": "An AI BOM can help users identify untrustworthy model artifacts."
+        },
+        {
+          "technique_id": "AML.T0058",
+          "use": "An AI BOM can help users identify untrustworthy model artifacts."
+        },
+        {
+          "technique_id": "AML.T0011.001",
+          "use": "An AI BOM can help users identify untrustworthy software dependencies."
+        },
+        {
+          "technique_id": "AML.T0011",
+          "use": "An AI BOM can help users identify untrustworthy binaries."
+        },
+        {
+          "technique_id": "AML.T0010",
+          "use": "An AI BOM can help users identify untrustworthy components of their AI supply chain."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "ML Model Engineering"
+      ],
+      "categories": [
+        "Policy"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-policy"
+      ],
+      "control_family": [
+        "policy"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0024",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0024"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0024",
+      "mitigation_name": "AI Telemetry Logging",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-03-12",
+      "modified_date": "2026-03-19"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0024",
+      "source_category_name": "AI Telemetry Logging",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Implement logging of inputs and outputs of deployed AI models. When deploying AI agents, implement logging of the intermediate steps of agentic actions and decisions, data access and tool use, installation commands, and identity of the agent.",
+      "description": "Implement logging of inputs and outputs of deployed AI models. When deploying AI agents, implement logging of the intermediate steps of agentic actions and decisions, data access and tool use, installation commands, and identity of the agent. Monitoring logs can help to detect security threats and mitigate impacts.\n\nAdditionally, having logging enabled can discourage adversaries who want to remain undetected from utilizing AI resources.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0024",
+          "use": "Telemetry logging can help identify if sensitive data has been exfiltrated."
+        },
+        {
+          "technique_id": "AML.T0024.000",
+          "use": "Telemetry logging can help identify if sensitive data has been exfiltrated."
+        },
+        {
+          "technique_id": "AML.T0024.001",
+          "use": "Telemetry logging can help identify if sensitive data has been exfiltrated."
+        },
+        {
+          "technique_id": "AML.T0024.002",
+          "use": "Telemetry logging can help identify if sensitive data has been exfiltrated."
+        },
+        {
+          "technique_id": "AML.T0005.001",
+          "use": "Telemetry logging can help identify if a proxy training dataset has been exfiltrated."
+        },
+        {
+          "technique_id": "AML.T0040",
+          "use": "Telemetry logging can help audit API usage of the model."
+        },
+        {
+          "technique_id": "AML.T0047",
+          "use": "Telemetry logging can help identify if sensitive model information has been sent to an attacker."
+        },
+        {
+          "technique_id": "AML.T0051",
+          "use": "Telemetry logging can help identify if unsafe prompts have been submitted to the LLM."
+        },
+        {
+          "technique_id": "AML.T0051.000",
+          "use": "Telemetry logging can help identify if unsafe prompts have been submitted to the LLM."
+        },
+        {
+          "technique_id": "AML.T0051.001",
+          "use": "Telemetry logging can help identify if unsafe prompts have been submitted to the LLM."
+        },
+        {
+          "technique_id": "AML.T0051.002",
+          "use": "Telemetry logging can help identify if unsafe prompts have been submitted to the LLM."
+        },
+        {
+          "technique_id": "AML.T0053",
+          "use": "Log AI agent tool invocations to detect malicious calls."
+        },
+        {
+          "technique_id": "AML.T0086",
+          "use": "Log AI agent tool invocations to detect malicious calls."
+        },
+        {
+          "technique_id": "AML.T0101",
+          "use": "Log AI agent tool invocations to detect malicious calls."
+        },
+        {
+          "technique_id": "AML.T0085",
+          "use": "Log requests to AI services to detect malicious queries for data."
+        },
+        {
+          "technique_id": "AML.T0085.000",
+          "use": "Log requests to AI services to detect malicious queries for data."
+        },
+        {
+          "technique_id": "AML.T0085.001",
+          "use": "Log requests to AI services to detect malicious queries for data."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0025",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0025"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0025",
+      "mitigation_name": "Maintain AI Dataset Provenance",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "Data Preparation",
+        "Business and Data Understanding"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-03-12",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0025",
+      "source_category_name": "Maintain AI Dataset Provenance",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Maintain a detailed history of datasets used for AI applications. The history should include information about the dataset's source as well as a complete record of any modifications.",
+      "description": "Maintain a detailed history of datasets used for AI applications. The history should include information about the dataset's source as well as a complete record of any modifications.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0010.002",
+          "use": "Dataset provenance can protect against supply chain compromise of data."
+        },
+        {
+          "technique_id": "AML.T0020",
+          "use": "Dataset provenance can protect against poisoning of training data"
+        },
+        {
+          "technique_id": "AML.T0018.000",
+          "use": "Dataset provenance can protect against poisoning of models."
+        },
+        {
+          "technique_id": "AML.T0019",
+          "use": "Maintaining a detailed history of datasets can help identify use of poisoned datasets from public sources."
+        },
+        {
+          "technique_id": "AML.T0059",
+          "use": "Maintaining dataset provenance can help identify adverse changes to the data."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Data Preparation",
+        "Business and Data Understanding"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0026",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0026"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0026",
+      "mitigation_name": "Privileged AI Agent Permissions Configuration",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-10-29",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0026",
+      "source_category_name": "Privileged AI Agent Permissions Configuration",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "AI agents may be granted elevated privileges above that of a normal user to enable desired workflows.",
+      "description": "AI agents may be granted elevated privileges above that of a normal user to enable desired workflows. When deploying a privileged AI agent, or an agent that interacts with multiple users, it is important to implement robust policies and controls on permissions of the privileged agent. These controls include Role-Based Access Controls (RBAC), Attribute-Based Access Controls (ABAC), and the principle of least privilege so that the agent is only granted the necessary permissions to access tools and resources required to accomplish its designated task(s).",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0086",
+          "use": "Configuring privileged AI agents with proper access controls for tool use can limit an adversary's ability to abuse tool invocations if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0053",
+          "use": "Configuring privileged AI agents with proper access controls for tool use can limit an adversary's ability to abuse tool invocations if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0085",
+          "use": "Configuring privileged AI agents with proper access controls can limit an adversary's ability to collect data from AI services if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0085.000",
+          "use": "Configuring privileged AI agents with proper access controls can limit an adversary's ability to collect data from RAG Databases if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0085.001",
+          "use": "Configuring privileged AI agents with proper access controls can limit an adversary's ability to collect data from agent tool invocation if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0082",
+          "use": "Configuring privileged AI agents with proper access controls can limit an adversary's ability to harvest credentials from RAG Databases if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0101",
+          "use": "Configuring privileged AI agents with proper access controls for tool use can limit an adversary's ability to abuse tool invocations if the agent is compromised."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0027",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0027"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0027",
+      "mitigation_name": "Single-User AI Agent Permissions Configuration",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-10-29",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0027",
+      "source_category_name": "Single-User AI Agent Permissions Configuration",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "When deploying an AI agent that acts as a representative of a user and performs actions on their behalf, it is important to implement robust policies and controls on permissions and lifecycle management of the agent.",
+      "description": "When deploying an AI agent that acts as a representative of a user and performs actions on their behalf, it is important to implement robust policies and controls on permissions and lifecycle management of the agent. Lifecycle management involves establishing identity, protocols for access management, and decommissioning of the agent when its role is no longer needed. Controls should also include the principle of least privilege and delegated access from the user account. When acting as a representative of a user, the AI agent should not be granted permissions that the user would not be granted within the system or organization.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0086",
+          "use": "Configuring AI agents with permissions that are inherited from the user for tool use can limit an adversary's ability to abuse tool invocations if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0053",
+          "use": "Configuring AI agents with permissions that are inherited from the user for tool use can limit an adversary's ability to abuse tool invocations if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0085",
+          "use": "Configuring AI agents with permissions that are inherited from the user can limit an adversary's ability to collect data from AI services if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0085.000",
+          "use": "Configuring AI agents with permissions that are inherited from the user can limit an adversary's ability to collect data from RAG Databases if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0085.001",
+          "use": "Configuring AI agents with permissions that are inherited from the user can limit an adversary's ability to collect data from agent tool invocation if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0082",
+          "use": "Configuring AI agents with permissions that are inherited from the user can limit an adversary's ability to harvest credentials from RAG Databases if the agent is compromised."
+        },
+        {
+          "technique_id": "AML.T0101",
+          "use": "Configuring AI agents with permissions that are inherited from the user for tool use can limit an adversary's ability to abuse tool invocations if the agent is compromised."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0028",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0028"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0028",
+      "mitigation_name": "AI Agent Tools Permissions Configuration",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-10-29",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0028",
+      "source_category_name": "AI Agent Tools Permissions Configuration",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "When deploying tools that will be shared across multiple AI agents, it is important to implement robust policies and controls on permissions for the tools.",
+      "description": "When deploying tools that will be shared across multiple AI agents, it is important to implement robust policies and controls on permissions for the tools. These controls include applying the principle of least privilege along with delegated access, where the tools receive the permissions, identities, and restrictions of the AI agent calling them. These configurations may be implemented either in MCP servers which connect the agents to the tools calling them or, in more complex cases, directly in the configuration files of the tool.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0053",
+          "use": "Configuring AI Agent tools with access controls inherited from the user or the AI Agent invoking the tool can limit an adversary's capabilities within a system, including their ability to abuse tool invocations and access sensitive data."
+        },
+        {
+          "technique_id": "AML.T0085",
+          "use": "Configuring AI Agent tools with access controls inherited from the user or the AI Agent invoking the tool can limit adversary's access to sensitive data."
+        },
+        {
+          "technique_id": "AML.T0085.001",
+          "use": "Configuring AI Agent tools with access controls that are inherited from the user or the AI Agent invoking the tool can limit adversary's access to sensitive data."
+        },
+        {
+          "technique_id": "AML.T0101",
+          "use": "Configuring AI Agent tools with access controls inherited from the user or the AI Agent invoking the tool can limit an adversary's capabilities within a system, including their ability to abuse tool invocations to destroy data."
+        },
+        {
+          "technique_id": "AML.T0086",
+          "use": "Configuring AI Agent tools with access controls inherited from the user or the AI Agent invoking the tool can limit an adversary's capabilities within a system, including their ability to abuse tool invocations and exfiltrate sensitive data."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0029",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0029"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0029",
+      "mitigation_name": "Human In-the-Loop for AI Agent Actions",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-10-29",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0029",
+      "source_category_name": "Human In-the-Loop for AI Agent Actions",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Systems should require the user or another human stakeholder to approve AI agent actions before the agent takes them. The human approver may be technical staff or business unit SMEs depending on the use case.",
+      "description": "Systems should require the user or another human stakeholder to approve AI agent actions before the agent takes them. The human approver may be technical staff or business unit SMEs depending on the use case. Separate tools, such as dedicated audit agents, may assist human approval, but final adjudication should be conducted by a human decision-maker. \n\nThe security benefits from Human In-the-Loop policies may be at odds with operational overhead costs of additional approvals. To ease this, Human In-the-Loop policies should follow the degree of consequence of the task at hand. Minor, repetitive tasks performed by agents accessing basic tools may only require minimal human oversight, while agents employed in systems with significant consequences may necessitate approval from multiple stakeholders diversified across multiple organizations.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0086",
+          "use": "Requiring user confirmation of AI agent tool invocations can prevent the automatic execution of tools by an adversary."
+        },
+        {
+          "technique_id": "AML.T0053",
+          "use": "Requiring user confirmation of AI agent tool invocations can prevent the automatic execution of tools by an adversary."
+        },
+        {
+          "technique_id": "AML.T0101",
+          "use": "Requiring user confirmation of AI agent tool invocations can prevent the automatic execution of tools by an adversary."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0030",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0030"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0030",
+      "mitigation_name": "Restrict AI Agent Tool Invocation on Untrusted Data",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-10-29",
+      "modified_date": "2025-12-23"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0030",
+      "source_category_name": "Restrict AI Agent Tool Invocation on Untrusted Data",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Untrusted data can contain prompt injections that invoke an AI agent's tools, potentially causing confidentiality, integrity or availability violations. It is recommended that tool invocation be restricted or limited when untrusted data enters the LLM's context.",
+      "description": "Untrusted data can contain prompt injections that invoke an AI agent's tools, potentially causing confidentiality, integrity or availability violations. It is recommended that tool invocation be restricted or limited when untrusted data enters the LLM's context.\n\nThe degree to which tool invocation is restricted may depend on the potential consequences of the action. Consider blocking the automatic invocation of tools or requiring user confirmation once untrusted data enters the LLM's context. For high consequence actions, consider always requiring user confirmation.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0053",
+          "use": "Restricting the automatic tool use when untrusted data is present can prevent adversaries from invoking tools via prompt injections."
+        },
+        {
+          "technique_id": "AML.T0086",
+          "use": "Restricting the automatic tool use when untrusted data is present can prevent adversaries from invoking tools via prompt injections."
+        },
+        {
+          "technique_id": "AML.T0101",
+          "use": "Restricting the automatic tool use when untrusted data is present can prevent adversaries from invoking tools via prompt injections."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0031",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0031"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0031",
+      "mitigation_name": "Memory Hardening",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering",
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-10-29",
+      "modified_date": "2025-12-20"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0031",
+      "source_category_name": "Memory Hardening",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Memory Hardening involves developing trust boundaries and secure processes for how an AI agent stores and accesses memory and context.",
+      "description": "Memory Hardening involves developing trust boundaries and secure processes for how an AI agent stores and accesses memory and context. This may be implemented using a combination of strategies including restricting an agent's ability to store memories by requiring external authentication and validation for memory updates, performing semantic integrity checks on retrieved memories before agents execute actions, and implementing controls for monitoring of memory and remediation processes for poisoned memory.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0080",
+          "use": "Memory hardening can help protect LLM memory from manipulation and prevent poisoned memories from executing."
+        },
+        {
+          "technique_id": "AML.T0080.000",
+          "use": "Memory hardening can help protect LLM memory from manipulation and prevent poisoned memories from executing."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "ML Model Engineering",
+        "Deployment",
+        "Monitoring and Maintenance"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0032",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0032"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0032",
+      "mitigation_name": "Segmentation of AI Agent Components",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment",
+        "Business and Data Understanding"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-11-25",
+      "modified_date": "2026-03-19"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0032",
+      "source_category_name": "Segmentation of AI Agent Components",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Define security boundaries around agentic tools and data sources with methods such as API access, container isolation, code execution sandboxing, and rate limiting of tool invocation.",
+      "description": "Define security boundaries around agentic tools and data sources with methods such as API access, container isolation, code execution sandboxing, and rate limiting of tool invocation. When sandboxing, limit resource and network access and build the container or virtual machine from a clean base image before each run. This restricts untrusted processes or potential compromises from spreading throughout the system.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0053",
+          "use": "Segmentation can prevent adversaries from utilizing tools in an agentic workflow to perform unsafe actions that affect other components."
+        },
+        {
+          "technique_id": "AML.T0086",
+          "use": "Segmentation can prevent adversaries from utilizing tools in an agentic workflow to compromise sensitive data sources."
+        },
+        {
+          "technique_id": "AML.T0098",
+          "use": "Segmentation can prevent adversaries from utilizing tools in an agentic workflow to harvest credentials."
+        },
+        {
+          "technique_id": "AML.T0085",
+          "use": "Segmentation can prevent adversaries from utilizing tools in an agentic workflow to collect sensitive data from AI services."
+        },
+        {
+          "technique_id": "AML.T0085.000",
+          "use": "Segmentation can prevent adversaries from utilizing tools in an agentic workflow to collect sensitive data from RAG databases."
+        },
+        {
+          "technique_id": "AML.T0085.001",
+          "use": "Segmentation can prevent adversaries from utilizing tools in an agentic workflow to collect sensitive data."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment",
+        "Business and Data Understanding"
+      ],
+      "categories": [
+        "Technical - Cyber"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-cyber"
+      ],
+      "control_family": [
+        "technical-cyber"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0033",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0033"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0033",
+      "mitigation_name": "Input and Output Validation for AI Agent Components",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "Deployment"
+      ],
+      "attck_reference": null,
+      "created_date": "2025-11-25",
+      "modified_date": "2025-12-18"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0033",
+      "source_category_name": "Input and Output Validation for AI Agent Components",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Implement validation on inputs and outputs for the tools and data sources used by AI agents.",
+      "description": "Implement validation on inputs and outputs for the tools and data sources used by AI agents. Validation includes enforcing a common data format, schema validation, checks for sensitive or prohibited information leakage, and data sanitization to remove potential injections or unsafe code. Input and output validation can help prevent compromises from spreading in AI-enabled systems and can help secure the workflow when multiple components are chained together. Validation should be performed external to the AI agent.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0053",
+          "use": "Validation can prevent adversaries from utilizing tools in an agentic workflow to generate unsafe output."
+        },
+        {
+          "technique_id": "AML.T0086",
+          "use": "Validation can prevent adversaries from utilizing tools in an agentic workflow to compromise sensitive data sources."
+        },
+        {
+          "technique_id": "AML.T0051",
+          "use": "Validation can prevent adversaries from executing prompt injections that could affect agentic workflows."
+        },
+        {
+          "technique_id": "AML.T0051.000",
+          "use": "Validation can prevent adversaries from executing prompt injections that could affect agentic workflows."
+        },
+        {
+          "technique_id": "AML.T0051.001",
+          "use": "Validation can prevent adversaries from executing prompt injections that could affect agentic workflows."
+        },
+        {
+          "technique_id": "AML.T0051.002",
+          "use": "Validation can prevent adversaries from executing prompt injections that could affect agentic workflows."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Business and Data Understanding",
+        "Data Preparation",
+        "Deployment"
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "AML.M0034",
+    "source": {
+      "document_id": "MITRE-ATLAS",
+      "document_title": "MITRE ATLAS",
+      "publisher": "MITRE",
+      "url": "https://atlas.mitre.org/",
+      "version": "5.6.0",
+      "publication_date": null,
+      "license": "Apache-2.0",
+      "page_start": null,
+      "page_end": null,
+      "section": "mitigation/AML.M0034"
+    },
+    "atlas": {
+      "mitigation_id": "AML.M0034",
+      "mitigation_name": "Deepfake Detection",
+      "object_type": "mitigation",
+      "categories": [
+        "Technical - ML"
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment",
+        "Monitoring and Maintenance",
+        "ML Model Evaluation",
+        "ML Model Engineering",
+        {
+          "id": "AML.T0052.001",
+          "use": "Deploy technical controls to detect and block synthetic audio and video. This includes AI-based analysis tools that examine media for artifacts indicative deepfakes."
+        }
+      ],
+      "attck_reference": null,
+      "created_date": "2025-11-25",
+      "modified_date": "2026-04-22"
+    },
+    "taxonomy": {
+      "source_category_id": "AML.M0034",
+      "source_category_name": "Deepfake Detection",
+      "normalized_category": "ai-security-control",
+      "normalized_domain": [
+        "adversarial-ml",
+        "ai-security"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "Apply deepfake detection algorithms against any untrusted or user-provided data, especially in impactful applications such as biometric verification, to block generated content.",
+      "description": "Apply deepfake detection algorithms against any untrusted or user-provided data, especially in impactful applications such as biometric verification, to block generated content.\n\nDetectors may use a combination of approaches, including:\n-\tAI models trained to differentiate between real and deepfake content.\n-\tIdentifying common inconsistencies in deepfake content, such as unnatural facial movements, audio mismatches, or pixel-level artifacts.\n-\tBiometrics analysis, such blinking, eye movements, and microexpressions.",
+      "addresses_techniques": [
+        {
+          "technique_id": "AML.T0088",
+          "use": "Deepfake detection can be used to identify and block generated content."
+        },
+        {
+          "technique_id": "AML.T0052",
+          "use": "Deepfake detection can be used to identify and block phishing attempts that use generated content."
+        },
+        {
+          "technique_id": "AML.T0052.000",
+          "use": "Deepfake detection can be used to identify and block phishing attempts that use generated content."
+        },
+        {
+          "technique_id": "AML.T0015",
+          "use": "Deepfake detection can be used to identify and block generated content."
+        }
+      ],
+      "ml_lifecycle_stages": [
+        "Deployment",
+        "Monitoring and Maintenance",
+        "ML Model Evaluation",
+        "ML Model Engineering",
+        {
+          "id": "AML.T0052.001",
+          "use": "Deploy technical controls to detect and block synthetic audio and video. This includes AI-based analysis tools that examine media for artifacts indicative deepfakes."
+        }
+      ],
+      "categories": [
+        "Technical - ML"
+      ],
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [
+        "atlas-mitigation",
+        "atlas-category-technical-ml"
+      ],
+      "control_family": [
+        "technical-ml"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  }
+]

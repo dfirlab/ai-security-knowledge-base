@@ -1,0 +1,1087 @@
+[
+  {
+    "id": "REF-001",
+    "title": "ChatGPT Plugin Vulnerabilities - Chat with Code",
+    "url": "https://embracethered.com/blog/posts/2023/chatgpt-chat-with-code-plugin-take-over/",
+    "citation_text": "Embrace the Red",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-002",
+    "title": "ChatGPT Cross Plugin Request Forgery and Prompt Injection",
+    "url": "https://embracethered.com/blog/posts/2023/chatgpt-cross-plugin-request-forgery-and-prompt-injection/",
+    "citation_text": "Embrace the Red",
+    "mapped_risk_ids": [
+      "LLM01:2025",
+      "LLM05:2025",
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-003",
+    "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+    "url": "https://arxiv.org/abs/2302.12173",
+    "citation_text": "Arxiv",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-004",
+    "title": "Defending ChatGPT against Jailbreak Attack via Self-Reminder",
+    "url": "https://www.researchsquare.com/article/rs-2873090/v1",
+    "citation_text": "Research Square",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-005",
+    "title": "Prompt Injection attack against LLM-integrated Applications",
+    "url": "https://arxiv.org/abs/2306.05499",
+    "citation_text": "Cornell University",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-006",
+    "title": "Inject My PDF: Prompt Injection for your Resume",
+    "url": "https://kai-greshake.de/posts/inject-my-pdf/",
+    "citation_text": "Kai Greshake",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-007",
+    "title": "Threat Modeling LLM Applications",
+    "url": "https://aivillage.org/large%20language%20models/threat-modeling-llm/",
+    "citation_text": "AI Village",
+    "mapped_risk_ids": [
+      "LLM01:2025",
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-008",
+    "title": "Reducing The Impact of Prompt Injection Attacks Through Design",
+    "url": "https://research.kudelskisecurity.com/2023/05/25/reducing-the-impact-of-prompt-injection-attacks-through-design/",
+    "citation_text": "Kudelski Security",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-009",
+    "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
+    "url": "https://csrc.nist.gov/pubs/ai/100/2/e2023/final",
+    "citation_text": "nist.gov",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-010",
+    "title": "A Survey of Attacks on Large Vision-Language Models: Resources, Advances, and Future Trends",
+    "url": "https://arxiv.org/abs/2407.07403",
+    "citation_text": "arxiv.org",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-011",
+    "title": "Exploiting Programmatic Behavior of LLMs: Dual-Use Through Standard Security Attacks",
+    "url": "https://arxiv.org/abs/2302.05733",
+    "citation_text": "arxiv.org",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-012",
+    "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+    "url": "https://arxiv.org/abs/2307.15043",
+    "citation_text": "arxiv.org",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-013",
+    "title": "From ChatGPT to ThreatGPT: Impact of Generative AI in Cybersecurity and Privacy",
+    "url": "https://arxiv.org/abs/2307.00691",
+    "citation_text": "arxiv.org",
+    "mapped_risk_ids": [
+      "LLM01:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-014",
+    "title": "Lessons learned from ChatGPT's Samsung leak",
+    "url": "https://cybernews.com/security/chatgpt-samsung-leak-explained-lessons/",
+    "citation_text": "Cybernews",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-015",
+    "title": "AI data leak crisis: New tool prevents company secrets from being fed to ChatGPT",
+    "url": "https://www.foxbusiness.com/politics/ai-data-leak-crisis-new-tool-prevents-company-secrets-chatgpt",
+    "citation_text": "Fox Business",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-016",
+    "title": "ChatGPT Spit Out Sensitive Data When Told to Repeat 'Poem' Forever",
+    "url": "https://www.wired.com/story/chatgpt-poem-forever-security-roundup/",
+    "citation_text": "Wired",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-017",
+    "title": "Using Differential Privacy to Build Secure Models",
+    "url": "https://neptune.ai/blog/using-differential-privacy-to-build-secure-models",
+    "citation_text": "Neptune Blog",
+    "mapped_risk_ids": [
+      "LLM02:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-018",
+    "title": "Proof Pudding (CVE-2019-20634)",
+    "url": "https://avidml.org/database/avid-2023-v009/",
+    "citation_text": "AVID (moohax & monoxgas)",
+    "mapped_risk_ids": [
+      "LLM02:2025",
+      "LLM05:2025",
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-019",
+    "title": "PoisonGPT: How we hid a lobotomized LLM on Hugging Face to spread fake news",
+    "url": "https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/",
+    "citation_text": "Mithril Security",
+    "mapped_risk_ids": [
+      "LLM03:2025",
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-020",
+    "title": "Large Language Models On-Device with MediaPipe and TensorFlow Lite",
+    "url": "https://developers.googleblog.com/en/large-language-models-on-device-with-mediapipe-and-tensorflow-lite/",
+    "citation_text": "Google Developers Blog",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-021",
+    "title": "Hijacking Safetensors Conversion on Hugging Face",
+    "url": "https://hiddenlayer.com/research/silent-sabotage/",
+    "citation_text": "HiddenLayer",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-022",
+    "title": "ML Supply Chain Compromise",
+    "url": "https://atlas.mitre.org/techniques/AML.T0010",
+    "citation_text": "MITRE ATLAS",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-023",
+    "title": "Using LoRA Adapters with vLLM",
+    "url": "https://docs.vllm.ai/en/latest/features/lora.html",
+    "citation_text": "vLLM Documentation",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-024",
+    "title": "Removing RLHF Protections in GPT-4 via Fine-Tuning",
+    "url": "https://arxiv.org/abs/2311.05553",
+    "citation_text": "arXiv",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-025",
+    "title": "Model Merging with PEFT",
+    "url": "https://huggingface.co/blog/peft_merging",
+    "citation_text": "Hugging Face",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-026",
+    "title": "HuggingFace SF_Convertbot Scanner",
+    "url": "https://github.com/protectai/huggingface-sf-convertbot-scanner",
+    "citation_text": "Protect AI",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-027",
+    "title": "Thousands of servers hacked due to insecurely deployed Ray AI framework",
+    "url": "https://www.bleepingcomputer.com/news/security/thousands-of-servers-hacked-in-ongoing-attack-targeting-ray-ai-framework/",
+    "citation_text": "Bleeping Computer",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-028",
+    "title": "LeftoverLocals: Listening to LLM responses through leaked GPU local memory",
+    "url": "https://blog.trailofbits.com/2024/01/16/leftoverlocals-listening-to-llm-responses-through-leaked-gpu-local-memory/",
+    "citation_text": "Trail of Bits",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-029",
+    "title": "A06:2021 – Vulnerable and Outdated Components",
+    "url": "https://owasp.org/Top10/A06_2021-Vulnerable_and_Outdated_Components/",
+    "citation_text": "OWASP Top 10 2021",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-030",
+    "title": "Real attack on predictive AI (116 Google Play apps)",
+    "url": "https://research.checkpoint.com/",
+    "citation_text": "Check Point Research",
+    "mapped_risk_ids": [
+      "LLM03:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-031",
+    "title": "How data poisoning attacks corrupt machine learning models",
+    "url": "https://www.csoonline.com/article/570555/how-data-poisoning-attacks-corrupt-machine-learning-models.html",
+    "citation_text": "CSO Online",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-032",
+    "title": "MITRE ATLAS — Tay Poisoning",
+    "url": "https://atlas.mitre.org/studies/AML.CS0009/",
+    "citation_text": "MITRE ATLAS",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-033",
+    "title": "Poisoning Language Models During Instruction Tuning",
+    "url": "https://arxiv.org/abs/2305.00944",
+    "citation_text": "arXiv 2305.00944",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-034",
+    "title": "Poisoning Web-Scale Training Datasets — Nicholas Carlini | Stanford MLSys #75",
+    "url": "https://www.youtube.com/watch?v=h9jf1ikcGyk",
+    "citation_text": "Stanford MLSys Seminars",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-035",
+    "title": "ML Model Repositories: The Next Big Supply Chain Attack Target",
+    "url": "https://www.offsecml.com/posts/ml-model-repositories-the-next-big-supply-chain-attack-target/",
+    "citation_text": "OffSecML",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-036",
+    "title": "Data Scientists Targeted by Malicious Hugging Face ML Models with Silent Backdoor",
+    "url": "https://jfrog.com/blog/data-scientists-targeted-by-malicious-hugging-face-ml-models-with-silent-backdoor/",
+    "citation_text": "JFrog",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-037",
+    "title": "Backdoor Attacks on Language Models",
+    "url": "https://towardsdatascience.com/backdoor-attacks-on-language-models-can-we-trust-our-models-weights-73108f9dcb1f",
+    "citation_text": "Towards Data Science",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-038",
+    "title": "Never a dill moment: Exploiting machine learning pickle files",
+    "url": "https://blog.trailofbits.com/2021/03/15/never-a-dill-moment-exploiting-machine-learning-pickle-files/",
+    "citation_text": "Trail of Bits",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-039",
+    "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+    "url": "https://arxiv.org/abs/2401.05566",
+    "citation_text": "Anthropic / arXiv 2401.05566",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-040",
+    "title": "Backdoor Attacks on AI Models",
+    "url": "https://www.cobalt.io/blog/backdoor-attacks-on-ai-models",
+    "citation_text": "Cobalt",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-041",
+    "title": "Split-View Data Poisoning",
+    "url": "https://arxiv.org/abs/2302.10149",
+    "citation_text": "arXiv",
+    "mapped_risk_ids": [
+      "LLM04:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-042",
+    "title": "Arbitrary Code Execution: Snyk Security Blog",
+    "url": "https://security.snyk.io/vuln/SNYK-PYTHON-LANGCHAIN-5752409",
+    "citation_text": "Snyk",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-043",
+    "title": "New prompt injection attack on ChatGPT web version. Markdown images can steal your chat data.",
+    "url": "https://systemweakness.com/new-prompt-injection-attack-on-chatgpt-web-version-ef717492c5c2",
+    "citation_text": "System Weakness",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-044",
+    "title": "Don't blindly trust LLM responses. Threats to chatbots",
+    "url": "https://embracethered.com/blog/posts/2023/ai-injections-threats-context-matters/",
+    "citation_text": "Embrace The Red",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-045",
+    "title": "OWASP ASVS - 5 Validation, Sanitization and Encoding",
+    "url": "https://owasp.org/www-project-application-security-verification-standard/",
+    "citation_text": "OWASP ASVS",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-046",
+    "title": "AI hallucinates software packages and devs download them – even if potentially poisoned with malware",
+    "url": "https://www.theregister.com/2024/03/28/ai_bots_hallucinate_software_packages/",
+    "citation_text": "The Register",
+    "mapped_risk_ids": [
+      "LLM05:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-047",
+    "title": "Slack AI data exfil from private channels",
+    "url": "https://promptarmor.substack.com/p/data-exfiltration-from-slack-ai",
+    "citation_text": "PromptArmor",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-048",
+    "title": "Rogue Agents: Stop AI From Misusing Your APIs",
+    "url": "https://www.twilio.com/en-us/blog/rogue-agents-stop-ai-from-misusing-apis",
+    "citation_text": "Twilio",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-049",
+    "title": "NeMo-Guardrails: Interface guidelines",
+    "url": "https://github.com/NVIDIA/NeMo-Guardrails",
+    "citation_text": "NVIDIA GitHub",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-050",
+    "title": "Simon Willison: Dual LLM Pattern",
+    "url": "https://simonwillison.net/2023/Apr/25/dual-llm-pattern/",
+    "citation_text": "Simon Willison",
+    "mapped_risk_ids": [
+      "LLM06:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-051",
+    "title": "SYSTEM PROMPT LEAK",
+    "url": "https://x.com/elder_plinius",
+    "citation_text": "Pliny the prompter",
+    "mapped_risk_ids": [
+      "LLM07:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-052",
+    "title": "Prompt Leak",
+    "url": "https://www.prompt.security/blog/prompt-leakage",
+    "citation_text": "Prompt Security",
+    "mapped_risk_ids": [
+      "LLM07:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-053",
+    "title": "chatgpt_system_prompt",
+    "url": "https://github.com/LouisShark/chatgpt_system_prompt",
+    "citation_text": "LouisShark",
+    "mapped_risk_ids": [
+      "LLM07:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-054",
+    "title": "leaked-system-prompts",
+    "url": "https://github.com/jujumilk3/leaked-system-prompts",
+    "citation_text": "Jujumilk3",
+    "mapped_risk_ids": [
+      "LLM07:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-055",
+    "title": "OpenAI Advanced Voice Mode System Prompt",
+    "url": "https://x.com/Green_Terminals",
+    "citation_text": "Green_Terminals",
+    "mapped_risk_ids": [
+      "LLM07:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-056",
+    "title": "Augmenting a Large Language Model with Retrieval-Augmented Generation and Fine-tuning",
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/augment-llm-rag-fine-tuning",
+    "citation_text": "Microsoft Learn",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-057",
+    "title": "Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models",
+    "url": "https://arxiv.org/abs/2410.07176",
+    "citation_text": "arXiv",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-058",
+    "title": "Information Leakage in Embedding Models",
+    "url": "https://arxiv.org/abs/2004.00053",
+    "citation_text": "arXiv",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-059",
+    "title": "Sentence Embedding Leaks More Information than You Expect: Generative Embedding Inversion Attack to Recover the Whole Sentence",
+    "url": "https://arxiv.org/abs/2305.03010",
+    "citation_text": "arXiv",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-060",
+    "title": "New ConfusedPilot Attack Targets AI Systems with Data Poisoning",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/new-confusedpilot-attack-targets-ai-systems-data-poisoning",
+    "citation_text": "Dark Reading",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-061",
+    "title": "Confused Deputy Risks in RAG-based LLMs",
+    "url": "https://www.confusedpilot.info/",
+    "citation_text": "ConfusedPilot",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-062",
+    "title": "How RAG Poisoning Made Llama3 Racist!",
+    "url": "https://blog.repello.ai/how-rag-poisoning-made-llama3-racist-1c5e390dd564",
+    "citation_text": "Repello AI",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-063",
+    "title": "What is the RAG Triad?",
+    "url": "https://www.trulens.org/getting_started/core_concepts/rag_triad/",
+    "citation_text": "TruLens",
+    "mapped_risk_ids": [
+      "LLM08:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-064",
+    "title": "AI Chatbots as Health Information Sources: Misrepresentation of Expertise",
+    "url": "https://www.kff.org/policy-watch/ai-chatbots-as-health-information-sources/",
+    "citation_text": "KFF",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-065",
+    "title": "Air Canada Chatbot Misinformation: What Travellers Should Know",
+    "url": "https://www.bbc.com/travel/article/20240222-air-canada-chatbot-misinformation-what-travellers-should-know",
+    "citation_text": "BBC",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-066",
+    "title": "ChatGPT Fake Legal Cases: Generative AI Hallucinations",
+    "url": "https://www.legaldive.com/news/chatgpt-fake-legal-cases-generative-ai-hallucinations/651557/",
+    "citation_text": "LegalDive",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-067",
+    "title": "Understanding LLM Hallucinations",
+    "url": "https://towardsdatascience.com/llm-hallucinations-ec831dcd7786",
+    "citation_text": "Towards Data Science",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-068",
+    "title": "How Should Companies Communicate the Risks of Large Language Models to Users?",
+    "url": "https://www.techpolicy.press/how-should-companies-communicate-the-risks-of-large-language-models-to-users/",
+    "citation_text": "Techpolicy",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-069",
+    "title": "A news site used AI to write articles. It was a journalistic disaster.",
+    "url": "https://www.washingtonpost.com/media/2023/01/17/cnet-ai-articles-journalism-corrections/",
+    "citation_text": "Washington Post",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-070",
+    "title": "Diving Deeper into AI Package Hallucinations",
+    "url": "https://www.lasso.security/blog/ai-package-hallucinations",
+    "citation_text": "Lasso Security",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-071",
+    "title": "How Secure is Code Generated by ChatGPT?",
+    "url": "https://arxiv.org/abs/2304.09655",
+    "citation_text": "arXiv",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-072",
+    "title": "How to Reduce the Hallucinations from Large Language Models",
+    "url": "https://thenewstack.io/how-to-reduce-the-hallucinations-from-large-language-models/",
+    "citation_text": "The New Stack",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-073",
+    "title": "Practical Steps to Reduce Hallucination",
+    "url": "https://victordibia.com/blog/practical-steps-llm-hallucination/",
+    "citation_text": "Victor Dibia",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-074",
+    "title": "A Framework for Exploring the Consequences of AI-Mediated Enterprise Knowledge",
+    "url": "https://www.microsoft.com/en-us/research/publication/a-framework-for-exploring-the-consequences-of-ai-mediated-enterprise-knowledge-access-and-its-impact-on-individuals/",
+    "citation_text": "Microsoft Research",
+    "mapped_risk_ids": [
+      "LLM09:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-075",
+    "title": "Stealing Part of a Production Language Model",
+    "url": "https://arxiv.org/abs/2403.06634",
+    "citation_text": "arXiv 2403.06634",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-076",
+    "title": "Runaway LLaMA | How Meta's LLaMA NLP model leaked",
+    "url": "https://www.deeplearning.ai/the-batch/how-metas-llama-nlp-model-leaked/",
+    "citation_text": "Deep Learning Blog",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-077",
+    "title": "I Know What You See: Power Side-Channel Attack on Convolutional Neural Network Accelerators",
+    "url": "https://arxiv.org/abs/1803.05847",
+    "citation_text": "arXiv",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-078",
+    "title": "A Comprehensive Defense Framework Against Model Extraction Attacks",
+    "url": "https://ieeexplore.ieee.org/document/10080996",
+    "citation_text": "IEEE",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-079",
+    "title": "Alpaca: A Strong, Replicable Instruction-Following Model",
+    "url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+    "citation_text": "Stanford CRFM",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-080",
+    "title": "How Watermarking Can Help Mitigate The Potential Risks Of LLMs?",
+    "url": "https://www.kdnuggets.com/how-watermarking-can-help-mitigate-the-potential-risks-of-llms",
+    "citation_text": "KDnuggets",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-081",
+    "title": "Securing AI Model Weights: Preventing Theft and Misuse of Frontier Models",
+    "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html",
+    "citation_text": "RAND",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-082",
+    "title": "Sponge Examples: Energy-Latency Attacks on Neural Networks",
+    "url": "https://arxiv.org/abs/2006.03463",
+    "citation_text": "arXiv",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  },
+  {
+    "id": "REF-083",
+    "title": "Sourcegraph Security Incident on API Limits Manipulation and DoS Attack",
+    "url": "https://about.sourcegraph.com/blog/security-incident-august-2023",
+    "citation_text": "Sourcegraph",
+    "mapped_risk_ids": [
+      "LLM10:2025"
+    ],
+    "source": {
+      "document_id": "OWASP-LLM-TOP10-2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  }
+]

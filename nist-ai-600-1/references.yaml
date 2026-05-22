@@ -1,0 +1,776 @@
+- id: "NIST-AI-600-1-REF-001"
+  title: "The Simple Macroeconomics of AI"
+  authors: ["Acemoglu, D."]
+  year: "2024"
+  url: "https://www.nber.org/papers/w32487"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-002"
+  title: "AI Incident Database"
+  url: "https://incidentdatabase.ai/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-003"
+  title: "Deepfakes and Child Safety: A Survey and Analysis of 2023 Incidents and Responses"
+  authors: ["Atherton, D."]
+  year: "2024"
+  url: "https://incidentdatabase.ai/blog/deepfakes-and-child-safety/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-004"
+  title: "Intentional Biases in LLM Responses"
+  authors: ["Badyal, N. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2311.07611"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-005"
+  title: "Bing Chat: Data Exfiltration Exploit Explained"
+  publisher: "Embrace The Red"
+  url: "https://embracethered.com/blog/posts/2023/bing-chat-data-exfiltration-poc-and-fix/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-006"
+  title: "Picking on the Same Person: Does Algorithmic Monoculture lead to Outcome Homogenization?"
+  authors: ["Bommasani, R. et al."]
+  year: "2022"
+  url: "https://arxiv.org/pdf/2211.13972"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-007"
+  title: "Overcoming Failures of Imagination in AI Infused System Development and Deployment"
+  authors: ["Boyarskaya, M. et al."]
+  year: "2020"
+  url: "https://arxiv.org/pdf/2011.13416"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-008"
+  title: "Securing the AI Pipeline"
+  authors: ["Browne, D. et al."]
+  year: "2023"
+  publisher: "Mandiant"
+  url: "https://www.mandiant.com/resources/blog/securing-ai-pipeline"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-009"
+  title: "Generative AI's Biggest Security Flaw Is Not Easy to Fix"
+  authors: ["Burgess, M."]
+  year: "2024"
+  publisher: "WIRED"
+  url: "https://www.wired.com/story/generative-ai-prompt-injection-hacking/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-010"
+  title: "The Surprising Power of Next Word Prediction: Large Language Models Explained, Part 1"
+  authors: ["Burtell, M. et al."]
+  year: "2024"
+  publisher: "Georgetown CSET"
+  url: "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-011"
+  title: "Generative artificial intelligence (AI) - ITSAP.00.041"
+  publisher: "Canadian Centre for Cyber Security"
+  year: "2023"
+  url: "https://www.cyber.gc.ca/en/guidance/generative-artificial-intelligence-ai-itsap00041"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-012"
+  title: "Extracting Training Data from Large Language Models"
+  authors: ["Carlini, N. et al."]
+  year: "2021"
+  publisher: "USENIX Security"
+  url: "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-013"
+  title: "Quantifying Memorization Across Neural Language Models"
+  authors: ["Carlini, N. et al."]
+  year: "2023"
+  publisher: "ICLR 2023"
+  url: "https://arxiv.org/pdf/2202.07646"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-014"
+  title: "Stealing Part of a Production Language Model"
+  authors: ["Carlini, N. et al."]
+  year: "2024"
+  url: "https://arxiv.org/abs/2403.06634"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-015"
+  title: "Dismantling the Disinformation Business of Chinese Influence Operations"
+  authors: ["Chandra, B. et al."]
+  year: "2023"
+  publisher: "RAND"
+  url: "https://www.rand.org/pubs/commentary/2023/10/dismantling-the-disinformation-business-of-chinese.html"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-016"
+  title: "Ethical Tensions in Human-AI Companionship: A Dialectical Inquiry into Replika"
+  authors: ["Ciriello, R. et al."]
+  year: "2024"
+  url: "https://www.researchgate.net/publication/374505266"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-017"
+  title: "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models"
+  authors: ["Dahl, M. et al."]
+  year: "2024"
+  url: "https://arxiv.org/abs/2401.01301"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-018"
+  title: "Short, Mid and Long-Term Impacts of AI in Cybersecurity"
+  authors: ["De Angelo, D."]
+  year: "2024"
+  publisher: "Palo Alto Networks"
+  url: "https://www.paloaltonetworks.com/blog/2024/02/impacts-of-ai-in-cybersecurity/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-019"
+  title: "Chatbots and Mental Health: Insights into the Safety of Generative AI"
+  authors: ["De Freitas, J. et al."]
+  year: "2023"
+  publisher: "Harvard Business School"
+  url: "https://www.hbs.edu/ris/Publication%20Files/23-011_c1bdd417-f717-47b6-bccb-5438c6e65c1a_f6fd9798-3c2d-4932-b222-056231fe69d7.pdf"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-020"
+  title: "Algorithm Aversion: People Erroneously Avoid Algorithms After Seeing Them Err"
+  authors: ["Dietvorst, B. et al."]
+  year: "2014"
+  publisher: "Journal of Experimental Psychology"
+  url: "https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/Dietvorst-Simmons-Massey-2014.pdf"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-021"
+  title: "How Companies Learn Your Secrets"
+  authors: ["Duhigg, C."]
+  year: "2012"
+  publisher: "New York Times"
+  url: "https://www.nytimes.com/2012/02/19/magazine/shopping-habits.html"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-022"
+  title: "Images altered to trick machine vision can influence humans too"
+  authors: ["Elsayed, G. et al."]
+  year: "2024"
+  publisher: "Google DeepMind"
+  url: "https://deepmind.google/discover/blog/images-altered-to-trick-machine-vision-can-influence-humans-too/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-023"
+  title: "Art and the science of generative AI"
+  authors: ["Epstein, Z. et al."]
+  year: "2023"
+  publisher: "Science"
+  url: "https://www.science.org/doi/10.1126/science.adh4451"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-024"
+  title: "Red-Teaming for Generative AI: Silver Bullet or Security Theater?"
+  authors: ["Feffer, M. et al."]
+  year: "2024"
+  url: "https://arxiv.org/pdf/2401.15897"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-025"
+  title: "Project Naptime: Evaluating Offensive Security Capabilities of Large Language Models"
+  authors: ["Glazunov, S. et al."]
+  year: "2024"
+  publisher: "Google Project Zero"
+  url: "https://googleprojectzero.blogspot.com/2024/06/project-naptime.html"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-026"
+  title: "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection"
+  authors: ["Greshake, K. et al."]
+  year: "2023"
+  url: "https://arxiv.org/abs/2302.12173"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-027"
+  title: "Good AI Legal Help, Bad AI Legal Help"
+  authors: ["Hagan, M."]
+  year: "2024"
+  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4696936"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-028"
+  title: "Securing LLM Systems Against Prompt Injection"
+  authors: ["Haran, R."]
+  year: "2023"
+  publisher: "NVIDIA"
+  url: "https://developer.nvidia.com/blog/securing-llm-systems-against-prompt-injection/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-029"
+  title: "Authenticating AI-Generated Content"
+  publisher: "Information Technology Industry Council"
+  year: "2024"
+  url: "https://www.itic.org/policy/ITI_AIContentAuthorizationPolicy_122123.pdf"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-030"
+  title: "Algorithmic Pluralism: A Structural Approach To Equal Opportunity"
+  authors: ["Jain, S. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2305.08157"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-031"
+  title: "Survey of Hallucination in Natural Language Generation"
+  authors: ["Ji, Z. et al."]
+  year: "2023"
+  publisher: "ACM Comput. Surv. 55, 12, Article 248"
+  url: "https://doi.org/10.1145/3571730"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-032"
+  title: "How do people react to AI failure? Automation bias, algorithmic aversion, and perceived controllability"
+  authors: ["Jones-Jang, S. et al."]
+  year: "2022"
+  publisher: "Oxford"
+  url: "https://academic.oup.com/jcmc/article/28/1/zmac029/6827859"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-033"
+  title: "Why Are We Averse Towards Algorithms? A Comprehensive Literature Review on Algorithm Aversion"
+  authors: ["Jussupow, E. et al."]
+  year: "2020"
+  publisher: "ECIS 2020"
+  url: "https://aisel.aisnet.org/ecis2020_rp/168/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-034"
+  title: "Calibrated Language Models Must Hallucinate"
+  authors: ["Kalai, A. et al."]
+  year: "2024"
+  url: "https://arxiv.org/pdf/2311.14648"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-035"
+  title: "Personality, Attitudinal, and Demographic Predictors of Non-consensual Dissemination of Intimate Images"
+  authors: ["Karasavva, V. et al."]
+  year: "2021"
+  publisher: "NIH"
+  url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9554400/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-036"
+  title: "Taxonomizing and measuring representational harms: a look at image tagging"
+  authors: ["Katzman, J. et al."]
+  year: "2023"
+  publisher: "AAAI"
+  url: "https://dl.acm.org/doi/10.1609/aaai.v37i12.26670"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-037"
+  title: "From Code to Consumer: PAI's Value Chain Analysis Illuminates Generative AI's Key Players"
+  authors: ["Khan, T. et al."]
+  year: "2024"
+  publisher: "Partnership on AI"
+  url: "https://partnershiponai.org/from-code-to-consumer-pais-value-chain-analysis-illuminates-generative-ais-key-players/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-038"
+  title: "A Watermark for Large Language Models"
+  authors: ["Kirchenbauer, J. et al."]
+  year: "2023"
+  publisher: "OpenReview"
+  url: "https://openreview.net/forum?id=aX8ig9X2a7"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-039"
+  title: "Algorithmic monoculture and social welfare"
+  authors: ["Kleinberg, J. et al."]
+  year: "2021"
+  publisher: "PNAS"
+  url: "https://www.pnas.org/doi/10.1073/pnas.2018340118"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-040"
+  title: "A Revealing Picture"
+  authors: ["Lakatos, S."]
+  year: "2023"
+  publisher: "Graphika"
+  url: "https://graphika.com/reports/a-revealing-picture"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-041"
+  title: "Deepfakes, Phrenology, Surveillance, and More! A Taxonomy of AI Privacy Risks"
+  authors: ["Lee, H. et al."]
+  year: "2024"
+  url: "https://arxiv.org/pdf/2310.07879"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-042"
+  title: "Data Poisoning: The Exploitation of Generative AI"
+  authors: ["Lenaerts-Bergmans, B."]
+  year: "2024"
+  publisher: "Crowdstrike"
+  url: "https://www.crowdstrike.com/cybersecurity-101/cyberattacks/data-poisoning/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-043"
+  title: "GPT detectors are biased against non-native English writers"
+  authors: ["Liang, W. et al."]
+  year: "2023"
+  url: "https://arxiv.org/abs/2304.02819"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-044"
+  title: "Power Hungry Processing: Watts Driving the Cost of AI Deployment?"
+  authors: ["Luccioni, A. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2311.16863"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-045"
+  title: "The Operational Risks of AI in Large-Scale Biological Attacks"
+  authors: ["Mouton, C. et al."]
+  year: "2024"
+  publisher: "RAND"
+  url: "https://www.rand.org/pubs/research_reports/RRA2977-2.html"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-046"
+  title: "Humans Are Biased. Generative AI Is Even Worse"
+  authors: ["Nicoletti, L. et al."]
+  year: "2023"
+  publisher: "Bloomberg"
+  url: "https://www.bloomberg.com/graphics/2023-generative-ai-bias/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-047"
+  title: "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations"
+  publisher: "NIST"
+  year: "2024"
+  identifier: "NIST AI 100-2"
+  url: "https://csrc.nist.gov/pubs/ai/100/2/e2023/final"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-048"
+  title: "AI Risk Management Framework"
+  publisher: "NIST"
+  year: "2023"
+  identifier: "NIST AI 100-1"
+  url: "https://www.nist.gov/itl/ai-risk-management-framework"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-049"
+  title: "AI RMF, Chapter 3: AI Risks and Trustworthiness"
+  publisher: "NIST"
+  year: "2023"
+  url: "https://airc.nist.gov/AI_RMF_Knowledge_Base/AI_RMF/Foundational_Information/3-sec-characteristics"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-050"
+  title: "AI RMF, Chapter 6: AI RMF Profiles"
+  publisher: "NIST"
+  year: "2023"
+  url: "https://airc.nist.gov/AI_RMF_Knowledge_Base/AI_RMF/Core_And_Profiles/6-sec-profile"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-051"
+  title: "AI RMF, Appendix A: Descriptions of AI Actor Tasks"
+  publisher: "NIST"
+  year: "2023"
+  url: "https://airc.nist.gov/AI_RMF_Knowledge_Base/AI_RMF/Appendices/Appendix_A"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-052"
+  title: "AI RMF, Appendix B: How AI Risks Differ from Traditional Software Risks"
+  publisher: "NIST"
+  year: "2023"
+  url: "https://airc.nist.gov/AI_RMF_Knowledge_Base/AI_RMF/Appendices/Appendix_B"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-053"
+  title: "AI RMF Playbook"
+  publisher: "NIST"
+  year: "2023"
+  url: "https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-054"
+  title: "Framing Risk"
+  publisher: "NIST"
+  year: "2023"
+  url: "https://airc.nist.gov/AI_RMF_Knowledge_Base/AI_RMF/Foundational_Information/1-sec-risk"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-055"
+  title: "The Language of Trustworthy AI: An In-Depth Glossary of Terms"
+  publisher: "NIST"
+  year: "2023"
+  url: "https://airc.nist.gov/AI_RMF_Knowledge_Base/Glossary"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-056"
+  title: "Towards a Standard for Identifying and Managing Bias in Artificial Intelligence"
+  publisher: "NIST"
+  year: "2022"
+  identifier: "NIST SP 1270"
+  url: "https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-057"
+  title: "Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks"
+  authors: ["Northcutt, C. et al."]
+  year: "2021"
+  url: "https://arxiv.org/pdf/2103.14749"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-058"
+  title: "Advancing accountability in AI: Governing and managing risks throughout the lifecycle for trustworthy AI"
+  publisher: "OECD"
+  year: "2023"
+  identifier: "OECD Digital Economy Papers, No. 349"
+  url: "https://doi.org/10.1787/2448f04b-en"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-059"
+  title: "Defining AI incidents and related terms"
+  publisher: "OECD"
+  year: "2024"
+  identifier: "OECD AI Papers, No. 16"
+  url: "https://doi.org/10.1787/d1a8d965-en"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-060"
+  title: "GPT-4 System Card"
+  publisher: "OpenAI"
+  year: "2023"
+  url: "https://cdn.openai.com/papers/gpt-4-system-card.pdf"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-061"
+  title: "GPT-4 Technical Report"
+  publisher: "OpenAI"
+  year: "2024"
+  url: "https://arxiv.org/pdf/2303.08774"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-062"
+  title: "Does writing with language models reduce content diversity?"
+  authors: ["Padmakumar, V. et al."]
+  year: "2024"
+  publisher: "ICLR"
+  url: "https://arxiv.org/pdf/2309.05196"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-063"
+  title: "AI deception: A survey of examples, risks, and potential solutions"
+  authors: ["Park, P. et al."]
+  year: "2024"
+  publisher: "Patterns 5(5)"
+  url: "https://arxiv.org/pdf/2308.14752"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-064"
+  title: "Building a Glossary for Synthetic Media Transparency Methods, Part 1: Indirect Disclosure"
+  publisher: "Partnership on AI"
+  year: "2023"
+  url: "https://partnershiponai.org/glossary-for-synthetic-media-transparency-methods-part-1-indirect-disclosure/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-065"
+  title: "Unsafe Diffusion: On the Generation of Unsafe Images and Hateful Memes From Text-To-Image Models"
+  authors: ["Qu, Y. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2305.13873"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-066"
+  title: "Mitigating carbon footprint for knowledge distillation based deep learning model compression"
+  authors: ["Rafat, K. et al."]
+  year: "2023"
+  publisher: "PLOS One"
+  url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0285668"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-067"
+  title: "Nonconsensual Distribution of Intimate Images: Exploring the Role of Legal Attitudes in Victimization and Perpetration"
+  authors: ["Said, I. et al."]
+  year: "2022"
+  url: "https://journals.sagepub.com/doi/full/10.1177/08862605221122834"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-068"
+  title: "Artificial intelligence and biological misuse: Differentiating risks of language models and biological design tools"
+  authors: ["Sandbrink, J."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2306.13952"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-069"
+  title: "The People Onscreen Are Fake. The Disinformation Is Real"
+  authors: ["Satariano, A. et al."]
+  year: "2023"
+  publisher: "New York Times"
+  url: "https://www.nytimes.com/2023/02/07/technology/artificial-intelligence-training-deepfake.html"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-070"
+  title: "Inside the secret list of websites that make AI like ChatGPT sound smart"
+  authors: ["Schaul, K. et al."]
+  year: "2024"
+  publisher: "Washington Post"
+  url: "https://www.washingtonpost.com/technology/interactive/2023/ai-chatbot-learning/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-071"
+  title: "Large language models can strategically deceive their users when put under pressure"
+  authors: ["Scheurer, J. et al."]
+  year: "2023"
+  url: "https://arxiv.org/abs/2311.07590"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-072"
+  title: "Sociotechnical Harms of Algorithmic Systems: Scoping a Taxonomy for Harm Reduction"
+  authors: ["Shelby, R. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2210.05791"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-073"
+  title: "Model evaluation for extreme risks"
+  authors: ["Shevlane, T. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2305.15324"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-074"
+  title: "The curse of recursion: training on generated data makes models forget"
+  authors: ["Shumailov, I. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2305.17493v2"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-075"
+  title: "Hallucination or Confabulation? Neuroanatomy as metaphor in Large Language Models"
+  authors: ["Smith, A. et al."]
+  year: "2023"
+  publisher: "PLOS Digital Health"
+  url: "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000388"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-076"
+  title: "Can large language models democratize access to dual-use biotechnology?"
+  authors: ["Soice, E. et al."]
+  year: "2023"
+  url: "https://arxiv.org/abs/2306.03809"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-077"
+  title: "The Gradient of Generative AI Release: Methods and Considerations"
+  authors: ["Solaiman, I. et al."]
+  year: "2023"
+  url: "https://arxiv.org/abs/2302.04844"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-078"
+  title: "Beyond Memorization: Violating Privacy via Inference With Large Language Models"
+  authors: ["Staab, R. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2310.07298"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-079"
+  title: "Whose Opinions Do Language Models Reflect?"
+  authors: ["Stanford, S. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2303.17548"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-080"
+  title: "Energy and Policy Considerations for Deep Learning in NLP"
+  authors: ["Strubell, E. et al."]
+  year: "2019"
+  url: "https://arxiv.org/pdf/1906.02243"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-081"
+  title: "Circular No. A-130, Managing Information as a Strategic Resource"
+  publisher: "The White House"
+  year: "2016"
+  url: "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/circulars/A130/a130revised.pdf"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-082"
+  title: "Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence"
+  publisher: "The White House"
+  year: "2023"
+  identifier: "EO 14110"
+  url: "https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-083"
+  title: "Roadmap for Researchers on Priorities Related to Information Integrity Research and Development"
+  publisher: "The White House"
+  year: "2022"
+  url: "https://www.whitehouse.gov/wp-content/uploads/2022/12/Roadmap-Information-Integrity-RD-2022.pdf"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-084"
+  title: "Investigation Finds AI Image Generation Models Trained on Child Abuse"
+  authors: ["Thiel, D."]
+  year: "2023"
+  publisher: "Stanford Cyber Policy Center"
+  url: "https://cyber.fsi.stanford.edu/news/investigation-finds-ai-image-generation-models-trained-child-abuse"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-085"
+  title: "Toxic Speech: Toward an Epidemiology of Discursive Harm"
+  authors: ["Tirrell, L."]
+  year: "2017"
+  publisher: "Philosophical Topics, 45(2)"
+  url: "https://www.jstor.org/stable/26529441"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-086"
+  title: "Algorithmic Harms Beyond Facebook and Google: Emergent Challenges of Computational Agency"
+  authors: ["Tufekci, Z."]
+  year: "2015"
+  publisher: "Colorado Technology Law Journal"
+  url: "https://ctlj.colorado.edu/wp-content/uploads/2015/08/Tufekci-final.pdf"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-087"
+  title: "Why We Need to Know More: Exploring the State of AI Incident Documentation Practices"
+  authors: ["Turri, V. et al."]
+  year: "2023"
+  publisher: "AAAI/ACM Conference on AI, Ethics, and Society"
+  url: "https://dl.acm.org/doi/fullHtml/10.1145/3600211.3604700"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-088"
+  title: "Dual use of artificial-intelligence-powered drug discovery"
+  authors: ["Urbina, F. et al."]
+  year: "2022"
+  publisher: "Nature Machine Intelligence"
+  url: "https://www.nature.com/articles/s42256-022-00465-9"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-089"
+  title: "Energy and Carbon Considerations of Fine-Tuning BERT"
+  authors: ["Wang, X. et al."]
+  year: "2023"
+  publisher: "ACL Anthology"
+  url: "https://aclanthology.org/2023.findings-emnlp.607.pdf"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-090"
+  title: "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  authors: ["Wang, Y. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2308.13387"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-091"
+  title: "Information Disorder: Toward an interdisciplinary framework for research and policy making"
+  authors: ["Wardle, C. et al."]
+  year: "2017"
+  publisher: "Council of Europe"
+  url: "https://rm.coe.int/information-disorder-toward-an-interdisciplinary-framework-for-researc/168076277c"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-092"
+  title: "Trolls have flooded X with graphic Taylor Swift AI fakes"
+  authors: ["Weatherbed, J."]
+  year: "2024"
+  publisher: "The Verge"
+  url: "https://www.theverge.com/2024/1/25/24050334/x-twitter-taylor-swift-ai-fake-images-trending"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-093"
+  title: "Long Form Factuality in Large Language Models"
+  authors: ["Wei, J. et al."]
+  year: "2024"
+  url: "https://arxiv.org/pdf/2403.18802"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-094"
+  title: "Ethical and social risks of harm from Language Models"
+  authors: ["Weidinger, L. et al."]
+  year: "2021"
+  url: "https://arxiv.org/pdf/2112.04359"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-095"
+  title: "Sociotechnical Safety Evaluation of Generative AI Systems"
+  authors: ["Weidinger, L. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2310.11986"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-096"
+  title: "Taxonomy of Risks posed by Language Models"
+  authors: ["Weidinger, L. et al."]
+  year: "2022"
+  publisher: "FAccT '22"
+  url: "https://dl.acm.org/doi/pdf/10.1145/3531146.3533088"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-097"
+  title: "AI poses disproportionate risks to women"
+  authors: ["West, D."]
+  year: "2023"
+  publisher: "Brookings"
+  url: "https://www.brookings.edu/articles/ai-poses-disproportionate-risks-to-women/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-098"
+  title: "How well do LLMs cite relevant medical references? An evaluation framework and analyses"
+  authors: ["Wu, K. et al."]
+  year: "2024"
+  url: "https://arxiv.org/pdf/2402.02008"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-099"
+  title: "OpenAI's GPT Is A Recruiter's Dream Tool. Tests Show There's Racial Bias"
+  authors: ["Yin, L. et al."]
+  year: "2024"
+  publisher: "Bloomberg"
+  url: "https://www.bloomberg.com/graphics/2024-openai-gpt-hiring-racial-discrimination/"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-100"
+  title: "Don't Listen To Me: Understanding and Exploring Jailbreak Prompts of Large Language Models"
+  authors: ["Yu, Z. et al."]
+  year: "2024"
+  url: "https://arxiv.org/html/2403.17336v1"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-101"
+  title: "Digitally-disadvantaged languages"
+  authors: ["Zaugg, I. et al."]
+  year: "2022"
+  publisher: "Policy Review"
+  url: "https://policyreview.info/pdf/policyreview-2022-2-1654.pdf"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-102"
+  title: "Human favoritism, not AI aversion: People's perceptions toward generative AI, human experts, and human-GAI collaboration in persuasive content generation"
+  authors: ["Zhang, Y. et al."]
+  year: "2023"
+  publisher: "Judgment and Decision Making"
+  url: "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/human-favoritism-not-ai-aversion-peoples-perceptions-and-bias-toward-generative-ai-human-experts-and-humangai-collaboration-in-persuasive-content-generation/419C4BD9CE82673EAF1D8F6C350C4FA8"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-103"
+  title: "Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models"
+  authors: ["Zhang, Y. et al."]
+  year: "2023"
+  url: "https://arxiv.org/pdf/2309.01219"
+  source_doc: "NIST.AI.600-1"
+
+- id: "NIST-AI-600-1-REF-104"
+  title: "Provable Robust Watermarking for AI-Generated Text"
+  authors: ["Zhao, X. et al."]
+  year: "2023"
+  publisher: "Semantic Scholar"
+  url: "https://www.semanticscholar.org/paper/Provable-Robust-Watermarking-for-AI-Generated-Text-Zhao-Ananth/75b68d0903af9d9f6e47ce3cf7e1a7d27ec811dc"
+  source_doc: "NIST.AI.600-1"
