@@ -14,6 +14,7 @@ See [`ULTRAPLAN.md`](./ULTRAPLAN.md) for the full extraction specification.
 | `OWASP-LLM-TOP10-2025` | OWASP Top 10 for Large Language Model Applications 2025 | OWASP |
 | `OWASP-MCP-TOP10-2025` | OWASP Top 10 for Model Context Protocol | OWASP |
 | `OWASP-AGENTIC-TOP10-2026` | OWASP Top 10 for Agentic Applications 2026 (Dec 2025) | OWASP GenAI Security Project |
+| `MITRE-ATLAS` | MITRE ATLAS — Adversarial Threat Landscape for AI Systems | MITRE |
 
 ## Layout
 
@@ -23,15 +24,18 @@ ai-security-knowledge-base/
 ├── owasp-llm-top-10-2025/
 ├── owasp-mcp-top-10-2025/
 ├── owasp-agentic-top-10-2026/
+├── mitre-atlas/
 └── normalized/
 ```
 
-Per-source folders contain `source_metadata`, `risks`, `mitigations`,
-`attack_scenarios`, `mappings`, `references` (each in both `.yaml` and `.json`),
-plus an `extraction_report.md`.
+Per-source folders contain `source_metadata`, `risks` (or for MITRE ATLAS:
+`tactics`, `techniques`, `case_studies`, `detections`), `mitigations`,
+`attack_scenarios`, `mappings`, `references` (each in both `.yaml` and
+`.json`), plus an `extraction_report.md`.
 
 The `normalized/` folder contains the unified risk taxonomy, cross-source
-crosswalk matrix, defensive control mapping, and research projection topics.
+crosswalk matrix, MITRE ATLAS mapping, defensive control mapping, purple-team
+test catalog, and research projection topics.
 
 ## Status
 
