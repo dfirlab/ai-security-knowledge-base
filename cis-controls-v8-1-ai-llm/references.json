@@ -1,0 +1,90 @@
+[
+  {
+    "id": "CIS-AILLM-REF-001",
+    "title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0",
+    "publisher": "Center for Internet Security",
+    "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+    "pdf_url": "https://storage.pardot.com/799323/1776780495JBV57qtE/CIS_Controls_v8.1_AI_and_LLM_Companion_Guide_April_2026.pdf",
+    "publication_date": "2026-04-20",
+    "citation_text": "Center for Internet Security. (2026, April 20). Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1.",
+    "reference_type": "primary-source"
+  },
+  {
+    "id": "CIS-AILLM-REF-002",
+    "title": "CIS Critical Security Controls v8.1",
+    "publisher": "Center for Internet Security",
+    "url": "https://www.cisecurity.org/controls/v8-1",
+    "publication_date": "2024-06",
+    "citation_text": "Center for Internet Security. (2024, June). CIS Critical Security Controls v8.1.",
+    "reference_type": "parent-framework"
+  },
+  {
+    "id": "CIS-AILLM-REF-003",
+    "title": "Cloud Guide for CIS Controls v8.1",
+    "publisher": "Center for Internet Security",
+    "url": "https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-cloud-companion-guide",
+    "reference_type": "companion-framework",
+    "citation_text": "Center for Internet Security. Cloud Companion Guide for CIS Controls v8.1."
+  },
+  {
+    "id": "CIS-AILLM-REF-004",
+    "title": "CIS Controls v8.1 AI Agents Companion Guide v1.0",
+    "publisher": "Center for Internet Security",
+    "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-agents-companion-guide",
+    "publication_date": "2026-04-20",
+    "reference_type": "companion-framework",
+    "citation_text": "Center for Internet Security. (2026, April 20). CIS Controls v8.1 AI Agents Companion Guide v1.0."
+  },
+  {
+    "id": "CIS-AILLM-REF-005",
+    "title": "CIS Controls v8.1 Model Context Protocol (MCP) Companion Guide v1.0",
+    "publisher": "Center for Internet Security",
+    "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-model-context-protocol-companion-guide",
+    "publication_date": "2026-04-20",
+    "reference_type": "companion-framework",
+    "citation_text": "Center for Internet Security. (2026, April 20). CIS Controls v8.1 Model Context Protocol Companion Guide v1.0."
+  },
+  {
+    "id": "CIS-AILLM-REF-006",
+    "title": "CIS, Astrix, and Cequence Release New AI Security Companion Guides (Press Release)",
+    "publisher": "Center for Internet Security",
+    "url": "https://www.cisecurity.org/about-us/media/press-release/cis-astrix-and-cequence-release-new-ai-security-companion-guides",
+    "publication_date": "2026-04-20",
+    "reference_type": "announcement",
+    "citation_text": "Center for Internet Security. (2026, April 20). CIS, Astrix, and Cequence Release New AI Security Companion Guides [Press release]."
+  },
+  {
+    "id": "CIS-AILLM-REF-007",
+    "title": "Applying the CIS Controls to Real-World AI Environments",
+    "publisher": "Center for Internet Security",
+    "url": "https://www.cisecurity.org/insights/blog/applying-controls-real-world-ai-environments",
+    "reference_type": "companion-content",
+    "citation_text": "Center for Internet Security. Applying the CIS Controls to Real-World AI Environments [Blog post]."
+  },
+  {
+    "id": "CIS-AILLM-REF-008",
+    "title": "OWASP Top 10 for Large Language Model Applications 2025",
+    "publisher": "OWASP (GenAI Security Project)",
+    "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+    "publication_date": "2024-11-18",
+    "reference_type": "cross-framework",
+    "citation_text": "OWASP. (2024, November 18). OWASP Top 10 for Large Language Model Applications 2025."
+  },
+  {
+    "id": "CIS-AILLM-REF-009",
+    "title": "MITRE ATLAS",
+    "publisher": "MITRE",
+    "url": "https://atlas.mitre.org/",
+    "reference_type": "cross-framework",
+    "citation_text": "MITRE. MITRE ATLAS (Adversarial Threat Landscape for Artificial-Intelligence Systems)."
+  },
+  {
+    "id": "CIS-AILLM-REF-010",
+    "title": "NIST AI 600-1: Artificial Intelligence Risk Management Framework — Generative AI Profile",
+    "publisher": "National Institute of Standards and Technology",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+    "publication_date": "2024-07",
+    "reference_type": "cross-framework",
+    "citation_text": "National Institute of Standards and Technology. (2024, July). Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)."
+  }
+]

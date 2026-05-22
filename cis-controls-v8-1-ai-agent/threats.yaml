@@ -1,0 +1,1980 @@
+threats:
+- id: CIS-AGT-T01
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 1
+    page_end: 11
+    section: Shadow Agents and Unauthorized Agent Runtimes
+  threat:
+    threat_id: CIS-AGT-T01
+    threat_name: Shadow Agents and Unauthorized Agent Runtimes
+    description: Unmanaged or unsanctioned AI agent runtimes - unapproved local agent tools on endpoints, rogue serverless agent workloads in cloud environments, or agents instantiated outside the deployment pipeline - that bypass DLP, exfiltrate data to external model providers, or perform unauthorized actions on internal networks. Without comprehensive inventory enterprises cannot manage blast radius or enforce data-egress policies across distributed, often ephemeral, agent infrastructure.
+    normalized_category: governance-and-oversight
+  source_pages:
+  - 1
+  - 10
+  - 11
+  mapped_safeguard_ids:
+  - '1.1'
+  - '1.2'
+  - '1.3'
+  - '1.4'
+  - '1.5'
+  - '2.1'
+  - '2.3'
+  - '2.4'
+  - '6.1'
+  - '6.2'
+  - '6.6'
+  - '6.7'
+  - '15.1'
+  mapped_safeguard_count: 13
+  implementation_group_coverage:
+    IG1:
+    - '1.1'
+    - '1.2'
+    - '2.1'
+    - '2.3'
+    - '6.1'
+    - '6.2'
+    - '15.1'
+    IG2:
+    - '1.1'
+    - '1.2'
+    - '1.3'
+    - '1.4'
+    - '2.1'
+    - '2.3'
+    - '2.4'
+    - '6.1'
+    - '6.2'
+    - '6.6'
+    - '6.7'
+    - '15.1'
+    IG3:
+    - '1.1'
+    - '1.2'
+    - '1.3'
+    - '1.4'
+    - '1.5'
+    - '2.1'
+    - '2.3'
+    - '2.4'
+    - '6.1'
+    - '6.2'
+    - '6.6'
+    - '6.7'
+    - '15.1'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - governance-and-oversight
+    - shadow
+    related_owasp_agentic_risks:
+    - id: ASI10
+      relationship: direct
+    - id: ASI04
+      relationship: direct
+    - id: ASI03
+      relationship: related
+    related_owasp_llm_risks:
+    - id: LLM03:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP09:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0048
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+    - name: Value Chain and Component Integration
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T02
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 13
+    page_end: 61
+    section: Agent Supply Chain and Shadow Software Compromise
+  threat:
+    threat_id: CIS-AGT-T02
+    threat_name: Agent Supply Chain and Shadow Software Compromise
+    description: Compromised or unauthorized components in the agent software stack - orchestration frameworks (e.g., LangChain), tool adapters, MCP clients/servers, vector-store clients, model SDKs, embedding libraries, runtime plug-ins - introduced through deprecated dependencies, environment drift, dynamic package loading, or untrusted repositories. Includes transitive vulnerabilities in deep dependency trees that expose the agent runtime.
+    normalized_category: supply-chain-risk
+  source_pages:
+  - 13
+  - 14
+  - 32
+  - 61
+  mapped_safeguard_ids:
+  - '2.1'
+  - '2.2'
+  - '2.3'
+  - '2.5'
+  - '2.6'
+  - '2.7'
+  - '7.1'
+  - '7.4'
+  - '7.5'
+  - '16.4'
+  - '16.5'
+  mapped_safeguard_count: 11
+  implementation_group_coverage:
+    IG1:
+    - '2.1'
+    - '2.2'
+    - '2.3'
+    - '7.1'
+    - '7.4'
+    IG2:
+    - '2.1'
+    - '2.2'
+    - '2.3'
+    - '2.5'
+    - '2.6'
+    - '7.1'
+    - '7.4'
+    - '7.5'
+    - '16.4'
+    - '16.5'
+    IG3:
+    - '2.1'
+    - '2.2'
+    - '2.3'
+    - '2.5'
+    - '2.6'
+    - '2.7'
+    - '7.1'
+    - '7.4'
+    - '7.5'
+    - '16.4'
+    - '16.5'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - shadow
+    - supply-chain
+    - supply-chain-risk
+    related_owasp_agentic_risks:
+    - id: ASI04
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM03:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP04:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0010
+      relationship: contextual
+    - id: AML.T0020
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Value Chain and Component Integration
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T03
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 16
+    page_end: 19
+    section: Sensitive Data Leakage Through Agent Memory and Tool Outputs
+  threat:
+    threat_id: CIS-AGT-T03
+    threat_name: Sensitive Data Leakage Through Agent Memory and Tool Outputs
+    description: Inadvertent disclosure of confidential or regulated data through agent working memory, scratchpads, long-term memory, vector stores, tool outputs, code-execution logs, browser snapshots, intermediate reasoning, or model responses. Agents accumulate sensitive 'thought process' data that may persist indefinitely or be surfaced to unauthorized parties through autonomous data pipelines.
+    normalized_category: sensitive-information-disclosure
+  source_pages:
+  - 16
+  - 17
+  - 18
+  - 19
+  mapped_safeguard_ids:
+  - '3.1'
+  - '3.2'
+  - '3.3'
+  - '3.4'
+  - '3.5'
+  - '3.6'
+  - '3.7'
+  - '3.8'
+  - '3.11'
+  - '3.12'
+  - '3.13'
+  - '3.14'
+  - '8.10'
+  - '11.1'
+  - '14.4'
+  - '14.5'
+  - '14.8'
+  - '15.4'
+  - '15.7'
+  mapped_safeguard_count: 19
+  implementation_group_coverage:
+    IG1:
+    - '3.1'
+    - '3.2'
+    - '3.3'
+    - '3.4'
+    - '3.5'
+    - '3.6'
+    - '11.1'
+    - '14.4'
+    - '14.5'
+    - '14.8'
+    IG2:
+    - '3.1'
+    - '3.2'
+    - '3.3'
+    - '3.4'
+    - '3.5'
+    - '3.6'
+    - '3.7'
+    - '3.8'
+    - '3.11'
+    - '3.12'
+    - '8.10'
+    - '11.1'
+    - '14.4'
+    - '14.5'
+    - '14.8'
+    - '15.4'
+    IG3:
+    - '3.1'
+    - '3.2'
+    - '3.3'
+    - '3.4'
+    - '3.5'
+    - '3.6'
+    - '3.7'
+    - '3.8'
+    - '3.11'
+    - '3.12'
+    - '3.13'
+    - '3.14'
+    - '8.10'
+    - '11.1'
+    - '14.4'
+    - '14.5'
+    - '14.8'
+    - '15.4'
+    - '15.7'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - memory
+    - sensitive-information-disclosure
+    - tool
+    related_owasp_agentic_risks:
+    - id: ASI03
+      relationship: direct
+    - id: ASI09
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM02:2025
+      relationship: related
+    - id: LLM07:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP10:2025
+      relationship: related
+    - id: MCP01:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0024
+      relationship: contextual
+    - id: AML.T0044
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Data Privacy
+      relationship: related
+    - name: Information Security
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T04
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 18
+    page_end: 30
+    section: Secret and Credential Exposure in Agent Context
+  threat:
+    threat_id: CIS-AGT-T04
+    threat_name: Secret and Credential Exposure in Agent Context
+    description: API keys, OAuth tokens, and other credentials appearing in prompts, agent memory, logs, RAG content, tool outputs, model responses, or serialized scratchpad checkpoints - where they can be extracted by the model, leaked to third-party APIs, or persisted on disk. Includes failure to strip active tokens from agent state before serialization.
+    normalized_category: sensitive-information-disclosure
+  source_pages:
+  - 18
+  - 25
+  - 28
+  - 30
+  mapped_safeguard_ids:
+  - '3.11'
+  - '3.13'
+  - '5.2'
+  - '5.5'
+  - '5.6'
+  - '6.1'
+  - '6.2'
+  - '6.7'
+  - '6.8'
+  - '14.3'
+  - '16.10'
+  mapped_safeguard_count: 11
+  implementation_group_coverage:
+    IG1:
+    - '5.2'
+    - '6.1'
+    - '6.2'
+    - '14.3'
+    IG2:
+    - '3.11'
+    - '5.2'
+    - '5.5'
+    - '5.6'
+    - '6.1'
+    - '6.2'
+    - '6.7'
+    - '14.3'
+    - '16.10'
+    IG3:
+    - '3.11'
+    - '3.13'
+    - '5.2'
+    - '5.5'
+    - '5.6'
+    - '6.1'
+    - '6.2'
+    - '6.7'
+    - '6.8'
+    - '14.3'
+    - '16.10'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - credential
+    - secret
+    - sensitive-information-disclosure
+    related_owasp_agentic_risks:
+    - id: ASI03
+      relationship: direct
+    - id: ASI04
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM02:2025
+      relationship: related
+    - id: LLM07:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP01:2025
+      relationship: related
+    - id: MCP07:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0044
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+    - name: Data Privacy
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T05
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 20
+    page_end: 23
+    section: Insecure System Prompts, Tool Schemas, and Sandbox Misconfiguration
+  threat:
+    threat_id: CIS-AGT-T05
+    threat_name: Insecure System Prompts, Tool Schemas, and Sandbox Misconfiguration
+    description: Misconfigured 'Prompt-as-Code' system prompts allowing jailbreaks, permissive tool definition JSON/YAML schemas enabling parameter-injection attacks, lax inference parameters, or under-hardened execution sandbox configurations (Docker, WebAssembly, Firecracker) that permit container breakout. Configuration drift occurring when the underlying model changes even though configuration stays the same.
+    normalized_category: governance-and-oversight
+  source_pages:
+  - 20
+  - 21
+  - 22
+  - 23
+  mapped_safeguard_ids:
+  - '4.1'
+  - '4.2'
+  - '4.4'
+  - '4.5'
+  - '4.6'
+  - '4.7'
+  - '4.8'
+  - '12.2'
+  mapped_safeguard_count: 8
+  implementation_group_coverage:
+    IG1:
+    - '4.1'
+    - '4.2'
+    - '4.4'
+    - '4.5'
+    - '4.6'
+    - '4.7'
+    IG2:
+    - '4.1'
+    - '4.2'
+    - '4.4'
+    - '4.5'
+    - '4.6'
+    - '4.7'
+    - '4.8'
+    - '12.2'
+    IG3:
+    - '4.1'
+    - '4.2'
+    - '4.4'
+    - '4.5'
+    - '4.6'
+    - '4.7'
+    - '4.8'
+    - '12.2'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - governance-and-oversight
+    - sandbox
+    - tool
+    related_owasp_agentic_risks:
+    - id: ASI01
+      relationship: direct
+    - id: ASI02
+      relationship: direct
+    - id: ASI05
+      relationship: related
+    related_owasp_llm_risks:
+    - id: LLM01:2025
+      relationship: related
+    - id: LLM07:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP05:2025
+      relationship: related
+    - id: MCP06:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0051
+      relationship: contextual
+    - id: AML.T0054
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+    - name: Confabulation
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T06
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 24
+    page_end: 30
+    section: Identity and Privilege Abuse in Agent Delegation Chains
+  threat:
+    threat_id: CIS-AGT-T06
+    threat_name: Identity and Privilege Abuse in Agent Delegation Chains
+    description: Static, over-privileged service-account keys assigned to agents; un-scoped privilege inheritance across multi-agent workflows; shared single 'Agent Identity' across all tools; absence of per-agent identity; failure to propagate the invoking user's identity through the agent chain; missing non-repudiation between human and agent actions; orphaned/zombie credentials after agent decommissioning.
+    normalized_category: identity-and-access-risk
+  source_pages:
+  - 24
+  - 25
+  - 26
+  - 27
+  - 28
+  - 29
+  - 30
+  mapped_safeguard_ids:
+  - '5.1'
+  - '5.4'
+  - '5.5'
+  - '5.6'
+  - '6.1'
+  - '6.2'
+  - '6.3'
+  - '6.5'
+  - '6.7'
+  - '6.8'
+  mapped_safeguard_count: 10
+  implementation_group_coverage:
+    IG1:
+    - '5.1'
+    - '5.4'
+    - '6.1'
+    - '6.2'
+    - '6.3'
+    - '6.5'
+    IG2:
+    - '5.1'
+    - '5.4'
+    - '5.5'
+    - '5.6'
+    - '6.1'
+    - '6.2'
+    - '6.3'
+    - '6.5'
+    - '6.7'
+    IG3:
+    - '5.1'
+    - '5.4'
+    - '5.5'
+    - '5.6'
+    - '6.1'
+    - '6.2'
+    - '6.3'
+    - '6.5'
+    - '6.7'
+    - '6.8'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - identity
+    - identity-and-access-risk
+    related_owasp_agentic_risks:
+    - id: ASI03
+      relationship: direct
+    - id: ASI02
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM06:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP02:2025
+      relationship: related
+    - id: MCP07:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0012
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T07
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 27
+    page_end: 62
+    section: Excessive Tool Authorization and Unsafe Tool Invocation
+  threat:
+    threat_id: CIS-AGT-T07
+    threat_name: Excessive Tool Authorization and Unsafe Tool Invocation
+    description: Agents calling tools with broader-than-necessary scope, lacking action-level human approval for high-impact operations, or invoking tools based on falsified MCP descriptors/parameters. Includes unsafe code execution, confused-deputy chaining between high-privilege and low-privilege tools, and missing JIT role elevation for high-impact tool calls.
+    normalized_category: tool-abuse
+  source_pages:
+  - 27
+  - 28
+  - 29
+  - 30
+  - 61
+  - 62
+  mapped_safeguard_ids:
+  - '2.7'
+  - '4.6'
+  - '6.8'
+  - '16.2'
+  - '16.10'
+  mapped_safeguard_count: 5
+  implementation_group_coverage:
+    IG1:
+    - '4.6'
+    IG2:
+    - '4.6'
+    - '16.2'
+    - '16.10'
+    IG3:
+    - '2.7'
+    - '4.6'
+    - '6.8'
+    - '16.2'
+    - '16.10'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - tool
+    - tool-abuse
+    related_owasp_agentic_risks:
+    - id: ASI02
+      relationship: direct
+    - id: ASI03
+      relationship: direct
+    - id: ASI05
+      relationship: related
+    related_owasp_llm_risks:
+    - id: LLM06:2025
+      relationship: related
+    - id: LLM05:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP03:2025
+      relationship: related
+    - id: MCP05:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0053
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+    - name: Dangerous, Violent, or Hateful Content
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T08
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 31
+    page_end: 33
+    section: Vulnerable Agent Frameworks and Execution Tool CVEs
+  threat:
+    threat_id: CIS-AGT-T08
+    threat_name: Vulnerable Agent Frameworks and Execution Tool CVEs
+    description: Unpatched vulnerabilities in agent orchestration frameworks, vector-store clients, embedding libraries, code interpreters, browser engines, or transport clients (gRPC/REST). Buried transitive vulnerabilities allow logic bypasses, sandbox escape, or hijacking of agent reasoning.
+    normalized_category: supply-chain-risk
+  source_pages:
+  - 31
+  - 32
+  - 33
+  mapped_safeguard_ids:
+  - '7.1'
+  - '7.2'
+  - '7.4'
+  - '7.5'
+  - '7.6'
+  - '7.7'
+  - '16.3'
+  - '16.5'
+  - '16.12'
+  mapped_safeguard_count: 9
+  implementation_group_coverage:
+    IG1:
+    - '7.1'
+    - '7.2'
+    - '7.4'
+    IG2:
+    - '7.1'
+    - '7.2'
+    - '7.4'
+    - '7.5'
+    - '7.6'
+    - '7.7'
+    - '16.3'
+    - '16.5'
+    IG3:
+    - '7.1'
+    - '7.2'
+    - '7.4'
+    - '7.5'
+    - '7.6'
+    - '7.7'
+    - '16.3'
+    - '16.5'
+    - '16.12'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - supply-chain-risk
+    - tool
+    related_owasp_agentic_risks:
+    - id: ASI04
+      relationship: direct
+    - id: ASI05
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM03:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP04:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0010
+      relationship: contextual
+    - id: AML.T0050
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Value Chain and Component Integration
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T09
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 34
+    page_end: 37
+    section: Insufficient Auditability of Agent Reasoning and Tool Use
+  threat:
+    threat_id: CIS-AGT-T09
+    threat_name: Insufficient Auditability of Agent Reasoning and Tool Use
+    description: Logging gaps that prevent investigation of why an agent took an action - missing tool-call logs, memory-interaction records, retrieval traces, model-input/output records, or policy-decision events; logs that contain raw PII or secrets; agent-modifiable logs; or absence of provider-side logs. Behavioral drift in autonomy or identity usage that goes undetected.
+    normalized_category: governance-and-oversight
+  source_pages:
+  - 34
+  - 35
+  - 36
+  - 37
+  mapped_safeguard_ids:
+  - '8.1'
+  - '8.2'
+  - '8.5'
+  - '8.7'
+  - '8.8'
+  - '8.9'
+  - '8.10'
+  - '8.11'
+  - '8.12'
+  - '13.1'
+  - '17.3'
+  mapped_safeguard_count: 11
+  implementation_group_coverage:
+    IG1:
+    - '8.1'
+    - '8.2'
+    - '17.3'
+    IG2:
+    - '8.1'
+    - '8.2'
+    - '8.5'
+    - '8.7'
+    - '8.8'
+    - '8.9'
+    - '8.10'
+    - '8.11'
+    - '13.1'
+    - '17.3'
+    IG3:
+    - '8.1'
+    - '8.2'
+    - '8.5'
+    - '8.7'
+    - '8.8'
+    - '8.9'
+    - '8.10'
+    - '8.11'
+    - '8.12'
+    - '13.1'
+    - '17.3'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - governance-and-oversight
+    - tool
+    related_owasp_agentic_risks:
+    - id: ASI07
+      relationship: direct
+    - id: ASI10
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM08:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP08:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0029
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Integrity
+      relationship: related
+    - name: Information Security
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T10
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 38
+    page_end: 55
+    section: Malicious Web Content, URLs, and Email Ingested by Agent Tools
+  threat:
+    threat_id: CIS-AGT-T10
+    threat_name: Malicious Web Content, URLs, and Email Ingested by Agent Tools
+    description: Indirect prompt injection and malicious payloads delivered via agent browser-automation tools, headless browsers, URL fetchers, web scrapers, email APIs, mailbox integrations, or HTML/PDF document parsers. Includes AI-powered browser hijacking (e.g., Perplexity Comet, ChatGPT Atlas) and active-content attacks (JavaScript, embedded macros).
+    normalized_category: prompt-injection
+  source_pages:
+  - 38
+  - 39
+  - 40
+  - 55
+  mapped_safeguard_ids:
+  - '9.1'
+  - '9.2'
+  - '9.3'
+  - '9.4'
+  - '9.5'
+  - '9.6'
+  - '9.7'
+  - '10.1'
+  - '13.10'
+  mapped_safeguard_count: 9
+  implementation_group_coverage:
+    IG1:
+    - '9.1'
+    - '9.2'
+    - '10.1'
+    IG2:
+    - '9.1'
+    - '9.2'
+    - '9.3'
+    - '9.4'
+    - '9.5'
+    - '9.6'
+    - '10.1'
+    IG3:
+    - '9.1'
+    - '9.2'
+    - '9.3'
+    - '9.4'
+    - '9.5'
+    - '9.6'
+    - '9.7'
+    - '10.1'
+    - '13.10'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - prompt-injection
+    - tool
+    related_owasp_agentic_risks:
+    - id: ASI01
+      relationship: direct
+    - id: ASI02
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM01:2025
+      relationship: related
+    - id: LLM05:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP06:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0051
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Confabulation
+      relationship: related
+    - name: Information Integrity
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T11
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 2
+    page_end: 68
+    section: Multimodal Injection Through Images, Audio, and Documents
+  threat:
+    threat_id: CIS-AGT-T11
+    threat_name: Multimodal Injection Through Images, Audio, and Documents
+    description: Hidden, embedded, or adversarial patterns in images (e.g., visual jailbreaks, steganographic commands), audio files, or documents that hijack agent context, bypass guardrails, or trigger unauthorized tool use when processed by multimodal models that 'see' screens or process audio.
+    normalized_category: prompt-injection
+  source_pages:
+  - 2
+  - 58
+  - 63
+  - 68
+  mapped_safeguard_ids:
+  - '9.1'
+  - '9.6'
+  - '15.5'
+  - '16.10'
+  - '18.2'
+  mapped_safeguard_count: 5
+  implementation_group_coverage:
+    IG1:
+    - '9.1'
+    IG2:
+    - '9.1'
+    - '9.6'
+    - '16.10'
+    - '18.2'
+    IG3:
+    - '9.1'
+    - '9.6'
+    - '15.5'
+    - '16.10'
+    - '18.2'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - multimodal
+    - prompt-injection
+    related_owasp_agentic_risks:
+    - id: ASI01
+      relationship: direct
+    - id: ASI06
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM01:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP06:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0051
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Integrity
+      relationship: related
+    - name: Confabulation
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T12
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 41
+    page_end: 43
+    section: Malware Ingestion via Retrieval, Browsing, and File-Handling Tools
+  threat:
+    threat_id: CIS-AGT-T12
+    threat_name: Malware Ingestion via Retrieval, Browsing, and File-Handling Tools
+    description: Agents acting as automated ingestion pipelines that retrieve malicious files, scripts, or HTML/PDF payloads; execute hostile code through interpreters; or propagate malicious content into vector stores, memory systems, or downstream users. Includes zero-day exploits targeting agent parsing tools.
+    normalized_category: tool-abuse
+  source_pages:
+  - 41
+  - 42
+  - 43
+  mapped_safeguard_ids:
+  - '10.1'
+  - '10.5'
+  - '10.6'
+  - '10.7'
+  - '9.6'
+  - '13.10'
+  mapped_safeguard_count: 6
+  implementation_group_coverage:
+    IG1:
+    - '10.1'
+    IG2:
+    - '10.1'
+    - '10.5'
+    - '10.6'
+    - '10.7'
+    - '9.6'
+    IG3:
+    - '10.1'
+    - '10.5'
+    - '10.6'
+    - '10.7'
+    - '9.6'
+    - '13.10'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - tool
+    - tool-abuse
+    related_owasp_agentic_risks:
+    - id: ASI04
+      relationship: direct
+    - id: ASI05
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM05:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP05:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0011
+      relationship: contextual
+    - id: AML.T0010
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+    - name: Value Chain and Component Integration
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T13
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 2
+    page_end: 64
+    section: Memory Poisoning and RAG/Vector-Store Corruption
+  threat:
+    threat_id: CIS-AGT-T13
+    threat_name: Memory Poisoning and RAG/Vector-Store Corruption
+    description: Adversarial content seeded into RAG corpora, vector databases, embedding pipelines, knowledge stores, or long-term memory that alters agent decision logic (e.g., a fake policy retrieved to bypass a guardrail). Loss or silent misbehavior caused by corrupted retrieval pipelines or stale data with unsafe fallbacks.
+    normalized_category: memory-and-context-risk
+  source_pages:
+  - 2
+  - 3
+  - 16
+  - 44
+  - 45
+  - 64
+  mapped_safeguard_ids:
+  - '3.1'
+  - '3.2'
+  - '3.3'
+  - '3.8'
+  - '7.7'
+  - '10.1'
+  - '11.2'
+  - '11.4'
+  - '11.5'
+  - '16.10'
+  - '17.8'
+  - '18.5'
+  mapped_safeguard_count: 12
+  implementation_group_coverage:
+    IG1:
+    - '3.1'
+    - '3.2'
+    - '3.3'
+    - '10.1'
+    - '11.2'
+    - '11.4'
+    IG2:
+    - '3.1'
+    - '3.2'
+    - '3.3'
+    - '3.8'
+    - '7.7'
+    - '10.1'
+    - '11.2'
+    - '11.4'
+    - '11.5'
+    - '16.10'
+    - '17.8'
+    IG3:
+    - '3.1'
+    - '3.2'
+    - '3.3'
+    - '3.8'
+    - '7.7'
+    - '10.1'
+    - '11.2'
+    - '11.4'
+    - '11.5'
+    - '16.10'
+    - '17.8'
+    - '18.5'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - memory
+    - memory-and-context-risk
+    - rag
+    related_owasp_agentic_risks:
+    - id: ASI06
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM04:2025
+      relationship: related
+    - id: LLM08:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP10:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0019
+      relationship: contextual
+    - id: AML.T0070
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Integrity
+      relationship: related
+    - name: Confabulation
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T14
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 47
+    page_end: 52
+    section: Cross-Trust-Boundary Network Egress and Lateral Movement
+  threat:
+    threat_id: CIS-AGT-T14
+    threat_name: Cross-Trust-Boundary Network Egress and Lateral Movement
+    description: Agents making unexpected outbound calls to external APIs, model endpoints, or unapproved domains; reaching internal systems outside intended scope; or being used as a pivot for lateral movement (East-West) and exfiltration (North-South). Execution sandboxes that can reach sensitive internal systems despite isolation requirements.
+    normalized_category: governance-and-oversight
+  source_pages:
+  - 47
+  - 48
+  - 49
+  - 50
+  - 51
+  - 52
+  mapped_safeguard_ids:
+  - '4.4'
+  - '4.5'
+  - '12.1'
+  - '12.2'
+  - '12.3'
+  - '12.4'
+  - '12.5'
+  - '12.8'
+  - '13.1'
+  - '13.2'
+  - '13.3'
+  - '13.4'
+  - '13.6'
+  - '13.7'
+  - '13.8'
+  - '13.10'
+  - '13.11'
+  mapped_safeguard_count: 17
+  implementation_group_coverage:
+    IG1:
+    - '4.4'
+    - '4.5'
+    - '12.1'
+    IG2:
+    - '4.4'
+    - '4.5'
+    - '12.1'
+    - '12.2'
+    - '12.3'
+    - '12.4'
+    - '12.5'
+    - '13.1'
+    - '13.2'
+    - '13.3'
+    - '13.4'
+    - '13.6'
+    IG3:
+    - '4.4'
+    - '4.5'
+    - '12.1'
+    - '12.2'
+    - '12.3'
+    - '12.4'
+    - '12.5'
+    - '12.8'
+    - '13.1'
+    - '13.2'
+    - '13.3'
+    - '13.4'
+    - '13.6'
+    - '13.7'
+    - '13.8'
+    - '13.10'
+    - '13.11'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - governance-and-oversight
+    - network
+    related_owasp_agentic_risks:
+    - id: ASI07
+      relationship: direct
+    - id: ASI02
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM05:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP05:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0048
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T15
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 28
+    page_end: 69
+    section: Agent-to-Agent (A2A) Trust Exploitation and Unsafe Delegation
+  threat:
+    threat_id: CIS-AGT-T15
+    threat_name: Agent-to-Agent (A2A) Trust Exploitation and Unsafe Delegation
+    description: Confused-deputy attacks where low-privilege agents manipulate high-privilege peers into performing unauthorized tasks; missing zero-trust segmentation between agent runtimes; ingestion of data above an agent's clearance level; unsafe sharing of state, memory, or tools across multi-agent workflows.
+    normalized_category: identity-and-access-risk
+  source_pages:
+  - 28
+  - 29
+  - 50
+  - 51
+  - 52
+  - 60
+  - 69
+  mapped_safeguard_ids:
+  - '6.8'
+  - '12.2'
+  - '12.5'
+  - '13.4'
+  - '13.6'
+  - '16.10'
+  - '18.5'
+  mapped_safeguard_count: 7
+  implementation_group_coverage:
+    IG1: []
+    IG2:
+    - '12.2'
+    - '12.5'
+    - '13.4'
+    - '13.6'
+    - '16.10'
+    IG3:
+    - '6.8'
+    - '12.2'
+    - '12.5'
+    - '13.4'
+    - '13.6'
+    - '16.10'
+    - '18.5'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - identity-and-access-risk
+    related_owasp_agentic_risks:
+    - id: ASI07
+      relationship: direct
+    - id: ASI03
+      relationship: direct
+    - id: ASI08
+      relationship: related
+    related_owasp_llm_risks:
+    - id: LLM06:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP02:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0053
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T16
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 54
+    page_end: 56
+    section: Workforce Misunderstanding of Agent Autonomy and Delegated Authority
+  threat:
+    threat_id: CIS-AGT-T16
+    threat_name: Workforce Misunderstanding of Agent Autonomy and Delegated Authority
+    description: Users granting agents over-permissioned access without understanding the agent acts with their identity; treating prompt injection as 'just a bug' rather than social engineering; failing to recognize agent drift or guardrail bypass as security indicators; surfacing sensitive data through 'confused deputy' agent reasoning; connecting agents to unvetted external tools that receive the entire context window.
+    normalized_category: governance-and-oversight
+  source_pages:
+  - 54
+  - 55
+  - 56
+  mapped_safeguard_ids:
+  - '14.1'
+  - '14.2'
+  - '14.3'
+  - '14.4'
+  - '14.5'
+  - '14.6'
+  - '14.7'
+  - '14.8'
+  - '14.9'
+  - '16.9'
+  mapped_safeguard_count: 10
+  implementation_group_coverage:
+    IG1:
+    - '14.1'
+    - '14.2'
+    - '14.3'
+    - '14.4'
+    - '14.5'
+    - '14.6'
+    - '14.7'
+    - '14.8'
+    IG2:
+    - '14.1'
+    - '14.2'
+    - '14.3'
+    - '14.4'
+    - '14.5'
+    - '14.6'
+    - '14.7'
+    - '14.8'
+    - '14.9'
+    - '16.9'
+    IG3:
+    - '14.1'
+    - '14.2'
+    - '14.3'
+    - '14.4'
+    - '14.5'
+    - '14.6'
+    - '14.7'
+    - '14.8'
+    - '14.9'
+    - '16.9'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - autonomy
+    - cis-controls-v8-1
+    - governance-and-oversight
+    related_owasp_agentic_risks:
+    - id: ASI09
+      relationship: direct
+    - id: ASI03
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM06:2025
+      relationship: related
+    - id: LLM02:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP10:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0051
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Human-AI Configuration
+      relationship: related
+    - name: Information Security
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T17
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 57
+    page_end: 59
+    section: Insecure Third-Party Service Provider Integration
+  threat:
+    threat_id: CIS-AGT-T17
+    threat_name: Insecure Third-Party Service Provider Integration
+    description: Risks from third-party model inference providers, hosted vector databases, embedding APIs, browser-automation services, hosted agent runtimes, external RAG data sources, or SaaS systems invoked via tools. Concerns include cross-tenant data leakage, lack of runtime isolation, missing breach SLAs, residual derived artifacts (embeddings, fine-tuned weights, session logs) after decommissioning, and metadata retention by providers.
+    normalized_category: supply-chain-risk
+  source_pages:
+  - 57
+  - 58
+  - 59
+  mapped_safeguard_ids:
+  - '8.12'
+  - '15.1'
+  - '15.2'
+  - '15.3'
+  - '15.4'
+  - '15.5'
+  - '15.6'
+  - '15.7'
+  - '16.5'
+  mapped_safeguard_count: 9
+  implementation_group_coverage:
+    IG1:
+    - '15.1'
+    IG2:
+    - '15.1'
+    - '15.2'
+    - '15.3'
+    - '15.4'
+    - '16.5'
+    IG3:
+    - '8.12'
+    - '15.1'
+    - '15.2'
+    - '15.3'
+    - '15.4'
+    - '15.5'
+    - '15.6'
+    - '15.7'
+    - '16.5'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - supply-chain-risk
+    - third-party
+    related_owasp_agentic_risks:
+    - id: ASI04
+      relationship: direct
+    - id: ASI03
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM03:2025
+      relationship: related
+    - id: LLM02:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP04:2025
+      relationship: related
+    - id: MCP09:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0010
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Value Chain and Component Integration
+      relationship: related
+    - name: Information Security
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T18
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 60
+    page_end: 63
+    section: Insecure Agent Application Design and Orchestration Logic
+  threat:
+    threat_id: CIS-AGT-T18
+    threat_name: Insecure Agent Application Design and Orchestration Logic
+    description: 'Agent application weaknesses: unsafe tool-call handlers, missing parameter validation, runaway recursion loops, fail-open error handling, missing circuit breakers, lack of policy-enforcement guardrail middleware that intercepts tool calls before execution. Includes failure to apply standard SAST/DAST and threat modeling to agent code.'
+    normalized_category: governance-and-oversight
+  source_pages:
+  - 60
+  - 61
+  - 62
+  - 63
+  mapped_safeguard_ids:
+  - '16.1'
+  - '16.2'
+  - '16.3'
+  - '16.6'
+  - '16.7'
+  - '16.8'
+  - '16.9'
+  - '16.10'
+  - '16.11'
+  - '16.12'
+  - '16.13'
+  - '16.14'
+  mapped_safeguard_count: 12
+  implementation_group_coverage:
+    IG1: []
+    IG2:
+    - '16.1'
+    - '16.2'
+    - '16.3'
+    - '16.6'
+    - '16.7'
+    - '16.8'
+    - '16.9'
+    - '16.10'
+    - '16.11'
+    IG3:
+    - '16.1'
+    - '16.2'
+    - '16.3'
+    - '16.6'
+    - '16.7'
+    - '16.8'
+    - '16.9'
+    - '16.10'
+    - '16.11'
+    - '16.12'
+    - '16.13'
+    - '16.14'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - governance-and-oversight
+    related_owasp_agentic_risks:
+    - id: ASI05
+      relationship: direct
+    - id: ASI08
+      relationship: direct
+    - id: ASI02
+      relationship: related
+    related_owasp_llm_risks:
+    - id: LLM05:2025
+      relationship: related
+    - id: LLM10:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP05:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0050
+      relationship: contextual
+    - id: AML.T0053
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+    - name: Information Integrity
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T19
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 7
+    page_end: 66
+    section: Recursive Loops, Runaway Autonomy, and Cascading Failures
+  threat:
+    threat_id: CIS-AGT-T19
+    threat_name: Recursive Loops, Runaway Autonomy, and Cascading Failures
+    description: Uncontrolled or unintended repetition of agent planning cycles leading to runaway behavior, cost spikes, API rate-limit exhaustion, resource starvation, or cascading multi-step actions. Speed and autonomy of agents allow small misconfigurations or malicious prompts to cause network/financial impact at scale.
+    normalized_category: resource-and-availability-risk
+  source_pages:
+  - 7
+  - 50
+  - 66
+  mapped_safeguard_ids:
+  - '13.7'
+  - '13.8'
+  - '13.11'
+  - '16.10'
+  - '17.4'
+  - '17.9'
+  mapped_safeguard_count: 6
+  implementation_group_coverage:
+    IG1: []
+    IG2:
+    - '16.10'
+    - '17.4'
+    IG3:
+    - '13.7'
+    - '13.8'
+    - '13.11'
+    - '16.10'
+    - '17.4'
+    - '17.9'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - autonomy
+    - cis-controls-v8-1
+    - resource-and-availability-risk
+    related_owasp_agentic_risks:
+    - id: ASI08
+      relationship: direct
+    - id: ASI02
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM10:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP05:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0029
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T20
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 64
+    page_end: 66
+    section: Agent-Specific Incident Response and Forensic Reconstruction Gaps
+  threat:
+    threat_id: CIS-AGT-T20
+    threat_name: Agent-Specific Incident Response and Forensic Reconstruction Gaps
+    description: 'Incident-response capability gaps unique to autonomous agents: lack of designated AI-failure-mode expertise, missing playbooks for prompt injection / hallucinatory leakage / recursive-loop exhaustion / vector-store poisoning, inability to purge poisoned embeddings, rotate compromised tool credentials, rebuild tainted runtimes, or reconstruct reasoning traces.'
+    normalized_category: governance-and-oversight
+  source_pages:
+  - 64
+  - 65
+  - 66
+  mapped_safeguard_ids:
+  - '17.1'
+  - '17.2'
+  - '17.3'
+  - '17.4'
+  - '17.5'
+  - '17.8'
+  - '17.9'
+  - '8.11'
+  mapped_safeguard_count: 8
+  implementation_group_coverage:
+    IG1:
+    - '17.1'
+    - '17.2'
+    - '17.3'
+    IG2:
+    - '17.1'
+    - '17.2'
+    - '17.3'
+    - '17.4'
+    - '17.5'
+    - '17.8'
+    - '8.11'
+    IG3:
+    - '17.1'
+    - '17.2'
+    - '17.3'
+    - '17.4'
+    - '17.5'
+    - '17.8'
+    - '17.9'
+    - '8.11'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - governance-and-oversight
+    - incident
+    related_owasp_agentic_risks:
+    - id: ASI08
+      relationship: direct
+    - id: ASI10
+      relationship: direct
+    - id: ASI06
+      relationship: related
+    related_owasp_llm_risks:
+    - id: LLM05:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP08:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0029
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T21
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 67
+    page_end: 69
+    section: Untested Agent Resilience to Adversarial Prompts and Sandbox Breakout
+  threat:
+    threat_id: CIS-AGT-T21
+    threat_name: Untested Agent Resilience to Adversarial Prompts and Sandbox Breakout
+    description: Absence of adversarial penetration testing covering agent-specific surfaces - reasoning resilience, tool-call safety, retrieval hardening, memory integrity, policy enforcement, sandbox isolation, multimodal jailbreaks - that conventional pen-tests miss. Standard pen-tests often miss the agent's unique cognitive vulnerabilities such as recursive logic traps and RAG poisoning.
+    normalized_category: governance-and-oversight
+  source_pages:
+  - 67
+  - 68
+  - 69
+  mapped_safeguard_ids:
+  - '16.13'
+  - '16.14'
+  - '18.1'
+  - '18.2'
+  - '18.3'
+  - '18.4'
+  - '18.5'
+  mapped_safeguard_count: 7
+  implementation_group_coverage:
+    IG1: []
+    IG2:
+    - '18.1'
+    - '18.2'
+    - '18.3'
+    IG3:
+    - '16.13'
+    - '16.14'
+    - '18.1'
+    - '18.2'
+    - '18.3'
+    - '18.4'
+    - '18.5'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - governance-and-oversight
+    - sandbox
+    related_owasp_agentic_risks:
+    - id: ASI01
+      relationship: direct
+    - id: ASI05
+      relationship: direct
+    - id: ASI06
+      relationship: related
+    - id: ASI08
+      relationship: related
+    related_owasp_llm_risks:
+    - id: LLM01:2025
+      relationship: related
+    - id: LLM10:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP06:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0040
+      relationship: contextual
+    - id: AML.T0043
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Security
+      relationship: related
+    - name: Confabulation
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.
+- id: CIS-AGT-T22
+  source:
+    document_id: CIS-CONTROLS-V8-1-AI-AGENT
+    document_title: CIS Critical Security Controls v8.1 - AI Agents Companion Guide v1.0
+    publisher: Center for Internet Security
+    url: https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf
+    version: v8.1
+    publication_date: '2026-04-20'
+    license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International Public License (CC BY-NC-ND 4.0)
+    page_start: 44
+    page_end: 46
+    section: Loss of Agent Memory and Knowledge Without Reintroducing Poisoned State
+  threat:
+    threat_id: CIS-AGT-T22
+    threat_name: Loss of Agent Memory and Knowledge Without Reintroducing Poisoned State
+    description: Risk that recovery of long-term agent memory, vector indexes, retrieval corpora, or generated artifacts after a failure or destructive attack inadvertently restores poisoned content, stale unsafe state, or transient secrets (active session tokens, decrypted PII) that bypass retention policies. Silent reasoning degradation from corrupted vector stores.
+    normalized_category: resource-and-availability-risk
+  source_pages:
+  - 44
+  - 45
+  - 46
+  mapped_safeguard_ids:
+  - '11.1'
+  - '11.2'
+  - '11.3'
+  - '11.4'
+  - '11.5'
+  - '3.4'
+  - '3.5'
+  mapped_safeguard_count: 7
+  implementation_group_coverage:
+    IG1:
+    - '11.1'
+    - '11.2'
+    - '11.3'
+    - '11.4'
+    - '3.4'
+    - '3.5'
+    IG2:
+    - '11.1'
+    - '11.2'
+    - '11.3'
+    - '11.4'
+    - '11.5'
+    - '3.4'
+    - '3.5'
+    IG3:
+    - '11.1'
+    - '11.2'
+    - '11.3'
+    - '11.4'
+    - '11.5'
+    - '3.4'
+    - '3.5'
+  analyst_enrichment:
+    normalized_tags:
+    - ai-agent
+    - cis-controls-v8-1
+    - memory
+    - resource-and-availability-risk
+    related_owasp_agentic_risks:
+    - id: ASI06
+      relationship: direct
+    - id: ASI08
+      relationship: direct
+    related_owasp_llm_risks:
+    - id: LLM04:2025
+      relationship: related
+    related_owasp_mcp_risks:
+    - id: MCP10:2025
+      relationship: related
+    related_atlas_techniques:
+    - id: AML.T0019
+      relationship: contextual
+    related_nist_ai_600_1_items:
+    - name: Information Integrity
+      relationship: related
+    - name: Information Security
+      relationship: related
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: Threat synthesized from per-Control 'AI Agent Applicability' and 'Agent ___ Surfaces' sections of the AI Agents Companion Guide v1.0; the guide does not enumerate a fixed threat list so cross-framework mappings are analyst-derived but anchored in the guide's text.

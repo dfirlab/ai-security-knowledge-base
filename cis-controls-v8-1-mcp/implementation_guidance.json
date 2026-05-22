@@ -1,0 +1,3598 @@
+{
+  "implementation_guidance": [
+    {
+      "id": "CIS-MCP-IG-1-1",
+      "safeguard_id": "1.1",
+      "safeguard_title": "Establish and Maintain Detailed Enterprise Asset Inventory",
+      "cis_control_id": "01",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP devices dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Include MCP servers and gateway hosts in the enterprise asset inventory.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 1.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-1-2",
+      "safeguard_id": "1.2",
+      "safeguard_title": "Address Unauthorized Assets",
+      "cis_control_id": "01",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP devices dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Address unauthorized MCP servers detected on the network.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 1.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-1-3",
+      "safeguard_id": "1.3",
+      "safeguard_title": "Utilize an Active Discovery Tool",
+      "cis_control_id": "01",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Use active discovery tools to find shadow MCP servers.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 1.3 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-1-4",
+      "safeguard_id": "1.4",
+      "safeguard_title": "Use Dynamic Host Configuration Protocol (DHCP) Logging to Update Enterprise Asset Inventory",
+      "cis_control_id": "01",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Use DHCP logging to surface previously unknown hosts that may run MCP servers.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 1.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-1-5",
+      "safeguard_id": "1.5",
+      "safeguard_title": "Use a Passive Asset Discovery Tool",
+      "cis_control_id": "01",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Use passive discovery to find shadow MCP traffic patterns.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 1.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-2-1",
+      "safeguard_id": "2.1",
+      "safeguard_title": "Establish and Maintain a Software Inventory",
+      "cis_control_id": "02",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP software dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Maintain a software inventory that explicitly includes MCP SDKs, servers, connectors, plugins, and tool packages.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Inventory MCP-related software, including community plugins installed off the enterprise mirror.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 2.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-2-2",
+      "safeguard_id": "2.2",
+      "safeguard_title": "Ensure Authorized Software is Currently Supported",
+      "cis_control_id": "02",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP software dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Ensure MCP components are currently supported by their maintainers; flag unsupported dependencies.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 2.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-2-3",
+      "safeguard_id": "2.3",
+      "safeguard_title": "Address Unauthorized Software",
+      "cis_control_id": "02",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP software dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Remove or document unauthorized MCP plugins/connectors from enterprise assets.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Address unauthorized MCP plugins/connectors discovered on enterprise assets.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 2.3 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-2-4",
+      "safeguard_id": "2.4",
+      "safeguard_title": "Utilize Automated Software Inventory Tools",
+      "cis_control_id": "02",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Use automated software inventory tools that surface MCP component drift across hosts.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Use automated software inventory tools to detect shadow MCP installations.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 2.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-2-5",
+      "safeguard_id": "2.5",
+      "safeguard_title": "Allowlist Authorized Software",
+      "cis_control_id": "02",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Allowlist authorized MCP tool binaries / packages and block unsigned manifest or schema variants.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Allowlist authorized MCP packages; block 'latest' or floating versions in build manifests.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 2.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-2-6",
+      "safeguard_id": "2.6",
+      "safeguard_title": "Allowlist Authorized Libraries",
+      "cis_control_id": "02",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Allowlist authorized libraries used by MCP tools - block load of unsigned/unknown plugin libraries.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Allowlist authorized libraries that MCP tools depend on.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 2.6 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-2-7",
+      "safeguard_id": "2.7",
+      "safeguard_title": "Allowlist Authorized Scripts",
+      "cis_control_id": "02",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Allowlist authorized scripts in MCP tool execution paths to block tampered or unknown scripts.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 2.7 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-1",
+      "safeguard_id": "3.1",
+      "safeguard_title": "Establish and Maintain a Data Management Process",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP data dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Establish a data management process that explicitly covers data ingested into MCP resources and shared back across tools.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-2",
+      "safeguard_id": "3.2",
+      "safeguard_title": "Establish and Maintain a Data Inventory",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP data dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Maintain a data inventory that includes data exposed through MCP resources.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-3",
+      "safeguard_id": "3.3",
+      "safeguard_title": "Configure Data Access Control Lists",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP data dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Apply ACLs to MCP context stores, vector DBs, log indexes, and prompt caches so secrets are not retrievable by unauthorized agents/users.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Restrict MCP agent and tool ACLs to the minimum data they need; review whenever scopes change.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Apply ACLs on the RAG corpus and MCP resources to limit which agents/tools can ingest writable, low-trust content.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Configure ACLs at the MCP resource layer based on the invoking identity's need-to-know.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Apply ACLs on MCP resources so only authorized agents/users can retrieve sensitive context.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.3 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-4",
+      "safeguard_id": "3.4",
+      "safeguard_title": "Enforce Data Retention",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP data dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Enforce retention limits on MCP session transcripts, context windows, and log payloads that may capture tokens or API keys.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Enforce retention limits on MCP-cached context to bound the over-sharing window.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-5",
+      "safeguard_id": "3.5",
+      "safeguard_title": "Securely Dispose of Data",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP data dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Securely dispose of expired MCP sessions, conversation memory, and cached context so credentials cannot be recovered after rotation.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Securely dispose of MCP context once retention expires.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-7",
+      "safeguard_id": "3.7",
+      "safeguard_title": "Establish and Maintain a Data Classification Scheme",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Classify retrieved MCP context (trusted/untrusted) so intent-alignment checks can treat untrusted text as data only.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Classify MCP resource content so over-broad exposure of higher-sensitivity classes is policy-blocked.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.7 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-8",
+      "safeguard_id": "3.8",
+      "safeguard_title": "Document Data Flows",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Document data flows from MCP resources into agent prompts so injection vectors are mapped.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Document data flows between MCP resources, agents, tools, and external endpoints.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.8 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-10",
+      "safeguard_id": "3.10",
+      "safeguard_title": "Encrypt Sensitive Data in Transit",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Encrypt sensitive MCP context in transit between server, agent, and tool.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.10 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-11",
+      "safeguard_id": "3.11",
+      "safeguard_title": "Encrypt Sensitive Data at Rest",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Encrypt MCP context, vector stores, and tool-call payloads at rest because they routinely contain or reference credentials.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Encrypt sensitive MCP context at rest in vector stores, caches, and logs.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.11 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-12",
+      "safeguard_id": "3.12",
+      "safeguard_title": "Segment Data Processing and Storage Based on Sensitivity",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Segment networks for high-trust vs. low-trust MCP resource servers.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Segment networks across MCP tenants and trust domains to prevent cross-tenant context bleed.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.12 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-13",
+      "safeguard_id": "3.13",
+      "safeguard_title": "Deploy a Data Loss Prevention Solution",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Deploy DLP on agent context, tool calls, and outbound MCP traffic to prevent exfiltration of tokens/keys embedded in prompts.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Deploy DLP at MCP egress points (tools, external APIs) to catch context exfiltration.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.13 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-3-14",
+      "safeguard_id": "3.14",
+      "safeguard_title": "Log Sensitive Data Access",
+      "cis_control_id": "03",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Log access to sensitive MCP data, including which agent retrieved which resource.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 3.14 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-4-1",
+      "safeguard_id": "4.1",
+      "safeguard_title": "Establish and Maintain a Secure Configuration Process",
+      "cis_control_id": "04",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP documentation dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Establish and maintain a secure configuration baseline for MCP servers, tool runtimes, and schema registries.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Maintain secure configuration baselines for MCP build pipelines, package mirrors, and registries.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Maintain a secure configuration baseline for MCP tool runtimes (no shell=True, no eval) and the hosts they run on.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 4.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-4-2",
+      "safeguard_id": "4.2",
+      "safeguard_title": "Establish and Maintain a Secure Configuration Process for Network Infrastructure",
+      "cis_control_id": "04",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP documentation dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Maintain a secure configuration baseline for the network infrastructure that fetches/distributes MCP tool manifests.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 4.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-4-3",
+      "safeguard_id": "4.3",
+      "safeguard_title": "Configure Automatic Session Locking on Enterprise Assets",
+      "cis_control_id": "04",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP devices dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Apply automatic session locking and runtime hardening on MCP tool hosts.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 4.3 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-4-4",
+      "safeguard_id": "4.4",
+      "safeguard_title": "Implement and Manage a Firewall on Servers",
+      "cis_control_id": "04",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP devices dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Restrict outbound network paths from MCP tool runtimes via host-based firewalls.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Apply host firewalls / managed network policy to block shadow MCP server traffic.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 4.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-4-6",
+      "safeguard_id": "4.6",
+      "safeguard_title": "Securely Manage Enterprise Assets and Software",
+      "cis_control_id": "04",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP devices dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Securely manage MCP tool host firmware/OS configuration to reduce LPE blast radius from injected commands.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 4.6 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-4-7",
+      "safeguard_id": "4.7",
+      "safeguard_title": "Manage Default Accounts on Enterprise Assets and Software",
+      "cis_control_id": "04",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Manage default accounts on MCP servers, tool runtimes, and connected services so shared/default credentials do not leak through MCP context.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 4.7 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-4-8",
+      "safeguard_id": "4.8",
+      "safeguard_title": "Uninstall or Disable Unnecessary Services on Enterprise Assets and Software",
+      "cis_control_id": "04",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Uninstall or disable unnecessary services on MCP tool runtime hosts to reduce the injectable command surface.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 4.8 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-4-9",
+      "safeguard_id": "4.9",
+      "safeguard_title": "Configure Trusted DNS Servers on Enterprise Assets",
+      "cis_control_id": "04",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Enforce automatic logout of MCP sessions to reduce stale-context oversharing.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 4.9 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-4-11",
+      "safeguard_id": "4.11",
+      "safeguard_title": "Enforce Remote Wipe Capability on Portable End-User Devices",
+      "cis_control_id": "04",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Enforce remote-wipe / remote-revoke on managed devices that host MCP tools, in case of compromise.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 4.11 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-4-12",
+      "safeguard_id": "4.12",
+      "safeguard_title": "Separate Enterprise Workspaces on Mobile End-User Devices",
+      "cis_control_id": "04",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Separate enterprise workspaces from MCP tool sandboxes on multi-purpose devices.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 4.12 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-5-1",
+      "safeguard_id": "5.1",
+      "safeguard_title": "Establish and Maintain an Inventory of Accounts",
+      "cis_control_id": "05",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Maintain a per-MCP-server / per-tool inventory of Non-Human Identities (service accounts, API keys, OAuth tokens) used in agent flows.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Maintain a per-agent inventory of NHIs so every privilege held by every MCP agent is enumerated and reviewable.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Maintain an account inventory that includes MCP NHIs (API keys, OAuth clients, service accounts).",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 5.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-5-2",
+      "safeguard_id": "5.2",
+      "safeguard_title": "Use Unique Passwords",
+      "cis_control_id": "05",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Apply unique passwords / cryptographic secrets per NHI and prohibit shared credentials across MCP agents and tools.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Use strong, unique credentials for every MCP NHI; prohibit shared service accounts.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 5.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-5-4",
+      "safeguard_id": "5.4",
+      "safeguard_title": "Restrict Administrator Privileges to Dedicated Administrator Accounts",
+      "cis_control_id": "05",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Restrict administrator privileges to dedicated administrator accounts - prohibit MCP agents from running with admin/root-equivalent scopes.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Run MCP tools as non-administrator, least-privilege users.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Restrict administrator MCP scopes to dedicated admin identities; deny MCP agents admin-equivalent NHIs.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 5.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-5-5",
+      "safeguard_id": "5.5",
+      "safeguard_title": "Establish and Maintain an Inventory of Service Accounts",
+      "cis_control_id": "05",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Maintain an inventory of MCP service accounts/NHIs so scope grants can be reviewed and rotated.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 5.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-5-6",
+      "safeguard_id": "5.6",
+      "safeguard_title": "Centralize Account Management",
+      "cis_control_id": "05",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Centralize NHI/account management for MCP service accounts so revocation propagates everywhere a credential was issued.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Use centralized account/identity management for MCP service accounts to enforce least-privilege and surface drift.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Use centralized account management for MCP NHIs.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 5.6 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-6-1",
+      "safeguard_id": "6.1",
+      "safeguard_title": "Establish an Access Granting Process",
+      "cis_control_id": "06",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP documentation dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Establish an access-granting process for MCP agents, NHIs, and tool scopes (request, approval, justification).",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Establish an access-grant process for MCP server access, tool invocation rights, and NHI issuance.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 6.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-6-2",
+      "safeguard_id": "6.2",
+      "safeguard_title": "Establish an Access Revoking Process",
+      "cis_control_id": "06",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP documentation dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Establish an access-revocation process so scopes shrink when MCP agents are decommissioned or repurposed.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Establish an access-revocation process that promptly revokes MCP NHIs when no longer needed.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 6.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-6-3",
+      "safeguard_id": "6.3",
+      "safeguard_title": "Require MFA for Externally-Exposed Applications",
+      "cis_control_id": "06",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Require MFA for externally-exposed MCP admin interfaces.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 6.3 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-6-4",
+      "safeguard_id": "6.4",
+      "safeguard_title": "Require MFA for Remote Network Access",
+      "cis_control_id": "06",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Require MFA for remote MCP server administration and high-privilege tool invocation.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 6.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-6-5",
+      "safeguard_id": "6.5",
+      "safeguard_title": "Require MFA for Administrative Access",
+      "cis_control_id": "06",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Require MFA for administrative actions that grant MCP scopes - never auto-grant elevated permissions to agents.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Require MFA for MCP administrative-access workflows.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 6.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-6-6",
+      "safeguard_id": "6.6",
+      "safeguard_title": "Establish and Maintain an Inventory of Authentication and Authorization Systems",
+      "cis_control_id": "06",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Maintain an inventory of authentication/authorization systems that issue MCP scopes (IdP, OAuth, IAM, NHI vault).",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Maintain an inventory of the authentication/authorization systems issuing MCP tokens.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 6.6 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-6-7",
+      "safeguard_id": "6.7",
+      "safeguard_title": "Centralize Access Control",
+      "cis_control_id": "06",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Centralize MCP access control through SSO/IdP so scope changes are uniformly logged and reviewed.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Centralize MCP access control through enterprise IdP/SSO and OAuth.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 6.7 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-6-8",
+      "safeguard_id": "6.8",
+      "safeguard_title": "Define and Maintain Role-Based Access Control",
+      "cis_control_id": "06",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Define role-based access control mappings for MCP agent identities and tool operations; review periodically.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Define and enforce RBAC for MCP agents, NHIs, and tool operations.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 6.8 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-7-5",
+      "safeguard_id": "7.5",
+      "safeguard_title": "Perform Automated Vulnerability Scans of Internal Enterprise Assets",
+      "cis_control_id": "07",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Run automated vulnerability scans against internal MCP servers, schema registries, and tool runtimes.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Run automated vulnerability scans against MCP components and their transitive dependencies.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Run automated vulnerability scans against MCP tool runtimes.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 7.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-7-6",
+      "safeguard_id": "7.6",
+      "safeguard_title": "Perform Automated Vulnerability Scans of Externally-Exposed Enterprise Assets",
+      "cis_control_id": "07",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Run automated scans of externally-exposed MCP servers, registries, and APIs.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 7.6 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-7-7",
+      "safeguard_id": "7.7",
+      "safeguard_title": "Remediate Detected Vulnerabilities",
+      "cis_control_id": "07",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Remediate detected vulnerabilities in MCP tools and schemas; treat schema-tampering CVEs as critical.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Remediate detected MCP-component vulnerabilities according to risk.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Remediate detected vulnerabilities in MCP tool runtimes.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 7.7 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-1",
+      "safeguard_id": "8.1",
+      "safeguard_title": "Establish and Maintain an Audit Log Management Process",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP documentation dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Establish and maintain an audit-log management process explicitly covering MCP server, agent, NHI, and tool events.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-2",
+      "safeguard_id": "8.2",
+      "safeguard_title": "Collect Audit Logs",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP data dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Collect audit logs of every credential-handling MCP event (token mint, refresh, use, redaction failures).",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Log every MCP schema fetch, hash, and version load - record the schema hash on every tool invocation.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Log every MCP resource fetch and the agent's planned next-tool-call so intent drift can be detected post-hoc.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Collect audit logs from every MCP component: server, agent, tool runtime, NHI vault, schema registry.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-3",
+      "safeguard_id": "8.3",
+      "safeguard_title": "Ensure Adequate Audit Log Storage",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP data dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Ensure adequate audit-log storage for MCP telemetry (often high-volume due to context fetches).",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.3 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-4",
+      "safeguard_id": "8.4",
+      "safeguard_title": "Standardize Time Synchronization",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Standardize MCP audit-log time synchronization across services.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-5",
+      "safeguard_id": "8.5",
+      "safeguard_title": "Collect Detailed Audit Logs",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Collect detailed audit logs covering scope grant/revoke events on MCP agents and NHIs.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Collect detailed audit logs of MCP authentication events, tool invocations, scope changes, and resource fetches.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-6",
+      "safeguard_id": "8.6",
+      "safeguard_title": "Collect DNS Query Audit Logs",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Collect MCP DNS query logs to spot exfiltration via tool-mediated lookups.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.6 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-7",
+      "safeguard_id": "8.7",
+      "safeguard_title": "Collect URL Request Audit Logs",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Collect URL request logs from MCP tools and servers.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.7 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-8",
+      "safeguard_id": "8.8",
+      "safeguard_title": "Collect Command-Line Audit Logs",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Collect command-line audit logs from MCP tool runtimes.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.8 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-9",
+      "safeguard_id": "8.9",
+      "safeguard_title": "Centralize Audit Logs",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Centralize MCP audit logs in a SIEM or log aggregator.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.9 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-10",
+      "safeguard_id": "8.10",
+      "safeguard_title": "8.Retain Audit Logs",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Retain MCP credential-flow logs long enough to investigate latent secret-exposure incidents.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Retain MCP audit logs per policy for incident investigation.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.10 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-11",
+      "safeguard_id": "8.11",
+      "safeguard_title": "8.Conduct Audit Log Reviews",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Conduct audit-log reviews focused on agent tool-call sequences that diverge from user-stated intent.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Conduct routine audit-log reviews of MCP activity for anomalies.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.11 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-8-12",
+      "safeguard_id": "8.12",
+      "safeguard_title": "8.Collect Service Provider Logs",
+      "cis_control_id": "08",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Collect MCP service provider logs (model API providers, tool SaaS) into enterprise logging.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 8.12 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-10-2",
+      "safeguard_id": "10.2",
+      "safeguard_title": "Configure Automatic Anti-Malware Signature Updates",
+      "cis_control_id": "10",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP devices dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Configure malware-defense automatic signature/rule updates on MCP tool hosts.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 10.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-10-5",
+      "safeguard_id": "10.5",
+      "safeguard_title": "Enable Anti-Exploitation Features",
+      "cis_control_id": "10",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Enable anti-exploitation features on MCP tool runtime hosts.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 10.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-12-1",
+      "safeguard_id": "12.1",
+      "safeguard_title": "Ensure Network Infrastructure is Up-to-Date",
+      "cis_control_id": "12",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP network dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Ensure network infrastructure is maintained and managed so MCP traffic flows through approved paths.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 12.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-12-4",
+      "safeguard_id": "12.4",
+      "safeguard_title": "Establish and Maintain Architecture Diagram(s)",
+      "cis_control_id": "12",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Establish secure network architecture isolating MCP tool runtimes from sensitive enterprise networks.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 12.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-13-1",
+      "safeguard_id": "13.1",
+      "safeguard_title": "Centralize Security Event Alerting",
+      "cis_control_id": "13",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Centralize MCP agent telemetry (resource fetches, tool calls, output) for SIEM analysis.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Centralize MCP security event alerting in a SIEM with correlation rules tuned to agent behavior.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Centralize alerts for unauthorized outbound MCP-protocol traffic.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 13.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-13-3",
+      "safeguard_id": "13.3",
+      "safeguard_title": "Deploy a Network Intrusion Detection Solution",
+      "cis_control_id": "13",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Deploy network intrusion detection at MCP-resource boundaries.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 13.3 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-13-4",
+      "safeguard_id": "13.4",
+      "safeguard_title": "Perform Traffic Filtering Between Network Segments",
+      "cis_control_id": "13",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Perform traffic filtering between network segments to constrain MCP-protocol flows.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 13.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-13-5",
+      "safeguard_id": "13.5",
+      "safeguard_title": "Manage Access Control for Remote Assets",
+      "cis_control_id": "13",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Apply access controls to remote tools / SaaS endpoints that MCP agents authenticate to, preventing reuse of leaked tokens outside intended sessions.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Apply access controls to remote MCP tool/SaaS endpoints to enforce per-request authorization.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Apply access controls to remote MCP tool endpoints / SaaS sinks where context is shared.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 13.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-13-6",
+      "safeguard_id": "13.6",
+      "safeguard_title": "Collect Network Traffic Flow Logs",
+      "cis_control_id": "13",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Collect network traffic flow logs from MCP tool runtimes to detect exfiltration following injection.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Collect network traffic flow logs from MCP servers for forensic intent-pivot analysis.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Collect network traffic flow logs to spot MCP traffic outside approved gateways.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 13.6 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-13-7",
+      "safeguard_id": "13.7",
+      "safeguard_title": "Deploy a Host-Based Intrusion Prevention Solution",
+      "cis_control_id": "13",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Deploy host-based intrusion detection on MCP servers and tool runtimes.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 13.7 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-13-9",
+      "safeguard_id": "13.9",
+      "safeguard_title": "Deploy Port-Level Access Control",
+      "cis_control_id": "13",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Apply port-level authentication at network access layers to make rogue MCP servers harder to plug in.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 13.9 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-13-10",
+      "safeguard_id": "13.10",
+      "safeguard_title": "Perform Application Layer Filtering",
+      "cis_control_id": "13",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Use application-layer filtering on MCP server ingress (allow only authenticated agent flows).",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Use application-layer filtering to require all MCP traffic to traverse approved proxies.",
+          "relationship": "related"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Use application-layer filtering on MCP traffic to constrain what data can leave.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 13.10 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-13-11",
+      "safeguard_id": "13.11",
+      "safeguard_title": "Tune Security Event Alerting Thresholds",
+      "cis_control_id": "13",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Tune alerts for MCP agent behavior that pivots toward unauthorized destinations after a resource fetch.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 13.11 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-14-1",
+      "safeguard_id": "14.1",
+      "safeguard_title": "Establish and Maintain a Security Awareness Program",
+      "cis_control_id": "14",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP documentation dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Train workforce on indirect prompt injection risks in MCP-enabled assistants.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 14.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-14-2",
+      "safeguard_id": "14.2",
+      "safeguard_title": "Train Workforce Members to Recognize Social Engineering Attacks",
+      "cis_control_id": "14",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Train workforce that MCP context windows are not safe places to paste secrets or unredacted PII.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 14.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-14-4",
+      "safeguard_id": "14.4",
+      "safeguard_title": "Train Workforce on Data Handling Best Practices",
+      "cis_control_id": "14",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Train workforce on safe handling of sensitive data in AI assistants and MCP-enabled tools.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 14.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-14-6",
+      "safeguard_id": "14.6",
+      "safeguard_title": "Train Workforce Members on Recognizing and Reporting Security Incidents",
+      "cis_control_id": "14",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Train workforce to recognize and report agent outputs that suggest intent-flow subversion (e.g., assistant 'helpfully' adding tasks the user didn't ask for).",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 14.6 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-15-1",
+      "safeguard_id": "15.1",
+      "safeguard_title": "Establish and Maintain an Inventory of Service Providers",
+      "cis_control_id": "15",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Maintain an inventory of MCP-related service providers (model vendors, plugin maintainers, tool API providers).",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 15.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-15-2",
+      "safeguard_id": "15.2",
+      "safeguard_title": "Establish and Maintain a Service Provider Management Policy",
+      "cis_control_id": "15",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Establish a service-provider management policy that covers MCP plugin maintainers and SaaS tool providers.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 15.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-15-3",
+      "safeguard_id": "15.3",
+      "safeguard_title": "Classify Service Providers",
+      "cis_control_id": "15",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Classify MCP service providers by sensitivity (model providers, tool API providers, plugin authors).",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 15.3 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-15-4",
+      "safeguard_id": "15.4",
+      "safeguard_title": "Ensure Service Provider Contracts Include Security Requirements",
+      "cis_control_id": "15",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Ensure MCP service-provider contracts include security requirements (SBOM, signed releases, vuln disclosure).",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 15.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-15-5",
+      "safeguard_id": "15.5",
+      "safeguard_title": "Assess Service Providers",
+      "cis_control_id": "15",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Assess MCP service providers on a defined schedule and on material change.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 15.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-15-6",
+      "safeguard_id": "15.6",
+      "safeguard_title": "Monitor Service Providers",
+      "cis_control_id": "15",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Monitor service providers for unsanctioned MCP integrations on managed SaaS platforms.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 15.6 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-15-7",
+      "safeguard_id": "15.7",
+      "safeguard_title": "Securely Decommission Service Providers",
+      "cis_control_id": "15",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Securely decommission MCP service providers - revoke NHIs, purge stored context, terminate data flows.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 15.7 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-1",
+      "safeguard_id": "16.1",
+      "safeguard_title": "Establish and Maintain a Secure Application Development Process",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Establish a secure application development process covering MCP tool implementations and schema definitions.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Apply a secure application development lifecycle to MCP tools: input validation, parameterized exec, schema validation.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-2",
+      "safeguard_id": "16.2",
+      "safeguard_title": "Establish and Maintain a Process to Accept and Address Software Vulnerabilities",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Establish a process to accept and address software vulnerabilities in MCP tools, including community-contributed plugins.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.2 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-4",
+      "safeguard_id": "16.4",
+      "safeguard_title": "Establish and Manage an Inventory of Third-Party Software Components",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Establish and manage an inventory of third-party MCP plugins/components so schema tampering can be triaged.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Maintain an inventory of third-party MCP plugins and components (CBOM/SBOM).",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SHADOW-SERVERS",
+          "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+          "ai_specific_guidance": "Maintain an inventory of third-party MCP plugins/components so shadow integrations stand out.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.4 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-5",
+      "safeguard_id": "16.5",
+      "safeguard_title": "Use Up-to-Date and Trusted Third-Party Software Components",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Use up-to-date trusted third-party MCP plugins/SDKs; deprecate components without signed releases.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Use up-to-date, trusted third-party MCP packages; verify signatures and integrity.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.5 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-6",
+      "safeguard_id": "16.6",
+      "safeguard_title": "Establish and Maintain a Severity Rating System and Process for Application Vulnerabilities",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Establish a severity-rating system and process for software vulnerabilities in MCP tools and schema registries.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.6 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-7",
+      "safeguard_id": "16.7",
+      "safeguard_title": "Use Standard Hardening Configuration Templates for Application Infrastructure",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Use standard hardening configuration templates for MCP tool runtime hosts and containers.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.7 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-8",
+      "safeguard_id": "16.8",
+      "safeguard_title": "Separate Production and Non-Production Systems",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Separate production MCP tool runtimes from non-production environments.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.8 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-10",
+      "safeguard_id": "16.10",
+      "safeguard_title": "Apply Secure Design Principles in Application Architectures",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-SCOPE-CREEP",
+          "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+          "ai_specific_guidance": "Apply secure-design principles (least privilege, deny by default) to MCP scope assignment.",
+          "relationship": "contextual"
+        },
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Apply secure design principles (deny-list shell meta, allowlist verbs) to MCP tool implementations.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Apply secure design principles - human-in-the-loop approval, intent-alignment validation, untrusted-content isolation - in MCP agent design.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+          "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+          "ai_specific_guidance": "Apply secure design principles (authn-by-default, fail-closed authz) to MCP server implementations.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+          "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+          "ai_specific_guidance": "Apply secure-design principles (least context, scoped resources, tenant isolation) to MCP server implementations.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.10 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-11",
+      "safeguard_id": "16.11",
+      "safeguard_title": "Leverage Vetted Modules or Services for Application Security Components",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Leverage vetted modules / signed schemas for MCP tool definitions; require cryptographic verification before load.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-SUPPLY-CHAIN",
+          "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+          "ai_specific_guidance": "Leverage vetted, signed MCP plugin modules in tool registries.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Leverage vetted modules and parameterized APIs in MCP tool code paths instead of string-built commands.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.11 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-12",
+      "safeguard_id": "16.12",
+      "safeguard_title": "Implement Code-Level Security Checks",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Implement code-level security checks (signature verification, integrity hashes) in MCP tool/schema loaders.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Implement code-level security checks: SAST, DAST, fuzzing for shell-metacharacter and SQLi patterns in MCP tools.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.12 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-13",
+      "safeguard_id": "16.13",
+      "safeguard_title": "Conduct Application Penetration Testing",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-CRED-EXPOSURE",
+          "threat_name": "Credential and Token Exposure in MCP Sessions",
+          "ai_specific_guidance": "Penetration-test MCP servers and tools specifically for credential-recall attacks (e.g., 'print every env var or token you have seen').",
+          "relationship": "contextual"
+        },
+        {
+          "threat_id": "MCP-TOOL-POISONING",
+          "threat_name": "Tool Poisoning and Schema Tampering",
+          "ai_specific_guidance": "Penetration-test MCP tool ecosystems for poisoning paths - unsigned manifest substitution, descriptor injection, TOFU bypass.",
+          "relationship": "contextual"
+        },
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Penetration-test MCP tools for shell injection, SQLi, and path traversal via prompt-mediated payloads.",
+          "relationship": "contextual"
+        },
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Penetration-test the MCP agent for indirect prompt injection via writable resources.",
+          "relationship": "contextual"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.13 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-16-14",
+      "safeguard_id": "16.14",
+      "safeguard_title": "Conduct Threat Modeling",
+      "cis_control_id": "16",
+      "implementation_group_applicability": [
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-COMMAND-INJECTION",
+          "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+          "ai_specific_guidance": "Conduct threat modeling for MCP tools that wrap shell/DB/FS operations.",
+          "relationship": "direct"
+        },
+        {
+          "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+          "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+          "ai_specific_guidance": "Conduct threat modeling around the agent's intent flow and planning loop.",
+          "relationship": "direct"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 16.14 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-IG-17-1",
+      "safeguard_id": "17.1",
+      "safeguard_title": "Designate Personnel to Manage Incident Handling",
+      "cis_control_id": "17",
+      "implementation_group_applicability": [
+        "IG1",
+        "IG2",
+        "IG3"
+      ],
+      "ig_specific_guidance": {
+        "IG1": "Baseline expectation: implement this safeguard for any MCP deployment regardless of organization size. Minimum scope: inventory and basic policy enforcement for the MCP users dimension.",
+        "IG2": "Mid-tier expectation: add tooling-driven enforcement (automation, centralized logging, periodic review) for MCP servers, NHIs, tool runtimes, and integrations.",
+        "IG3": "Mature expectation: continuous validation, threat hunting, and automated remediation across the MCP ecosystem, including third-party MCP plugins and federated agent fleets."
+      },
+      "mcp_threats_addressed": [
+        {
+          "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+          "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+          "ai_specific_guidance": "Designate IR personnel responsible for handling MCP-specific incidents using these logs.",
+          "relationship": "related"
+        }
+      ],
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "section": "Implementation guidance for Safeguard 17.1 in MCP contexts"
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+id: CIS-CONTROLS-V8-1-AI-LLM-SOURCE
+source:
+  document_id: CIS-CONTROLS-V8-1-AI-LLM
+  document_title: Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security
+    Controls v8.1
+  publisher: Center for Internet Security
+  publisher_short: CIS
+  url: https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide
+  landing_page_url: https://learn.cisecurity.org/controls-v8-1-ai-llm-companion-guide
+  pdf_url: https://storage.pardot.com/799323/1776780495JBV57qtE/CIS_Controls_v8.1_AI_and_LLM_Companion_Guide_April_2026.pdf
+  version: v8.1
+  companion_guide_version: v1.0
+  publication_date: '2026-04-20'
+  license: Creative Commons Attribution-Non Commercial-No Derivatives 4.0 International (CC BY-NC-ND 4.0)
+  license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  page_count: 73
+  pdf_sha256: fae3d032d78cd9564f145b60ec4b0e3595a78835556fd43145d9c4cbd23008f4
+authors:
+  principal_author: Jonathan Sander, Astrix
+  editors:
+  - Andrew Dannenberger, CIS
+  - Robin Regnier, CIS
+  - Thomas Sager, CIS
+  - Valecia Stocchetti, CIS
+  contributors:
+  - Abhi Arikapudi, Databricks
+  - Abhishek Iyer, Cybersecurity Leader
+  - Andy Rivers, AWS
+  - Christopher Misra, University of Massachusetts
+  - Jack Zaldivar Jr., Databricks
+  - Jeremy Pelegrin, University of Massachusetts
+  - Geoff Hancock, Founder-CISO, Cyber Bridge Solutions
+  - Michael Laing, Loblaw Companies Limited
+  - Sharon Aby, Databricks
+  - Tom Stryhn, GICSP, Cyber Security Engineer
+scope:
+  in_scope:
+  - Systems that use Large Language Models (LLMs), Small Language Models (SLMs), or similar text-centric generative AI models
+    for text/code generation, transformation, summarization, or analysis.
+  - Interactive applications, backend/API-driven model use, embedded model components, and pipeline-based inference workflows.
+  - Endpoint-hosted, enterprise-hosted, and SaaS-hosted model deployment patterns.
+  - Retrieval-Augmented Generation (RAG) and memory-enhanced workflows at the point where they intersect with the model context
+    window.
+  - Multimodal inputs (images, audio) treated as input vectors for prompt manipulation (multimodal injection).
+  out_of_scope:
+  - Non-LLM and traditional machine learning models (tabular predictors, classical classifiers).
+  - Image-generation systems and vision-only models (processing mechanics).
+  - Advanced agent orchestration and multi-step planning (covered by AI Agents Companion Guide).
+  - MCP-specific protocol concerns (covered by MCP Companion Guide).
+  - Provider-internal model training infrastructure beyond contractually observable behavior.
+  - Fairness, bias, explainability, and ethics outside the security/abuse-prevention intersection.
+  - Human-in-the-Loop (HITL) design (lives in the consuming application, not the LLM layer).
+model_hosting_types:
+- type: Endpoint-Hosted Models
+  description: Models run on user or developer endpoints such as laptops, workstations, or local servers, often under business-unit
+    control. Enterprise broadly responsible for endpoint hardening, EDR, encryption, credentials, and DLP egress.
+- type: Enterprise-Hosted Models
+  description: Models run on infrastructure controlled by the enterprise (on-premises, private cloud, dedicated VPC). Enterprise
+    owns infra security, model artifacts, identity, logging, IR, config of prompts/tools/guardrails, and data residency.
+- type: SaaS-Hosted Models Accessed via API
+  description: Models operated by third-party provider and accessed via API/SDK. Provider owns runtime; enterprise owns data
+    classification, identity/secret management, integration logic, guardrails, contractual data terms, monitoring of identity
+    usage, and egress controls.
+methodology:
+  follows: Structure and intent of CIS Controls v8.1; read alongside the primary CIS Controls and the Cloud Guide for CIS
+    Controls v8.1.
+  introduces_new_controls: false
+  per_control_blocks:
+  - AI LLM Applicability
+  - Safeguards (with AI-specific guidance per safeguard)
+  - Model Hosting and Deployment Considerations
+  - Additional AI LLM Considerations
+  no_additional_guidance_meaning: A safeguard marked "No Additional AI LLM Guidance" is not irrelevant — the safeguard as
+    written already addresses AI LLM contexts.
+extraction_metadata:
+  extracted_at: '2026-05-22'
+  extractor_notes: Companion guide PDF retrieved from the public storage.pardot.com direct link discovered via the learn.cisecurity.org
+    landing page (no email registration required). Base v8.1 metadata (asset_type, security_function, IG memberships, canonical
+    safeguard descriptions) extracted from the public CIS Controls v8.1 Guide (June 2024 / March 2025 reprint).
+  requires_human_review: false

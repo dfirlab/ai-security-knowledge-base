@@ -1,0 +1,76 @@
+{
+  "references": [
+    {
+      "id": "CIS-MCP-REF-001",
+      "title": "CIS Critical Security Controls v8.1 - Model Context Protocol (MCP) Companion Guide (gated landing page)",
+      "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+      "citation_text": "Publisher landing page for the CIS Controls v8.1 MCP Companion Guide; lead-gated PDF."
+    },
+    {
+      "id": "CIS-MCP-REF-002",
+      "title": "CIS Insights: Model Context Protocol (MCP) Companion Guide",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-model-context-protocol-companion-guide",
+      "citation_text": "Public CIS white-paper listing entry for the MCP Companion Guide (April 20, 2026)."
+    },
+    {
+      "id": "CIS-MCP-REF-003",
+      "title": "CIS, Astrix, and Cequence Release New AI Security Companion Guides (CIS press release)",
+      "url": "https://www.cisecurity.org/about-us/media/press-release/cis-astrix-and-cequence-release-new-ai-security-companion-guides",
+      "citation_text": "Public press release describing focus areas of the MCP Companion Guide."
+    },
+    {
+      "id": "CIS-MCP-REF-004",
+      "title": "Applying the CIS Controls to Real-World AI Environments (CIS blog)",
+      "url": "https://www.cisecurity.org/insights/blog/applying-controls-real-world-ai-environments",
+      "citation_text": "CIS blog placing the MCP Companion Guide within the three-guide AI security stack."
+    },
+    {
+      "id": "CIS-MCP-REF-005",
+      "title": "CIS Critical Security Controls v8.1 (full framework PDF)",
+      "url": "https://www.cisecurity.org/controls/v8-1",
+      "citation_text": "Authoritative source for v8.1 safeguard IDs, titles, asset types, security functions, IG levels."
+    },
+    {
+      "id": "CIS-MCP-REF-006",
+      "title": "CIS Controls v8.1 Implementation Groups",
+      "url": "https://www.cisecurity.org/controls/implementation-groups",
+      "citation_text": "Official description of IG1, IG2, IG3 and how they layer."
+    },
+    {
+      "id": "CIS-MCP-REF-007",
+      "title": "OWASP Top 10 for Model Context Protocol (2025)",
+      "url": "https://owasp.org/www-project-mcp-top-10/",
+      "citation_text": "Threat catalog cross-referenced in this CIS MCP mapping."
+    },
+    {
+      "id": "CIS-MCP-REF-008",
+      "title": "MITRE ATLAS",
+      "url": "https://atlas.mitre.org/",
+      "citation_text": "Adversarial ML technique catalog cross-referenced in analyst_enrichment."
+    },
+    {
+      "id": "CIS-MCP-REF-009",
+      "title": "NIST AI 600-1 - Generative AI Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "citation_text": "Cross-referenced for related GAI risk items."
+    },
+    {
+      "id": "CIS-MCP-REF-010",
+      "title": "OWASP Top 10 for LLM Applications 2025",
+      "url": "https://genai.owasp.org/llm-top-10/",
+      "citation_text": "Cross-referenced for related LLM risk items."
+    },
+    {
+      "id": "CIS-MCP-REF-011",
+      "title": "OWASP Top 10 for Agentic Applications 2026",
+      "url": "https://genai.owasp.org/",
+      "citation_text": "Cross-referenced for related agentic risk items."
+    },
+    {
+      "id": "CIS-MCP-REF-012",
+      "title": "TechInformed: CIS extends security controls to AI agents and MCP access",
+      "url": "https://techinformed.com/cis-extends-security-controls-to-ai-agents-and-mcp-access/",
+      "citation_text": "Third-party reporting confirming MCP guide focus areas."
+    }
+  ]
+}

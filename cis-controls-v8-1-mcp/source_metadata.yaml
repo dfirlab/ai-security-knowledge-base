@@ -1,0 +1,36 @@
+source:
+  document_id: CIS-CONTROLS-V8-1-MCP
+  document_title: CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide
+  publisher: Center for Internet Security
+  url: https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide
+  alternate_urls:
+    - https://www.cisecurity.org/insights/white-papers/controls-v8-1-model-context-protocol-companion-guide
+    - https://www.cisecurity.org/about-us/media/press-release/cis-astrix-and-cequence-release-new-ai-security-companion-guides
+    - https://www.cisecurity.org/insights/blog/applying-controls-real-world-ai-environments
+  version: v8.1
+  publication_date: '2026-04-20'
+  license: CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)
+  page_start: null
+  page_end: null
+  section: ''
+  retrieval:
+    retrieval_timestamp: '2026-05-22T00:00:00Z'
+    access_method: Lead-gated landing page returned HTML, not PDF
+    landing_page_sha256_html: 12cda651dcb59d412c341f7e639990ab9819d1ff2cd746d98ad90649b83a05d2
+    underlying_v8_1_framework_pdf_sha256: 79072ae8bdf102ad60cfb8a1510c4a117f16124b376d8d48b56bb13adc3d4090
+    underlying_v8_1_framework_pdf_url: https://etir.unb.br/wp-content/uploads/2024/10/CIS_Controls__v8.1_Guide__2024_06.pdf
+    notes: 'Authoritative CIS MCP Companion Guide PDF was inaccessible (gated lead form). Threats were derived from the OWASP MCP Top 10 (2025) categories plus the public CIS+Astrix+Cequence focus areas. Safeguard data was parsed from the publicly available CIS Critical Security Controls v8.1 PDF. All mappings are flagged requires_human_review: true.'
+  extraction_method: 'Derived: OWASP MCP Top 10 (2025) + public CIS announcements (Apr 2026) mapped to CIS v8.1 safeguards. Gated companion guide not retrieved.'
+  ai_companion_guide_focus_areas:
+    - Secure tool access
+    - Non-Human Identities (NHIs) management
+    - Auditable interactions across the protocol layer
+    - Identity, access control, logging, and application security
+    - Credential exposure, ungoverned local execution, unapproved third-party connections, uncontrolled data flows
+  partnership:
+    - organization: Center for Internet Security
+      role: Publisher
+    - organization: Astrix Security
+      role: 'Contributor: AI agents, MCP servers, Non-Human Identities'
+    - organization: Cequence Security
+      role: 'Contributor: enterprise applications, APIs, governance/visibility'

@@ -1,0 +1,743 @@
+[
+  {
+    "id": "CIS-AILLM-T01",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T01",
+      "threat_name": "Direct Prompt Injection",
+      "description": "Attacker crafts a user-supplied prompt that overrides system instructions, bypasses safety guardrails, or alters intended model behavior. Includes jailbreak techniques that circumvent safety policies via crafted prompts or adversarial context.",
+      "normalized_category": "prompt-injection"
+    },
+    "source_derived": {
+      "evidence": "Executive Summary; Glossary \"Prompt Injection\", \"Jailbreak\"; Control 16 AI LLM Applicability."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM01:2025",
+          "name": "Prompt Injection",
+          "relationship": "direct"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0051.000",
+          "technique_name": "LLM Prompt Injection: Direct",
+          "relationship": "direct"
+        },
+        {
+          "technique_id": "AML.T0054",
+          "technique_name": "LLM Jailbreak Injection: Direct",
+          "relationship": "direct"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T02",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T02",
+      "threat_name": "Indirect Prompt Injection",
+      "description": "Hostile instructions are delivered via retrieved resources, tool outputs, or other external content rather than direct user input. Retrieved RAG content is inserted directly into the context window and functions as \"trusted input,\" making it a primary indirect-injection vector.",
+      "normalized_category": "prompt-injection"
+    },
+    "source_derived": {
+      "evidence": "Scope (RAG and Scope Boundaries); Executive Summary; Glossary \"Prompt Injection (indirect)\"."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM01:2025",
+          "name": "Prompt Injection",
+          "relationship": "direct"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0051.001",
+          "technique_name": "LLM Prompt Injection: Indirect",
+          "relationship": "direct"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T03",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T03",
+      "threat_name": "Retrieval / RAG Poisoning",
+      "description": "Introducing malicious or misleading content into retrieval corpora or vector stores so that, when retrieved, it manipulates model behavior, biases outputs, or carries indirect-injection payloads.",
+      "normalized_category": "memory-and-context-risk"
+    },
+    "source_derived": {
+      "evidence": "Executive Summary; Glossary \"Poisoning (RAG/Retrieval)\", \"Augmentation Store\"; Control 3, Control 16 AI LLM Applicability."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM04:2025",
+          "name": "Data and Model Poisoning",
+          "relationship": "direct"
+        },
+        {
+          "id": "LLM08:2025",
+          "name": "Vector and Embedding Weaknesses",
+          "relationship": "direct"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0020",
+          "technique_name": "Poison Training Data",
+          "relationship": "partial"
+        },
+        {
+          "technique_id": "AML.T0051.001",
+          "technique_name": "LLM Prompt Injection: Indirect",
+          "relationship": "related"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T04",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T04",
+      "threat_name": "Multimodal Injection",
+      "description": "Hidden, embedded, or adversarial patterns in non-text inputs (images, audio, video) that manipulate the model context window or bypass safety guardrails when processed by multimodal foundation models.",
+      "normalized_category": "prompt-injection"
+    },
+    "source_derived": {
+      "evidence": "Scope (Multimodal Capabilities and Non-Text Modalities); Control 16 AI LLM Applicability and 16.13 guidance."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM01:2025",
+          "name": "Prompt Injection",
+          "relationship": "direct"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0043",
+          "technique_name": "Craft Adversarial Data",
+          "relationship": "related"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T05",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T05",
+      "threat_name": "Sensitive Data Exposure via Model Context",
+      "description": "Exposure of sensitive information through prompts, outputs, logs, embeddings, or model behavior — either accidentally or through adversarial activity. Includes data sent inadvertently to SaaS model providers and leakage via cached context or training-reuse terms.",
+      "normalized_category": "sensitive-information-disclosure"
+    },
+    "source_derived": {
+      "evidence": "Glossary \"Data Leakage (Model Context)\"; Control 3 AI LLM Applicability; Control 8, Control 15 considerations."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM02:2025",
+          "name": "Sensitive Information Disclosure",
+          "relationship": "direct"
+        },
+        {
+          "id": "LLM07:2025",
+          "name": "System Prompt Leakage",
+          "relationship": "related"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0057",
+          "technique_name": "LLM Data Leakage",
+          "relationship": "direct"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T06",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T06",
+      "threat_name": "Model and Dataset Supply Chain Compromise",
+      "description": "Risks arising from third-party base models, fine-tuned variants, open-weight models without a support path, ML frameworks, runtimes, tokenizers, embedding models, and the training/fine-tuning datasets they consume.",
+      "normalized_category": "supply-chain-risk"
+    },
+    "source_derived": {
+      "evidence": "Executive Summary; Control 2 AI LLM Applicability; Safeguard 2.2 guidance on open-weight support paths; Glossary \"AI-BOM/MBOM\", \"Model Provenance\"."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM03:2025",
+          "name": "Supply Chain",
+          "relationship": "direct"
+        },
+        {
+          "id": "LLM04:2025",
+          "name": "Data and Model Poisoning",
+          "relationship": "related"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0010",
+          "technique_name": "ML Supply Chain Compromise",
+          "relationship": "direct"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T07",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T07",
+      "threat_name": "Over-Permissioned Tool / Plugin Integrations",
+      "description": "AI-enabled systems wired to tools, APIs, or plugins with excessive permissions, allowing a successful prompt injection or compromised model to take consequential real-world actions on behalf of the user.",
+      "normalized_category": "tool-abuse"
+    },
+    "source_derived": {
+      "evidence": "Executive Summary; Control 6 AI LLM Applicability; HITL note in Scope."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM06:2025",
+          "name": "Excessive Agency",
+          "relationship": "direct"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0053",
+          "technique_name": "LLM Plugin Compromise",
+          "relationship": "direct"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T08",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T08",
+      "threat_name": "Shadow AI / Unmanaged Models and Endpoints",
+      "description": "Personal AI accounts, unsanctioned model deployments, BYOM workflows, and ad-hoc experimentation environments running outside normal IT pathways. Creates inventory blind spots, data-leak channels, and governance gaps.",
+      "normalized_category": "governance-and-oversight"
+    },
+    "source_derived": {
+      "evidence": "Glossary \"Shadow AI\"; Control 1 AI LLM Applicability and Safeguard 1.2 guidance; Control 9, Control 12 considerations."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM03:2025",
+          "name": "Supply Chain",
+          "relationship": "partial"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T09",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T09",
+      "threat_name": "Provider-Driven Model Updates and Behavioral Drift",
+      "description": "Silent or schedule-driven changes by an upstream SaaS model provider that alter response behavior, capabilities, or safety boundaries. Combined with the general phenomenon of behavioral drift after fine-tuning, prompt changes, or environmental shifts.",
+      "normalized_category": "governance-and-oversight"
+    },
+    "source_derived": {
+      "evidence": "Executive Summary; Glossary \"Behavioral Drift\"; Control 7 AI LLM Applicability; Control 15 considerations."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM03:2025",
+          "name": "Supply Chain",
+          "relationship": "related"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T10",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T10",
+      "threat_name": "Data Poisoning (Training / Fine-Tuning / Memory)",
+      "description": "Manipulation of training, fine-tuning, memory entries, or other datasets used by the model to embed malicious behaviors or biases. Distinct from retrieval poisoning because it modifies the model itself rather than transient context.",
+      "normalized_category": "data-poisoning"
+    },
+    "source_derived": {
+      "evidence": "Glossary \"Data Poisoning\"; Control 3, Control 16 AI LLM Applicability."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM04:2025",
+          "name": "Data and Model Poisoning",
+          "relationship": "direct"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0020",
+          "technique_name": "Poison Training Data",
+          "relationship": "direct"
+        },
+        {
+          "technique_id": "AML.T0018",
+          "technique_name": "Manipulate AI Model",
+          "relationship": "related"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T11",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T11",
+      "threat_name": "Model Extraction / Theft",
+      "description": "Attempts to replicate or approximate a proprietary model's behavior or underlying parameters by querying it at scale and analyzing responses. Concerns concentrate around enterprise-hosted and SaaS model surfaces.",
+      "normalized_category": "model-extraction"
+    },
+    "source_derived": {
+      "evidence": "Glossary \"Model Extraction\"; Control 12, Control 13 AI LLM Applicability."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM10:2025",
+          "name": "Unbounded Consumption",
+          "relationship": "partial"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0035",
+          "technique_name": "ML Artifact Collection",
+          "relationship": "partial"
+        },
+        {
+          "technique_id": "AML.T0024",
+          "technique_name": "Exfiltration via ML Inference API",
+          "relationship": "direct"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T12",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T12",
+      "threat_name": "Unbounded Consumption / Cost and Resource Abuse",
+      "description": "Excessive inference-time consumption (token/cost amplification, denial-of-wallet) caused by malicious or runaway prompts, amplification loops, or unrestricted tool invocation budgets.",
+      "normalized_category": "resource-and-availability-risk"
+    },
+    "source_derived": {
+      "evidence": "Control 4 AI LLM Applicability (rate-limiting and resource controls); Control 6 AI LLM Applicability; Control 8 considerations."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM10:2025",
+          "name": "Unbounded Consumption",
+          "relationship": "direct"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0029",
+          "technique_name": "Denial of ML Service",
+          "relationship": "direct"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T13",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T13",
+      "threat_name": "Unsafe Model Output Handling",
+      "description": "Downstream systems treating model output as trustworthy without validation — leading to misinformation propagation, unsafe code execution, SSRF, XSS, or improper authorization decisions based on model-emitted content.",
+      "normalized_category": "output-integrity-risk"
+    },
+    "source_derived": {
+      "evidence": "Control 16 AI LLM Applicability; HITL note in Scope; Glossary \"Inference\" (probabilistic output emphasis)."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM05:2025",
+          "name": "Improper Output Handling",
+          "relationship": "direct"
+        },
+        {
+          "id": "LLM09:2025",
+          "name": "Misinformation",
+          "relationship": "related"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T14",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T14",
+      "threat_name": "System Prompt and Guardrail Exposure",
+      "description": "Disclosure of privileged system prompts, policy text, or guardrail logic via the model's outputs or behavior, enabling targeted evasion or replication by attackers.",
+      "normalized_category": "sensitive-information-disclosure"
+    },
+    "source_derived": {
+      "evidence": "Glossary \"System Prompt\"; Control 16 AI LLM Applicability (prompt and guardrail change control)."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM07:2025",
+          "name": "System Prompt Leakage",
+          "relationship": "direct"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0056",
+          "technique_name": "LLM Meta Prompt Extraction",
+          "relationship": "direct"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T15",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T15",
+      "threat_name": "Identity, Credential, and Service-Account Abuse for AI Surfaces",
+      "description": "Misuse or compromise of human and non-human identities (API keys, workload identities, service accounts) that access model gateways, model registries, vector stores, and AI consoles.",
+      "normalized_category": "identity-and-access-risk"
+    },
+    "source_derived": {
+      "evidence": "Control 5, Control 6 AI LLM Applicability; Safeguards 5.4, 6.5, 6.6 guidance."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM06:2025",
+          "name": "Excessive Agency",
+          "relationship": "related"
+        },
+        {
+          "id": "LLM02:2025",
+          "name": "Sensitive Information Disclosure",
+          "relationship": "partial"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": [
+        {
+          "technique_id": "AML.T0049",
+          "technique_name": "Exploit Public-Facing Application",
+          "relationship": "partial"
+        }
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CIS-AILLM-T16",
+    "source": {
+      "document_id": "CIS-CONTROLS-V8-1-AI-LLM",
+      "document_title": "Artificial Intelligence (AI) and Large Language Models (LLM) Companion Guide v1.0 for CIS Critical Security Controls v8.1",
+      "publisher": "Center for Internet Security",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "version": "v8.1",
+      "companion_guide_version": "v1.0",
+      "publication_date": "2026-04-20"
+    },
+    "threat": {
+      "threat_id": "CIS-AILLM-T16",
+      "threat_name": "Concentration Risk on a Single Model or Provider",
+      "description": "Systemic operational, security, or resilience exposure created by over-reliance on a single model, provider, or technology stack (e.g. inability to fail over when a provider model is deprecated, priced up, or compromised).",
+      "normalized_category": "governance-and-oversight"
+    },
+    "source_derived": {
+      "evidence": "Glossary \"Concentration Risk (AI)\"; Control 11, Control 15, Control 17 considerations on resilience and supplier governance."
+    },
+    "analyst_enrichment": {
+      "related_owasp_llm_risks": [
+        {
+          "id": "LLM03:2025",
+          "name": "Supply Chain",
+          "relationship": "related"
+        }
+      ],
+      "related_owasp_mcp_risks": [],
+      "related_owasp_agentic_risks": [],
+      "related_nist_ai_600_1_items": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "references": [
+    {
+      "id": "REF-001",
+      "title": "CIS Critical Security Controls v8.1 (master)",
+      "url": "https://www.cisecurity.org/controls/v8-1",
+      "publisher": "Center for Internet Security",
+      "type": "framework",
+      "relationship": "basis_for_safeguards"
+    },
+    {
+      "id": "REF-002",
+      "title": "CIS Controls v8.1 - AI Agents Companion Guide v1.0",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-agents-companion-guide",
+      "publisher": "Center for Internet Security",
+      "type": "primary_source",
+      "relationship": "this_document"
+    },
+    {
+      "id": "REF-003",
+      "title": "CIS AI Agents Companion Guide - Direct PDF",
+      "url": "https://storage.pardot.com/799323/1776780304zb7rY7z2/CIS_Controls_v8.1_AI_Agents_Companion_Guide_April_2026.pdf",
+      "publisher": "Center for Internet Security",
+      "type": "primary_source",
+      "relationship": "this_document_pdf"
+    },
+    {
+      "id": "REF-004",
+      "title": "CIS Controls v8.1 AI LLM Companion Guide",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-ai-llm-companion-guide",
+      "publisher": "Center for Internet Security",
+      "type": "companion_guide",
+      "relationship": "layered_with"
+    },
+    {
+      "id": "REF-005",
+      "title": "CIS Controls v8.1 MCP Companion Guide",
+      "url": "https://www.cisecurity.org/insights/white-papers/controls-v8-1-model-context-protocol-companion-guide",
+      "publisher": "Center for Internet Security",
+      "type": "companion_guide",
+      "relationship": "layered_with"
+    },
+    {
+      "id": "REF-006",
+      "title": "CIS Controls Cloud Companion Guide for v8.1",
+      "url": "https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-cloud-companion-guide",
+      "publisher": "Center for Internet Security",
+      "type": "companion_guide",
+      "relationship": "layered_with"
+    },
+    {
+      "id": "REF-007",
+      "title": "CIS Controls Assessment Specification (v8.1)",
+      "url": "https://cas.docs.cisecurity.org/en/latest/",
+      "publisher": "Center for Internet Security",
+      "type": "specification",
+      "relationship": "safeguard_metadata_source"
+    },
+    {
+      "id": "REF-008",
+      "title": "Guide to Implementation Groups (IG): CIS Critical Security Controls v8.1",
+      "url": "https://www.cisecurity.org/controls/implementation-groups",
+      "publisher": "Center for Internet Security",
+      "type": "guidance",
+      "relationship": "ig_definitions"
+    },
+    {
+      "id": "REF-009",
+      "title": "Guide to Asset Classes: CIS Critical Security Controls v8.1",
+      "url": "https://www.cisecurity.org/insights/white-papers/guide-to-asset-classes-cis-critical-security-controls-v8-1",
+      "publisher": "Center for Internet Security",
+      "type": "guidance",
+      "relationship": "asset_type_definitions"
+    },
+    {
+      "id": "REF-010",
+      "title": "CIS Controls Navigator",
+      "url": "https://www.cisecurity.org/controls/cis-controls-navigator",
+      "publisher": "Center for Internet Security",
+      "type": "crosswalk_tool",
+      "relationship": "framework_crosswalks"
+    },
+    {
+      "id": "REF-011",
+      "title": "Press release: CIS, Astrix, and Cequence Release New AI Security Companion Guides",
+      "url": "https://www.cisecurity.org/about-us/media/press-release/cis-astrix-and-cequence-release-new-ai-security-companion-guides",
+      "publisher": "Center for Internet Security",
+      "type": "press_release",
+      "relationship": "publication_announcement"
+    },
+    {
+      "id": "REF-012",
+      "title": "Applying the CIS Controls to Real-World AI Environments (CIS blog)",
+      "url": "https://www.cisecurity.org/insights/blog/applying-controls-real-world-ai-environments",
+      "publisher": "Center for Internet Security",
+      "type": "context",
+      "relationship": "complementary_commentary"
+    },
+    {
+      "id": "REF-013",
+      "title": "OWASP Top 10 for LLM Applications 2025",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+      "publisher": "OWASP Foundation",
+      "type": "crosswalk",
+      "relationship": "related_framework"
+    },
+    {
+      "id": "REF-014",
+      "title": "OWASP Top 10 for MCP",
+      "url": "https://owasp.org/www-project-mcp-top-10/",
+      "publisher": "OWASP Foundation",
+      "type": "crosswalk",
+      "relationship": "related_framework"
+    },
+    {
+      "id": "REF-015",
+      "title": "OWASP Top 10 for Agentic Applications 2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+      "publisher": "OWASP Foundation - OWASP GenAI Security Project",
+      "type": "crosswalk",
+      "relationship": "related_framework"
+    },
+    {
+      "id": "REF-016",
+      "title": "NIST AI 600-1 - AI Risk Management Framework: Generative AI Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "publisher": "NIST",
+      "type": "crosswalk",
+      "relationship": "related_framework"
+    },
+    {
+      "id": "REF-017",
+      "title": "MITRE ATLAS",
+      "url": "https://atlas.mitre.org/",
+      "publisher": "MITRE",
+      "type": "crosswalk",
+      "relationship": "related_framework"
+    },
+    {
+      "id": "REF-018",
+      "title": "Creative Commons Attribution-Non Commercial-No Derivatives 4.0 (CC BY-NC-ND 4.0)",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+      "publisher": "Creative Commons",
+      "type": "license",
+      "relationship": "document_license"
+    }
+  ]
+}

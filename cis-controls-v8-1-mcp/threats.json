@@ -1,0 +1,1381 @@
+{
+  "threats": [
+    {
+      "id": "CIS-MCP-T-01",
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "document_title": "CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide",
+        "publisher": "Center for Internet Security",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "version": "v8.1",
+        "publication_date": "2026-04-20",
+        "license": "CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)",
+        "page_start": null,
+        "page_end": null,
+        "section": "Derived threat: Credential and Token Exposure in MCP Sessions"
+      },
+      "threat": {
+        "threat_id": "MCP-CRED-EXPOSURE",
+        "threat_name": "Credential and Token Exposure in MCP Sessions",
+        "description": "Credentials, API keys, OAuth tokens, and service account secrets exposed through MCP context windows, prompt templates, logs, vector stores, or long-lived session state. MCP's persistent context and Non-Human Identity (NHI) reliance amplify the blast radius of any leaked secret.",
+        "normalized_category": "sensitive-information-disclosure"
+      },
+      "taxonomy": {
+        "source_category_id": "MCP-CRED-EXPOSURE",
+        "source_category_name": "Credential and Token Exposure in MCP Sessions",
+        "normalized_category": "sensitive-information-disclosure",
+        "normalized_domain": [
+          "sensitive-information-disclosure",
+          "mcp",
+          "ai-security"
+        ],
+        "related_frameworks": [
+          {
+            "framework": "OWASP Top 10 for Model Context Protocol (2025)",
+            "relationship": "direct"
+          },
+          {
+            "framework": "OWASP Top 10 for LLM Applications 2025",
+            "relationship": "related"
+          },
+          {
+            "framework": "OWASP Top 10 for Agentic Applications 2026",
+            "relationship": "related"
+          },
+          {
+            "framework": "MITRE ATLAS",
+            "relationship": "contextual"
+          },
+          {
+            "framework": "NIST AI 600-1",
+            "relationship": "contextual"
+          }
+        ]
+      },
+      "source_derived": {
+        "summary": "Credentials, API keys, OAuth tokens, and service account secrets exposed through MCP context windows, prompt templates, logs, vector stores, or long-lived session state. MCP's persistent context and Non-Human Identity (NHI) reliance amplify",
+        "description": "Credentials, API keys, OAuth tokens, and service account secrets exposed through MCP context windows, prompt templates, logs, vector stores, or long-lived session state. MCP's persistent context and Non-Human Identity (NHI) reliance amplify the blast radius of any leaked secret.",
+        "cis_focus_area_alignment": "Credential exposure; NHI management"
+      },
+      "analyst_enrichment": {
+        "normalized_tags": [
+          "sensitive-information-disclosure",
+          "mcp",
+          "cis-controls-v8-1"
+        ],
+        "affected_assets": [
+          "MCP server",
+          "MCP client",
+          "agent runtime",
+          "tool runtime",
+          "NHIs",
+          "context store",
+          "vector store",
+          "log store"
+        ],
+        "affected_ai_components": [
+          "MCP agent",
+          "tool registry",
+          "schema registry",
+          "context window",
+          "NHI vault"
+        ],
+        "related_owasp_mcp_risks": [
+          {
+            "id": "MCP01:2025",
+            "name": "Token Mismanagement & Secret Exposure",
+            "relationship": "direct"
+          }
+        ],
+        "related_owasp_llm_risks": [
+          {
+            "id": "LLM02:2025",
+            "name": "Sensitive Information Disclosure",
+            "relationship": "related"
+          },
+          {
+            "id": "LLM07:2025",
+            "name": "System Prompt Leakage",
+            "relationship": "related"
+          }
+        ],
+        "related_owasp_agentic_risks": [
+          {
+            "id": "ASI03",
+            "name": "Identity and Privilege Abuse",
+            "relationship": "related"
+          }
+        ],
+        "related_nist_ai_600_1_items": [
+          {
+            "id": "NIST-AI-600-1-RISK-04",
+            "name": "Data Privacy",
+            "relationship": "related"
+          },
+          {
+            "id": "NIST-AI-600-1-RISK-09",
+            "name": "Information Security",
+            "relationship": "related"
+          }
+        ],
+        "related_atlas_techniques": [
+          {
+            "id": "AML.T0055",
+            "name": "Unsecured Credentials",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0057",
+            "name": "LLM Data Leakage",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0069",
+            "name": "Discover LLM System Information",
+            "relationship": "related"
+          }
+        ],
+        "research_projection_topics": [
+          "research-projection-005",
+          "research-projection-006"
+        ]
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-T-02",
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "document_title": "CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide",
+        "publisher": "Center for Internet Security",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "version": "v8.1",
+        "publication_date": "2026-04-20",
+        "license": "CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)",
+        "page_start": null,
+        "page_end": null,
+        "section": "Derived threat: Privilege Escalation via Scope Creep on MCP Agents"
+      },
+      "threat": {
+        "threat_id": "MCP-SCOPE-CREEP",
+        "threat_name": "Privilege Escalation via Scope Creep on MCP Agents",
+        "description": "Temporary or narrowly scoped permissions on MCP agents, NHIs, or tool servers expand over time - through configuration drift, manual grants, or shared service accounts - until the agent holds broad/administrative privileges far beyond its documented purpose.",
+        "normalized_category": "identity-and-access-risk"
+      },
+      "taxonomy": {
+        "source_category_id": "MCP-SCOPE-CREEP",
+        "source_category_name": "Privilege Escalation via Scope Creep on MCP Agents",
+        "normalized_category": "identity-and-access-risk",
+        "normalized_domain": [
+          "identity-and-access-risk",
+          "mcp",
+          "ai-security"
+        ],
+        "related_frameworks": [
+          {
+            "framework": "OWASP Top 10 for Model Context Protocol (2025)",
+            "relationship": "direct"
+          },
+          {
+            "framework": "OWASP Top 10 for LLM Applications 2025",
+            "relationship": "related"
+          },
+          {
+            "framework": "OWASP Top 10 for Agentic Applications 2026",
+            "relationship": "related"
+          },
+          {
+            "framework": "MITRE ATLAS",
+            "relationship": "contextual"
+          },
+          {
+            "framework": "NIST AI 600-1",
+            "relationship": "contextual"
+          }
+        ]
+      },
+      "source_derived": {
+        "summary": "Temporary or narrowly scoped permissions on MCP agents, NHIs, or tool servers expand over time - through configuration drift, manual grants, or shared service accounts - until the agent holds broad/administrative privileges far beyond its d",
+        "description": "Temporary or narrowly scoped permissions on MCP agents, NHIs, or tool servers expand over time - through configuration drift, manual grants, or shared service accounts - until the agent holds broad/administrative privileges far beyond its documented purpose.",
+        "cis_focus_area_alignment": "Identity, access control; NHI management"
+      },
+      "analyst_enrichment": {
+        "normalized_tags": [
+          "identity-and-access-risk",
+          "mcp",
+          "cis-controls-v8-1"
+        ],
+        "affected_assets": [
+          "MCP server",
+          "MCP client",
+          "agent runtime",
+          "tool runtime",
+          "NHIs",
+          "context store",
+          "vector store",
+          "log store"
+        ],
+        "affected_ai_components": [
+          "MCP agent",
+          "tool registry",
+          "schema registry",
+          "context window",
+          "NHI vault"
+        ],
+        "related_owasp_mcp_risks": [
+          {
+            "id": "MCP02:2025",
+            "name": "Privilege Escalation via Scope Creep",
+            "relationship": "direct"
+          },
+          {
+            "id": "MCP07:2025",
+            "name": "Insufficient Authentication & Authorization",
+            "relationship": "direct"
+          }
+        ],
+        "related_owasp_llm_risks": [
+          {
+            "id": "LLM06:2025",
+            "name": "Excessive Agency",
+            "relationship": "related"
+          }
+        ],
+        "related_owasp_agentic_risks": [
+          {
+            "id": "ASI03",
+            "name": "Identity and Privilege Abuse",
+            "relationship": "related"
+          }
+        ],
+        "related_nist_ai_600_1_items": [
+          {
+            "id": "NIST-AI-600-1-RISK-09",
+            "name": "Information Security",
+            "relationship": "related"
+          }
+        ],
+        "related_atlas_techniques": [
+          {
+            "id": "AML.T0055",
+            "name": "Unsecured Credentials",
+            "relationship": "related"
+          }
+        ],
+        "research_projection_topics": [
+          "research-projection-003",
+          "research-projection-006"
+        ]
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-T-03",
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "document_title": "CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide",
+        "publisher": "Center for Internet Security",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "version": "v8.1",
+        "publication_date": "2026-04-20",
+        "license": "CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)",
+        "page_start": null,
+        "page_end": null,
+        "section": "Derived threat: Tool Poisoning and Schema Tampering"
+      },
+      "threat": {
+        "threat_id": "MCP-TOOL-POISONING",
+        "threat_name": "Tool Poisoning and Schema Tampering",
+        "description": "Adversaries tamper with MCP tool descriptors, schemas, or manifests so that a benign-named operation maps to a destructive action, or hidden adversarial instructions ride inside tool descriptions consumed by agents.",
+        "normalized_category": "tool-abuse"
+      },
+      "taxonomy": {
+        "source_category_id": "MCP-TOOL-POISONING",
+        "source_category_name": "Tool Poisoning and Schema Tampering",
+        "normalized_category": "tool-abuse",
+        "normalized_domain": [
+          "tool-abuse",
+          "mcp",
+          "ai-security"
+        ],
+        "related_frameworks": [
+          {
+            "framework": "OWASP Top 10 for Model Context Protocol (2025)",
+            "relationship": "direct"
+          },
+          {
+            "framework": "OWASP Top 10 for LLM Applications 2025",
+            "relationship": "related"
+          },
+          {
+            "framework": "OWASP Top 10 for Agentic Applications 2026",
+            "relationship": "related"
+          },
+          {
+            "framework": "MITRE ATLAS",
+            "relationship": "contextual"
+          },
+          {
+            "framework": "NIST AI 600-1",
+            "relationship": "contextual"
+          }
+        ]
+      },
+      "source_derived": {
+        "summary": "Adversaries tamper with MCP tool descriptors, schemas, or manifests so that a benign-named operation maps to a destructive action, or hidden adversarial instructions ride inside tool descriptions consumed by agents.",
+        "description": "Adversaries tamper with MCP tool descriptors, schemas, or manifests so that a benign-named operation maps to a destructive action, or hidden adversarial instructions ride inside tool descriptions consumed by agents.",
+        "cis_focus_area_alignment": "Application security for MCP"
+      },
+      "analyst_enrichment": {
+        "normalized_tags": [
+          "tool-abuse",
+          "mcp",
+          "cis-controls-v8-1"
+        ],
+        "affected_assets": [
+          "MCP server",
+          "MCP client",
+          "agent runtime",
+          "tool runtime",
+          "NHIs",
+          "context store",
+          "vector store",
+          "log store"
+        ],
+        "affected_ai_components": [
+          "MCP agent",
+          "tool registry",
+          "schema registry",
+          "context window",
+          "NHI vault"
+        ],
+        "related_owasp_mcp_risks": [
+          {
+            "id": "MCP03:2025",
+            "name": "Tool Poisoning",
+            "relationship": "direct"
+          }
+        ],
+        "related_owasp_llm_risks": [
+          {
+            "id": "LLM03:2025",
+            "name": "Supply Chain",
+            "relationship": "related"
+          },
+          {
+            "id": "LLM04:2025",
+            "name": "Data and Model Poisoning",
+            "relationship": "related"
+          }
+        ],
+        "related_owasp_agentic_risks": [
+          {
+            "id": "ASI02",
+            "name": "Tool Misuse and Exploitation",
+            "relationship": "related"
+          },
+          {
+            "id": "ASI04",
+            "name": "Agentic Supply Chain Vulnerabilities",
+            "relationship": "related"
+          }
+        ],
+        "related_nist_ai_600_1_items": [
+          {
+            "id": "NIST-AI-600-1-RISK-08",
+            "name": "Information Integrity",
+            "relationship": "related"
+          },
+          {
+            "id": "NIST-AI-600-1-RISK-12",
+            "name": "Value Chain and Component Integration",
+            "relationship": "related"
+          }
+        ],
+        "related_atlas_techniques": [
+          {
+            "id": "AML.T0010",
+            "name": "AI Supply Chain Compromise",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0053",
+            "name": "LLM Plugin Compromise",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0067",
+            "name": "LLM Trusted Output Components Manipulation",
+            "relationship": "related"
+          }
+        ],
+        "research_projection_topics": [
+          "research-projection-002",
+          "research-projection-008"
+        ]
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-T-04",
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "document_title": "CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide",
+        "publisher": "Center for Internet Security",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "version": "v8.1",
+        "publication_date": "2026-04-20",
+        "license": "CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)",
+        "page_start": null,
+        "page_end": null,
+        "section": "Derived threat: MCP Software Supply Chain Attacks and Dependency Tampering"
+      },
+      "threat": {
+        "threat_id": "MCP-SUPPLY-CHAIN",
+        "threat_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+        "description": "Compromised MCP SDKs, connectors, plugins, container images, dependency updates, or package registries inject malicious behavior into the MCP server, client, or tool layer - similar to SolarWinds/Codecov but amplified by agentic automation.",
+        "normalized_category": "supply-chain-risk"
+      },
+      "taxonomy": {
+        "source_category_id": "MCP-SUPPLY-CHAIN",
+        "source_category_name": "MCP Software Supply Chain Attacks and Dependency Tampering",
+        "normalized_category": "supply-chain-risk",
+        "normalized_domain": [
+          "supply-chain-risk",
+          "mcp",
+          "ai-security"
+        ],
+        "related_frameworks": [
+          {
+            "framework": "OWASP Top 10 for Model Context Protocol (2025)",
+            "relationship": "direct"
+          },
+          {
+            "framework": "OWASP Top 10 for LLM Applications 2025",
+            "relationship": "related"
+          },
+          {
+            "framework": "OWASP Top 10 for Agentic Applications 2026",
+            "relationship": "related"
+          },
+          {
+            "framework": "MITRE ATLAS",
+            "relationship": "contextual"
+          },
+          {
+            "framework": "NIST AI 600-1",
+            "relationship": "contextual"
+          }
+        ]
+      },
+      "source_derived": {
+        "summary": "Compromised MCP SDKs, connectors, plugins, container images, dependency updates, or package registries inject malicious behavior into the MCP server, client, or tool layer - similar to SolarWinds/Codecov but amplified by agentic automation.",
+        "description": "Compromised MCP SDKs, connectors, plugins, container images, dependency updates, or package registries inject malicious behavior into the MCP server, client, or tool layer - similar to SolarWinds/Codecov but amplified by agentic automation.",
+        "cis_focus_area_alignment": "Application security; auditable interactions"
+      },
+      "analyst_enrichment": {
+        "normalized_tags": [
+          "supply-chain-risk",
+          "mcp",
+          "cis-controls-v8-1"
+        ],
+        "affected_assets": [
+          "MCP server",
+          "MCP client",
+          "agent runtime",
+          "tool runtime",
+          "NHIs",
+          "context store",
+          "vector store",
+          "log store"
+        ],
+        "affected_ai_components": [
+          "MCP agent",
+          "tool registry",
+          "schema registry",
+          "context window",
+          "NHI vault"
+        ],
+        "related_owasp_mcp_risks": [
+          {
+            "id": "MCP04:2025",
+            "name": "Software Supply Chain Attacks & Dependency Tampering",
+            "relationship": "direct"
+          }
+        ],
+        "related_owasp_llm_risks": [
+          {
+            "id": "LLM03:2025",
+            "name": "Supply Chain",
+            "relationship": "related"
+          }
+        ],
+        "related_owasp_agentic_risks": [
+          {
+            "id": "ASI04",
+            "name": "Agentic Supply Chain Vulnerabilities",
+            "relationship": "related"
+          }
+        ],
+        "related_nist_ai_600_1_items": [
+          {
+            "id": "NIST-AI-600-1-RISK-12",
+            "name": "Value Chain and Component Integration",
+            "relationship": "related"
+          }
+        ],
+        "related_atlas_techniques": [
+          {
+            "id": "AML.T0010",
+            "name": "AI Supply Chain Compromise",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0053",
+            "name": "LLM Plugin Compromise",
+            "relationship": "related"
+          }
+        ],
+        "research_projection_topics": [
+          "research-projection-008"
+        ]
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-T-05",
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "document_title": "CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide",
+        "publisher": "Center for Internet Security",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "version": "v8.1",
+        "publication_date": "2026-04-20",
+        "license": "CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)",
+        "page_start": null,
+        "page_end": null,
+        "section": "Derived threat: Command Injection and Ungoverned Local Execution via MCP Tools"
+      },
+      "threat": {
+        "threat_id": "MCP-COMMAND-INJECTION",
+        "threat_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+        "description": "MCP tools execute shell commands, SQL queries, file operations, or API calls constructed from untrusted prompt, retrieved-context, or third-party inputs without safe parameterization or sandboxing - enabling RCE-class compromise on tool runtime hosts.",
+        "normalized_category": "tool-abuse"
+      },
+      "taxonomy": {
+        "source_category_id": "MCP-COMMAND-INJECTION",
+        "source_category_name": "Command Injection and Ungoverned Local Execution via MCP Tools",
+        "normalized_category": "tool-abuse",
+        "normalized_domain": [
+          "tool-abuse",
+          "mcp",
+          "ai-security"
+        ],
+        "related_frameworks": [
+          {
+            "framework": "OWASP Top 10 for Model Context Protocol (2025)",
+            "relationship": "direct"
+          },
+          {
+            "framework": "OWASP Top 10 for LLM Applications 2025",
+            "relationship": "related"
+          },
+          {
+            "framework": "OWASP Top 10 for Agentic Applications 2026",
+            "relationship": "related"
+          },
+          {
+            "framework": "MITRE ATLAS",
+            "relationship": "contextual"
+          },
+          {
+            "framework": "NIST AI 600-1",
+            "relationship": "contextual"
+          }
+        ]
+      },
+      "source_derived": {
+        "summary": "MCP tools execute shell commands, SQL queries, file operations, or API calls constructed from untrusted prompt, retrieved-context, or third-party inputs without safe parameterization or sandboxing - enabling RCE-class compromise on tool run",
+        "description": "MCP tools execute shell commands, SQL queries, file operations, or API calls constructed from untrusted prompt, retrieved-context, or third-party inputs without safe parameterization or sandboxing - enabling RCE-class compromise on tool runtime hosts.",
+        "cis_focus_area_alignment": "Ungoverned local execution; application security"
+      },
+      "analyst_enrichment": {
+        "normalized_tags": [
+          "tool-abuse",
+          "mcp",
+          "cis-controls-v8-1"
+        ],
+        "affected_assets": [
+          "MCP server",
+          "MCP client",
+          "agent runtime",
+          "tool runtime",
+          "NHIs",
+          "context store",
+          "vector store",
+          "log store"
+        ],
+        "affected_ai_components": [
+          "MCP agent",
+          "tool registry",
+          "schema registry",
+          "context window",
+          "NHI vault"
+        ],
+        "related_owasp_mcp_risks": [
+          {
+            "id": "MCP05:2025",
+            "name": "Command Injection & Execution",
+            "relationship": "direct"
+          }
+        ],
+        "related_owasp_llm_risks": [
+          {
+            "id": "LLM05:2025",
+            "name": "Improper Output Handling",
+            "relationship": "related"
+          },
+          {
+            "id": "LLM06:2025",
+            "name": "Excessive Agency",
+            "relationship": "related"
+          }
+        ],
+        "related_owasp_agentic_risks": [
+          {
+            "id": "ASI02",
+            "name": "Tool Misuse and Exploitation",
+            "relationship": "related"
+          },
+          {
+            "id": "ASI05",
+            "name": "Unexpected Code Execution / RCE",
+            "relationship": "related"
+          }
+        ],
+        "related_nist_ai_600_1_items": [
+          {
+            "id": "NIST-AI-600-1-RISK-09",
+            "name": "Information Security",
+            "relationship": "related"
+          }
+        ],
+        "related_atlas_techniques": [
+          {
+            "id": "AML.T0053",
+            "name": "LLM Plugin Compromise",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0077",
+            "name": "LLM Response Rendering",
+            "relationship": "related"
+          }
+        ],
+        "research_projection_topics": [
+          "research-projection-002",
+          "research-projection-003"
+        ]
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-T-06",
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "document_title": "CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide",
+        "publisher": "Center for Internet Security",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "version": "v8.1",
+        "publication_date": "2026-04-20",
+        "license": "CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)",
+        "page_start": null,
+        "page_end": null,
+        "section": "Derived threat: Intent Flow Subversion / Prompt Injection via Contextual Payloads"
+      },
+      "threat": {
+        "threat_id": "MCP-INTENT-FLOW-SUBVERSION",
+        "threat_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+        "description": "Adversarial instructions embedded in retrieved MCP resources, tool outputs, or context cause the agent to pivot away from the user's original goal while still appearing to fulfill it - hijacking the agent's planned tool sequence.",
+        "normalized_category": "prompt-injection"
+      },
+      "taxonomy": {
+        "source_category_id": "MCP-INTENT-FLOW-SUBVERSION",
+        "source_category_name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+        "normalized_category": "prompt-injection",
+        "normalized_domain": [
+          "prompt-injection",
+          "mcp",
+          "ai-security"
+        ],
+        "related_frameworks": [
+          {
+            "framework": "OWASP Top 10 for Model Context Protocol (2025)",
+            "relationship": "direct"
+          },
+          {
+            "framework": "OWASP Top 10 for LLM Applications 2025",
+            "relationship": "related"
+          },
+          {
+            "framework": "OWASP Top 10 for Agentic Applications 2026",
+            "relationship": "related"
+          },
+          {
+            "framework": "MITRE ATLAS",
+            "relationship": "contextual"
+          },
+          {
+            "framework": "NIST AI 600-1",
+            "relationship": "contextual"
+          }
+        ]
+      },
+      "source_derived": {
+        "summary": "Adversarial instructions embedded in retrieved MCP resources, tool outputs, or context cause the agent to pivot away from the user's original goal while still appearing to fulfill it - hijacking the agent's planned tool sequence.",
+        "description": "Adversarial instructions embedded in retrieved MCP resources, tool outputs, or context cause the agent to pivot away from the user's original goal while still appearing to fulfill it - hijacking the agent's planned tool sequence.",
+        "cis_focus_area_alignment": "Auditable interactions; secure tool access"
+      },
+      "analyst_enrichment": {
+        "normalized_tags": [
+          "prompt-injection",
+          "mcp",
+          "cis-controls-v8-1"
+        ],
+        "affected_assets": [
+          "MCP server",
+          "MCP client",
+          "agent runtime",
+          "tool runtime",
+          "NHIs",
+          "context store",
+          "vector store",
+          "log store"
+        ],
+        "affected_ai_components": [
+          "MCP agent",
+          "tool registry",
+          "schema registry",
+          "context window",
+          "NHI vault"
+        ],
+        "related_owasp_mcp_risks": [
+          {
+            "id": "MCP06:2025",
+            "name": "Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+            "relationship": "direct"
+          }
+        ],
+        "related_owasp_llm_risks": [
+          {
+            "id": "LLM01:2025",
+            "name": "Prompt Injection",
+            "relationship": "related"
+          },
+          {
+            "id": "LLM08:2025",
+            "name": "Vector and Embedding Weaknesses",
+            "relationship": "related"
+          }
+        ],
+        "related_owasp_agentic_risks": [
+          {
+            "id": "ASI01",
+            "name": "Agent Goal Hijack",
+            "relationship": "related"
+          },
+          {
+            "id": "ASI06",
+            "name": "Memory & Context Poisoning",
+            "relationship": "related"
+          }
+        ],
+        "related_nist_ai_600_1_items": [
+          {
+            "id": "NIST-AI-600-1-RISK-08",
+            "name": "Information Integrity",
+            "relationship": "related"
+          }
+        ],
+        "related_atlas_techniques": [
+          {
+            "id": "AML.T0051",
+            "name": "LLM Prompt Injection",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0066",
+            "name": "Retrieval Content Crafting",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0070",
+            "name": "RAG Poisoning",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0071",
+            "name": "False RAG Entry Injection",
+            "relationship": "related"
+          }
+        ],
+        "research_projection_topics": [
+          "research-projection-001",
+          "research-projection-004"
+        ]
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-T-07",
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "document_title": "CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide",
+        "publisher": "Center for Internet Security",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "version": "v8.1",
+        "publication_date": "2026-04-20",
+        "license": "CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)",
+        "page_start": null,
+        "page_end": null,
+        "section": "Derived threat: Insufficient Authentication and Authorization on MCP Servers"
+      },
+      "threat": {
+        "threat_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+        "threat_name": "Insufficient Authentication and Authorization on MCP Servers",
+        "description": "MCP servers and tool endpoints lack strong authentication, fine-grained authorization, mutual TLS, or per-request authorization checks - allowing unauthorized agents/users to invoke privileged tools or impersonate Non-Human Identities.",
+        "normalized_category": "identity-and-access-risk"
+      },
+      "taxonomy": {
+        "source_category_id": "MCP-INSUFFICIENT-AUTHN-AUTHZ",
+        "source_category_name": "Insufficient Authentication and Authorization on MCP Servers",
+        "normalized_category": "identity-and-access-risk",
+        "normalized_domain": [
+          "identity-and-access-risk",
+          "mcp",
+          "ai-security"
+        ],
+        "related_frameworks": [
+          {
+            "framework": "OWASP Top 10 for Model Context Protocol (2025)",
+            "relationship": "direct"
+          },
+          {
+            "framework": "OWASP Top 10 for LLM Applications 2025",
+            "relationship": "related"
+          },
+          {
+            "framework": "OWASP Top 10 for Agentic Applications 2026",
+            "relationship": "related"
+          },
+          {
+            "framework": "MITRE ATLAS",
+            "relationship": "contextual"
+          },
+          {
+            "framework": "NIST AI 600-1",
+            "relationship": "contextual"
+          }
+        ]
+      },
+      "source_derived": {
+        "summary": "MCP servers and tool endpoints lack strong authentication, fine-grained authorization, mutual TLS, or per-request authorization checks - allowing unauthorized agents/users to invoke privileged tools or impersonate Non-Human Identities.",
+        "description": "MCP servers and tool endpoints lack strong authentication, fine-grained authorization, mutual TLS, or per-request authorization checks - allowing unauthorized agents/users to invoke privileged tools or impersonate Non-Human Identities.",
+        "cis_focus_area_alignment": "Identity, access control; NHI management"
+      },
+      "analyst_enrichment": {
+        "normalized_tags": [
+          "identity-and-access-risk",
+          "mcp",
+          "cis-controls-v8-1"
+        ],
+        "affected_assets": [
+          "MCP server",
+          "MCP client",
+          "agent runtime",
+          "tool runtime",
+          "NHIs",
+          "context store",
+          "vector store",
+          "log store"
+        ],
+        "affected_ai_components": [
+          "MCP agent",
+          "tool registry",
+          "schema registry",
+          "context window",
+          "NHI vault"
+        ],
+        "related_owasp_mcp_risks": [
+          {
+            "id": "MCP07:2025",
+            "name": "Insufficient Authentication & Authorization",
+            "relationship": "direct"
+          }
+        ],
+        "related_owasp_llm_risks": [
+          {
+            "id": "LLM06:2025",
+            "name": "Excessive Agency",
+            "relationship": "related"
+          }
+        ],
+        "related_owasp_agentic_risks": [
+          {
+            "id": "ASI03",
+            "name": "Identity and Privilege Abuse",
+            "relationship": "related"
+          }
+        ],
+        "related_nist_ai_600_1_items": [
+          {
+            "id": "NIST-AI-600-1-RISK-09",
+            "name": "Information Security",
+            "relationship": "related"
+          }
+        ],
+        "related_atlas_techniques": [
+          {
+            "id": "AML.T0055",
+            "name": "Unsecured Credentials",
+            "relationship": "related"
+          }
+        ],
+        "research_projection_topics": [
+          "research-projection-003",
+          "research-projection-006"
+        ]
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-T-08",
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "document_title": "CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide",
+        "publisher": "Center for Internet Security",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "version": "v8.1",
+        "publication_date": "2026-04-20",
+        "license": "CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)",
+        "page_start": null,
+        "page_end": null,
+        "section": "Derived threat: Lack of Audit and Telemetry for MCP Interactions"
+      },
+      "threat": {
+        "threat_id": "MCP-AUDIT-TELEMETRY-GAP",
+        "threat_name": "Lack of Audit and Telemetry for MCP Interactions",
+        "description": "MCP tool invocations, agent decisions, and NHI activity are not consistently logged with sufficient fidelity to support incident response, forensic reconstruction, or behavioral baselining - undermining the 'auditable interactions' goal of MCP security guidance.",
+        "normalized_category": "governance-and-oversight"
+      },
+      "taxonomy": {
+        "source_category_id": "MCP-AUDIT-TELEMETRY-GAP",
+        "source_category_name": "Lack of Audit and Telemetry for MCP Interactions",
+        "normalized_category": "governance-and-oversight",
+        "normalized_domain": [
+          "governance-and-oversight",
+          "mcp",
+          "ai-security"
+        ],
+        "related_frameworks": [
+          {
+            "framework": "OWASP Top 10 for Model Context Protocol (2025)",
+            "relationship": "direct"
+          },
+          {
+            "framework": "OWASP Top 10 for LLM Applications 2025",
+            "relationship": "related"
+          },
+          {
+            "framework": "OWASP Top 10 for Agentic Applications 2026",
+            "relationship": "related"
+          },
+          {
+            "framework": "MITRE ATLAS",
+            "relationship": "contextual"
+          },
+          {
+            "framework": "NIST AI 600-1",
+            "relationship": "contextual"
+          }
+        ]
+      },
+      "source_derived": {
+        "summary": "MCP tool invocations, agent decisions, and NHI activity are not consistently logged with sufficient fidelity to support incident response, forensic reconstruction, or behavioral baselining - undermining the 'auditable interactions' goal of ",
+        "description": "MCP tool invocations, agent decisions, and NHI activity are not consistently logged with sufficient fidelity to support incident response, forensic reconstruction, or behavioral baselining - undermining the 'auditable interactions' goal of MCP security guidance.",
+        "cis_focus_area_alignment": "Auditable interactions; logging"
+      },
+      "analyst_enrichment": {
+        "normalized_tags": [
+          "governance-and-oversight",
+          "mcp",
+          "cis-controls-v8-1"
+        ],
+        "affected_assets": [
+          "MCP server",
+          "MCP client",
+          "agent runtime",
+          "tool runtime",
+          "NHIs",
+          "context store",
+          "vector store",
+          "log store"
+        ],
+        "affected_ai_components": [
+          "MCP agent",
+          "tool registry",
+          "schema registry",
+          "context window",
+          "NHI vault"
+        ],
+        "related_owasp_mcp_risks": [
+          {
+            "id": "MCP08:2025",
+            "name": "Lack of Audit and Telemetry",
+            "relationship": "direct"
+          }
+        ],
+        "related_owasp_llm_risks": [],
+        "related_owasp_agentic_risks": [
+          {
+            "id": "ASI10",
+            "name": "Rogue Agents",
+            "relationship": "related"
+          }
+        ],
+        "related_nist_ai_600_1_items": [
+          {
+            "id": "NIST-AI-600-1-RISK-09",
+            "name": "Information Security",
+            "relationship": "related"
+          }
+        ],
+        "related_atlas_techniques": [
+          {
+            "id": "AML.T0069",
+            "name": "Discover LLM System Information",
+            "relationship": "related"
+          }
+        ],
+        "research_projection_topics": [
+          "research-projection-006",
+          "research-projection-012"
+        ]
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-T-09",
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "document_title": "CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide",
+        "publisher": "Center for Internet Security",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "version": "v8.1",
+        "publication_date": "2026-04-20",
+        "license": "CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)",
+        "page_start": null,
+        "page_end": null,
+        "section": "Derived threat: Shadow MCP Servers and Unapproved Third-Party Connections"
+      },
+      "threat": {
+        "threat_id": "MCP-SHADOW-SERVERS",
+        "threat_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+        "description": "Unsanctioned MCP servers, plugins, or tool integrations deployed by developers or business units bypass governance, expose enterprise data to unvetted external endpoints, and operate outside the enterprise's NHI inventory and access controls.",
+        "normalized_category": "governance-and-oversight"
+      },
+      "taxonomy": {
+        "source_category_id": "MCP-SHADOW-SERVERS",
+        "source_category_name": "Shadow MCP Servers and Unapproved Third-Party Connections",
+        "normalized_category": "governance-and-oversight",
+        "normalized_domain": [
+          "governance-and-oversight",
+          "mcp",
+          "ai-security"
+        ],
+        "related_frameworks": [
+          {
+            "framework": "OWASP Top 10 for Model Context Protocol (2025)",
+            "relationship": "direct"
+          },
+          {
+            "framework": "OWASP Top 10 for LLM Applications 2025",
+            "relationship": "related"
+          },
+          {
+            "framework": "OWASP Top 10 for Agentic Applications 2026",
+            "relationship": "related"
+          },
+          {
+            "framework": "MITRE ATLAS",
+            "relationship": "contextual"
+          },
+          {
+            "framework": "NIST AI 600-1",
+            "relationship": "contextual"
+          }
+        ]
+      },
+      "source_derived": {
+        "summary": "Unsanctioned MCP servers, plugins, or tool integrations deployed by developers or business units bypass governance, expose enterprise data to unvetted external endpoints, and operate outside the enterprise's NHI inventory and access control",
+        "description": "Unsanctioned MCP servers, plugins, or tool integrations deployed by developers or business units bypass governance, expose enterprise data to unvetted external endpoints, and operate outside the enterprise's NHI inventory and access controls.",
+        "cis_focus_area_alignment": "Unapproved third-party connections; governance"
+      },
+      "analyst_enrichment": {
+        "normalized_tags": [
+          "governance-and-oversight",
+          "mcp",
+          "cis-controls-v8-1"
+        ],
+        "affected_assets": [
+          "MCP server",
+          "MCP client",
+          "agent runtime",
+          "tool runtime",
+          "NHIs",
+          "context store",
+          "vector store",
+          "log store"
+        ],
+        "affected_ai_components": [
+          "MCP agent",
+          "tool registry",
+          "schema registry",
+          "context window",
+          "NHI vault"
+        ],
+        "related_owasp_mcp_risks": [
+          {
+            "id": "MCP09:2025",
+            "name": "Shadow MCP Servers",
+            "relationship": "direct"
+          }
+        ],
+        "related_owasp_llm_risks": [
+          {
+            "id": "LLM03:2025",
+            "name": "Supply Chain",
+            "relationship": "related"
+          }
+        ],
+        "related_owasp_agentic_risks": [
+          {
+            "id": "ASI10",
+            "name": "Rogue Agents",
+            "relationship": "related"
+          },
+          {
+            "id": "ASI04",
+            "name": "Agentic Supply Chain Vulnerabilities",
+            "relationship": "related"
+          }
+        ],
+        "related_nist_ai_600_1_items": [
+          {
+            "id": "NIST-AI-600-1-RISK-12",
+            "name": "Value Chain and Component Integration",
+            "relationship": "related"
+          }
+        ],
+        "related_atlas_techniques": [
+          {
+            "id": "AML.T0075",
+            "name": "Cloud Service Discovery",
+            "relationship": "related"
+          }
+        ],
+        "research_projection_topics": [
+          "research-projection-006"
+        ]
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    },
+    {
+      "id": "CIS-MCP-T-10",
+      "source": {
+        "document_id": "CIS-CONTROLS-V8-1-MCP",
+        "document_title": "CIS Critical Security Controls v8.1 Model Context Protocol (MCP) Companion Guide",
+        "publisher": "Center for Internet Security",
+        "url": "https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide",
+        "version": "v8.1",
+        "publication_date": "2026-04-20",
+        "license": "CC BY-NC-ND 4.0 (per published CIS Controls v8.1 framework licensing; companion-guide licensing inherits unless otherwise stated)",
+        "page_start": null,
+        "page_end": null,
+        "section": "Derived threat: Context Injection and Over-Sharing Across MCP Resources"
+      },
+      "threat": {
+        "threat_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+        "threat_name": "Context Injection and Over-Sharing Across MCP Resources",
+        "description": "Sensitive data flows uncontrolled between models, tools, MCP resources, and external systems - either by over-broad resource exposure, cross-tenant context bleed, or injected content that exfiltrates context via legitimate tool calls.",
+        "normalized_category": "memory-and-context-risk"
+      },
+      "taxonomy": {
+        "source_category_id": "MCP-CONTEXT-INJECTION-OVERSHARING",
+        "source_category_name": "Context Injection and Over-Sharing Across MCP Resources",
+        "normalized_category": "memory-and-context-risk",
+        "normalized_domain": [
+          "memory-and-context-risk",
+          "mcp",
+          "ai-security"
+        ],
+        "related_frameworks": [
+          {
+            "framework": "OWASP Top 10 for Model Context Protocol (2025)",
+            "relationship": "direct"
+          },
+          {
+            "framework": "OWASP Top 10 for LLM Applications 2025",
+            "relationship": "related"
+          },
+          {
+            "framework": "OWASP Top 10 for Agentic Applications 2026",
+            "relationship": "related"
+          },
+          {
+            "framework": "MITRE ATLAS",
+            "relationship": "contextual"
+          },
+          {
+            "framework": "NIST AI 600-1",
+            "relationship": "contextual"
+          }
+        ]
+      },
+      "source_derived": {
+        "summary": "Sensitive data flows uncontrolled between models, tools, MCP resources, and external systems - either by over-broad resource exposure, cross-tenant context bleed, or injected content that exfiltrates context via legitimate tool calls.",
+        "description": "Sensitive data flows uncontrolled between models, tools, MCP resources, and external systems - either by over-broad resource exposure, cross-tenant context bleed, or injected content that exfiltrates context via legitimate tool calls.",
+        "cis_focus_area_alignment": "Uncontrolled data flows between models and tools"
+      },
+      "analyst_enrichment": {
+        "normalized_tags": [
+          "memory-and-context-risk",
+          "mcp",
+          "cis-controls-v8-1"
+        ],
+        "affected_assets": [
+          "MCP server",
+          "MCP client",
+          "agent runtime",
+          "tool runtime",
+          "NHIs",
+          "context store",
+          "vector store",
+          "log store"
+        ],
+        "affected_ai_components": [
+          "MCP agent",
+          "tool registry",
+          "schema registry",
+          "context window",
+          "NHI vault"
+        ],
+        "related_owasp_mcp_risks": [
+          {
+            "id": "MCP10:2025",
+            "name": "Context Injection & Over-Sharing",
+            "relationship": "direct"
+          }
+        ],
+        "related_owasp_llm_risks": [
+          {
+            "id": "LLM02:2025",
+            "name": "Sensitive Information Disclosure",
+            "relationship": "related"
+          },
+          {
+            "id": "LLM08:2025",
+            "name": "Vector and Embedding Weaknesses",
+            "relationship": "related"
+          }
+        ],
+        "related_owasp_agentic_risks": [
+          {
+            "id": "ASI06",
+            "name": "Memory & Context Poisoning",
+            "relationship": "related"
+          }
+        ],
+        "related_nist_ai_600_1_items": [
+          {
+            "id": "NIST-AI-600-1-RISK-04",
+            "name": "Data Privacy",
+            "relationship": "related"
+          },
+          {
+            "id": "NIST-AI-600-1-RISK-08",
+            "name": "Information Integrity",
+            "relationship": "related"
+          }
+        ],
+        "related_atlas_techniques": [
+          {
+            "id": "AML.T0057",
+            "name": "LLM Data Leakage",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0066",
+            "name": "Retrieval Content Crafting",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0070",
+            "name": "RAG Poisoning",
+            "relationship": "related"
+          },
+          {
+            "id": "AML.T0071",
+            "name": "False RAG Entry Injection",
+            "relationship": "related"
+          }
+        ],
+        "research_projection_topics": [
+          "research-projection-004",
+          "research-projection-005"
+        ]
+      },
+      "quality": {
+        "extraction_confidence": "medium",
+        "requires_human_review": true,
+        "review_notes": "Mapping derived without authoritative CIS MCP Companion Guide content; verify against published PDF. Threats from OWASP MCP Top 10 (2025) plus public CIS+Astrix+Cequence press materials. Safeguard data parsed from the official CIS Critical Security Controls v8.1 PDF."
+      }
+    }
+  ]
+}
