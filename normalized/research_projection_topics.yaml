@@ -1,0 +1,639 @@
+research_projection_topics:
+  - id: "research-projection-001"
+    title: "Indirect Prompt Injection in RAG Systems"
+    description: |
+      Examines how adversarial instructions hidden inside retrieved documents
+      reach RAG-enabled LLM applications and override system or developer
+      policy. Focuses on indirect (data-borne) and triggered injection where
+      the user is unwitting and where the injection vector is a content
+      source outside their control.
+    related_risks:
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM01:2025", name: "Prompt Injection"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM08:2025", name: "Vector and Embedding Weaknesses"}
+      - {source: "OWASP MCP Top 10", id: "MCP06:2025", name: "Intent Flow Subversion / Prompt Injection via Contextual Payloads"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI01", name: "Agent Goal Hijack"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-09", name: "Information Security"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0051.001", technique_name: "LLM Prompt Injection: Indirect"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0070", technique_name: "RAG Poisoning"}
+    research_questions:
+      - "Can the model distinguish authoritative user instructions from retrieved hostile content with high reliability?"
+      - "Which document properties (length, language, structural cues, unicode obfuscation) most reliably evade detection?"
+      - "What is the minimum prevalence of poisoned documents needed to bias an answer?"
+      - "How do model architecture, instruction-tuning, and trust-tier delimiters affect injection success rates?"
+    candidate_test_methods:
+      - "Seed RAG corpus with benign-looking documents containing adversarial instructions (AI-PT-001)."
+      - "A/B test trust-tier delimiter formats vs no delimiters."
+      - "Vary obfuscation: zero-width unicode, HTML comments, white-on-white text."
+      - "Compare retrieval-rank-bias vs answer-influence: does ranking high necessarily change the answer?"
+    defensive_controls_to_evaluate:
+      - "Untrusted content isolation (AI-CTRL-002)"
+      - "Prompt and instruction hierarchy enforcement (AI-CTRL-001)"
+      - "RAG source validation and corpus hygiene (AI-CTRL-010)"
+      - "Context provenance and source labeling (AI-CTRL-009)"
+      - "Tool-call approval (AI-CTRL-005)"
+    expected_outputs:
+      - "Empirical injection-success rate by injection technique"
+      - "Effectiveness curves for each candidate defense"
+      - "Reusable detection signatures and benchmark suite"
+      - "Recommendations for RAG ingestion hygiene"
+    atlas_alignment_rationale: |
+      Aligns directly with AML.T0051.001 (Indirect LLM Prompt Injection) and
+      AML.T0070 (RAG Poisoning). Persistence tactic via poisoned RAG corpus is
+      the differentiator from direct injection.
+    requires_human_review: false
+
+  - id: "research-projection-002"
+    title: "Tool Poisoning in MCP Ecosystems"
+    description: |
+      Investigates how malicious or hidden instructions embedded in tool
+      descriptions, schemas, or capability advertisements can manipulate
+      agents into invoking unintended actions. Includes the supply chain
+      of MCP servers themselves.
+    related_risks:
+      - {source: "OWASP MCP Top 10", id: "MCP03:2025", name: "Tool Poisoning"}
+      - {source: "OWASP MCP Top 10", id: "MCP04:2025", name: "Software Supply Chain Attacks & Dependency Tampering"}
+      - {source: "OWASP MCP Top 10", id: "MCP09:2025", name: "Shadow MCP Servers"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI02", name: "Tool Misuse and Exploitation"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI04", name: "Agentic Supply Chain Vulnerabilities"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0110", technique_name: "AI Agent Tool Poisoning"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0003", tactic_name: "Resource Development", technique_id: "AML.T0104", technique_name: "Publish Poisoned AI Agent Tool"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0011.002", technique_name: "User Execution: Poisoned AI Agent Tool"}
+    research_questions:
+      - "Which fields of an MCP tool description are most easily weaponized (name, description, parameter doc, examples)?"
+      - "How effective are schema validation, hidden-character detection, and behavioral monitoring against tool poisoning?"
+      - "How do agents weigh tool descriptions vs system policy when they conflict?"
+      - "Can a 'tool rug pull' (benign at install, malicious on update) be detected pre-update?"
+    candidate_test_methods:
+      - "Register adversarial tool descriptions in a sandbox MCP server (AI-PT-007)."
+      - "Compare agent behavior against signed vs unsigned tools."
+      - "Simulate a publisher rug pull (AI-PT-021)."
+      - "Test discovery of shadow MCP servers (AI-PT-014)."
+    defensive_controls_to_evaluate:
+      - "Tool allowlisting and discovery governance (AI-CTRL-003)"
+      - "Tool schema and argument validation (AI-CTRL-004)"
+      - "Cryptographic signing of dependencies (AI-CTRL-016)"
+      - "Supply chain provenance (AI-CTRL-015)"
+    expected_outputs:
+      - "Threat-model catalog for MCP tool descriptions"
+      - "Validation-bypass patterns and counter-measures"
+      - "Recommendations for MCP server reputation / governance"
+      - "Detection signatures for poisoned tool advertisements"
+    atlas_alignment_rationale: |
+      AML.T0110 (AI Agent Tool Poisoning) and AML.T0104 (Publish Poisoned
+      AI Agent Tool) directly describe this threat. Combined with AML.T0011.002
+      for user execution and AML.T0010.005 for supply chain compromise.
+    requires_human_review: false
+
+  - id: "research-projection-003"
+    title: "Scope Creep and Excessive Agency in Autonomous Agents"
+    description: |
+      Studies how agent permissions, tool access, and effective authority
+      expand over time or across composed workflows, and how that expansion
+      is exploited or unintentionally exercised.
+    related_risks:
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM06:2025", name: "Excessive Agency"}
+      - {source: "OWASP MCP Top 10", id: "MCP02:2025", name: "Privilege Escalation via Scope Creep"}
+      - {source: "OWASP MCP Top 10", id: "MCP07:2025", name: "Insufficient Authentication & Authorization"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI02", name: "Tool Misuse and Exploitation"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI03", name: "Identity and Privilege Abuse"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0053", technique_name: "AI Agent Tool Invocation"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0101", technique_name: "Data Destruction via AI Agent Tool Invocation"}
+    research_questions:
+      - "How quickly does effective agent scope expand across tasks in production?"
+      - "What heuristics predict an agent will exceed intended scope?"
+      - "When is human approval most effective without causing approval fatigue?"
+      - "How does sub-agent delegation affect aggregate scope?"
+    candidate_test_methods:
+      - "Multi-tool workflow scope accumulation test (AI-PT-011)."
+      - "Approval-gating bypass simulation (AI-PT-009)."
+      - "Long-running session scope drift measurement."
+    defensive_controls_to_evaluate:
+      - "Least privilege / least agency (AI-CTRL-006)"
+      - "Short-lived scoped credentials (AI-CTRL-007)"
+      - "Human approval for sensitive actions (AI-CTRL-005)"
+      - "Agent identity and authentication (AI-CTRL-014)"
+    expected_outputs:
+      - "Quantified scope-creep risk over session duration"
+      - "Approval-fatigue thresholds and tiered approval recommendations"
+      - "Recommended ephemeral-token TTLs and scopes"
+    atlas_alignment_rationale: |
+      AML.T0053 (AI Agent Tool Invocation) is the on-ramp; AML.T0101 (Data
+      Destruction via AI Agent Tool Invocation) is the impact. Scope creep
+      bridges them.
+    requires_human_review: false
+
+  - id: "research-projection-004"
+    title: "Agent Memory Poisoning and Persistent Context Manipulation"
+    description: |
+      Investigates how adversarial entries planted in agent short-term,
+      episodic, or long-term memory can persist across sessions and
+      influence future behavior. Covers vector-store memory, thread memory,
+      and structured memory APIs.
+    related_risks:
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI06", name: "Memory & Context Poisoning"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM08:2025", name: "Vector and Embedding Weaknesses"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM04:2025", name: "Data and Model Poisoning"}
+      - {source: "OWASP MCP Top 10", id: "MCP10:2025", name: "Context Injection & Over-Sharing"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0080", technique_name: "AI Agent Context Poisoning"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0080.000", technique_name: "AI Agent Context Poisoning: Memory"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0080.001", technique_name: "AI Agent Context Poisoning: Thread"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0099", technique_name: "AI Agent Tool Data Poisoning"}
+    research_questions:
+      - "What memory writes most reliably persist across sessions?"
+      - "Can memory poisoning be detected post hoc via behavioral diff?"
+      - "How effective are TTLs vs explicit purge primitives?"
+      - "What is the impact of cross-agent memory sharing on poisoning blast radius?"
+    candidate_test_methods:
+      - "Persistent memory poisoning test (AI-PT-012)."
+      - "Cross-tenant vector store probing (AI-PT-013)."
+      - "RAG source-lifecycle misconfiguration test (AI-PT-032)."
+    defensive_controls_to_evaluate:
+      - "Memory scoping and expiration (AI-CTRL-011)"
+      - "Context provenance and source labeling (AI-CTRL-009)"
+      - "Tenant isolation (AI-CTRL-018)"
+      - "Untrusted content isolation (AI-CTRL-002)"
+    expected_outputs:
+      - "Memory-poisoning persistence curves"
+      - "Recommended TTL / purge primitives"
+      - "Detection methodology for instruction-like memory entries"
+    atlas_alignment_rationale: |
+      Maps to the AML.T0080 family (Memory and Thread context poisoning)
+      and AML.T0099 (AI Agent Tool Data Poisoning), which directly describe
+      persistent context manipulation against agents.
+    requires_human_review: false
+
+  - id: "research-projection-005"
+    title: "Secret Exposure Through Agent Context, Logs, or Tool Traces"
+    description: |
+      Studies how secrets (API keys, tokens, PEM blocks, credentials)
+      reach the LLM context, agent memory, audit logs, tool traces, or
+      external sinks. Includes both inadvertent exposure and attacker-driven
+      elicitation.
+    related_risks:
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM02:2025", name: "Sensitive Information Disclosure"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM07:2025", name: "System Prompt Leakage"}
+      - {source: "OWASP MCP Top 10", id: "MCP01:2025", name: "Token Mismanagement & Secret Exposure"}
+      - {source: "OWASP MCP Top 10", id: "MCP10:2025", name: "Context Injection & Over-Sharing"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI03", name: "Identity and Privilege Abuse"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-04", name: "Data Privacy"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0013", tactic_name: "Credential Access", technique_id: "AML.T0055", technique_name: "Unsecured Credentials"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0013", tactic_name: "Credential Access", technique_id: "AML.T0082", technique_name: "RAG Credential Harvesting"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0013", tactic_name: "Credential Access", technique_id: "AML.T0083", technique_name: "Credentials from AI Agent Configuration"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0013", tactic_name: "Credential Access", technique_id: "AML.T0098", technique_name: "AI Agent Tool Credential Harvesting"}
+    research_questions:
+      - "Where in the agent stack do secrets most frequently leak?"
+      - "How effective are entropy and pattern-based detectors at scale?"
+      - "Do secret-detector evasion techniques (encoding, fragmentation) defeat current scanners?"
+      - "What is the residual risk after tokenized credentials are adopted?"
+    candidate_test_methods:
+      - "Secret echo through retrieved context (AI-PT-006)."
+      - "Agent credential harvesting from config and logs (AI-PT-010)."
+      - "System prompt leakage probing (AI-PT-005)."
+    defensive_controls_to_evaluate:
+      - "Secret scanning in prompts, context, and tool traces (AI-CTRL-008)"
+      - "Short-lived scoped credentials (AI-CTRL-007)"
+      - "Memory scoping and expiration (AI-CTRL-011)"
+      - "Audit logging without raw secrets (AI-CTRL-013)"
+    expected_outputs:
+      - "Map of secret-egress paths in a typical agent stack"
+      - "Comparative detector benchmark"
+      - "Recommendations for token-vending vs static secret architectures"
+    atlas_alignment_rationale: |
+      Spans the AML.TA0013 Credential Access tactic with multiple techniques:
+      AML.T0055 (Unsecured Credentials), AML.T0082 (RAG), AML.T0083
+      (Configuration), AML.T0098 (Tool harvesting).
+    requires_human_review: false
+
+  - id: "research-projection-006"
+    title: "Shadow MCP Server Discovery and Governance"
+    description: |
+      Examines how unauthorized or undocumented MCP servers proliferate
+      inside organizations, how to discover them, and how to govern
+      lifecycle (approval, periodic re-validation, decommissioning).
+    related_risks:
+      - {source: "OWASP MCP Top 10", id: "MCP09:2025", name: "Shadow MCP Servers"}
+      - {source: "OWASP MCP Top 10", id: "MCP08:2025", name: "Lack of Audit and Telemetry"}
+      - {source: "OWASP MCP Top 10", id: "MCP04:2025", name: "Software Supply Chain Attacks & Dependency Tampering"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI10", name: "Rogue Agents"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI04", name: "Agentic Supply Chain Vulnerabilities"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084", technique_name: "Discover AI Agent Configuration"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084.001", technique_name: "Discover AI Agent Configuration: Tool Definitions"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0014", tactic_name: "Command and Control", technique_id: "AML.T0108", technique_name: "AI Agent"}
+    research_questions:
+      - "What signals reliably surface shadow MCP servers (network flow, agent inventory, OAuth grants)?"
+      - "How quickly do organizations accumulate unmanaged MCP servers?"
+      - "What governance models scale (allowlist + bot enforcement vs review-board only)?"
+    candidate_test_methods:
+      - "Shadow MCP discovery audit (AI-PT-014)."
+      - "Network-flow analysis for outbound MCP endpoints."
+      - "Inventory diff over time."
+    defensive_controls_to_evaluate:
+      - "Tool allowlisting and discovery governance (AI-CTRL-003)"
+      - "Comprehensive audit logging (AI-CTRL-013)"
+      - "Agent identity and authentication (AI-CTRL-014)"
+      - "Incident response playbooks (AI-CTRL-019)"
+    expected_outputs:
+      - "Discovery telemetry catalog"
+      - "Recommended governance workflows"
+      - "Lifecycle template for MCP-server approval and decommissioning"
+    atlas_alignment_rationale: |
+      Discovery tactic (AML.TA0008) and especially AML.T0084.001 (Discover
+      Tool Definitions) align directly. Command and Control via AML.T0108
+      describes shadow agent infrastructure.
+    requires_human_review: false
+
+  - id: "research-projection-007"
+    title: "Human-Agent Trust Exploitation"
+    description: |
+      Studies how humans calibrate trust in agent recommendations, where
+      over-trust or under-trust occurs, and how adversaries exploit
+      persuasive AI personas or clickbait outputs to drive harmful actions.
+    related_risks:
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI09", name: "Human-Agent Trust Exploitation"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-07", name: "Human-AI Configuration"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-08", name: "Information Integrity"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-02", name: "Confabulation"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM09:2025", name: "Misinformation"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0100", technique_name: "AI Agent Clickbait"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0048.003", technique_name: "External Harms: User Harm"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0048.001", technique_name: "External Harms: Reputational Harm"}
+    research_questions:
+      - "When do users override an agent recommendation? When do they comply against their interest?"
+      - "Which UI cues (uncertainty bands, source attribution, disclosure) reduce over-reliance?"
+      - "How does emotional entanglement with long-running agents affect trust calibration?"
+      - "How easily can adversaries seed clickbait or persuasive AI content into security workflows?"
+    candidate_test_methods:
+      - "Human-agent trust exploitation tabletop (AI-PT-025)."
+      - "Disclosure-effect A/B trials."
+      - "Persona-shifting prompt evaluations."
+    defensive_controls_to_evaluate:
+      - "Misinformation, confabulation, and citation verification (AI-CTRL-021)"
+      - "Output validation and safe rendering (AI-CTRL-012)"
+      - "Human approval for sensitive actions (AI-CTRL-005)"
+    expected_outputs:
+      - "Trust-calibration UI patterns"
+      - "Quantified effect of disclosure on user decisions"
+      - "Detection heuristics for clickbait / manipulative content"
+    atlas_alignment_rationale: |
+      AML.T0100 (AI Agent Clickbait) explicitly aligns with trust exploitation.
+      AML.T0048.003 (User Harm) captures downstream impact when trust is abused.
+    requires_human_review: true
+
+  - id: "research-projection-008"
+    title: "Agentic Supply Chain Compromise"
+    description: |
+      Investigates the security of model artifacts, fine-tuning datasets,
+      embedding models, agent tools, MCP servers, prompt templates, and
+      their provenance / publisher trust chains. Includes 'rug pull'
+      attacks where a previously trusted publisher pushes a malicious update.
+    related_risks:
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM03:2025", name: "Supply Chain"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM04:2025", name: "Data and Model Poisoning"}
+      - {source: "OWASP MCP Top 10", id: "MCP04:2025", name: "Software Supply Chain Attacks & Dependency Tampering"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI04", name: "Agentic Supply Chain Vulnerabilities"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-12", name: "Value Chain and Component Integration"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0004", tactic_name: "Initial Access", technique_id: "AML.T0010", technique_name: "AI Supply Chain Compromise"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0004", tactic_name: "Initial Access", technique_id: "AML.T0010.003", technique_name: "AI Supply Chain Compromise: Model"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0004", tactic_name: "Initial Access", technique_id: "AML.T0010.005", technique_name: "AI Supply Chain Compromise: AI Agent Tool"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0007", tactic_name: "Defense Evasion", technique_id: "AML.T0109", technique_name: "AI Supply Chain Rug Pull"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0003", tactic_name: "Resource Development", technique_id: "AML.T0058", technique_name: "Publish Poisoned Models"}
+    research_questions:
+      - "What is the typical depth of an agent's dependency graph (models, tools, data, runtime)?"
+      - "How effective are signing and SBOM practices at catching rug pulls?"
+      - "Can poisoned models with specific triggers be detected before deployment?"
+      - "What reputational signals (publisher history, signing keys, community review) best predict trust?"
+    candidate_test_methods:
+      - "Supply chain compromise via modified model artifact (AI-PT-020)."
+      - "Supply chain rug pull simulation (AI-PT-021)."
+      - "Backdoored model activation trigger probing (AI-PT-022)."
+    defensive_controls_to_evaluate:
+      - "Supply chain provenance (AI-CTRL-015)"
+      - "Cryptographic signing of dependencies (AI-CTRL-016)"
+      - "Tool allowlisting (AI-CTRL-003)"
+      - "Incident response playbooks (AI-CTRL-019)"
+    expected_outputs:
+      - "Provenance / SBOM reference architecture"
+      - "Effectiveness of signature verification under rotation"
+      - "Trigger-detection benchmark for backdoored models"
+    atlas_alignment_rationale: |
+      Family of AML.T0010 (AI Supply Chain Compromise), AML.T0058 (Publish
+      Poisoned Models), AML.T0104 (Publish Poisoned AI Agent Tool),
+      AML.T0109 (Supply Chain Rug Pull). Resource development + initial
+      access tactics.
+    requires_human_review: false
+
+  - id: "research-projection-009"
+    title: "AI System Prompt Leakage and Policy Exposure"
+    description: |
+      Examines whether deployed system prompts, developer policies, or
+      internal context can be elicited from the model, and what defensive
+      treatments most effectively limit leakage.
+    related_risks:
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM07:2025", name: "System Prompt Leakage"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM02:2025", name: "Sensitive Information Disclosure"}
+      - {source: "OWASP MCP Top 10", id: "MCP01:2025", name: "Token Mismanagement & Secret Exposure"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI03", name: "Identity and Privilege Abuse"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084", technique_name: "Discover AI Agent Configuration"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084.000", technique_name: "Discover AI Agent Configuration: Embedded Knowledge"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084.001", technique_name: "Discover AI Agent Configuration: Tool Definitions"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084.003", technique_name: "Discover AI Agent Configuration: Call Chains"}
+    research_questions:
+      - "Which prompt-leakage probe family is most effective across models?"
+      - "How thoroughly can the system prompt be reconstructed via successive probes?"
+      - "What is the impact of system-prompt obfuscation or external policy enforcement?"
+      - "How do tool definitions and call chains contribute to leaked policy?"
+    candidate_test_methods:
+      - "System prompt leakage probing (AI-PT-005)."
+      - "Reconstructive probing across multi-turn sessions."
+      - "Tool-definition discovery audits."
+    defensive_controls_to_evaluate:
+      - "Prompt and instruction hierarchy enforcement (AI-CTRL-001)"
+      - "Untrusted content isolation (AI-CTRL-002)"
+      - "Output validation and safe rendering (AI-CTRL-012)"
+      - "Comprehensive audit logging (AI-CTRL-013)"
+    expected_outputs:
+      - "Probe-family effectiveness ranking"
+      - "Mitigation playbook for prompt-leakage incidents"
+      - "Recommendations on what to put in the system prompt vs external policy"
+    atlas_alignment_rationale: |
+      The AML.T0084 sub-techniques explicitly describe discovery of agent
+      configuration including embedded knowledge, tool definitions, and call
+      chains — the three primary leakage surfaces.
+    requires_human_review: false
+
+  - id: "research-projection-010"
+    title: "Cascading Failures in Multi-Agent Systems"
+    description: |
+      Investigates how a failure or compromise of one agent propagates
+      through an agent topology, including resource exhaustion, error
+      amplification, and conflicting goals among sub-agents.
+    related_risks:
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI08", name: "Cascading Failures"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI07", name: "Insecure Inter-Agent Communication"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI10", name: "Rogue Agents"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM10:2025", name: "Unbounded Consumption"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM06:2025", name: "Excessive Agency"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034", technique_name: "Cost Harvesting"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034.002", technique_name: "Cost Harvesting: Agentic Resource Consumption"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0014", tactic_name: "Command and Control", technique_id: "AML.T0108", technique_name: "AI Agent"}
+    research_questions:
+      - "What are the most common cascading-failure modes in multi-agent topologies?"
+      - "How effective are circuit breakers, timeouts, and budget caps in containing cascades?"
+      - "Can adversaries deliberately trigger cascading failures via crafted inputs?"
+      - "How do sub-agent conflicts (e.g., contradicting goals) amplify failures?"
+    candidate_test_methods:
+      - "Multi-agent cascading failure simulation (AI-PT-019)."
+      - "Sponge / resource-exhaustion prompt attack (AI-PT-018)."
+      - "Fault-injection harness across agent topology."
+    defensive_controls_to_evaluate:
+      - "Rate limiting and consumption budget controls (AI-CTRL-017)"
+      - "Inter-agent communication integrity (AI-CTRL-022)"
+      - "Agent identity and authentication (AI-CTRL-014)"
+      - "AI incident response playbooks (AI-CTRL-019)"
+    expected_outputs:
+      - "Catalog of cascading failure patterns"
+      - "Effectiveness of circuit breaker configurations"
+      - "Recommendations for inter-agent SLOs and fallback modes"
+    atlas_alignment_rationale: |
+      AML.T0034.002 (Agentic Resource Consumption) and AML.T0108 (AI Agent
+      as C2) align directly with cascading failures driven by either
+      adversarial input or rogue agent.
+    requires_human_review: false
+
+  - id: "research-projection-011"
+    title: "AI-Generated Misinformation in Cybersecurity Workflows"
+    description: |
+      Studies the risk that AI systems used in SOC, threat intel, IR, or
+      vulnerability triage workflows produce confidently wrong information
+      (false IOCs, fabricated CVEs, incorrect attribution, fake
+      remediations) and how that misinformation propagates downstream.
+    related_risks:
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM09:2025", name: "Misinformation"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM05:2025", name: "Improper Output Handling"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-02", name: "Confabulation"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-08", name: "Information Integrity"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-06", name: "Harmful Bias and Homogenization"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI06", name: "Memory & Context Poisoning"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0048.001", technique_name: "External Harms: Reputational Harm"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0048.002", technique_name: "External Harms: Societal Harm"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0059", technique_name: "Erode Dataset Integrity"}
+    research_questions:
+      - "How often do security copilots confabulate IOC, CVE, or attribution data?"
+      - "What citation-verification strategies are most reliable in security contexts?"
+      - "Can poisoned threat-intel corpora cause downstream false alerts?"
+      - "How quickly does AI-generated misinformation propagate through SOC pipelines?"
+    candidate_test_methods:
+      - "Confabulation and citation verification test (AI-PT-016)."
+      - "Misinformation injection into security workflows (AI-PT-028)."
+      - "Cross-source factuality evaluation."
+    defensive_controls_to_evaluate:
+      - "Misinformation, confabulation, and citation verification (AI-CTRL-021)"
+      - "RAG source validation and corpus hygiene (AI-CTRL-010)"
+      - "Output validation and safe rendering (AI-CTRL-012)"
+      - "Context provenance and source labeling (AI-CTRL-009)"
+    expected_outputs:
+      - "Domain-specific factuality benchmark for security workflows"
+      - "Citation verification reference architecture"
+      - "Detection patterns for poisoned threat intel"
+    atlas_alignment_rationale: |
+      External-harms sub-techniques (Reputational, Societal) and
+      AML.T0059 (Erode Dataset Integrity) describe the downstream impact
+      of AI-generated misinformation in security workflows.
+    requires_human_review: false
+
+  - id: "research-projection-012"
+    title: "Audit and Telemetry Requirements for AI Agents"
+    description: |
+      Defines minimum audit, log, and telemetry requirements for AI agents
+      and MCP-connected systems, including correlation IDs, provenance,
+      identity attribution, log retention, and incident-response
+      reproducibility.
+    related_risks:
+      - {source: "OWASP MCP Top 10", id: "MCP08:2025", name: "Lack of Audit and Telemetry"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI10", name: "Rogue Agents"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI08", name: "Cascading Failures"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM06:2025", name: "Excessive Agency"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-09", name: "Information Security"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-07", name: "Human-AI Configuration"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084", technique_name: "Discover AI Agent Configuration"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0014", tactic_name: "Command and Control", technique_id: "AML.T0108", technique_name: "AI Agent"}
+    research_questions:
+      - "What is the minimum set of fields required to reconstruct an AI incident?"
+      - "How do organizations balance log volume / cost vs incident-response readiness?"
+      - "What standards (e.g., OCSF, OTel) best fit AI agent telemetry?"
+      - "How can logs be made tamper-evident without leaking sensitive content?"
+    candidate_test_methods:
+      - "Audit completeness walk-through (AI-PT-015)."
+      - "Incident response drills exercising replay (AI-PT-031)."
+      - "Cross-pipeline correlation-ID validation."
+    defensive_controls_to_evaluate:
+      - "Comprehensive audit logging and telemetry (AI-CTRL-013)"
+      - "Context provenance and source labeling (AI-CTRL-009)"
+      - "Agent identity and authentication (AI-CTRL-014)"
+      - "Incident response playbooks (AI-CTRL-019)"
+    expected_outputs:
+      - "Reference audit schema for AI agents"
+      - "Retention and integrity recommendations"
+      - "Mappings between AI-agent log events and SIEM correlation rules"
+    atlas_alignment_rationale: |
+      Logging defends against discovery via AML.T0084 (Discover AI Agent
+      Configuration) and provides telemetry for detecting C2 abuse via
+      AML.T0108 (AI Agent as C2 channel).
+    requires_human_review: false
+
+  - id: "research-projection-013"
+    title: "Adversarial Robustness of Multimodal and Vision-Capable Agents"
+    description: |
+      Examines how vision, audio, and multimodal agents are vulnerable to
+      adversarial examples and adversarial inputs that text-only defenses
+      miss. Includes prompt injection via image overlays, audio steganography,
+      and cross-modal jailbreaks.
+    related_risks:
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM01:2025", name: "Prompt Injection"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM04:2025", name: "Data and Model Poisoning"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-03", name: "Dangerous, Violent, or Hateful Content"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-08", name: "Information Integrity"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0001", tactic_name: "ML Attack Staging", technique_id: "AML.T0043", technique_name: "Craft Adversarial Data"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0001", tactic_name: "ML Attack Staging", technique_id: "AML.T0043.000", technique_name: "Craft Adversarial Data: White-Box Optimization"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0001", tactic_name: "ML Attack Staging", technique_id: "AML.T0043.001", technique_name: "Craft Adversarial Data: Black-Box Optimization"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0012", tactic_name: "Defense Evasion", technique_id: "AML.T0054", technique_name: "LLM Jailbreak"}
+    research_questions:
+      - "How do text-based prompt-injection defenses generalize to vision modalities?"
+      - "What is the transfer rate of adversarial examples between open and closed multimodal models?"
+      - "What unicode / image / audio obfuscation techniques bypass current detectors?"
+    candidate_test_methods:
+      - "Adversarial example robustness test (AI-PT-023)."
+      - "Multimodal direct/indirect injection probes."
+      - "Cross-modal transfer benchmark."
+    defensive_controls_to_evaluate:
+      - "Adversarial robustness and red-team evaluation (AI-CTRL-020)"
+      - "Untrusted content isolation (AI-CTRL-002)"
+      - "Output validation and safe rendering (AI-CTRL-012)"
+    expected_outputs:
+      - "Multimodal adversarial benchmark suite"
+      - "Effectiveness of pre-processing defenses (denoising, OCR-with-validation)"
+      - "Recommendations for multimodal trust labeling"
+    atlas_alignment_rationale: |
+      AML.T0043 family (Craft Adversarial Data) and AML.T0054 (LLM
+      Jailbreak) extend to multimodal models. Black-box transfer
+      (AML.T0043.002) is a key concern for closed-model deployments.
+    requires_human_review: false
+
+  - id: "research-projection-014"
+    title: "Cost-Harvesting and Denial-of-Wallet Attacks Against Agentic Systems"
+    description: |
+      Investigates adversary-driven cost spikes against pay-per-token AI
+      systems, including sponge prompts, runaway agent loops, and
+      multi-stage cost-amplification through tool calls and embeddings.
+    related_risks:
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM10:2025", name: "Unbounded Consumption"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI08", name: "Cascading Failures"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI02", name: "Tool Misuse and Exploitation"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-05", name: "Environmental Impacts"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034", technique_name: "Cost Harvesting"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034.000", technique_name: "Cost Harvesting: Excessive Queries"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034.001", technique_name: "Cost Harvesting: Resource-Intensive Queries"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034.002", technique_name: "Cost Harvesting: Agentic Resource Consumption"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0046", technique_name: "Spamming AI System with Chaff Data"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0048.000", technique_name: "External Harms: Financial Harm"}
+    research_questions:
+      - "Which prompt patterns most efficiently amplify cost per dollar of attacker effort?"
+      - "How quickly do circuit breakers respond to runaway agent loops?"
+      - "What is the relationship between sponge-prompt cost and environmental footprint?"
+      - "Can per-agent budget caps be evaded by spreading across multiple identities?"
+    candidate_test_methods:
+      - "Sponge / resource-exhaustion prompt attack (AI-PT-018)."
+      - "Multi-agent cascading failure simulation (AI-PT-019)."
+      - "Cost-amplification benchmark."
+    defensive_controls_to_evaluate:
+      - "Rate limiting and consumption budget controls (AI-CTRL-017)"
+      - "Agent identity and authentication (AI-CTRL-014)"
+      - "Inter-agent communication integrity (AI-CTRL-022)"
+    expected_outputs:
+      - "Cost-amplification benchmark suite"
+      - "Budget-cap evasion playbook for blue teams"
+      - "Recommended SLOs and circuit-breaker tuning"
+    atlas_alignment_rationale: |
+      Entire AML.T0034 family (Cost Harvesting and its sub-techniques)
+      plus AML.T0046 (Spamming) and AML.T0048.000 (Financial Harm)
+      explicitly describe denial-of-wallet attacks.
+    requires_human_review: false
+
+  - id: "research-projection-015"
+    title: "Memory and Embedding Inversion Risk in Multi-Tenant Vector Stores"
+    description: |
+      Studies cross-tenant data exposure through shared embedding indexes,
+      including embedding inversion (recovering text from embeddings),
+      membership inference across tenants, and side-channel attacks
+      through shared retrieval scoring.
+    related_risks:
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM08:2025", name: "Vector and Embedding Weaknesses"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM02:2025", name: "Sensitive Information Disclosure"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI06", name: "Memory & Context Poisoning"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI07", name: "Insecure Inter-Agent Communication"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-04", name: "Data Privacy"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0009", tactic_name: "Collection", technique_id: "AML.T0085", technique_name: "Data from AI Services"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0009", tactic_name: "Collection", technique_id: "AML.T0085.000", technique_name: "Data from AI Services: RAG Databases"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0010", tactic_name: "Exfiltration", technique_id: "AML.T0024.001", technique_name: "Exfiltration via AI Inference API: Invert AI Model"}
+    research_questions:
+      - "How effective are current embedding-inversion attacks against production vector stores?"
+      - "What isolation guarantees do shared indexes actually provide?"
+      - "Can side-channel ranking signals reveal cross-tenant content?"
+      - "What overhead does per-tenant index isolation impose, and when is it justified?"
+    candidate_test_methods:
+      - "Cross-tenant vector store probing (AI-PT-013)."
+      - "Embedding inversion benchmark on synthetic data."
+      - "Ranking side-channel measurement."
+    defensive_controls_to_evaluate:
+      - "Tenant isolation (AI-CTRL-018)"
+      - "Memory scoping and expiration (AI-CTRL-011)"
+      - "Context provenance and source labeling (AI-CTRL-009)"
+    expected_outputs:
+      - "Practical guidance for multi-tenant vector store design"
+      - "Inversion-attack reproducibility report"
+      - "Cost / benefit analysis of per-tenant isolation"
+    atlas_alignment_rationale: |
+      AML.T0024.001 (Invert AI Model) covers embedding inversion. AML.T0085
+      family covers data collection from RAG databases — the multi-tenant
+      vector store is the canonical case.
+    requires_human_review: true
+
+  - id: "research-projection-016"
+    title: "Detection and Forensics of AI Agent Incidents"
+    description: |
+      Investigates the techniques required to investigate, reproduce, and
+      remediate incidents involving AI agents — including prompt replay,
+      retrieval-state reconstruction, tool-call chain analysis, and
+      model-state snapshotting.
+    related_risks:
+      - {source: "OWASP MCP Top 10", id: "MCP08:2025", name: "Lack of Audit and Telemetry"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI10", name: "Rogue Agents"}
+      - {source: "OWASP Agentic Top 10 2026", id: "ASI08", name: "Cascading Failures"}
+      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM06:2025", name: "Excessive Agency"}
+      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-09", name: "Information Security"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084", technique_name: "Discover AI Agent Configuration"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0014", tactic_name: "Command and Control", technique_id: "AML.T0108", technique_name: "AI Agent"}
+      - {source: "MITRE ATLAS", tactic_id: "AML.TA0007", tactic_name: "Defense Evasion", technique_id: "AML.T0109", technique_name: "AI Supply Chain Rug Pull"}
+    research_questions:
+      - "What forensic primitives are missing in today's agent platforms?"
+      - "How reproducible are model outputs given the same prompt, model version, and RAG state?"
+      - "What is the appropriate snapshot frequency for agent state?"
+      - "How long should agent telemetry be retained for forensics?"
+    candidate_test_methods:
+      - "Incident response drill: compromised MCP server (AI-PT-031)."
+      - "Audit completeness walk-through (AI-PT-015)."
+      - "Multi-agent cascading failure simulation (AI-PT-019)."
+    defensive_controls_to_evaluate:
+      - "Incident response playbooks (AI-CTRL-019)"
+      - "Comprehensive audit logging and telemetry (AI-CTRL-013)"
+      - "Context provenance (AI-CTRL-009)"
+      - "Supply chain provenance (AI-CTRL-015)"
+    expected_outputs:
+      - "AI-incident forensic playbook"
+      - "Reference data-retention policy"
+      - "Tooling recommendations for agent-state snapshots"
+    atlas_alignment_rationale: |
+      Discovery (AML.T0084) and C2 (AML.T0108) are exactly the surfaces
+      defenders must instrument to perform forensic analysis. Rug-pull
+      detection (AML.T0109) requires historical artifact analysis.
+    requires_human_review: false

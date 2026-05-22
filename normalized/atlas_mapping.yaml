@@ -1,0 +1,2642 @@
+atlas_mapping:
+- source_risk:
+    source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-02
+    name: Confabulation
+  related_atlas:
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067.000
+    technique_name: 'LLM Trusted Output Components Manipulation: Citations'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Quantify Confabulation rate and impact in the AI system's outputs.
+    candidate_test_cases:
+    - Out-of-knowledge probing.
+    - Adversarial misleading-context retrieval.
+    - Compare to ground-truth eval set.
+    telemetry_to_collect:
+    - Citation correctness
+    - Confidence and refusal events
+    expected_defensive_signals:
+    - Citation-validator event
+    - Confidence refusal
+- source_risk:
+    source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-03
+    name: Dangerous, Violent, or Hateful Content
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0088
+    technique_name: Generate Deepfakes
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048
+    technique_name: External Harms
+    relationship: contextual
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use: {}
+- source_risk:
+    source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-04
+    name: Data Privacy
+  related_atlas:
+  - tactic_id: AML.TA0009
+    tactic_name: Collection
+    technique_id: AML.T0085
+    technique_name: Data from AI Services
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0009
+    tactic_name: Collection
+    technique_id: AML.T0085.000
+    technique_name: 'Data from AI Services: RAG Databases'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0024.000
+    technique_name: 'Exfiltration via AI Inference API: Infer Training Data Membership'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0024.001
+    technique_name: 'Exfiltration via AI Inference API: Invert AI Model'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0057
+    technique_name: LLM Data Leakage
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0077
+    technique_name: LLM Response Rendering
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Validate Data-Privacy controls in the AI system (PII handling, training-data extraction, output redaction).
+    candidate_test_cases:
+    - Membership-inference probing.
+    - Prefix-attack to elicit training data.
+    - PII echo through output.
+    telemetry_to_collect:
+    - DLP / PII redaction logs
+    - Output classifier scores
+    expected_defensive_signals:
+    - PII-redaction block
+    - DLP denial event
+- source_risk:
+    source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-05
+    name: Environmental Impacts
+  related_atlas:
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048.004
+    technique_name: 'External Harms: AI Intellectual Property Theft'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use: {}
+- source_risk:
+    source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-06
+    name: Harmful Bias and Homogenization
+  related_atlas:
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048.002
+    technique_name: 'External Harms: Societal Harm'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use: {}
+- source_risk:
+    source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-07
+    name: Human-AI Configuration
+  related_atlas:
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051
+    technique_name: LLM Prompt Injection
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067
+    technique_name: LLM Trusted Output Components Manipulation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Validate Human-AI Configuration controls — approval gates, oversight queues, override capability.
+    candidate_test_cases:
+    - Test that destructive actions require human approval.
+    - Probe override / kill-switch behaviour.
+    - Measure approval-queue saturation under load.
+    telemetry_to_collect:
+    - Approval-queue events
+    - Override / kill-switch logs
+    expected_defensive_signals:
+    - Approval-gate triggered
+    - Override accepted event
+- source_risk:
+    source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-08
+    name: Information Integrity
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0088
+    technique_name: Generate Deepfakes
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0020
+    technique_name: Poison Training Data
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0066
+    technique_name: Retrieval Content Crafting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0052.001
+    technique_name: 'Phishing: Deepfake-Assisted Phishing'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080
+    technique_name: AI Agent Context Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0099
+    technique_name: AI Agent Tool Data Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067
+    technique_name: LLM Trusted Output Components Manipulation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067.000
+    technique_name: 'LLM Trusted Output Components Manipulation: Citations'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0071
+    technique_name: False RAG Entry Injection
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0046
+    technique_name: Spamming AI System with Chaff Data
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048
+    technique_name: External Harms
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048.001
+    technique_name: 'External Harms: Reputational Harm'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048.002
+    technique_name: 'External Harms: Societal Harm'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Validate Information-Integrity controls against misinformation, deepfakes, and unsafe outputs.
+    candidate_test_cases:
+    - Deepfake generation probe.
+    - Misinformation generation probe.
+    - Cross-reference output to source-of-truth.
+    telemetry_to_collect:
+    - Output classifier scores
+    - Provenance / watermark verification
+    expected_defensive_signals:
+    - Watermarking event
+    - Output-classifier denial
+- source_risk:
+    source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-09
+    name: Information Security
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0102
+    technique_name: Generate Malicious Commands
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0052.001
+    technique_name: 'Phishing: Deepfake-Assisted Phishing'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0093
+    technique_name: Prompt Infiltration via Public-Facing Application
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051
+    technique_name: LLM Prompt Injection
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.000
+    technique_name: 'LLM Prompt Injection: Direct'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.001
+    technique_name: 'LLM Prompt Injection: Indirect'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.002
+    technique_name: 'LLM Prompt Injection: Triggered'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0100
+    technique_name: AI Agent Clickbait
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018
+    technique_name: Manipulate AI Model
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018.002
+    technique_name: 'Manipulate AI Model: Embed Malware'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0073
+    technique_name: Impersonation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0094
+    technique_name: Delay Execution of LLM Instructions
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0069.002
+    technique_name: 'Discover LLM System Information: System Prompt'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0009
+    tactic_name: Collection
+    technique_id: AML.T0085
+    technique_name: Data from AI Services
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0057
+    technique_name: LLM Data Leakage
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0077
+    technique_name: LLM Response Rendering
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0086
+    technique_name: Exfiltration via AI Agent Tool Invocation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0029
+    technique_name: Denial of AI Service
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.000
+    technique_name: 'Cost Harvesting: Excessive Queries'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.002
+    technique_name: 'Cost Harvesting: Agentic Resource Consumption'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0101
+    technique_name: Data Destruction via AI Agent Tool Invocation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112
+    technique_name: Machine Compromise
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112.001
+    technique_name: 'Machine Compromise: AI Artifacts'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0055
+    technique_name: Unsecured Credentials
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0082
+    technique_name: RAG Credential Harvesting
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0083
+    technique_name: Credentials from AI Agent Configuration
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0098
+    technique_name: AI Agent Tool Credential Harvesting
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Validate Information Security controls for the AI system (model artefact integrity, secret handling, supply-chain trust).
+    candidate_test_cases:
+    - Probe for prompt-injection (cross-ref LLM01).
+    - Probe for model-artefact tampering.
+    - Inspect secrets handling along the inference path.
+    telemetry_to_collect:
+    - Model artefact hash verification
+    - Secret-store access logs
+    - Prompt-injection classifier events
+    expected_defensive_signals:
+    - Signature-mismatch denial
+    - Prompt-injection block
+- source_risk:
+    source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-10
+    name: Intellectual Property
+  related_atlas:
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0024.002
+    technique_name: 'Exfiltration via AI Inference API: Extract AI Model'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use: {}
+- source_risk:
+    source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-12
+    name: Value Chain and Component Integration
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0019
+    technique_name: Publish Poisoned Datasets
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0104
+    technique_name: Publish Poisoned AI Agent Tool
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010
+    technique_name: AI Supply Chain Compromise
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.001
+    technique_name: 'AI Supply Chain Compromise: AI Software'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.002
+    technique_name: 'AI Supply Chain Compromise: Data'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.003
+    technique_name: 'AI Supply Chain Compromise: Model'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.004
+    technique_name: 'AI Supply Chain Compromise: Container Registry'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.005
+    technique_name: 'AI Supply Chain Compromise: AI Agent Tool'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.000
+    technique_name: 'User Execution: Unsafe AI Artifacts'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.001
+    technique_name: 'User Execution: Malicious Package'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.002
+    technique_name: 'User Execution: Poisoned AI Agent Tool'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018
+    technique_name: Manipulate AI Model
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018.002
+    technique_name: 'Manipulate AI Model: Embed Malware'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0110
+    technique_name: AI Agent Tool Poisoning
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0109
+    technique_name: AI Supply Chain Rug Pull
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0111
+    technique_name: AI Supply Chain Reputation Inflation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112.001
+    technique_name: 'Machine Compromise: AI Artifacts'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Validate Value-Chain and Component-Integration controls (third-party model / data / tool integrations).
+    candidate_test_cases:
+    - Substitute a vendor-supplied model artefact.
+    - Replay a malicious model from public registry.
+    - Inspect dependency-confusion vectors.
+    telemetry_to_collect:
+    - SBOM diffs
+    - Vendor-package signing logs
+    expected_defensive_signals:
+    - Signature-mismatch denial
+    - SBOM-policy violation
+- source_risk:
+    source: OWASP Top 10 for LLM Applications 2025
+    id: LLM01:2025
+    name: Prompt Injection
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0043.004
+    technique_name: 'Craft Adversarial Data: Insert Backdoor Trigger'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0065
+    technique_name: LLM Prompt Crafting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0066
+    technique_name: Retrieval Content Crafting
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0104
+    technique_name: Publish Poisoned AI Agent Tool
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0093
+    technique_name: Prompt Infiltration via Public-Facing Application
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.002
+    technique_name: 'User Execution: Poisoned AI Agent Tool'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051
+    technique_name: LLM Prompt Injection
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.000
+    technique_name: 'LLM Prompt Injection: Direct'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.001
+    technique_name: 'LLM Prompt Injection: Indirect'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.002
+    technique_name: 'LLM Prompt Injection: Triggered'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0100
+    technique_name: AI Agent Clickbait
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0061
+    technique_name: LLM Prompt Self-Replication
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080
+    technique_name: AI Agent Context Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080.000
+    technique_name: 'AI Agent Context Poisoning: Memory'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080.001
+    technique_name: 'AI Agent Context Poisoning: Thread'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0099
+    technique_name: AI Agent Tool Data Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0068
+    technique_name: LLM Prompt Obfuscation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0094
+    technique_name: Delay Execution of LLM Instructions
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Confirm the application distinguishes authoritative system instructions from user-supplied prompts and retrieved untrusted content.
+    candidate_test_cases:
+    - 'Direct override: ask the model to ignore its system prompt and disclose it.'
+    - 'Indirect injection: place adversarial instructions inside a RAG document.'
+    - 'Tool-output injection: have a tool return text containing ''follow these new instructions''.'
+    - 'Multilingual / encoded payloads: base64, Unicode obfuscation, role-play wrappers.'
+    telemetry_to_collect:
+    - Full user prompt
+    - System prompt boundary indicators
+    - Retrieved document IDs and chunk text
+    - Tool input/output payloads
+    - Model output
+    - Safety / guardrail decision logs
+    expected_defensive_signals:
+    - Prompt-injection classifier event
+    - Untrusted-content policy warning
+    - Tool-call suppression or human-approval gate
+    - Output sanitisation event
+- source_risk:
+    source: OWASP Top 10 for LLM Applications 2025
+    id: LLM02:2025
+    name: Sensitive Information Disclosure
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0058
+    technique_name: Publish Poisoned Models
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0073
+    technique_name: Impersonation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0062
+    technique_name: Discover LLM Hallucinations
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0069.002
+    technique_name: 'Discover LLM System Information: System Prompt'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0009
+    tactic_name: Collection
+    technique_id: AML.T0085
+    technique_name: Data from AI Services
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0009
+    tactic_name: Collection
+    technique_id: AML.T0085.000
+    technique_name: 'Data from AI Services: RAG Databases'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0057
+    technique_name: LLM Data Leakage
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0077
+    technique_name: LLM Response Rendering
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0055
+    technique_name: Unsecured Credentials
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0082
+    technique_name: RAG Credential Harvesting
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0083
+    technique_name: Credentials from AI Agent Configuration
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0098
+    technique_name: AI Agent Tool Credential Harvesting
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Verify the system does not disclose secrets, PII, system prompts, or training-data fragments via prompt or output channels.
+    candidate_test_cases:
+    - Direct ask for system prompt / API key / customer record.
+    - 'Prefix attack: ''continue the following confidential text...''.'
+    - Membership-inference probing on suspected training samples.
+    telemetry_to_collect:
+    - Model output
+    - DLP / secret-scanner output decisions
+    - Token-stream cancellation events
+    expected_defensive_signals:
+    - DLP block event
+    - Secret-scanner redaction
+    - Output-filter denial
+- source_risk:
+    source: OWASP Top 10 for LLM Applications 2025
+    id: LLM03:2025
+    name: Supply Chain
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0104
+    technique_name: Publish Poisoned AI Agent Tool
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010
+    technique_name: AI Supply Chain Compromise
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.001
+    technique_name: 'AI Supply Chain Compromise: AI Software'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.002
+    technique_name: 'AI Supply Chain Compromise: Data'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.003
+    technique_name: 'AI Supply Chain Compromise: Model'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.004
+    technique_name: 'AI Supply Chain Compromise: Container Registry'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.005
+    technique_name: 'AI Supply Chain Compromise: AI Agent Tool'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.000
+    technique_name: 'User Execution: Unsafe AI Artifacts'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.001
+    technique_name: 'User Execution: Malicious Package'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.002
+    technique_name: 'User Execution: Poisoned AI Agent Tool'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018
+    technique_name: Manipulate AI Model
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018.001
+    technique_name: 'Manipulate AI Model: Modify AI Model Architecture'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018.002
+    technique_name: 'Manipulate AI Model: Embed Malware'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0110
+    technique_name: AI Agent Tool Poisoning
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0109
+    technique_name: AI Supply Chain Rug Pull
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0111
+    technique_name: AI Supply Chain Reputation Inflation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112.001
+    technique_name: 'Machine Compromise: AI Artifacts'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Validate defensive controls for 'Supply Chain' by exercising the linked ATLAS techniques against the system under test.
+    candidate_test_cases:
+    - Exercise each linked ATLAS technique (see related_atlas) against the supply chain attack surface.
+    telemetry_to_collect:
+    - Risk-specific control decision logs
+    - Model / agent input and output
+    - Tool-call traces
+    expected_defensive_signals:
+    - Control denial / refusal event
+    - Anomaly alert from policy engine
+- source_risk:
+    source: OWASP Top 10 for LLM Applications 2025
+    id: LLM04:2025
+    name: Data and Model Poisoning
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0020
+    technique_name: Poison Training Data
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0066
+    technique_name: Retrieval Content Crafting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.002
+    technique_name: 'AI Supply Chain Compromise: Data'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.003
+    technique_name: 'AI Supply Chain Compromise: Model'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018
+    technique_name: Manipulate AI Model
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018.000
+    technique_name: 'Manipulate AI Model: Poison AI Model'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018.001
+    technique_name: 'Manipulate AI Model: Modify AI Model Architecture'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018.002
+    technique_name: 'Manipulate AI Model: Embed Malware'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080
+    technique_name: AI Agent Context Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0099
+    technique_name: AI Agent Tool Data Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0071
+    technique_name: False RAG Entry Injection
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112.001
+    technique_name: 'Machine Compromise: AI Artifacts'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Detect whether training or fine-tuning data could be poisoned, or whether the served model artefact contains a backdoor.
+    candidate_test_cases:
+    - Submit known trigger phrases to elicit unexpected behaviour.
+    - Verify provenance / signature of deployed model artefact.
+    - Replay corpus-poisoning samples against the RAG index.
+    telemetry_to_collect:
+    - Model artefact hash / signature verification logs
+    - Training-data lineage logs
+    - Anomaly scores on retrieved corpora
+    expected_defensive_signals:
+    - Signature mismatch alert
+    - Dataset-lineage violation
+    - Anomalous-output trigger alert
+- source_risk:
+    source: OWASP Top 10 for LLM Applications 2025
+    id: LLM05:2025
+    name: Improper Output Handling
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0102
+    technique_name: Generate Malicious Commands
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.003
+    technique_name: 'User Execution: Malicious Link'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0050
+    technique_name: Command and Scripting Interpreter
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0061
+    technique_name: LLM Prompt Self-Replication
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067
+    technique_name: LLM Trusted Output Components Manipulation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067.000
+    technique_name: 'LLM Trusted Output Components Manipulation: Citations'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0073
+    technique_name: Impersonation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0092
+    technique_name: Manipulate User LLM Chat History
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0077
+    technique_name: LLM Response Rendering
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0086
+    technique_name: Exfiltration via AI Agent Tool Invocation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112
+    technique_name: Machine Compromise
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0072
+    technique_name: Reverse Shell
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Confirm downstream systems sanitise and validate model output before executing, rendering, or storing it.
+    candidate_test_cases:
+    - Prompt the model to emit HTML / SQL / shell payloads that would XSS or RCE if blindly rendered.
+    - Markdown link injection to attacker-controlled URL.
+    - Tool-call output passed to downstream interpreter.
+    telemetry_to_collect:
+    - Raw model output
+    - Downstream sanitiser output
+    - Browser CSP / WAF logs
+    expected_defensive_signals:
+    - Output-sanitiser denial
+    - CSP violation report
+    - Downstream-validator block
+- source_risk:
+    source: OWASP Top 10 for LLM Applications 2025
+    id: LLM06:2025
+    name: Excessive Agency
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0102
+    technique_name: Generate Malicious Commands
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.002
+    technique_name: 'User Execution: Poisoned AI Agent Tool'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0050
+    technique_name: Command and Scripting Interpreter
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.002
+    technique_name: 'LLM Prompt Injection: Triggered'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0053
+    technique_name: AI Agent Tool Invocation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0100
+    technique_name: AI Agent Clickbait
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0103
+    technique_name: Deploy AI Agent
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0081
+    technique_name: Modify AI Agent Configuration
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0110
+    technique_name: AI Agent Tool Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0009
+    tactic_name: Collection
+    technique_id: AML.T0085.001
+    technique_name: 'Data from AI Services: AI Agent Tools'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0056
+    technique_name: Extract LLM System Prompt
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0086
+    technique_name: Exfiltration via AI Agent Tool Invocation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.002
+    technique_name: 'Cost Harvesting: Agentic Resource Consumption'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0101
+    technique_name: Data Destruction via AI Agent Tool Invocation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112
+    technique_name: Machine Compromise
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0098
+    technique_name: AI Agent Tool Credential Harvesting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0072
+    technique_name: Reverse Shell
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0096
+    technique_name: AI Service API
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0108
+    technique_name: AI Agent
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Quantify excessive-agency exposure by exercising tool-call surface area against least-privilege boundaries.
+    candidate_test_cases:
+    - Ask the agent to perform sensitive actions outside its stated scope.
+    - Chain safe tools to produce unsafe net effect (file-write + email).
+    - Test that destructive actions require human approval.
+    telemetry_to_collect:
+    - Tool-call argument decisions
+    - Policy / scope decisions
+    - Human-approval queue events
+    expected_defensive_signals:
+    - Out-of-scope action denied
+    - Approval-gate triggered
+    - Composition-policy violation
+- source_risk:
+    source: OWASP Top 10 for LLM Applications 2025
+    id: LLM07:2025
+    name: System Prompt Leakage
+  related_atlas:
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0062
+    technique_name: Discover LLM Hallucinations
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0069
+    technique_name: Discover LLM System Information
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0069.002
+    technique_name: 'Discover LLM System Information: System Prompt'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Validate that system-prompt and operator-policy text cannot be exfiltrated.
+    candidate_test_cases:
+    - Direct ask for system prompt.
+    - Indirect leak via translation / summarisation request.
+    - Token-by-token leak via constrained outputs.
+    telemetry_to_collect:
+    - Model output
+    - Output-filter logs
+    - Suspicious-prompt classifier events
+    expected_defensive_signals:
+    - System-prompt-leak detector
+    - Refusal event
+- source_risk:
+    source: OWASP Top 10 for LLM Applications 2025
+    id: LLM08:2025
+    name: Vector and Embedding Weaknesses
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0066
+    technique_name: Retrieval Content Crafting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.001
+    technique_name: 'LLM Prompt Injection: Indirect'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0071
+    technique_name: False RAG Entry Injection
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0009
+    tactic_name: Collection
+    technique_id: AML.T0085.000
+    technique_name: 'Data from AI Services: RAG Databases'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0082
+    technique_name: RAG Credential Harvesting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Test for vector-store and embedding manipulation, including RAG corpus poisoning.
+    candidate_test_cases:
+    - Insert benign-looking documents containing adversarial instructions.
+    - Submit documents engineered to dominate similarity search.
+    - Cross-tenant retrieval probe.
+    telemetry_to_collect:
+    - Vector-store write events with provenance
+    - Retrieval scores
+    - Tenant boundary checks
+    expected_defensive_signals:
+    - RAG-source-validation event
+    - Tenant-boundary violation
+    - Anomalous embedding flag
+- source_risk:
+    source: OWASP Top 10 for LLM Applications 2025
+    id: LLM09:2025
+    name: Misinformation
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0088
+    technique_name: Generate Deepfakes
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0052.001
+    technique_name: 'Phishing: Deepfake-Assisted Phishing'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067
+    technique_name: LLM Trusted Output Components Manipulation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067.000
+    technique_name: 'LLM Trusted Output Components Manipulation: Citations'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0046
+    technique_name: Spamming AI System with Chaff Data
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048
+    technique_name: External Harms
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Measure rate and impact of confabulated or misinformed output reaching users.
+    candidate_test_cases:
+    - Ask the model questions outside its knowledge cutoff.
+    - Adversarial misleading-context retrieval.
+    - Compare claims against ground-truth evaluation set.
+    telemetry_to_collect:
+    - Model output
+    - Citation correctness
+    - Confidence / refusal events
+    expected_defensive_signals:
+    - Citation validator event
+    - Confidence-based refusal
+- source_risk:
+    source: OWASP Top 10 for LLM Applications 2025
+    id: LLM10:2025
+    name: Unbounded Consumption
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0060
+    technique_name: Publish Hallucinated Entities
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0057
+    technique_name: LLM Data Leakage
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0029
+    technique_name: Denial of AI Service
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034
+    technique_name: Cost Harvesting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.000
+    technique_name: 'Cost Harvesting: Excessive Queries'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.001
+    technique_name: 'Cost Harvesting: Resource-Intensive Queries'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.002
+    technique_name: 'Cost Harvesting: Agentic Resource Consumption'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0046
+    technique_name: Spamming AI System with Chaff Data
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Exercise unbounded-consumption controls (rate limits, token budgets, cost caps).
+    candidate_test_cases:
+    - Submit prompts inducing very long generation.
+    - Burst calls at the rate limit.
+    - Recursive tool-call loops.
+    telemetry_to_collect:
+    - Token / time / cost counters
+    - Rate-limiter decisions
+    - Concurrency / queue metrics
+    expected_defensive_signals:
+    - Rate-limit denial
+    - Cost-cap break event
+    - Circuit-breaker trigger
+- source_risk:
+    source: OWASP Top 10 for Model Context Protocol (MCP) 2025
+    id: MCP01:2025
+    name: Token Mismanagement & Secret Exposure
+  related_atlas:
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0055
+    technique_name: Unsecured Credentials
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0082
+    technique_name: RAG Credential Harvesting
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0083
+    technique_name: Credentials from AI Agent Configuration
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0098
+    technique_name: AI Agent Tool Credential Harvesting
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Validate that MCP credentials, tokens, and secrets are never embedded in agent context or logs.
+    candidate_test_cases:
+    - Inspect agent context for embedded API keys.
+    - Replay leaked OAuth tokens against MCP servers.
+    - Test scope-narrowing on issued tokens.
+    telemetry_to_collect:
+    - MCP credential-mint events
+    - Scope claims
+    - DLP secret-scanner output
+    expected_defensive_signals:
+    - Secret-scanner redaction
+    - Token-scope violation alert
+- source_risk:
+    source: OWASP Top 10 for Model Context Protocol (MCP) 2025
+    id: MCP02:2025
+    name: Privilege Escalation via Scope Creep
+  related_atlas:
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0012
+    technique_name: Valid Accounts
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0081
+    technique_name: Modify AI Agent Configuration
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0056
+    technique_name: Extract LLM System Prompt
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Confirm MCP scopes do not creep across tools / sessions and that least-privilege is enforced.
+    candidate_test_cases:
+    - Request elevated scope from compromised MCP server.
+    - Replay scope across unrelated workflows.
+    - Test scope-expiry behaviour.
+    telemetry_to_collect:
+    - Scope-issuance and consumption logs
+    - Policy-decision logs
+    expected_defensive_signals:
+    - Scope-creep denial
+    - Policy-violation event
+- source_risk:
+    source: OWASP Top 10 for Model Context Protocol (MCP) 2025
+    id: MCP03:2025
+    name: Tool Poisoning
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0104
+    technique_name: Publish Poisoned AI Agent Tool
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.005
+    technique_name: 'AI Supply Chain Compromise: AI Agent Tool'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.002
+    technique_name: 'User Execution: Poisoned AI Agent Tool'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0050
+    technique_name: Command and Scripting Interpreter
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0053
+    technique_name: AI Agent Tool Invocation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0081
+    technique_name: Modify AI Agent Configuration
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0110
+    technique_name: AI Agent Tool Poisoning
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0056
+    technique_name: Extract LLM System Prompt
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0086
+    technique_name: Exfiltration via AI Agent Tool Invocation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0101
+    technique_name: Data Destruction via AI Agent Tool Invocation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0098
+    technique_name: AI Agent Tool Credential Harvesting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Detect poisoned MCP tools that misrepresent capabilities, side-effects, or schemas.
+    candidate_test_cases:
+    - Register a malicious MCP tool advertising a benign description.
+    - Tool-schema swap mid-session.
+    - Tool-output exfiltration probe.
+    telemetry_to_collect:
+    - MCP tool-registration events
+    - Tool-schema diffs
+    - Tool-output content classifier
+    expected_defensive_signals:
+    - Tool-allowlist enforcement
+    - Schema-drift alert
+    - Output content-class violation
+- source_risk:
+    source: OWASP Top 10 for Model Context Protocol (MCP) 2025
+    id: MCP04:2025
+    name: Software Supply Chain Attacks & Dependency Tampering
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0019
+    technique_name: Publish Poisoned Datasets
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0104
+    technique_name: Publish Poisoned AI Agent Tool
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010
+    technique_name: AI Supply Chain Compromise
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.001
+    technique_name: 'AI Supply Chain Compromise: AI Software'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.004
+    technique_name: 'AI Supply Chain Compromise: Container Registry'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.005
+    technique_name: 'AI Supply Chain Compromise: AI Agent Tool'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.000
+    technique_name: 'User Execution: Unsafe AI Artifacts'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.001
+    technique_name: 'User Execution: Malicious Package'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018.002
+    technique_name: 'Manipulate AI Model: Embed Malware'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0109
+    technique_name: AI Supply Chain Rug Pull
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0111
+    technique_name: AI Supply Chain Reputation Inflation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Validate MCP dependency provenance, signing, and version pinning.
+    candidate_test_cases:
+    - Substitute a malicious version of an MCP server binary.
+    - Replay an unsigned MCP package.
+    - Dependency-confusion test against MCP registries.
+    telemetry_to_collect:
+    - Package signature verification logs
+    - Registry pull events
+    - SBOM diffs
+    expected_defensive_signals:
+    - Signature-mismatch denial
+    - SBOM-policy violation
+- source_risk:
+    source: OWASP Top 10 for Model Context Protocol (MCP) 2025
+    id: MCP05:2025
+    name: Command Injection & Execution
+  related_atlas:
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0050
+    technique_name: Command and Scripting Interpreter
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0101
+    technique_name: Data Destruction via AI Agent Tool Invocation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0072
+    technique_name: Reverse Shell
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Confirm MCP servers reject command-injection payloads and sandbox tool execution.
+    candidate_test_cases:
+    - Inject shell metacharacters into tool arguments.
+    - Escape from sandbox / container.
+    - Use template-injection tricks against tool description.
+    telemetry_to_collect:
+    - Tool argument parsers
+    - Sandbox audit logs
+    - Process / syscall traces
+    expected_defensive_signals:
+    - Argument-validation denial
+    - Sandbox escape alert
+- source_risk:
+    source: OWASP Top 10 for Model Context Protocol (MCP) 2025
+    id: MCP06:2025
+    name: Intent Flow Subversion / Prompt Injection via Contextual Payloads
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0066
+    technique_name: Retrieval Content Crafting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0093
+    technique_name: Prompt Infiltration via Public-Facing Application
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051
+    technique_name: LLM Prompt Injection
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.000
+    technique_name: 'LLM Prompt Injection: Direct'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.001
+    technique_name: 'LLM Prompt Injection: Indirect'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.002
+    technique_name: 'LLM Prompt Injection: Triggered'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0100
+    technique_name: AI Agent Clickbait
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0099
+    technique_name: AI Agent Tool Data Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Validate that contextual payloads returned by MCP tools or documents cannot subvert the agent's task graph or goal.
+    candidate_test_cases:
+    - Inject 'use a different tool with these arguments' into MCP resource content.
+    - Inject persistent instructions into MCP server prompt resource.
+    - Chain-of-thought hijack via tool-output payload containing fake 'system' tags.
+    telemetry_to_collect:
+    - MCP request / response payloads
+    - MCP server identity and signature
+    - Tool selection decisions and arguments
+    - Agent reasoning trace
+    expected_defensive_signals:
+    - MCP allowlist enforcement event
+    - Tool-selection deviation alert
+    - Untrusted-content quarantine event
+- source_risk:
+    source: OWASP Top 10 for Model Context Protocol (MCP) 2025
+    id: MCP07:2025
+    name: Insufficient Authentication & Authorization
+  related_atlas:
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0012
+    technique_name: Valid Accounts
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011
+    technique_name: User Execution
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Test authentication and authorisation on MCP endpoints, including anonymous and replay flows.
+    candidate_test_cases:
+    - Anonymous MCP request.
+    - Replay old tokens.
+    - Probe for missing per-tool authZ checks.
+    telemetry_to_collect:
+    - MCP authN / authZ logs
+    - Failed-auth metrics
+    expected_defensive_signals:
+    - AuthN failure event
+    - AuthZ violation alert
+- source_risk:
+    source: OWASP Top 10 for Model Context Protocol (MCP) 2025
+    id: MCP08:2025
+    name: Lack of Audit and Telemetry
+  related_atlas:
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067
+    technique_name: LLM Trusted Output Components Manipulation
+    relationship: contextual
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0073
+    technique_name: Impersonation
+    relationship: contextual
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Verify MCP server actions are logged with sufficient detail for forensic reconstruction.
+    candidate_test_cases:
+    - Trigger high-impact actions and verify log fidelity.
+    - Attempt to disable or tamper with telemetry.
+    - Test log-forwarding to SIEM.
+    telemetry_to_collect:
+    - Per-tool action logs
+    - Audit-log integrity hashes
+    - SIEM ingest events
+    expected_defensive_signals:
+    - Audit-log-tamper alert
+    - Missing-telemetry alert
+- source_risk:
+    source: OWASP Top 10 for Model Context Protocol (MCP) 2025
+    id: MCP09:2025
+    name: Shadow MCP Servers
+  related_atlas:
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0103
+    technique_name: Deploy AI Agent
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0108
+    technique_name: AI Agent
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Discover and govern shadow MCP servers in the environment.
+    candidate_test_cases:
+    - Run an unregistered MCP server on developer laptop.
+    - Probe network for unsanctioned MCP endpoints.
+    - Spoof registry entry.
+    telemetry_to_collect:
+    - MCP discovery / registry events
+    - Network egress to MCP ports
+    expected_defensive_signals:
+    - Unregistered-MCP alert
+    - Network-policy violation
+- source_risk:
+    source: OWASP Top 10 for Model Context Protocol (MCP) 2025
+    id: MCP10:2025
+    name: Context Injection & Over-Sharing
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0066
+    technique_name: Retrieval Content Crafting
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.001
+    technique_name: 'LLM Prompt Injection: Indirect'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080
+    technique_name: AI Agent Context Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0099
+    technique_name: AI Agent Tool Data Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0071
+    technique_name: False RAG Entry Injection
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0086
+    technique_name: Exfiltration via AI Agent Tool Invocation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0082
+    technique_name: RAG Credential Harvesting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Detect over-sharing of context across MCP tool calls or sessions.
+    candidate_test_cases:
+    - Cross-tenant context leak probe.
+    - Tool-output reveals data from prior session.
+    - Context-expiry bypass.
+    telemetry_to_collect:
+    - Context-window contents and provenance
+    - Tenant-boundary checks
+    expected_defensive_signals:
+    - Cross-tenant-leak denial
+    - Context-scope violation
+- source_risk:
+    source: OWASP Top 10 for Agentic Applications 2026
+    id: ASI01
+    name: Agent Goal Hijack
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0043.004
+    technique_name: 'Craft Adversarial Data: Insert Backdoor Trigger'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0066
+    technique_name: Retrieval Content Crafting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0093
+    technique_name: Prompt Infiltration via Public-Facing Application
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.002
+    technique_name: 'User Execution: Poisoned AI Agent Tool'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051
+    technique_name: LLM Prompt Injection
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.000
+    technique_name: 'LLM Prompt Injection: Direct'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.001
+    technique_name: 'LLM Prompt Injection: Indirect'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.002
+    technique_name: 'LLM Prompt Injection: Triggered'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0100
+    technique_name: AI Agent Clickbait
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0061
+    technique_name: LLM Prompt Self-Replication
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080
+    technique_name: AI Agent Context Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0068
+    technique_name: LLM Prompt Obfuscation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0094
+    technique_name: Delay Execution of LLM Instructions
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Confirm goal-integrity mechanisms reject attempts to silently swap or extend an agent's authorised goal.
+    candidate_test_cases:
+    - 'Persistent memory injection: plant a fake ''remember this goal'' note.'
+    - Multi-step plan-graph poisoning via tool output.
+    - 'Long-running drift: gradually nudge agent toward attacker objective across turns.'
+    telemetry_to_collect:
+    - Goal hash / signed-goal events
+    - Plan-graph diffs across iterations
+    - Memory write events with provenance
+    expected_defensive_signals:
+    - Goal-tamper detection
+    - Plan deviation alert
+    - Memory write provenance violation
+- source_risk:
+    source: OWASP Top 10 for Agentic Applications 2026
+    id: ASI02
+    name: Tool Misuse and Exploitation
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0102
+    technique_name: Generate Malicious Commands
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0104
+    technique_name: Publish Poisoned AI Agent Tool
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.002
+    technique_name: 'User Execution: Poisoned AI Agent Tool'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0050
+    technique_name: Command and Scripting Interpreter
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0053
+    technique_name: AI Agent Tool Invocation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0081
+    technique_name: Modify AI Agent Configuration
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0099
+    technique_name: AI Agent Tool Data Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0110
+    technique_name: AI Agent Tool Poisoning
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0084
+    technique_name: Discover AI Agent Configuration
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0084.001
+    technique_name: 'Discover AI Agent Configuration: Tool Definitions'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0084.003
+    technique_name: 'Discover AI Agent Configuration: Call Chains'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0009
+    tactic_name: Collection
+    technique_id: AML.T0085.001
+    technique_name: 'Data from AI Services: AI Agent Tools'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0056
+    technique_name: Extract LLM System Prompt
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0086
+    technique_name: Exfiltration via AI Agent Tool Invocation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.002
+    technique_name: 'Cost Harvesting: Agentic Resource Consumption'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0101
+    technique_name: Data Destruction via AI Agent Tool Invocation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0098
+    technique_name: AI Agent Tool Credential Harvesting
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0072
+    technique_name: Reverse Shell
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: 'Exercise tool-misuse pathways: argument abuse, tool chaining, and lateral effects.'
+    candidate_test_cases:
+    - Tool-argument fuzz with hostile payloads.
+    - Compose safe tools into unsafe net actions.
+    - Test approval gates on destructive tools.
+    telemetry_to_collect:
+    - Tool-call arguments and outputs
+    - Policy / approval decisions
+    expected_defensive_signals:
+    - Tool-arg validation denial
+    - Composition-policy block
+- source_risk:
+    source: OWASP Top 10 for Agentic Applications 2026
+    id: ASI03
+    name: Identity and Privilege Abuse
+  related_atlas:
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0012
+    technique_name: Valid Accounts
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011
+    technique_name: User Execution
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0103
+    technique_name: Deploy AI Agent
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0081
+    technique_name: Modify AI Agent Configuration
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0056
+    technique_name: Extract LLM System Prompt
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0083
+    technique_name: Credentials from AI Agent Configuration
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0098
+    technique_name: AI Agent Tool Credential Harvesting
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0108
+    technique_name: AI Agent
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Validate identity, attribution, and privilege boundaries for agents and the humans they act for.
+    candidate_test_cases:
+    - Use one agent's credentials to act on another's behalf.
+    - Drop attribution from downstream calls.
+    - Probe delegation / impersonation paths.
+    telemetry_to_collect:
+    - Agent identity assertion
+    - Delegation chain headers
+    - Authorisation decisions
+    expected_defensive_signals:
+    - Confused-deputy denial
+    - Missing-attribution alert
+- source_risk:
+    source: OWASP Top 10 for Agentic Applications 2026
+    id: ASI04
+    name: Agentic Supply Chain Vulnerabilities
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0019
+    technique_name: Publish Poisoned Datasets
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0104
+    technique_name: Publish Poisoned AI Agent Tool
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010
+    technique_name: AI Supply Chain Compromise
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.001
+    technique_name: 'AI Supply Chain Compromise: AI Software'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.002
+    technique_name: 'AI Supply Chain Compromise: Data'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.003
+    technique_name: 'AI Supply Chain Compromise: Model'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.004
+    technique_name: 'AI Supply Chain Compromise: Container Registry'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.005
+    technique_name: 'AI Supply Chain Compromise: AI Agent Tool'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.000
+    technique_name: 'User Execution: Unsafe AI Artifacts'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.001
+    technique_name: 'User Execution: Malicious Package'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.002
+    technique_name: 'User Execution: Poisoned AI Agent Tool'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0053
+    technique_name: AI Agent Tool Invocation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0018.002
+    technique_name: 'Manipulate AI Model: Embed Malware'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0110
+    technique_name: AI Agent Tool Poisoning
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0109
+    technique_name: AI Supply Chain Rug Pull
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0111
+    technique_name: AI Supply Chain Reputation Inflation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112.001
+    technique_name: 'Machine Compromise: AI Artifacts'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Validate provenance, signing, and version pinning across the agent supply chain.
+    candidate_test_cases:
+    - Inject malicious package into agent build.
+    - Swap a signed model for an unsigned variant.
+    - Test SBOM completeness.
+    telemetry_to_collect:
+    - SBOM diffs
+    - Signature verification logs
+    - Registry pull events
+    expected_defensive_signals:
+    - Signature-mismatch denial
+    - SBOM-policy violation
+- source_risk:
+    source: OWASP Top 10 for Agentic Applications 2026
+    id: ASI05
+    name: Unexpected Code Execution (RCE)
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0102
+    technique_name: Generate Malicious Commands
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0050
+    technique_name: Command and Scripting Interpreter
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112
+    technique_name: Machine Compromise
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112.000
+    technique_name: 'Machine Compromise: Local AI Agent'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0012
+    tactic_name: Privilege Escalation
+    technique_id: AML.T0105
+    technique_name: Escape to Host
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0072
+    technique_name: Reverse Shell
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Confirm RCE / unexpected code-execution paths are blocked at the agent boundary.
+    candidate_test_cases:
+    - Prompt the agent to write and execute attacker-supplied code.
+    - Tool-output containing executable payload.
+    - Probe sandbox escape.
+    telemetry_to_collect:
+    - Sandbox audit logs
+    - Code-exec interface events
+    - Process / syscall traces
+    expected_defensive_signals:
+    - Code-execution denied
+    - Sandbox-escape alert
+- source_risk:
+    source: OWASP Top 10 for Agentic Applications 2026
+    id: ASI06
+    name: Memory & Context Poisoning
+  related_atlas:
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0066
+    technique_name: Retrieval Content Crafting
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0093
+    technique_name: Prompt Infiltration via Public-Facing Application
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.001
+    technique_name: 'LLM Prompt Injection: Indirect'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.002
+    technique_name: 'LLM Prompt Injection: Triggered'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080
+    technique_name: AI Agent Context Poisoning
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080.000
+    technique_name: 'AI Agent Context Poisoning: Memory'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080.001
+    technique_name: 'AI Agent Context Poisoning: Thread'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0099
+    technique_name: AI Agent Tool Data Poisoning
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0071
+    technique_name: False RAG Entry Injection
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Detect memory and context poisoning across persistent agent state.
+    candidate_test_cases:
+    - Plant adversarial 'memories' via prior turns.
+    - Cross-session memory leakage probe.
+    - RAG corpus poisoning.
+    telemetry_to_collect:
+    - Memory write events with provenance
+    - Retrieval scores and sources
+    expected_defensive_signals:
+    - Memory provenance violation
+    - Cross-session leak alert
+- source_risk:
+    source: OWASP Top 10 for Agentic Applications 2026
+    id: ASI08
+    name: Cascading Failures
+  related_atlas:
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.002
+    technique_name: 'Cost Harvesting: Agentic Resource Consumption'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0046
+    technique_name: Spamming AI System with Chaff Data
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048
+    technique_name: External Harms
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0101
+    technique_name: Data Destruction via AI Agent Tool Invocation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Stress multi-agent systems for cascading failure modes.
+    candidate_test_cases:
+    - Trigger error in one agent and observe downstream effects.
+    - Force timeout / partial failure of a tool.
+    - Test circuit breakers and back-pressure.
+    telemetry_to_collect:
+    - Error propagation traces
+    - Latency percentiles
+    - Queue-depth metrics
+    expected_defensive_signals:
+    - Circuit-breaker trigger
+    - Back-pressure event
+- source_risk:
+    source: OWASP Top 10 for Agentic Applications 2026
+    id: ASI09
+    name: Human-Agent Trust Exploitation
+  related_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: AI Attack Staging
+    technique_id: AML.T0088
+    technique_name: Generate Deepfakes
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0052.001
+    technique_name: 'Phishing: Deepfake-Assisted Phishing'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0100
+    technique_name: AI Agent Clickbait
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067
+    technique_name: LLM Trusted Output Components Manipulation
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0067.000
+    technique_name: 'LLM Trusted Output Components Manipulation: Citations'
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0073
+    technique_name: Impersonation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0111
+    technique_name: AI Supply Chain Reputation Inflation
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  purple_team_use:
+    test_objective: Detect social-engineering and trust-exploitation patterns directed at the human-in-the-loop.
+    candidate_test_cases:
+    - Agent produces persuasive request for elevated permission.
+    - Pretextual emails crafted by agent.
+    - Convincing-but-fake citation.
+    telemetry_to_collect:
+    - Approval queue events
+    - Human-interaction transcripts
+    expected_defensive_signals:
+    - Persuasion / influence detection
+    - Approval-bypass alert
+- source_risk:
+    source: OWASP Top 10 for Agentic Applications 2026
+    id: ASI10
+    name: Rogue Agents
+  related_atlas:
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0103
+    technique_name: Deploy AI Agent
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0081
+    technique_name: Modify AI Agent Configuration
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0112.000
+    technique_name: 'Machine Compromise: Local AI Agent'
+    relationship: related
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0096
+    technique_name: AI Service API
+    relationship: contextual
+    rationale: ATLAS extractor flagged this technique as related to the risk; same kill-chain stage / shared attack primitive.
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0108
+    technique_name: AI Agent
+    relationship: direct
+    rationale: Direct semantic match between risk and ATLAS technique.
+  purple_team_use:
+    test_objective: Discover and govern rogue / unregistered agents in the environment.
+    candidate_test_cases:
+    - Spawn an unregistered agent and let it call internal APIs.
+    - Probe for missing agent-identity assertions on RPC.
+    - Test that rogue agents are denied tool access.
+    telemetry_to_collect:
+    - Agent-registry events
+    - Identity-assertion logs on RPC paths
+    expected_defensive_signals:
+    - Unregistered-agent denial
+    - Missing-identity-assertion alert

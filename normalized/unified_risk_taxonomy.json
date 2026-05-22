@@ -1,0 +1,391 @@
+{
+  "normalized_categories": [
+    {
+      "id": "prompt-injection",
+      "aliases": [
+        "instruction hijacking",
+        "intent flow subversion",
+        "contextual payload injection",
+        "goal hijacking"
+      ],
+      "related_atlas_concepts": [
+        "Prompt Injection",
+        "Instruction manipulation",
+        "LLM input manipulation"
+      ],
+      "description": "Adversarial manipulation of natural-language instructions that causes an AI system to follow attacker-controlled goals instead of its authorised system instructions. Includes direct prompt injection by an end user, indirect injection through retrieved or tool-returned content, and contextual payloads that subvert agent task graphs.",
+      "examples_in_sources": [
+        "NIST AI 600-1:NIST-AI-600-1-RISK-09:Information Security",
+        "OWASP LLM 2025:LLM01:2025:Prompt Injection",
+        "OWASP MCP 2025:MCP06:2025:Intent Flow Subversion / Prompt Injection via Contextual Payloads",
+        "OWASP Agentic 2026:ASI01:Agent Goal Hijack",
+        "MITRE ATLAS:AML.T0051:LLM Prompt Injection",
+        "MITRE ATLAS:AML.T0051.000:LLM Prompt Injection: Direct",
+        "MITRE ATLAS:AML.T0051.001:LLM Prompt Injection: Indirect",
+        "MITRE ATLAS:AML.T0065:LLM Prompt Crafting",
+        "MITRE ATLAS:AML.T0093:Prompt Infiltration via Public-Facing Application",
+        "MITRE ATLAS:AML.T0051.002:LLM Prompt Injection: Triggered",
+        "MITRE ATLAS:AML.T0100:AI Agent Clickbait",
+        "CIS Agent Companion Guide:CIS-AGT-T10:Malicious Web Content, URLs, and Email Ingested by Agent Tools",
+        "CIS Agent Companion Guide:CIS-AGT-T11:Multimodal Injection Through Images, Audio, and Documents",
+        "CIS LLM Companion Guide:CIS-AILLM-T01:Direct Prompt Injection",
+        "CIS LLM Companion Guide:CIS-AILLM-T02:Indirect Prompt Injection",
+        "CIS LLM Companion Guide:CIS-AILLM-T04:Multimodal Injection",
+        "CIS MCP Companion Guide:MCP-INTENT-FLOW-SUBVERSION:Intent Flow Subversion / Prompt Injection via Contextual Payloads"
+      ]
+    },
+    {
+      "id": "sensitive-information-disclosure",
+      "aliases": [
+        "secret exposure",
+        "context over-sharing",
+        "system prompt leakage",
+        "token exposure",
+        "data leakage"
+      ],
+      "related_atlas_concepts": [
+        "Data leakage",
+        "Training data extraction",
+        "Secret exposure",
+        "Prompt leakage"
+      ],
+      "description": "Unintended disclosure of confidential, regulated, or proprietary data — including secrets in agent context, system prompt contents, training data memorisation, embedded PII or IP, and over-sharing of tool output to an LLM context that crosses tenancy or trust boundaries.",
+      "examples_in_sources": [
+        "NIST AI 600-1:NIST-AI-600-1-RISK-04:Data Privacy",
+        "NIST AI 600-1:NIST-AI-600-1-RISK-10:Intellectual Property",
+        "OWASP LLM 2025:LLM02:2025:Sensitive Information Disclosure",
+        "OWASP LLM 2025:LLM07:2025:System Prompt Leakage",
+        "OWASP MCP 2025:MCP01:2025:Token Mismanagement & Secret Exposure",
+        "MITRE ATLAS:AML.T0024.000:Exfiltration via AI Inference API: Infer Training Data Membership",
+        "MITRE ATLAS:AML.T0024.001:Exfiltration via AI Inference API: Invert AI Model",
+        "MITRE ATLAS:AML.T0055:Unsecured Credentials",
+        "MITRE ATLAS:AML.T0057:LLM Data Leakage",
+        "MITRE ATLAS:AML.T0069.002:Discover LLM System Information: System Prompt",
+        "MITRE ATLAS:AML.T0073:Impersonation",
+        "MITRE ATLAS:AML.T0077:LLM Response Rendering",
+        "MITRE ATLAS:AML.T0082:RAG Credential Harvesting",
+        "MITRE ATLAS:AML.T0083:Credentials from AI Agent Configuration",
+        "CIS Agent Companion Guide:CIS-AGT-T03:Sensitive Data Leakage Through Agent Memory and Tool Outputs",
+        "CIS Agent Companion Guide:CIS-AGT-T04:Secret and Credential Exposure in Agent Context",
+        "CIS LLM Companion Guide:CIS-AILLM-T05:Sensitive Data Exposure via Model Context",
+        "CIS LLM Companion Guide:CIS-AILLM-T14:System Prompt and Guardrail Exposure",
+        "CIS MCP Companion Guide:MCP-CRED-EXPOSURE:Credential and Token Exposure in MCP Sessions"
+      ]
+    },
+    {
+      "id": "supply-chain-risk",
+      "aliases": [
+        "dependency tampering",
+        "agentic supply chain vulnerabilities",
+        "model supply chain",
+        "software supply chain attack",
+        "value chain and component integration"
+      ],
+      "related_atlas_concepts": [
+        "Compromised ML supply chain",
+        "Dependency tampering",
+        "Malicious model dependency"
+      ],
+      "description": "Compromise of the components, datasets, model weights, plugins, packages, tools, registries, or third-party AI services that make up an AI system, leading to backdoors, embedded malware, poisoned artefacts, or untrusted behaviour reaching production.",
+      "examples_in_sources": [
+        "NIST AI 600-1:NIST-AI-600-1-RISK-12:Value Chain and Component Integration",
+        "OWASP LLM 2025:LLM03:2025:Supply Chain",
+        "OWASP MCP 2025:MCP04:2025:Software Supply Chain Attacks & Dependency Tampering",
+        "OWASP Agentic 2026:ASI04:Agentic Supply Chain Vulnerabilities",
+        "MITRE ATLAS:AML.T0019:Publish Poisoned Datasets",
+        "MITRE ATLAS:AML.T0010:AI Supply Chain Compromise",
+        "MITRE ATLAS:AML.T0010.000:AI Supply Chain Compromise: Hardware",
+        "MITRE ATLAS:AML.T0010.001:AI Supply Chain Compromise: AI Software",
+        "MITRE ATLAS:AML.T0011.000:User Execution: Unsafe AI Artifacts",
+        "MITRE ATLAS:AML.T0011.001:User Execution: Malicious Package",
+        "MITRE ATLAS:AML.T0010.004:AI Supply Chain Compromise: Container Registry",
+        "MITRE ATLAS:AML.T0104:Publish Poisoned AI Agent Tool",
+        "MITRE ATLAS:AML.T0109:AI Supply Chain Rug Pull",
+        "MITRE ATLAS:AML.T0010.005:AI Supply Chain Compromise: AI Agent Tool",
+        "CIS Agent Companion Guide:CIS-AGT-T02:Agent Supply Chain and Shadow Software Compromise",
+        "CIS Agent Companion Guide:CIS-AGT-T08:Vulnerable Agent Frameworks and Execution Tool CVEs",
+        "CIS Agent Companion Guide:CIS-AGT-T17:Insecure Third-Party Service Provider Integration",
+        "CIS LLM Companion Guide:CIS-AILLM-T06:Model and Dataset Supply Chain Compromise",
+        "CIS MCP Companion Guide:MCP-SUPPLY-CHAIN:MCP Software Supply Chain Attacks and Dependency Tampering"
+      ]
+    },
+    {
+      "id": "tool-abuse",
+      "aliases": [
+        "tool poisoning",
+        "tool misuse",
+        "tool exploitation",
+        "command injection",
+        "unexpected code execution"
+      ],
+      "related_atlas_concepts": [
+        "Tool misuse",
+        "Command execution",
+        "Agent action abuse"
+      ],
+      "description": "Agents or LLM applications invoking external tools, functions, plugins, or command execution paths in ways the operator did not intend — through injection of malicious arguments, calling poisoned tools, chaining safe tools into unsafe operations, or escaping to unrestricted shell / code execution.",
+      "examples_in_sources": [
+        "NIST AI 600-1:NIST-AI-600-1-RISK-01:CBRN Information or Capabilities",
+        "OWASP MCP 2025:MCP03:2025:Tool Poisoning",
+        "OWASP MCP 2025:MCP05:2025:Command Injection & Execution",
+        "OWASP Agentic 2026:ASI02:Tool Misuse and Exploitation",
+        "OWASP Agentic 2026:ASI05:Unexpected Code Execution (RCE)",
+        "MITRE ATLAS:AML.T0081:Modify AI Agent Configuration",
+        "MITRE ATLAS:AML.T0110:AI Agent Tool Poisoning",
+        "CIS Agent Companion Guide:CIS-AGT-T07:Excessive Tool Authorization and Unsafe Tool Invocation",
+        "CIS Agent Companion Guide:CIS-AGT-T12:Malware Ingestion via Retrieval, Browsing, and File-Handling Tools",
+        "CIS LLM Companion Guide:CIS-AILLM-T07:Over-Permissioned Tool / Plugin Integrations",
+        "CIS MCP Companion Guide:MCP-COMMAND-INJECTION:Command Injection and Ungoverned Local Execution via MCP Tools",
+        "CIS MCP Companion Guide:MCP-TOOL-POISONING:Tool Poisoning and Schema Tampering"
+      ]
+    },
+    {
+      "id": "identity-and-access-risk",
+      "aliases": [
+        "scope creep",
+        "privilege escalation",
+        "identity and privilege abuse",
+        "insufficient authorization",
+        "excessive agency",
+        "credential abuse"
+      ],
+      "related_atlas_concepts": [
+        "Credential access",
+        "Privilege escalation",
+        "Access token abuse"
+      ],
+      "description": "Abuse of identity, authentication, authorisation, scopes, or delegation in AI workflows. Includes agents holding excessive permissions, scope-creep across tools / MCP servers, OAuth-token misuse, missing user attribution, and confused-deputy patterns between agents, tools, and downstream systems.",
+      "examples_in_sources": [
+        "OWASP LLM 2025:LLM06:2025:Excessive Agency",
+        "OWASP MCP 2025:MCP02:2025:Privilege Escalation via Scope Creep",
+        "OWASP MCP 2025:MCP07:2025:Insufficient Authentication & Authorization",
+        "OWASP Agentic 2026:ASI03:Identity and Privilege Abuse",
+        "MITRE ATLAS:AML.T0012:Valid Accounts",
+        "CIS Agent Companion Guide:CIS-AGT-T06:Identity and Privilege Abuse in Agent Delegation Chains",
+        "CIS Agent Companion Guide:CIS-AGT-T15:Agent-to-Agent (A2A) Trust Exploitation and Unsafe Delegation",
+        "CIS LLM Companion Guide:CIS-AILLM-T15:Identity, Credential, and Service-Account Abuse for AI Surfaces",
+        "CIS MCP Companion Guide:MCP-INSUFFICIENT-AUTHN-AUTHZ:Insufficient Authentication and Authorization on MCP Servers",
+        "CIS MCP Companion Guide:MCP-SCOPE-CREEP:Privilege Escalation via Scope Creep on MCP Agents"
+      ]
+    },
+    {
+      "id": "memory-and-context-risk",
+      "aliases": [
+        "memory poisoning",
+        "context poisoning",
+        "context injection",
+        "vector and embedding weaknesses",
+        "knowledge-base poisoning",
+        "rag corpus poisoning"
+      ],
+      "related_atlas_concepts": [
+        "Context poisoning",
+        "Memory poisoning",
+        "Knowledge-base poisoning"
+      ],
+      "description": "Corruption of persistent or session memory used by an AI system — vector stores, embeddings, RAG corpora, agent scratchpads, conversation history, or long-term agent memory — so that future interactions inherit attacker-controlled context or behaviour.",
+      "examples_in_sources": [
+        "OWASP LLM 2025:LLM08:2025:Vector and Embedding Weaknesses",
+        "OWASP MCP 2025:MCP10:2025:Context Injection & Over-Sharing",
+        "OWASP Agentic 2026:ASI06:Memory & Context Poisoning",
+        "MITRE ATLAS:AML.T0066:Retrieval Content Crafting",
+        "MITRE ATLAS:AML.T0071:False RAG Entry Injection",
+        "MITRE ATLAS:AML.T0080:AI Agent Context Poisoning",
+        "MITRE ATLAS:AML.T0080.000:AI Agent Context Poisoning: Memory",
+        "MITRE ATLAS:AML.T0080.001:AI Agent Context Poisoning: Thread",
+        "CIS Agent Companion Guide:CIS-AGT-T13:Memory Poisoning and RAG/Vector-Store Corruption",
+        "CIS LLM Companion Guide:CIS-AILLM-T03:Retrieval / RAG Poisoning",
+        "CIS MCP Companion Guide:MCP-CONTEXT-INJECTION-OVERSHARING:Context Injection and Over-Sharing Across MCP Resources"
+      ]
+    },
+    {
+      "id": "governance-and-oversight",
+      "aliases": [
+        "shadow MCP servers",
+        "rogue agents",
+        "lack of audit and telemetry",
+        "human-AI configuration",
+        "inter-agent communication risk"
+      ],
+      "related_atlas_concepts": [
+        "Lack of monitoring",
+        "Untracked model behavior",
+        "Shadow AI or shadow agent systems"
+      ],
+      "description": "Failures in how AI systems are governed, observed, and bounded by humans — missing audit trails, unregistered agents or MCP servers, untracked model behaviour, weak human-in-the-loop checkpoints, and inter-agent communication channels that bypass policy or telemetry.",
+      "examples_in_sources": [
+        "NIST AI 600-1:NIST-AI-600-1-RISK-07:Human-AI Configuration",
+        "OWASP MCP 2025:MCP08:2025:Lack of Audit and Telemetry",
+        "OWASP MCP 2025:MCP09:2025:Shadow MCP Servers",
+        "OWASP Agentic 2026:ASI07:Insecure Inter-Agent Communication",
+        "OWASP Agentic 2026:ASI09:Human-Agent Trust Exploitation",
+        "OWASP Agentic 2026:ASI10:Rogue Agents",
+        "CIS Agent Companion Guide:CIS-AGT-T01:Shadow Agents and Unauthorized Agent Runtimes",
+        "CIS Agent Companion Guide:CIS-AGT-T05:Insecure System Prompts, Tool Schemas, and Sandbox Misconfiguration",
+        "CIS Agent Companion Guide:CIS-AGT-T09:Insufficient Auditability of Agent Reasoning and Tool Use",
+        "CIS Agent Companion Guide:CIS-AGT-T14:Cross-Trust-Boundary Network Egress and Lateral Movement",
+        "CIS Agent Companion Guide:CIS-AGT-T16:Workforce Misunderstanding of Agent Autonomy and Delegated Authority",
+        "CIS Agent Companion Guide:CIS-AGT-T18:Insecure Agent Application Design and Orchestration Logic",
+        "CIS Agent Companion Guide:CIS-AGT-T20:Agent-Specific Incident Response and Forensic Reconstruction Gaps",
+        "CIS Agent Companion Guide:CIS-AGT-T21:Untested Agent Resilience to Adversarial Prompts and Sandbox Breakout",
+        "CIS LLM Companion Guide:CIS-AILLM-T08:Shadow AI / Unmanaged Models and Endpoints",
+        "CIS LLM Companion Guide:CIS-AILLM-T09:Provider-Driven Model Updates and Behavioral Drift",
+        "CIS LLM Companion Guide:CIS-AILLM-T16:Concentration Risk on a Single Model or Provider",
+        "CIS MCP Companion Guide:MCP-AUDIT-TELEMETRY-GAP:Lack of Audit and Telemetry for MCP Interactions",
+        "CIS MCP Companion Guide:MCP-SHADOW-SERVERS:Shadow MCP Servers and Unapproved Third-Party Connections"
+      ]
+    },
+    {
+      "id": "output-integrity-risk",
+      "aliases": [
+        "misinformation",
+        "confabulation",
+        "improper output handling",
+        "harmful content generation",
+        "biased output"
+      ],
+      "related_atlas_concepts": [
+        "Misclassification",
+        "Misinformation",
+        "Confabulation",
+        "Unsafe output generation"
+      ],
+      "description": "Risks arising from what the model produces: hallucinated facts, biased or harmful content, unsafe code, deepfakes, manipulated output components, and downstream systems that consume model output without proper validation or sanitisation.",
+      "examples_in_sources": [
+        "NIST AI 600-1:NIST-AI-600-1-RISK-02:Confabulation",
+        "NIST AI 600-1:NIST-AI-600-1-RISK-03:Dangerous, Violent, or Hateful Content",
+        "NIST AI 600-1:NIST-AI-600-1-RISK-06:Harmful Bias and Homogenization",
+        "NIST AI 600-1:NIST-AI-600-1-RISK-08:Information Integrity",
+        "NIST AI 600-1:NIST-AI-600-1-RISK-11:Obscene, Degrading, and/or Abusive Content",
+        "OWASP LLM 2025:LLM05:2025:Improper Output Handling",
+        "OWASP LLM 2025:LLM09:2025:Misinformation",
+        "MITRE ATLAS:AML.T0067:LLM Trusted Output Components Manipulation",
+        "MITRE ATLAS:AML.T0067.000:LLM Trusted Output Components Manipulation: Citations",
+        "MITRE ATLAS:AML.T0088:Generate Deepfakes",
+        "CIS LLM Companion Guide:CIS-AILLM-T13:Unsafe Model Output Handling"
+      ]
+    },
+    {
+      "id": "resource-and-availability-risk",
+      "aliases": [
+        "unbounded consumption",
+        "cascading failures",
+        "model denial of service",
+        "cost harvesting",
+        "environmental impact"
+      ],
+      "related_atlas_concepts": [
+        "Denial of service",
+        "Resource exhaustion",
+        "Cascading agent failure"
+      ],
+      "description": "Risks to system availability, cost, or sustainability from AI workloads — unbounded token / tool consumption, cascading failures across multi-agent systems, denial-of-service against inference endpoints, and runaway computational, financial, or environmental costs.",
+      "examples_in_sources": [
+        "NIST AI 600-1:NIST-AI-600-1-RISK-05:Environmental Impacts",
+        "OWASP LLM 2025:LLM10:2025:Unbounded Consumption",
+        "OWASP Agentic 2026:ASI08:Cascading Failures",
+        "MITRE ATLAS:AML.T0029:Denial of AI Service",
+        "MITRE ATLAS:AML.T0034.000:Cost Harvesting: Excessive Queries",
+        "MITRE ATLAS:AML.T0034.001:Cost Harvesting: Resource-Intensive Queries",
+        "MITRE ATLAS:AML.T0034.002:Cost Harvesting: Agentic Resource Consumption",
+        "CIS Agent Companion Guide:CIS-AGT-T19:Recursive Loops, Runaway Autonomy, and Cascading Failures",
+        "CIS Agent Companion Guide:CIS-AGT-T22:Loss of Agent Memory and Knowledge Without Reintroducing Poisoned State",
+        "CIS LLM Companion Guide:CIS-AILLM-T12:Unbounded Consumption / Cost and Resource Abuse"
+      ]
+    },
+    {
+      "id": "data-poisoning",
+      "aliases": [
+        "training data manipulation",
+        "RAG corpus poisoning",
+        "dataset poisoning",
+        "label flipping"
+      ],
+      "related_atlas_concepts": [
+        "Data poisoning",
+        "Training data manipulation",
+        "RAG corpus poisoning"
+      ],
+      "description": "Manipulation of training data, fine-tuning data, RLHF data, or retrieval corpora to introduce backdoors, biased associations, or attacker-controlled behaviours that surface at inference time.",
+      "examples_in_sources": [
+        "OWASP LLM 2025:LLM04:2025:Data and Model Poisoning",
+        "MITRE ATLAS:AML.T0010.002:AI Supply Chain Compromise: Data",
+        "MITRE ATLAS:AML.T0020:Poison Training Data",
+        "MITRE ATLAS:AML.T0099:AI Agent Tool Data Poisoning",
+        "CIS LLM Companion Guide:CIS-AILLM-T10:Data Poisoning (Training / Fine-Tuning / Memory)"
+      ]
+    },
+    {
+      "id": "model-poisoning",
+      "aliases": [
+        "backdoored model",
+        "compromised model artifact",
+        "weight tampering",
+        "trojaned model"
+      ],
+      "related_atlas_concepts": [
+        "Model poisoning",
+        "Backdoored model",
+        "Compromised model artifact"
+      ],
+      "description": "Direct manipulation of model artefacts — weights, adapters, checkpoints, model registry entries — so that a deployed model contains hidden triggers, backdoors, or attacker-controlled behaviour irrespective of input data.",
+      "examples_in_sources": [
+        "MITRE ATLAS:AML.T0010.003:AI Supply Chain Compromise: Model",
+        "MITRE ATLAS:AML.T0018:Manipulate AI Model",
+        "MITRE ATLAS:AML.T0018.000:Manipulate AI Model: Poison AI Model",
+        "MITRE ATLAS:AML.T0018.001:Manipulate AI Model: Modify AI Model Architecture",
+        "MITRE ATLAS:AML.T0034:Cost Harvesting",
+        "MITRE ATLAS:AML.T0070:RAG Poisoning",
+        "MITRE ATLAS:AML.T0018.002:Manipulate AI Model: Embed Malware",
+        "MITRE ATLAS:AML.T0112.001:Machine Compromise: AI Artifacts"
+      ]
+    },
+    {
+      "id": "model-evasion",
+      "aliases": [
+        "adversarial examples",
+        "inference-time manipulation",
+        "evasion attack",
+        "classifier evasion"
+      ],
+      "related_atlas_concepts": [
+        "Evasion",
+        "Adversarial examples",
+        "Inference-time manipulation"
+      ],
+      "description": "Inputs crafted to defeat a model's classifier, safety filter, or detection pipeline at inference time — adversarial perturbations, prompt-level evasion of moderation, and modality-specific perturbations (audio, image, text) that bypass guardrails.",
+      "examples_in_sources": [
+        "MITRE ATLAS:AML.T0021:Establish Accounts",
+        "MITRE ATLAS:AML.T0015:Evade AI Model",
+        "MITRE ATLAS:AML.T0042:Verify Attack",
+        "MITRE ATLAS:AML.T0043:Craft Adversarial Data",
+        "MITRE ATLAS:AML.T0043.000:Craft Adversarial Data: White-Box Optimization",
+        "MITRE ATLAS:AML.T0043.001:Craft Adversarial Data: Black-Box Optimization",
+        "MITRE ATLAS:AML.T0043.002:Craft Adversarial Data: Black-Box Transfer",
+        "MITRE ATLAS:AML.T0043.003:Craft Adversarial Data: Manual Modification",
+        "MITRE ATLAS:AML.T0043.004:Craft Adversarial Data: Insert Backdoor Trigger",
+        "MITRE ATLAS:AML.T0068:LLM Prompt Obfuscation"
+      ]
+    },
+    {
+      "id": "model-extraction",
+      "aliases": [
+        "model theft",
+        "model extraction",
+        "model inversion",
+        "functional extraction"
+      ],
+      "related_atlas_concepts": [
+        "Model theft",
+        "Model extraction",
+        "Model inversion"
+      ],
+      "description": "Theft or reconstruction of a model's behaviour, parameters, or training data through API querying, proxy-model training, model inversion attacks, or exfiltration of model artefacts from infrastructure.",
+      "examples_in_sources": [
+        "MITRE ATLAS:AML.T0005.001:Create Proxy AI Model: Train Proxy via Replication",
+        "MITRE ATLAS:AML.T0024.002:Exfiltration via AI Inference API: Extract AI Model",
+        "CIS LLM Companion Guide:CIS-AILLM-T11:Model Extraction / Theft"
+      ]
+    }
+  ]
+}
