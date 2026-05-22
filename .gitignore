@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Build / intermediate
+_intermediate/
+*.tmp
+*.log
+
+# Local source caches (downloaded PDFs/HTML) — keep hashes, not bytes
+_sources/
