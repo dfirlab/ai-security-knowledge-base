@@ -666,3 +666,180 @@ research_projection_topics:
   rather than guessing.
 - Every purple-team test must include mapped sources, prerequisites, telemetry,
   success criteria, failure indicators, and safety constraints.
+
+---
+
+# 14. CIS Controls v8.1 Companion Guides Expansion
+
+This expansion adds three CIS-published AI security companion guides as
+defensive-control references. These guides map AI/LLM, AI agent, and MCP
+threats to specific CIS Controls and Safeguards within Implementation Groups
+IG1, IG2, and IG3 — giving the knowledge base a concrete, framework-aligned
+defensive-controls layer to pair with the risk taxonomies from §6 and the
+adversarial-ML techniques from §13.
+
+## 14.1 Additional Sources
+
+```text
+6. CIS Controls v8.1 AI LLM Companion Guide
+   URL: https://learn.cisecurity.org/controls-v8-1-ai-llm-companion-guide
+   Publisher: Center for Internet Security
+   Notes: Maps LLM-application threats to CIS Controls / Safeguards (v8.1).
+
+7. CIS Controls v8.1 AI Agent Companion Guide
+   URL: https://learn.cisecurity.org/controls-v8-1-ai-agent-companion-guide
+   Publisher: Center for Internet Security
+   Notes: Maps autonomous-agent threats to CIS Controls / Safeguards (v8.1).
+
+8. CIS Controls v8.1 MCP Companion Guide
+   URL: https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide
+   Publisher: Center for Internet Security
+   Notes: Maps Model Context Protocol threats to CIS Controls / Safeguards (v8.1).
+```
+
+## 14.2 Updated Primary Objective
+
+For each source, extract relevant cybersecurity, AI security, LLM security,
+MCP security, agentic AI security, adversarial machine learning, **and CIS
+Controls v8.1 defensive guidance** into normalized YAML and JSON.
+
+## 14.3 Updated Folder Structure
+
+```
+ai-security-knowledge-base/
+├── nist-ai-600-1/
+├── owasp-llm-top-10-2025/
+├── owasp-mcp-top-10-2025/
+├── owasp-agentic-top-10-2026/
+├── mitre-atlas/
+├── cis-controls-v8-1-ai-llm/
+│   ├── source_metadata.{yaml,json}
+│   ├── threats.{yaml,json}                  # AI/LLM threats discussed by the guide
+│   ├── control_mappings.{yaml,json}         # Threat → CIS Control/Safeguard mappings
+│   ├── safeguards.{yaml,json}               # Referenced CIS Safeguards (v8.1 metadata)
+│   ├── implementation_guidance.{yaml,json}  # IG1/IG2/IG3-specific guidance per safeguard
+│   ├── references.{yaml,json}
+│   └── extraction_report.md
+├── cis-controls-v8-1-ai-agent/              # Same file set
+├── cis-controls-v8-1-mcp/                   # Same file set
+├── normalized/
+│   ├── ... (existing files)
+│   └── cis_control_mapping.{yaml,json}      # NEW: unified CIS Safeguard → AI risk mapping
+└── README.md
+```
+
+## 14.4 CIS Extraction Requirements
+
+For each CIS companion guide, extract:
+
+- Document metadata (title, publisher, version, publication date, license).
+- AI/LLM/Agent/MCP threats discussed by the guide.
+- For each threat: which CIS Controls (1–18) and Safeguards (1.1, 1.2, …) it
+  maps to.
+- For each referenced safeguard: title, description (per CIS v8.1), asset
+  type, security function, IG level (IG1/IG2/IG3).
+- AI-specific implementation guidance per safeguard.
+- References (industry standards, NIST, OWASP, MITRE ATT&CK / ATLAS, …).
+
+### Control Mapping Schema (CIS Companion Guide)
+
+```yaml
+id: ""
+source:
+  document_id: ""  # e.g., "CIS-CONTROLS-V8-1-AI-LLM"
+  document_title: ""
+  publisher: "Center for Internet Security"
+  url: ""
+  version: "v8.1"
+  publication_date: ""
+  license: ""
+  page_start: null
+  page_end: null
+  section: ""
+
+threat:
+  threat_id: ""
+  threat_name: ""
+  description: ""
+  normalized_category: ""  # from §7 / §13.6
+
+cis_mappings:
+  - safeguard_id: ""        # e.g., "1.1", "4.7", "16.13"
+    safeguard_title: ""
+    cis_control_id: ""      # e.g., "01" (parent control)
+    cis_control_name: ""
+    implementation_group:
+      - "IG1"               # 0..N of IG1, IG2, IG3
+    asset_type: ""          # Devices / Software / Data / Users / Network / Applications
+    security_function: ""   # Govern / Identify / Protect / Detect / Respond / Recover
+    ai_specific_guidance: ""
+    relationship: "direct | related | partial | contextual"
+
+analyst_enrichment:
+  normalized_tags: []
+  related_owasp_llm_risks: []
+  related_owasp_mcp_risks: []
+  related_owasp_agentic_risks: []
+  related_nist_ai_600_1_items: []
+  related_atlas_techniques: []
+  research_projection_topics: []
+
+quality:
+  extraction_confidence: ""
+  requires_human_review: true
+  review_notes: ""
+```
+
+### Safeguard Schema
+
+```yaml
+id: ""
+safeguard_id: ""           # e.g., "1.1"
+safeguard_title: ""
+cis_control_id: ""         # parent control ID, e.g., "01"
+cis_control_name: ""
+description: ""            # CIS v8.1 official safeguard description
+asset_type: ""             # Devices / Software / Data / Users / Network / Applications
+security_function: ""      # Govern / Identify / Protect / Detect / Respond / Recover
+implementation_group: []   # IG1, IG2, IG3
+ai_specific_guidance: ""   # commentary from the companion guide
+source:
+  document_id: ""
+  url: ""
+  section: ""
+```
+
+## 14.5 Normalized Outputs Extension
+
+- Add `normalized/cis_control_mapping.{yaml,json}` — a unified CIS Safeguard →
+  AI-risk mapping spanning all three CIS companion guides, normalized so each
+  Safeguard appears once with all associated AI threats (LLM / Agent / MCP).
+- The `control_mapping.yaml` from §9 / §13.9 gains an optional
+  `mapped_cis_safeguards` block (analogous to `mapped_atlas`):
+
+```yaml
+mapped_cis_safeguards:
+  - safeguard_id: ""
+    safeguard_title: ""
+    cis_control_id: ""
+    implementation_group: ["IG1", "IG2"]
+    relationship: "direct | related | partial | contextual"
+```
+
+- The `purple_team_test_catalog.yaml` from §13.10 may include a
+  `cis_safeguards_validated` list naming which safeguards each test exercises.
+- The `crosswalk_matrix.yaml` from §8 / §13.8 gains a `cis_v8_1` block on each
+  row enumerating the safeguards covered for that normalized category.
+
+## 14.6 Quality Gates for CIS Extraction
+
+- **Preserve official CIS Safeguard IDs exactly** (`1.1`, `4.7`, `16.13`).
+  Do not invent.
+- Tag each mapping with its `implementation_group` (IG1 / IG2 / IG3 — a
+  safeguard can apply to multiple).
+- Preserve official `security_function` and `asset_type` values from CIS v8.1.
+- If a CIS landing page is behind an email-gated registration, the subagent
+  may need to either submit the form, follow direct-PDF links from CIS GitHub
+  or other public mirrors, or work from publicly summarized content (in which
+  case mark `requires_human_review: true` with explanatory `review_notes`).
+- Mark uncertain mappings `requires_human_review: true`.
