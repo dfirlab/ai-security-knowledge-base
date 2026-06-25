@@ -1,0 +1,31 @@
+{
+  "document_id": "MITRE-ATTACK-MOBILE",
+  "document_title": "MITRE ATT&CK for Mobile",
+  "publisher": "MITRE",
+  "url": "https://attack.mitre.org/",
+  "version": "19.1",
+  "domain": "mobile",
+  "publication_date": null,
+  "license": "MITRE ATT&CK Terms of Use",
+  "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+  "canonical_repository": "https://github.com/mitre-attack/attack-stix-data",
+  "retrieval_url": "https://github.com/mitre-attack/attack-stix-data/blob/master/mobile-attack/mobile-attack.json",
+  "retrieval_timestamp_utc": "2026-06-25T17:03:46.759286+00:00",
+  "retrieval_sha256": "423cbceb604770c8997845151fe7cc4813de01033b8cc50c84dd3bd0d96d8322",
+  "retrieval_size_bytes": 5753205,
+  "source_format": "stix-2.1-json",
+  "counts": {
+    "tactics": 12,
+    "techniques_total": 124,
+    "sub_techniques": 47,
+    "parent_techniques": 77,
+    "mitigations": 13,
+    "detections": 153,
+    "groups": 20,
+    "software": 126,
+    "campaigns": 3,
+    "references": 508,
+    "excluded_deprecated_or_revoked": 73
+  },
+  "extraction_notes": "Converted from the official MITRE ATT&CK STIX 2.1 bundle. Deprecated and revoked objects are EXCLUDED so counts match the current published matrix. Detection is represented via x-mitre-detection-strategy and/or x-mitre-data-component objects carrying the STIX 'detects' relationship."
+}

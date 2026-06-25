@@ -1,0 +1,1095 @@
+- id: S0038
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0038
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0038
+  attack:
+    domain: ics
+    software_id: S0038
+    software_name: Duqu
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - Duqu
+    object_type: software
+    stix_id: malware--68dca94f-c11d-421e-9287-7c501108e18c
+  source_derived:
+    summary: '[Duqu](https://attack.mitre.org/software/S0038) is a malware platform that uses a modular approach to extend functionality after deployment within a target network.'
+    description: '[Duqu](https://attack.mitre.org/software/S0038) is a malware platform that uses a modular approach to extend functionality after deployment within a target network. (Citation: Symantec W32.Duqu)'
+    uses: []
+    references:
+    - source_name: Symantec W32.Duqu
+      url: https://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/w32_duqu_the_precursor_to_the_next_stuxnet.pdf
+      description: 'Symantec Security Response. (2011, November). W32.Duqu: The precursor to the next Stuxnet. Retrieved September 17, 2015.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0089
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0089
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0089
+  attack:
+    domain: ics
+    software_id: S0089
+    software_name: BlackEnergy
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - BlackEnergy
+    - Black Energy
+    object_type: software
+    stix_id: malware--54cc1d4f-5c53-4f0e-9ef5-11b4998e82e4
+  source_derived:
+    summary: '[BlackEnergy](https://attack.mitre.org/software/S0089) is a malware toolkit that has been used by both criminal and APT actors.'
+    description: '[BlackEnergy](https://attack.mitre.org/software/S0089) is a malware toolkit that has been used by both criminal and APT actors. It dates back to at least 2007 and was originally designed to create botnets for use in conducting Distributed Denial of Service (DDoS) attacks, but its use has evolved to support various plug-ins. It is well known for being used during the confrontation between Georgia and Russia in 2008, as well as in targeting Ukrainian institutions. Variants include BlackEnergy 2 and BlackEnergy 3. (Citation: F-Secure BlackEnergy 2014)'
+    uses: []
+    references:
+    - source_name: F-Secure BlackEnergy 2014
+      url: https://blog-assets.f-secure.com/wp-content/uploads/2019/10/15163408/BlackEnergy_Quedagh.pdf
+      description: 'F-Secure Labs. (2014). BlackEnergy & Quedagh: The convergence of crimeware and APT attacks. Retrieved March 24, 2016.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0093
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0093
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0093
+  attack:
+    domain: ics
+    software_id: S0093
+    software_name: Backdoor.Oldrea
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - Backdoor.Oldrea
+    - Havex
+    object_type: software
+    stix_id: malware--083bb47b-02c8-4423-81a2-f9ef58572974
+  source_derived:
+    summary: '[Backdoor.Oldrea](https://attack.mitre.org/software/S0093) is a modular backdoor that used by [Dragonfly](https://attack.mitre.org/groups/G0035) against energy companies since at least 2013.'
+    description: '[Backdoor.Oldrea](https://attack.mitre.org/software/S0093) is a modular backdoor that used by [Dragonfly](https://attack.mitre.org/groups/G0035) against energy companies since at least 2013. [Backdoor.Oldrea](https://attack.mitre.org/software/S0093) was distributed via supply chain compromise, and included specialized modules to enumerate and map ICS-specific systems, processes, and protocols.(Citation: Symantec Dragonfly)(Citation: Gigamon Berserk Bear October 2021)(Citation: Symantec Dragonfly Sept 2017)'
+    uses: []
+    references:
+    - source_name: Gigamon Berserk Bear October 2021
+      url: https://vblocalhost.com/uploads/VB2021-Slowik.pdf
+      description: 'Slowik, J. (2021, October). THE BAFFLING BERSERK BEAR: A DECADE’S ACTIVITY TARGETING CRITICAL INFRASTRUCTURE. Retrieved December 6, 2021.'
+    - source_name: Symantec Dragonfly Sept 2017
+      url: https://docs.broadcom.com/doc/dragonfly_threat_against_western_energy_suppliers
+      description: 'Symantec Security Response. (2014, July 7). Dragonfly: Western energy sector targeted by sophisticated attack group. Retrieved September 9, 2017.'
+    - source_name: Symantec Dragonfly
+      url: https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=7382dce7-0260-4782-84cc-890971ed3f17&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments
+      description: 'Symantec Security Response. (2014, June 30). Dragonfly: Cyberespionage Attacks Against Energy Suppliers. Retrieved April 8, 2016.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0143
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0143
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0143
+  attack:
+    domain: ics
+    software_id: S0143
+    software_name: Flame
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - Flame
+    - Flamer
+    - sKyWIper
+    object_type: software
+    stix_id: malware--ff6840c9-4c87-4d07-bbb6-9f50aa33d498
+  source_derived:
+    summary: '[Flame](https://attack.mitre.org/software/S0143) is a sophisticated toolkit that has been used to collect information since at least 2010, largely targeting Middle East countries.'
+    description: '[Flame](https://attack.mitre.org/software/S0143) is a sophisticated toolkit that has been used to collect information since at least 2010, largely targeting Middle East countries. (Citation: Kaspersky Flame)'
+    uses: []
+    references:
+    - source_name: Flame
+      url: ''
+      description: '(Citation: Kaspersky Flame)'
+    - source_name: sKyWIper
+      url: ''
+      description: '(Citation: Kaspersky Flame) (Citation: Crysys Skywiper)'
+    - source_name: Flamer
+      url: ''
+      description: '(Citation: Kaspersky Flame) (Citation: Symantec Beetlejuice)'
+    - source_name: Kaspersky Flame
+      url: https://securelist.com/the-flame-questions-and-answers-51/34344/
+      description: 'Gostev, A. (2012, May 28). The Flame: Questions and Answers. Retrieved March 1, 2017.'
+    - source_name: Crysys Skywiper
+      url: https://www.crysys.hu/publications/files/skywiper.pdf
+      description: 'sKyWIper Analysis Team. (2012, May 31). sKyWIper (a.k.a. Flame a.k.a. Flamer):  A complex malware for targeted attacks. Retrieved September 6, 2018.'
+    - source_name: Symantec Beetlejuice
+      url: https://www.symantec.com/connect/blogs/flamer-recipe-bluetoothache
+      description: 'Symantec Security Response. (2012, May 31). Flamer: A Recipe for Bluetoothache. Retrieved February 25, 2017.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0366
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0366
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0366
+  attack:
+    domain: ics
+    software_id: S0366
+    software_name: WannaCry
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - WannaCry
+    - WanaCry
+    - WanaCrypt
+    - WanaCrypt0r
+    - WCry
+    object_type: software
+    stix_id: malware--75ecdbf1-c2bb-4afc-a3f9-c8da4de8c661
+  source_derived:
+    summary: '[WannaCry](https://attack.mitre.org/software/S0366) is ransomware that was first seen in a global attack during May 2017, which affected more than 150 countries.'
+    description: '[WannaCry](https://attack.mitre.org/software/S0366) is ransomware that was first seen in a global attack during May 2017, which affected more than 150 countries. It contains worm-like features to spread itself across a computer network using the SMBv1 exploit EternalBlue.(Citation: LogRhythm WannaCry)(Citation: US-CERT WannaCry 2017)(Citation: Washington Post WannaCry 2017)(Citation: FireEye WannaCry 2017)'
+    uses: []
+    references:
+    - source_name: WanaCrypt0r
+      url: ''
+      description: '(Citation: LogRhythm WannaCry)'
+    - source_name: WCry
+      url: ''
+      description: '(Citation: LogRhythm WannaCry)(Citation: SecureWorks WannaCry Analysis)'
+    - source_name: WanaCry
+      url: ''
+      description: '(Citation: SecureWorks WannaCry Analysis)'
+    - source_name: WanaCrypt
+      url: ''
+      description: '(Citation: SecureWorks WannaCry Analysis)'
+    - source_name: FireEye WannaCry 2017
+      url: https://www.fireeye.com/blog/threat-research/2017/05/wannacry-malware-profile.html
+      description: Berry, A., Homan, J., and Eitzman, R. (2017, May 23). WannaCry Malware Profile. Retrieved March 15, 2019.
+    - source_name: SecureWorks WannaCry Analysis
+      url: https://www.secureworks.com/research/wcry-ransomware-analysis
+      description: Counter Threat Unit Research Team. (2017, May 18). WCry Ransomware Analysis. Retrieved March 26, 2019.
+    - source_name: Washington Post WannaCry 2017
+      url: https://www.washingtonpost.com/business/economy/more-than-150-countries-affected-by-massive-cyberattack-europol-says/2017/05/14/5091465e-3899-11e7-9e48-c4f199710b69_story.html?utm_term=.7fa16b41cad4
+      description: Dwoskin, E. and Adam, K. (2017, May 14). More than 150 countries affected by massive cyberattack, Europol says. Retrieved March 25, 2019.
+    - source_name: LogRhythm WannaCry
+      url: https://web.archive.org/web/20230522041200/https://logrhythm.com/blog/a-technical-analysis-of-wannacry-ransomware/
+      description: Noerenberg, E., Costis, A., and Quist, N. (2017, May 16). A Technical Analysis of WannaCry Ransomware. Retrieved December 8, 2024.
+    - source_name: US-CERT WannaCry 2017
+      url: https://www.us-cert.gov/ncas/alerts/TA17-132A
+      description: 'US-CERT. (2017, May 12). Alert (TA17-132A): Indicators Associated With WannaCry Ransomware. Retrieved March 25, 2019.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0368
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0368
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0368
+  attack:
+    domain: ics
+    software_id: S0368
+    software_name: NotPetya
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - NotPetya
+    - ExPetr
+    - Diskcoder.C
+    - GoldenEye
+    - Petrwrap
+    - Nyetya
+    object_type: software
+    stix_id: malware--5719af9d-6b16-46f9-9b28-fb019541ddbb
+  source_derived:
+    summary: '[NotPetya](https://attack.mitre.org/software/S0368) is malware that was used by [Sandworm Team](https://attack.mitre.org/groups/G0034) in a worldwide attack starting on June 27, 2017.'
+    description: '[NotPetya](https://attack.mitre.org/software/S0368) is malware that was used by [Sandworm Team](https://attack.mitre.org/groups/G0034) in a worldwide attack starting on June 27, 2017. While [NotPetya](https://attack.mitre.org/software/S0368) appears as a form of ransomware, its main purpose was to destroy data and disk structures on compromised systems; the attackers never intended to make the encrypted data recoverable. As such, [NotPetya](https://attack.mitre.org/software/S0368) may be more appropriately thought of as a form of wiper malware. [NotPetya](https://attack.mitre.org/software/S0368) contains worm-like features to spread itself across a computer network using the SMBv1 exploits EternalBlue and EternalRomance.(Citation: Talos Nyetya June 2017)(Citation: US-CERT NotPetya 2017)(Citation: ESET Telebots June 2017)(Citation: US District Court Indictment GRU Unit 74455 October 2020)'
+    uses: []
+    references:
+    - source_name: ExPetr
+      url: ''
+      description: '(Citation: ESET Telebots June 2017)'
+    - source_name: Diskcoder.C
+      url: ''
+      description: '(Citation: ESET Telebots June 2017)'
+    - source_name: GoldenEye
+      url: ''
+      description: '(Citation: Talos Nyetya June 2017)'
+    - source_name: Nyetya
+      url: ''
+      description: '(Citation: Talos Nyetya June 2017)'
+    - source_name: Petrwrap
+      url: ''
+      description: '(Citation: Talos Nyetya June 2017)(Citation: ESET Telebots June 2017)'
+    - source_name: ESET Telebots June 2017
+      url: https://www.welivesecurity.com/2017/06/30/telebots-back-supply-chain-attacks-against-ukraine/
+      description: 'Cherepanov, A.. (2017, June 30). TeleBots are back: Supply chain attacks against Ukraine. Retrieved June 11, 2020.'
+    - source_name: Talos Nyetya June 2017
+      url: https://blog.talosintelligence.com/2017/06/worldwide-ransomware-variant.html
+      description: Chiu, A. (2016, June 27). New Ransomware Variant "Nyetya" Compromises Systems Worldwide. Retrieved March 26, 2019.
+    - source_name: US District Court Indictment GRU Unit 74455 October 2020
+      url: https://www.justice.gov/opa/press-release/file/1328521/download
+      description: Scott W. Brady. (2020, October 15). United States vs. Yuriy Sergeyevich Andrienko et al.. Retrieved November 25, 2020.
+    - source_name: US-CERT NotPetya 2017
+      url: https://www.us-cert.gov/ncas/alerts/TA17-181A
+      description: 'US-CERT. (2017, July 1). Alert (TA17-181A): Petya Ransomware. Retrieved March 15, 2019.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0372
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0372
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0372
+  attack:
+    domain: ics
+    software_id: S0372
+    software_name: LockerGoga
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - LockerGoga
+    object_type: software
+    stix_id: malware--5af7a825-2d9f-400d-931a-e00eb9e27f48
+  source_derived:
+    summary: '[LockerGoga](https://attack.mitre.org/software/S0372) is ransomware that was first reported in January 2019, and has been tied to various attacks on European companies, including industrial and manufacturing firms.(Citation: Unit42 LockerGoga 2019)(Citation: CarbonBlack LockerGoga 2019)'
+    description: '[LockerGoga](https://attack.mitre.org/software/S0372) is ransomware that was first reported in January 2019, and has been tied to various attacks on European companies, including industrial and manufacturing firms.(Citation: Unit42 LockerGoga 2019)(Citation: CarbonBlack LockerGoga 2019)'
+    uses: []
+    references:
+    - source_name: CarbonBlack LockerGoga 2019
+      url: https://www.carbonblack.com/2019/03/22/tau-threat-intelligence-notification-lockergoga-ransomware/
+      description: CarbonBlack Threat Analysis Unit. (2019, March 22). TAU Threat Intelligence Notification – LockerGoga Ransomware. Retrieved April 16, 2019.
+    - source_name: Unit42 LockerGoga 2019
+      url: https://unit42.paloaltonetworks.com/born-this-way-origins-of-lockergoga/
+      description: Harbison, M. (2019, March 26). Born This Way? Origins of LockerGoga. Retrieved April 16, 2019.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0446
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0446
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0446
+  attack:
+    domain: ics
+    software_id: S0446
+    software_name: Ryuk
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - Ryuk
+    object_type: software
+    stix_id: malware--a020a61c-423f-4195-8c46-ba1d21abba37
+  source_derived:
+    summary: '[Ryuk](https://attack.mitre.org/software/S0446) is a ransomware designed to target enterprise environments that has been used in attacks since at least 2018.'
+    description: '[Ryuk](https://attack.mitre.org/software/S0446) is a ransomware designed to target enterprise environments that has been used in attacks since at least 2018. [Ryuk](https://attack.mitre.org/software/S0446) shares code similarities with Hermes ransomware.(Citation: CrowdStrike Ryuk January 2019)(Citation: FireEye Ryuk and Trickbot January 2019)(Citation: FireEye FIN6 Apr 2019)'
+    uses: []
+    references:
+    - source_name: Ryuk
+      url: ''
+      description: '(Citation: CrowdStrike Ryuk January 2019) (Citation: Bleeping Computer - Ryuk WoL) '
+    - source_name: Bleeping Computer - Ryuk WoL
+      url: https://www.bleepingcomputer.com/news/security/ryuk-ransomware-uses-wake-on-lan-to-encrypt-offline-devices/
+      description: Abrams, L. (2021, January 14). Ryuk Ransomware Uses Wake-on-Lan To Encrypt Offline Devices. Retrieved February 11, 2021.
+    - source_name: FireEye Ryuk and Trickbot January 2019
+      url: https://www.fireeye.com/blog/threat-research/2019/01/a-nasty-trick-from-credential-theft-malware-to-business-disruption.html
+      description: 'Goody, K., et al (2019, January 11). A Nasty Trick: From Credential Theft Malware to Business Disruption. Retrieved May 12, 2020.'
+    - source_name: CrowdStrike Ryuk January 2019
+      url: https://www.crowdstrike.com/blog/big-game-hunting-with-ryuk-another-lucrative-targeted-ransomware/
+      description: 'Hanel, A. (2019, January 10). Big Game Hunting with Ryuk: Another Lucrative Targeted Ransomware. Retrieved May 12, 2020.'
+    - source_name: FireEye FIN6 Apr 2019
+      url: https://www.fireeye.com/blog/threat-research/2019/04/pick-six-intercepting-a-fin6-intrusion.html
+      description: 'McKeague, B. et al. (2019, April 5). Pick-Six: Intercepting a FIN6 Intrusion, an Actor Recently Tied to Ryuk and LockerGoga Ransomware. Retrieved April 17, 2019.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0496
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0496
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0496
+  attack:
+    domain: ics
+    software_id: S0496
+    software_name: REvil
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - REvil
+    - Sodin
+    - Sodinokibi
+    object_type: software
+    stix_id: malware--ac61f1f9-7bb1-465e-9b8a-c2ce8e88baf5
+  source_derived:
+    summary: '[REvil](https://attack.mitre.org/software/S0496) is a ransomware family that has been linked to the [GOLD SOUTHFIELD](https://attack.mitre.org/groups/G0115) group and operated as ransomware-as-a-service (RaaS) since at least April 2019.'
+    description: '[REvil](https://attack.mitre.org/software/S0496) is a ransomware family that has been linked to the [GOLD SOUTHFIELD](https://attack.mitre.org/groups/G0115) group and operated as ransomware-as-a-service (RaaS) since at least April 2019. [REvil](https://attack.mitre.org/software/S0496), which as been used against organizations in the manufacturing, transportation, and electric sectors, is highly configurable and shares code similarities with the GandCrab RaaS.(Citation: Secureworks REvil September 2019)(Citation: Intel 471 REvil March 2020)(Citation: Group IB Ransomware May 2020)'
+    uses: []
+    references:
+    - source_name: Sodin
+      url: ''
+      description: '(Citation: Intel 471 REvil March 2020)(Citation: Kaspersky Sodin July 2019)'
+    - source_name: Sodinokibi
+      url: ''
+      description: '(Citation: Secureworks REvil September 2019)(Citation: Intel 471 REvil March 2020)(Citation: G Data Sodinokibi June 2019)(Citation: Kaspersky Sodin July 2019)(Citation: Cylance Sodinokibi July 2019)(Citation: Secureworks GandCrab and REvil September 2019)(Citation: Talos Sodinokibi April 2019)(Citation: McAfee Sodinokibi October 2019)(Citation: McAfee REvil October 2019)(Citation: Picus Sodinokibi January 2020)(Citation: Secureworks REvil September 2019)(Citation: Tetra Defense Sodinokibi March 2020)'
+    - source_name: Talos Sodinokibi April 2019
+      url: https://blog.talosintelligence.com/2019/04/sodinokibi-ransomware-exploits-weblogic.html
+      description: Cadieux, P, et al (2019, April 30). Sodinokibi ransomware exploits WebLogic Server vulnerability. Retrieved August 4, 2020.
+    - source_name: Secureworks REvil September 2019
+      url: https://www.secureworks.com/research/revil-sodinokibi-ransomware
+      description: Counter Threat Unit Research Team. (2019, September 24). REvil/Sodinokibi Ransomware. Retrieved August 4, 2020.
+    - source_name: Cylance Sodinokibi July 2019
+      url: https://threatvector.cylance.com/en_us/home/threat-spotlight-sodinokibi-ransomware.html
+      description: 'Cylance. (2019, July 3). hreat Spotlight: Sodinokibi Ransomware. Retrieved August 4, 2020.'
+    - source_name: Group IB Ransomware May 2020
+      url: https://www.group-ib.com/whitepapers/ransomware-uncovered.html
+      description: 'Group IB. (2020, May). Ransomware Uncovered: Attackers’ Latest Methods. Retrieved August 5, 2020.'
+    - source_name: G Data Sodinokibi June 2019
+      url: https://www.gdatasoftware.com/blog/2019/06/31724-strange-bits-sodinokibi-spam-cinarat-and-fake-g-data
+      description: 'Han, Karsten. (2019, June 4). Strange Bits: Sodinokibi Spam, CinaRAT, and Fake G DATA. Retrieved August 4, 2020.'
+    - source_name: Intel 471 REvil March 2020
+      url: https://intel471.com/blog/revil-ransomware-as-a-service-an-analysis-of-a-ransomware-affiliate-operation/
+      description: Intel 471 Malware Intelligence team. (2020, March 31). REvil Ransomware-as-a-Service – An analysis of a ransomware affiliate operation. Retrieved August 4, 2020.
+    - source_name: Kaspersky Sodin July 2019
+      url: https://securelist.com/sodin-ransomware/91473/
+      description: Mamedov, O, et al. (2019, July 3). Sodin ransomware exploits Windows vulnerability and processor architecture. Retrieved August 4, 2020.
+    - source_name: McAfee Sodinokibi October 2019
+      url: https://www.mcafee.com/blogs/other-blogs/mcafee-labs/mcafee-atr-analyzes-sodinokibi-aka-revil-ransomware-as-a-service-what-the-code-tells-us/
+      description: McAfee. (2019, October 2). McAfee ATR Analyzes Sodinokibi aka REvil Ransomware-as-a-Service – What The Code Tells Us. Retrieved August 4, 2020.
+    - source_name: Picus Sodinokibi January 2020
+      url: https://www.picussecurity.com/blog/a-brief-history-and-further-technical-analysis-of-sodinokibi-ransomware
+      description: Ozarslan, S. (2020, January 15). A Brief History of Sodinokibi. Retrieved August 5, 2020.
+    - source_name: McAfee REvil October 2019
+      url: https://www.mcafee.com/blogs/other-blogs/mcafee-labs/mcafee-atr-analyzes-sodinokibi-aka-revil-ransomware-as-a-service-crescendo/
+      description: Saavedra-Morales, J, et al. (2019, October 20). McAfee ATR Analyzes Sodinokibi aka REvil Ransomware-as-a-Service – Crescendo. Retrieved August 5, 2020.
+    - source_name: Secureworks GandCrab and REvil September 2019
+      url: https://www.secureworks.com/blog/revil-the-gandcrab-connection
+      description: 'Secureworks . (2019, September 24). REvil: The GandCrab Connection. Retrieved August 4, 2020.'
+    - source_name: Tetra Defense Sodinokibi March 2020
+      url: https://web.archive.org/web/20210414101816/https://tetradefense.com/incident-response-services/cause-and-effect-sodinokibi-ransomware-analysis/
+      description: 'Tetra Defense. (2020, March). CAUSE AND EFFECT: SODINOKIBI RANSOMWARE ANALYSIS. Retrieved November 17, 2024.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0603
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0603
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0603
+  attack:
+    domain: ics
+    software_id: S0603
+    software_name: Stuxnet
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - Stuxnet
+    - W32.Stuxnet
+    object_type: software
+    stix_id: malware--088f1d6e-0783-47c6-9923-9c79b2af43d4
+  source_derived:
+    summary: '[Stuxnet](https://attack.mitre.org/software/S0603) was the first publicly reported malware to specifically target industrial control systems devices.'
+    description: '[Stuxnet](https://attack.mitre.org/software/S0603) was the first publicly reported malware to specifically target industrial control systems devices. [Stuxnet](https://attack.mitre.org/software/S0603) is a large and complex malware that utilized multiple behaviors, including numerous zero-day vulnerabilities, a sophisticated Windows rootkit, and network infection routines.(Citation: Nicolas Falliere, Liam O Murchu, Eric Chien February 2011)(Citation: CISA ICS Advisory ICSA-10-272-01)(Citation: ESET Stuxnet Under the Microscope)(Citation: Langer Stuxnet) [Stuxnet](https://attack.mitre.org/software/S0603) was discovered in 2010, with some components being used as early as November 2008.(Citation: Nicolas Falliere, Liam O Murchu, Eric Chien February 2011) '
+    uses: []
+    references:
+    - source_name: W32.Stuxnet
+      url: ''
+      description: '(Citation: Nicolas Falliere, Liam O Murchu, Eric Chien February 2011) '
+    - source_name: CISA ICS Advisory ICSA-10-272-01
+      url: https://us-cert.cisa.gov/ics/advisories/ICSA-10-272-01
+      description: CISA. (2010, September 10). ICS Advisory (ICSA-10-272-01). Retrieved December 7, 2020.
+    - source_name: ESET Stuxnet Under the Microscope
+      url: https://web-assets.esetstatic.com/wls/2012/11/Stuxnet_Under_the_Microscope.pdf
+      description: Matrosov, A., Rodionov, E., Harley, D., Malcho, J.. (n.d.). Stuxnet Under the Microscope. Retrieved December 7, 2020.
+    - source_name: Nicolas Falliere, Liam O Murchu, Eric Chien February 2011
+      url: https://docs.broadcom.com/doc/security-response-w32-stuxnet-dossier-11-en
+      description: Nicolas Falliere, Liam O Murchu, Eric Chien 2011, February W32.Stuxnet Dossier (Version 1.4) Retrieved November 17, 2024.
+    - source_name: Langer Stuxnet
+      url: https://www.langner.com/wp-content/uploads/2017/03/to-kill-a-centrifuge.pdf
+      description: 'Ralph Langner. (2013, November). To Kill a Centrifuge: A Technical Analysis of What Stuxnet''s Creators Tried to Achieve. Retrieved December 7, 2020.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0604
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0604
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0604
+  attack:
+    domain: ics
+    software_id: S0604
+    software_name: Industroyer
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - Industroyer
+    - CRASHOVERRIDE
+    - Win32/Industroyer
+    object_type: software
+    stix_id: malware--e401d4fe-f0c9-44f0-98e6-f93487678808
+  source_derived:
+    summary: '[Industroyer](https://attack.mitre.org/software/S0604) is a sophisticated malware framework designed to cause an impact to the working processes of Industrial Control Systems (ICS), specifically components used in electrical substations.(Citation: ESET Industroyer) [Industroyer](https://attack.mitre.org/software/S0604) was used in the attacks on the Ukrainian power grid in December 2016.(Citation: Dragos Crashoverride 2017) This is the first publicly known malware specifically designed to target and impact operations in the electric grid.(Citation: Dragos Crashoverride 2018)'
+    description: '[Industroyer](https://attack.mitre.org/software/S0604) is a sophisticated malware framework designed to cause an impact to the working processes of Industrial Control Systems (ICS), specifically components used in electrical substations.(Citation: ESET Industroyer) [Industroyer](https://attack.mitre.org/software/S0604) was used in the attacks on the Ukrainian power grid in December 2016.(Citation: Dragos Crashoverride 2017) This is the first publicly known malware specifically designed to target and impact operations in the electric grid.(Citation: Dragos Crashoverride 2018)'
+    uses: []
+    references:
+    - source_name: CRASHOVERRIDE
+      url: ''
+      description: '(Citation: Dragos Crashoverride 2017)'
+    - source_name: Win32/Industroyer
+      url: ''
+      description: '(Citation: ESET Industroyer)'
+    - source_name: ESET Industroyer
+      url: https://www.welivesecurity.com/wp-content/uploads/2017/06/Win32_Industroyer.pdf
+      description: 'Anton Cherepanov. (2017, June 12). Win32/Industroyer: A new threat for industrial controls systems. Retrieved December 18, 2020.'
+    - source_name: Dragos Crashoverride 2017
+      url: https://dragos.com/blog/crashoverride/CrashOverride-01.pdf
+      description: Dragos Inc.. (2017, June 13). CRASHOVERRIDE Analysis of the Threat to Electric Grid Operations. Retrieved December 18, 2020.
+    - source_name: Dragos Crashoverride 2018
+      url: https://www.dragos.com/wp-content/uploads/CRASHOVERRIDE2018.pdf
+      description: 'Joe Slowik. (2018, October 12). Anatomy of an Attack: Detecting and Defeating CRASHOVERRIDE. Retrieved December 18, 2020.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0605
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0605
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0605
+  attack:
+    domain: ics
+    software_id: S0605
+    software_name: EKANS
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - EKANS
+    - SNAKEHOSE
+    object_type: software
+    stix_id: malware--00e7d565-9883-4ee5-b642-8fd17fd6a3f5
+  source_derived:
+    summary: '[EKANS](https://attack.mitre.org/software/S0605) is ransomware variant written in Golang that first appeared in mid-December 2019 and has been used against multiple sectors, including energy, healthcare, and automotive manufacturing, which in some cases resulted in significant operational disruptions.'
+    description: '[EKANS](https://attack.mitre.org/software/S0605) is ransomware variant written in Golang that first appeared in mid-December 2019 and has been used against multiple sectors, including energy, healthcare, and automotive manufacturing, which in some cases resulted in significant operational disruptions. [EKANS](https://attack.mitre.org/software/S0605) has used a hard-coded kill-list of processes, including some associated with common ICS software platforms (e.g., GE Proficy, Honeywell HMIWeb, etc), similar to those defined in [MegaCortex](https://attack.mitre.org/software/S0576).(Citation: Dragos EKANS)(Citation: Palo Alto Unit 42 EKANS)'
+    uses: []
+    references:
+    - source_name: EKANS
+      url: ''
+      description: '(Citation: Dragos EKANS)(Citation: Palo Alto Unit 42 EKANS)(Citation: FireEye Ransomware Feb 2020)'
+    - source_name: SNAKEHOSE
+      url: ''
+      description: '(Citation: FireEye Ransomware Feb 2020)'
+    - source_name: Dragos EKANS
+      url: https://www.dragos.com/blog/industry-news/ekans-ransomware-and-ics-operations/
+      description: Dragos. (2020, February 3). EKANS Ransomware and ICS Operations. Retrieved February 9, 2021.
+    - source_name: Palo Alto Unit 42 EKANS
+      url: https://unit42.paloaltonetworks.com/threat-assessment-ekans-ransomware/
+      description: 'Hinchliffe, A. Santos, D. (2020, June 26). Threat Assessment: EKANS Ransomware. Retrieved February 9, 2021.'
+    - source_name: FireEye Ransomware Feb 2020
+      url: https://www.fireeye.com/blog/threat-research/2020/02/ransomware-against-machine-learning-to-disrupt-industrial-production.html
+      description: 'Zafra, D., et al. (2020, February 24). Ransomware Against the Machine: How Adversaries are Learning to Disrupt Industrial Production by Targeting IT and OT. Retrieved March 2, 2021.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0606
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0606
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0606
+  attack:
+    domain: ics
+    software_id: S0606
+    software_name: Bad Rabbit
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - Bad Rabbit
+    - Win32/Diskcoder.D
+    object_type: software
+    stix_id: malware--2eaa5319-5e1e-4dd7-bbc4-566fced3964a
+  source_derived:
+    summary: '[Bad Rabbit](https://attack.mitre.org/software/S0606) is a self-propagating ransomware that affected the Ukrainian transportation sector in 2017.'
+    description: '[Bad Rabbit](https://attack.mitre.org/software/S0606) is a self-propagating ransomware that affected the Ukrainian transportation sector in 2017. [Bad Rabbit](https://attack.mitre.org/software/S0606) has also targeted organizations and consumers in Russia. (Citation: Secure List Bad Rabbit)(Citation: ESET Bad Rabbit)(Citation: Dragos Apr 2019)'
+    uses: []
+    references:
+    - source_name: Dragos Apr 2019
+      url: https://dragos.com/blog/industry-news/implications-of-it-ransomware-for-ics-environments/
+      description: Joe Slowik. (2019, April 10). Implications of IT Ransomware for ICS Environments. Retrieved October 27, 2019.
+    - source_name: ESET Bad Rabbit
+      url: https://www.welivesecurity.com/2017/10/24/bad-rabbit-not-petya-back/
+      description: 'M.Léveille, M-E.. (2017, October 24). Bad Rabbit: Not‑Petya is back with improved ransomware. Retrieved January 28, 2021.'
+    - source_name: Secure List Bad Rabbit
+      url: https://securelist.com/bad-rabbit-ransomware/82851/
+      description: Mamedov, O. Sinitsyn, F.  Ivanov, A.. (2017, October 24). Bad Rabbit ransomware. Retrieved January 28, 2021.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0607
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0607
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0607
+  attack:
+    domain: ics
+    software_id: S0607
+    software_name: KillDisk
+    software_type: malware
+    platforms:
+    - Linux
+    - Windows
+    aliases:
+    - KillDisk
+    - Win32/KillDisk.NBI
+    - Win32/KillDisk.NBH
+    - Win32/KillDisk.NBD
+    - Win32/KillDisk.NBC
+    - Win32/KillDisk.NBB
+    object_type: software
+    stix_id: malware--e221eb77-1502-4129-af1d-fe1ad55e7ec6
+  source_derived:
+    summary: '[KillDisk](https://attack.mitre.org/software/S0607) is a disk-wiping tool designed to overwrite files with random data to render the OS unbootable.'
+    description: '[KillDisk](https://attack.mitre.org/software/S0607) is a disk-wiping tool designed to overwrite files with random data to render the OS unbootable. It was first observed as a component of [BlackEnergy](https://attack.mitre.org/software/S0089) malware during cyber attacks against Ukraine in 2015. [KillDisk](https://attack.mitre.org/software/S0607) has since evolved into stand-alone malware used by a variety of threat actors against additional targets in Europe and Latin America; in 2016 a ransomware component was also incorporated into some [KillDisk](https://attack.mitre.org/software/S0607) variants.(Citation: KillDisk Ransomware)(Citation: ESEST Black Energy Jan 2016)(Citation: Trend Micro KillDisk 1)(Citation: Trend Micro KillDisk 2)'
+    uses: []
+    references:
+    - source_name: KillDisk Ransomware
+      url: https://www.bleepingcomputer.com/news/security/killdisk-disk-wiping-malware-adds-ransomware-component/
+      description: Catalin Cimpanu. (2016, December 29). KillDisk Disk-Wiping Malware Adds Ransomware Component. Retrieved January 12, 2021.
+    - source_name: ESEST Black Energy Jan 2016
+      url: http://www.welivesecurity.com/2016/01/03/blackenergy-sshbeardoor-details-2015-attacks-ukrainian-news-media-electric-industry/
+      description: 'Cherepanov, A.. (2016, January 3). BlackEnergy by the SSHBearDoor: attacks against Ukrainian news media and electric industry. Retrieved May 18, 2016.'
+    - source_name: Trend Micro KillDisk 1
+      url: https://www.trendmicro.com/en_us/research/18/f/new-killdisk-variant-hits-latin-american-financial-organizations-again.html
+      description: Fernando Merces, Byron Gelera, Martin Co. (2018, June 7). KillDisk Variant Hits Latin American Finance Industry. Retrieved January 12, 2021.
+    - source_name: Trend Micro KillDisk 2
+      url: https://www.trendmicro.com/en_us/research/18/a/new-killdisk-variant-hits-financial-organizations-in-latin-america.html
+      description: Gilbert Sison, Rheniel Ramos, Jay Yaneza, Alfredo Oliveira. (2018, January 15). KillDisk Variant Hits Latin American Financial Groups. Retrieved January 12, 2021.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S0608
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S0608
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S0608
+  attack:
+    domain: ics
+    software_id: S0608
+    software_name: Conficker
+    software_type: malware
+    platforms:
+    - Windows
+    aliases:
+    - Conficker
+    - Kido
+    - Downadup
+    object_type: software
+    stix_id: malware--58eddbaf-7416-419a-ad7b-e65b9d4c3b55
+  source_derived:
+    summary: '[Conficker](https://attack.mitre.org/software/S0608) is a computer worm first detected in October 2008 that targeted Microsoft Windows using the MS08-067 Windows vulnerability to spread.(Citation: SANS Conficker) In 2016, a variant of [Conficker](https://attack.mitre.org/software/S0608) made its way on computers and removable disk drives belonging to a nuclear power plant.(Citation: Conficker Nuclear Power Plant)'
+    description: '[Conficker](https://attack.mitre.org/software/S0608) is a computer worm first detected in October 2008 that targeted Microsoft Windows using the MS08-067 Windows vulnerability to spread.(Citation: SANS Conficker) In 2016, a variant of [Conficker](https://attack.mitre.org/software/S0608) made its way on computers and removable disk drives belonging to a nuclear power plant.(Citation: Conficker Nuclear Power Plant)'
+    uses: []
+    references:
+    - source_name: Kido
+      url: ''
+      description: '(Citation: SANS Conficker) '
+    - source_name: Downadup
+      url: ''
+      description: '(Citation: SANS Conficker) '
+    - source_name: SANS Conficker
+      url: https://web.archive.org/web/20200125132645/https://www.sans.org/security-resources/malwarefaq/conficker-worm
+      description: Burton, K. (n.d.). The Conficker Worm. Retrieved February 18, 2021.
+    - source_name: Conficker Nuclear Power Plant
+      url: https://news.softpedia.com/news/on-chernobyl-s-30th-anniversary-malware-shuts-down-german-nuclear-power-plant-503429.shtml
+      description: Cimpanu, C. (2016, April 26). Malware Shuts Down German Nuclear Power Plant on Chernobyl's 30th Anniversary. Retrieved February 18, 2021.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S1000
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S1000
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S1000
+  attack:
+    domain: ics
+    software_id: S1000
+    software_name: ACAD/Medre.A
+    software_type: malware
+    platforms: []
+    aliases:
+    - ACAD/Medre.A
+    object_type: software
+    stix_id: malware--a4a98eab-b691-45d9-8c48-869ef8fefd57
+  source_derived:
+    summary: '[ACAD/Medre.A](https://attack.mitre.org/software/S1000) is a worm that steals operational information.'
+    description: '[ACAD/Medre.A](https://attack.mitre.org/software/S1000) is a worm that steals operational information. The worm collects AutoCAD files with drawings. [ACAD/Medre.A](https://attack.mitre.org/software/S1000) has the capability to be used for industrial espionage.(Citation: ESET)'
+    uses: []
+    references:
+    - source_name: ESET
+      url: https://www.welivesecurity.com/wp-content/uploads/200x/white-papers/ESET_ACAD_Medre_A_whitepaper.pdf
+      description: 'ESET   ACAD/Medre.A: 10000s of AutoCAD Designs Leaked in Suspected Industrial Espionage Retrieved. 2021/04/13 '
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S1006
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S1006
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S1006
+  attack:
+    domain: ics
+    software_id: S1006
+    software_name: PLC-Blaster
+    software_type: malware
+    platforms: []
+    aliases:
+    - PLC-Blaster
+    object_type: software
+    stix_id: malware--4dcff507-5af8-47ce-964a-8d9569e9ccfe
+  source_derived:
+    summary: '[PLC-Blaster](https://attack.mitre.org/software/S1006) is a piece of proof-of-concept malware that runs on Siemens S7 PLCs.'
+    description: '[PLC-Blaster](https://attack.mitre.org/software/S1006) is a piece of proof-of-concept malware that runs on Siemens S7 PLCs. This worm locates other Siemens S7 PLCs on the network and attempts to infect them.  Once this worm has infected its target and attempted to infect other devices on the network, the worm can then run one of many modules. (Citation: Spenneberg, Ralf, Maik Brggemann, and Hendrik Schwartke March 2016) (Citation: Spenneberg, Ralf 2016) '
+    uses: []
+    references:
+    - source_name: Spenneberg, Ralf 2016
+      url: https://www.blackhat.com/docs/asia-16/materials/asia-16-Spenneberg-PLC-Blaster-A-Worm-Living-Solely-In-The-PLC.pdf
+      description: 'Spenneberg, Ralf 2016 PLC-Blaster Retrieved. 2019/06/06 '
+    - source_name: Spenneberg, Ralf, Maik Brggemann, and Hendrik Schwartke March 2016
+      url: https://www.blackhat.com/docs/asia-16/materials/asia-16-Spenneberg-PLC-Blaster-A-Worm-Living-Solely-In-The-PLC-wp.pdf
+      description: 'Spenneberg, Ralf, Maik Brggemann, and Hendrik Schwartke 2016, March 31 Plc-blaster: A worm living solely in the plc. Retrieved. 2017/09/19 '
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S1009
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S1009
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S1009
+  attack:
+    domain: ics
+    software_id: S1009
+    software_name: Triton
+    software_type: malware
+    platforms: []
+    aliases:
+    - Triton
+    - TRISIS
+    - HatMan
+    object_type: software
+    stix_id: malware--80099a91-4c86-4bea-9ccb-dac55d61960e
+  source_derived:
+    summary: '[Triton](https://attack.mitre.org/software/S1009) is an attack framework built to interact with Triconex Safety Instrumented System (SIS) controllers.(Citation: Blake Johnson, Dan Caban, Marina Krotofil, Dan Scali, Nathan Brubaker, Christopher Glyer December 2017)(Citation: Dragos December 2017)(Citation: DHS CISA February 2019)(Citation: Schneider Electric January 2018)(Citation: Julian Gutmanis March 2019)(Citation: Schneider December 2018)(Citation: Jos Wetzels January 2018)'
+    description: '[Triton](https://attack.mitre.org/software/S1009) is an attack framework built to interact with Triconex Safety Instrumented System (SIS) controllers.(Citation: Blake Johnson, Dan Caban, Marina Krotofil, Dan Scali, Nathan Brubaker, Christopher Glyer December 2017)(Citation: Dragos December 2017)(Citation: DHS CISA February 2019)(Citation: Schneider Electric January 2018)(Citation: Julian Gutmanis March 2019)(Citation: Schneider December 2018)(Citation: Jos Wetzels January 2018)'
+    uses: []
+    references:
+    - source_name: Blake Johnson, Dan Caban, Marina Krotofil, Dan Scali, Nathan Brubaker, Christopher Glyer December 2017
+      url: https://www.fireeye.com/blog/threat-research/2017/12/attackers-deploy-new-ics-attack-framework-triton.html
+      description: 'Blake Johnson, Dan Caban, Marina Krotofil, Dan Scali, Nathan Brubaker, Christopher Glyer 2017, December 14 Attackers Deploy New ICS Attack Framework TRITON and Cause Operational Disruption to Critical Infrastructure Retrieved. 2018/01/12 '
+    - source_name: DHS CISA February 2019
+      url: https://ics-cert.us-cert.gov/sites/default/files/documents/MAR-17-352-01%20HatMan%20-%20Safety%20System%20Targeted%20Malware%20%28Update%20B%29.pdf
+      description: 'DHS CISA 2019, February 27 MAR-17-352-01 HatManSafety System Targeted Malware (Update B) Retrieved. 2019/03/08 '
+    - source_name: Dragos December 2017
+      url: https://dragos.com/blog/trisis/TRISIS-01.pdf
+      description: 'Dragos 2017, December 13 TRISIS Malware Analysis of Safety System Targeted Malware Retrieved. 2018/01/12 '
+    - source_name: Jos Wetzels January 2018
+      url: https://www.midnightbluelabs.com/blog/2018/1/16/analyzing-the-triton-industrial-malware
+      description: 'Jos Wetzels 2018, January 16 Analyzing the TRITON industrial malware Retrieved. 2019/10/22 '
+    - source_name: Julian Gutmanis March 2019
+      url: https://www.youtube.com/watch?v=XwSJ8hloGvY
+      description: 'Julian Gutmanis 2019, March 11 Triton - A Report From The Trenches Retrieved. 2019/03/11 '
+    - source_name: Schneider December 2018
+      url: https://download.schneider-electric.com/files?p_enDocType=Technical+leaflet&p_File_Name=SEVD-2017-347-01+Triconex+V3.pdf&p_Doc_Ref=SEVD-2017-347-01
+      description: 'Schneider 2018, December 14 Security Notification  EcoStruxure Triconex Tricon V3 Retrieved. 2019/03/08 '
+    - source_name: Schneider Electric January 2018
+      url: https://www.youtube.com/watch?v=f09E75bWvkk&index=3&list=PL8OWO1qWXF4qYG19p7An4Vw3N2YZ86aRS&t=0s
+      description: 'Schneider Electric 2018, January 23 TRITON - Schneider Electric Analysis and Disclosure Retrieved. 2019/03/14 '
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S1010
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S1010
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S1010
+  attack:
+    domain: ics
+    software_id: S1010
+    software_name: VPNFilter
+    software_type: malware
+    platforms:
+    - Network Devices
+    - Linux
+    aliases:
+    - VPNFilter
+    object_type: software
+    stix_id: malware--6108f800-10b8-4090-944e-be579f01263d
+  source_derived:
+    summary: '[VPNFilter](https://attack.mitre.org/software/S1010) is a multi-stage, modular platform with versatile capabilities to support both intelligence-collection and destructive cyber attack operations.'
+    description: '[VPNFilter](https://attack.mitre.org/software/S1010) is a multi-stage, modular platform with versatile capabilities to support both intelligence-collection and destructive cyber attack operations. [VPNFilter](https://attack.mitre.org/software/S1010) modules such as its packet sniffer (''ps'') can collect traffic that passes through an infected device, allowing the theft of website credentials and monitoring of Modbus SCADA protocols. (Citation: William Largent June 2018) (Citation: Carl Hurd March 2019) [VPNFilter](https://attack.mitre.org/software/S1010) was assessed to be replaced by [Sandworm Team](https://attack.mitre.org/groups/G0034) with [Cyclops Blink](https://attack.mitre.org/software/S0687) starting in 2019.(Citation: NCSC CISA Cyclops Blink Advisory February 2022)'
+    uses: []
+    references:
+    - source_name: Carl Hurd March 2019
+      url: https://www.youtube.com/watch?v=yuZazP22rpI
+      description: 'Carl Hurd 2019, March 26 VPNFilter Deep Dive Retrieved. 2019/03/28 '
+    - source_name: NCSC CISA Cyclops Blink Advisory February 2022
+      url: https://www.ncsc.gov.uk/news/joint-advisory-shows-new-sandworm-malware-cyclops-blink-replaces-vpnfilter
+      description: NCSC, CISA, FBI, NSA. (2022, February 23). New Sandworm malware Cyclops Blink replaces VPNFilter. Retrieved March 3, 2022.
+    - source_name: William Largent June 2018
+      url: https://blog.talosintelligence.com/2018/06/vpnfilter-update.html
+      description: 'William Largent 2018, June 06 VPNFilter Update - VPNFilter exploits endpoints, targets new devices Retrieved. 2019/03/28 '
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S1045
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S1045
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S1045
+  attack:
+    domain: ics
+    software_id: S1045
+    software_name: INCONTROLLER
+    software_type: malware
+    platforms:
+    - Engineering Workstation
+    - Field Controller/RTU/PLC/IED
+    - Safety Instrumented System/Protection Relay
+    - Windows
+    aliases:
+    - INCONTROLLER
+    - PIPEDREAM
+    object_type: software
+    stix_id: malware--d3aa1058-b1b3-4c29-a3ba-9a9b90ccd93b
+  source_derived:
+    summary: '[INCONTROLLER](https://attack.mitre.org/software/S1045) is custom malware that includes multiple modules tailored towards ICS devices and technologies, including Schneider Electric and Omron PLCs as well as OPC UA, Modbus, and CODESYS protocols.'
+    description: '[INCONTROLLER](https://attack.mitre.org/software/S1045) is custom malware that includes multiple modules tailored towards ICS devices and technologies, including Schneider Electric and Omron PLCs as well as OPC UA, Modbus, and CODESYS protocols. [INCONTROLLER](https://attack.mitre.org/software/S1045) has the ability to discover specific devices, download logic on the devices, and exploit platform-specific vulnerabilities. As of September 2022, some security researchers assessed [INCONTROLLER](https://attack.mitre.org/software/S1045) was developed by CHERNOVITE.(Citation: CISA-AA22-103A)(Citation: Brubaker-Incontroller)(Citation: Dragos-Pipedream)(Citation: Schneider-Incontroller)(Citation: Wylie-22) '
+    uses: []
+    references:
+    - source_name: PIPEDREAM
+      url: ''
+      description: '(Citation: Dragos-Pipedream)(Citation: Wylie-22)'
+    - source_name: CISA-AA22-103A
+      url: https://www.cisa.gov/uscert/ncas/alerts/aa22-103a
+      description: DHS/CISA. (2022, May 25). Alert (AA22-103A) APT Cyber Tools Targeting ICS/SCADA Devices. Retrieved September 28, 2022.
+    - source_name: Dragos-Pipedream
+      url: https://hub.dragos.com/hubfs/116-Whitepapers/Dragos_ChernoviteWP_v2b.pdf?hsLang=en
+      description: 'DRAGOS. (2022, April 13). Pipedream: Chernovite’s Emerging Malware Targeting Industrial Control Systems. Retrieved September 28, 2022.'
+    - source_name: Wylie-22
+      url: https://media.defcon.org/DEF%20CON%2030/DEF%20CON%2030%20presentations/Jimmy%20Wylie%20-%20Analyzing%20PIPEDREAM%20Challenges%20in%20testing%20an%20ICS%20attack%20toolkit.pdf
+      description: 'Jimmy Wylie. (2022, August). Analyzing PIPEDREAM: Challenges in Testing an ICS Attack Toolkit. Defcon 30.'
+    - source_name: Brubaker-Incontroller
+      url: https://www.mandiant.com/resources/incontroller-state-sponsored-ics-tool
+      description: 'Nathan Brubaker, Keith Lunden, Ken Proska, Muhammad Umair, Daniel Kapellmann Zafra, Corey Hildebrandt, Rob Caldwell. (2022, April 13). INCONTROLLER: New State-Sponsored Cyber Attack Tools Target Multiple Industrial Control Systems. Retrieved September 28, 2022.'
+    - source_name: Schneider-Incontroller
+      url: https://download.schneider-electric.com/files?p_Doc_Ref=SESB-2022-01
+      description: 'Schneider Electric. (2022, April 14). Schneider Electric Security Bulletin: “APT Cyber Tools Targeting ICS/SCADA Devices” . Retrieved September 28, 2022.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S1072
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S1072
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S1072
+  attack:
+    domain: ics
+    software_id: S1072
+    software_name: Industroyer2
+    software_type: malware
+    platforms:
+    - Field Controller/RTU/PLC/IED
+    - Engineering Workstation
+    aliases:
+    - Industroyer2
+    object_type: software
+    stix_id: malware--6a0d0ea9-b2c4-43fe-a552-ac41a3009dc5
+  source_derived:
+    summary: '[Industroyer2](https://attack.mitre.org/software/S1072) is a compiled and static piece of malware that has the ability to communicate over the IEC-104 protocol.'
+    description: '[Industroyer2](https://attack.mitre.org/software/S1072) is a compiled and static piece of malware that has the ability to communicate over the IEC-104 protocol. It is similar to the IEC-104 module found in [Industroyer](https://attack.mitre.org/software/S0604). Security researchers assess that [Industroyer2](https://attack.mitre.org/software/S1072) was designed to cause impact to high-voltage electrical substations. The initial [Industroyer2](https://attack.mitre.org/software/S1072) sample was compiled on 03/23/2022 and scheduled to execute on 04/08/2022, however it was discovered before deploying, resulting in no impact.(Citation: Industroyer2 Blackhat ESET)'
+    uses: []
+    references:
+    - source_name: Industroyer2 Blackhat ESET
+      url: https://www.youtube.com/watch?v=xC9iM5wVedQ
+      description: 'Anton Cherepanov, Robert Lipovsky. (2022, August). Industroyer2: Sandworm''s Cyberwarfare Targets Ukraine''s Power Grid. Retrieved April 6, 2023.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S1157
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S1157
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S1157
+  attack:
+    domain: ics
+    software_id: S1157
+    software_name: Fuxnet
+    software_type: malware
+    platforms:
+    - Input/Output Server
+    - Control Server
+    aliases:
+    - Fuxnet
+    object_type: software
+    stix_id: malware--931e2489-8078-4f9f-85b2-a9211950e75b
+  source_derived:
+    summary: '[Fuxnet](https://attack.mitre.org/software/S1157) is malware designed to impact the industrial network infrastructure managing control system sensors for utility operations in Moscow.'
+    description: '[Fuxnet](https://attack.mitre.org/software/S1157) is malware designed to impact the industrial network infrastructure managing control system sensors for utility operations in Moscow. [Fuxnet](https://attack.mitre.org/software/S1157) is linked to an entity referred to as the Blackjack hacking group, which is assessed to be linked to Ukrainian intelligence services.(Citation: Claroty Fuxnet 2024)'
+    uses: []
+    references:
+    - source_name: Claroty Fuxnet 2024
+      url: https://claroty.com/team82/research/unpacking-the-blackjack-groups-fuxnet-malware
+      description: Team82. (2024, April 12). Unpacking the Blackjack Group's Fuxnet Malware. Retrieved September 11, 2024.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: S1165
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/software/S1165
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: software/S1165
+  attack:
+    domain: ics
+    software_id: S1165
+    software_name: FrostyGoop
+    software_type: malware
+    platforms:
+    - Control Server
+    - Field Controller/RTU/PLC/IED
+    aliases:
+    - FrostyGoop
+    - BUSTLEBERM
+    object_type: software
+    stix_id: malware--b34df04a-9d30-4d84-a03f-0d536ee19a05
+  source_derived:
+    summary: '[FrostyGoop](https://attack.mitre.org/software/S1165) is a Windows-based binary written in Golang that allows for interaction with industrial control system (ICS) equipment via Modbus TCP over port 502.'
+    description: '[FrostyGoop](https://attack.mitre.org/software/S1165) is a Windows-based binary written in Golang that allows for interaction with industrial control system (ICS) equipment via Modbus TCP over port 502. [FrostyGoop](https://attack.mitre.org/software/S1165) allows for reading and writing data to holding registers on targeted devices, manipulating the operation of systems for malicious purposes. [FrostyGoop](https://attack.mitre.org/software/S1165) is associated with the [FrostyGoop Incident](https://attack.mitre.org/campaigns/C0041) in Ukraine.(Citation: Dragos FROSTYGOOP 2024)(Citation: Nozomi BUSTLEBERM 2024)'
+    uses: []
+    references:
+    - source_name: BUSTLEBERM
+      url: ''
+      description: '(Citation: Nozomi BUSTLEBERM 2024)'
+    - source_name: Dragos FROSTYGOOP 2024
+      url: https://hub.dragos.com/hubfs/Reports/Dragos-FrostyGoop-ICS-Malware-Intel-Brief-0724_r2.pdf
+      description: Mark Graham, Carolyn Ahlers, Kyle O'Meara; Dragos. (2024, July). Impact of FrostyGoop ICS Malware on Connected OT Systems. Retrieved November 20, 2024.
+    - source_name: Nozomi BUSTLEBERM 2024
+      url: https://www.nozominetworks.com/blog/protecting-against-frostygoop-bustleberm-malware
+      description: 'Nozomi Networks Labs. (2024, July 24). Cyberwarfare Targeting OT: Protecting Against FrostyGoop/BUSTLEBERM Malware. Retrieved November 20, 2024.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''

@@ -1,0 +1,1038 @@
+- id: M1001
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1001
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1001
+  attack:
+    domain: mobile
+    mitigation_id: M1001
+    mitigation_name: Security Updates
+    object_type: mitigation
+    stix_id: course-of-action--bcecd036-f40e-4916-9f8e-fd0ccf0ece8d
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1001
+    source_category_name: Security Updates
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: Install security updates in response to discovered vulnerabilities.
+    description: 'Install security updates in response to discovered vulnerabilities.
+
+
+      Purchase devices with a vendor and/or mobile carrier commitment to provide security updates in a prompt manner for a set period of time.
+
+
+      Decommission devices that will no longer receive security updates.
+
+
+      Limit or block access to enterprise resources from devices that have not installed recent security updates.
+
+
+      On Android devices, access can be controlled based on each device''s security patch level. On iOS devices, access can be controlled based on the iOS version.'
+    addresses_techniques:
+    - technique_id: T1645
+      technique_name: Compromise Client Software Binary
+      description: 'Security updates frequently contain fixes for vulnerabilities that could be leveraged to modify protected operating system files. '
+    - technique_id: T1629.003
+      technique_name: Disable or Modify Tools
+      description: Security updates frequently contain patches to vulnerabilities that can be exploited for root access.
+    - technique_id: T1404
+      technique_name: Exploitation for Privilege Escalation
+      description: Security updates often contain patches for vulnerabilities.
+    - technique_id: T1634
+      technique_name: Credentials from Password Store
+      description: Apple regularly provides security updates for known OS vulnerabilities.
+    - technique_id: T1630.001
+      technique_name: Uninstall Malicious Application
+      description: Security updates typically provide patches for vulnerabilities that enable device rooting.
+    - technique_id: T1456
+      technique_name: Drive-By Compromise
+      description: Security updates frequently contain patches for known exploits.
+    - technique_id: T1664
+      technique_name: Exploitation for Initial Access
+      description: Security updates frequently contain patches for known software vulnerabilities.
+    - technique_id: T1458
+      technique_name: Replication Through Removable Media
+      description: Security updates often contain patches for vulnerabilities.
+    - technique_id: T1658
+      technique_name: Exploitation for Client Execution
+      description: 'Security updates frequently contain patches to vulnerabilities. '
+    - technique_id: T1398
+      technique_name: Boot or Logon Initialization Scripts
+      description: 'Security updates frequently contain fixes for vulnerabilities that could be leveraged to modify protected operating system files. '
+    - technique_id: T1577
+      technique_name: Compromise Application Executable
+      description: Security updates frequently contain patches to vulnerabilities.
+    - technique_id: T1474.003
+      technique_name: Compromise Software Supply Chain
+      description: Security updates may contain patches that inhibit system software compromises.
+    - technique_id: T1474
+      technique_name: Supply Chain Compromise
+      description: Security updates may contain patches for devices that were compromised at the supply chain level.
+    - technique_id: T1461
+      technique_name: Lockscreen Bypass
+      description: OS security updates typically contain exploit patches when disclosed.
+    - technique_id: T1634.001
+      technique_name: Keychain
+      description: 'Apple regularly provides security updates for known OS vulnerabilities. '
+    - technique_id: T1629
+      technique_name: Impair Defenses
+      description: Security updates often contain patches for vulnerabilities that could be exploited for root access. Root access is often a requirement to impairing defenses.
+    - technique_id: T1474.002
+      technique_name: Compromise Hardware Supply Chain
+      description: Security updates may contain patches to integrity checking mechanisms that can detect unauthorized hardware modifications.
+    - technique_id: T1630
+      technique_name: Indicator Removal on Host
+      description: Security updates typically provide patches for vulnerabilities that could be abused by malicious applications.
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1002
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1002
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1002
+  attack:
+    domain: mobile
+    mitigation_id: M1002
+    mitigation_name: Attestation
+    object_type: mitigation
+    stix_id: course-of-action--ff4821f6-5afb-481b-8c0f-26c28c0d666c
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1002
+    source_category_name: Attestation
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: Enable remote attestation capabilities when available (such as Android SafetyNet or Samsung Knox TIMA Attestation) and prohibit devices that fail the attestation from accessing enterprise resources.
+    description: Enable remote attestation capabilities when available (such as Android SafetyNet or Samsung Knox TIMA Attestation) and prohibit devices that fail the attestation from accessing enterprise resources.
+    addresses_techniques:
+    - technique_id: T1424
+      technique_name: Process Discovery
+      description: 'Attestation can typically detect rooted devices. For MDM-enrolled devices, action can be taken if a device fails an attestation check. '
+    - technique_id: T1645
+      technique_name: Compromise Client Software Binary
+      description: 'Device attestation could detect devices with unauthorized or unsafe modifications. '
+    - technique_id: T1404
+      technique_name: Exploitation for Privilege Escalation
+      description: Device attestation can often detect jailbroken or rooted devices.
+    - technique_id: T1634
+      technique_name: Credentials from Password Store
+      description: Device attestation can often detect jailbroken devices.
+    - technique_id: T1630.001
+      technique_name: Uninstall Malicious Application
+      description: Attestation can detect rooted devices. Mobile security software can then use this information and take appropriate mitigation action. Attestation can detect rooted devices.
+    - technique_id: T1617
+      technique_name: Hooking
+      description: Device attestation can often detect rooted devices.
+    - technique_id: T1623.001
+      technique_name: Unix Shell
+      description: Device attestation can often detect jailbroken or rooted devices.
+    - technique_id: T1398
+      technique_name: Boot or Logon Initialization Scripts
+      description: 'Device attestation could detect devices with unauthorized or unsafe modifications. '
+    - technique_id: T1623
+      technique_name: Command and Scripting Interpreter
+      description: Device attestation can often detect jailbroken or rooted devices.
+    - technique_id: T1634.001
+      technique_name: Keychain
+      description: 'Device attestation can often detect jailbroken devices. '
+    - technique_id: T1625
+      technique_name: Hijack Execution Flow
+      description: Device attestation could detect unauthorized operating system modifications.
+    - technique_id: T1630
+      technique_name: Indicator Removal on Host
+      description: 'Attestation can detect unauthorized modifications to devices. Mobile security software can then use this information and take appropriate mitigation action. '
+    - technique_id: T1625.001
+      technique_name: System Runtime API Hijacking
+      description: 'Device attestation could detect unauthorized operating system modifications. '
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1003
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1003
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1003
+  attack:
+    domain: mobile
+    mitigation_id: M1003
+    mitigation_name: Lock Bootloader
+    object_type: mitigation
+    stix_id: course-of-action--8ccd428d-39da-4e8f-a55b-d48ea1d56e58
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1003
+    source_category_name: Lock Bootloader
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: On devices that provide the capability to unlock the bootloader (hence allowing any operating system code to be flashed onto the device), perform periodic checks to ensure that the bootloader is locked.
+    description: On devices that provide the capability to unlock the bootloader (hence allowing any operating system code to be flashed onto the device), perform periodic checks to ensure that the bootloader is locked.
+    addresses_techniques:
+    - technique_id: T1645
+      technique_name: Compromise Client Software Binary
+      description: 'A locked bootloader could prevent unauthorized modifications of protected operating system files. '
+    - technique_id: T1458
+      technique_name: Replication Through Removable Media
+      description: Users should ensure bootloaders are locked to prevent arbitrary operating system code from being flashed onto the device.
+    - technique_id: T1398
+      technique_name: Boot or Logon Initialization Scripts
+      description: 'A locked bootloader could prevent unauthorized modifications to protected operating system files. '
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1004
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1004
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1004
+  attack:
+    domain: mobile
+    mitigation_id: M1004
+    mitigation_name: System Partition Integrity
+    object_type: mitigation
+    stix_id: course-of-action--7b1cf46f-784b-405a-a8dd-4624c19d8321
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1004
+    source_category_name: System Partition Integrity
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: Ensure that Android devices being used include and enable the Verified Boot capability, which cryptographically ensures the integrity of the system partition.
+    description: Ensure that Android devices being used include and enable the Verified Boot capability, which cryptographically ensures the integrity of the system partition.
+    addresses_techniques:
+    - technique_id: T1645
+      technique_name: Compromise Client Software Binary
+      description: 'Android includes system partition integrity mechanisms that could detect unauthorized modifications. '
+    - technique_id: T1629.003
+      technique_name: Disable or Modify Tools
+      description: System partition integrity mechanisms, such as Verified Boot, can detect the unauthorized modification of system files.
+    - technique_id: T1398
+      technique_name: Boot or Logon Initialization Scripts
+      description: 'Android and iOS include system partition integrity mechanisms that could detect unauthorized modifications. '
+    - technique_id: T1474.003
+      technique_name: Compromise Software Supply Chain
+      description: Ensure Verified Boot is enabled on devices with that capability.
+    - technique_id: T1625
+      technique_name: Hijack Execution Flow
+      description: 'Android Verified Boot can detect unauthorized modifications made to the system partition, which could lead to execution flow hijacking.(Citation: Android-VerifiedBoot) '
+    - technique_id: T1629
+      technique_name: Impair Defenses
+      description: System partition integrity mechanisms, such as Verified Boot, can detect the unauthorized modification of system files.
+    - technique_id: T1625.001
+      technique_name: System Runtime API Hijacking
+      description: 'Android Verified Boot can detect unauthorized modifications made to the system partition, which could lead to execution flow hijacking.(Citation: Android-VerifiedBoot) '
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1006
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1006
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1006
+  attack:
+    domain: mobile
+    mitigation_id: M1006
+    mitigation_name: Use Recent OS Version
+    object_type: mitigation
+    stix_id: course-of-action--0beabf44-e8d8-4ae4-9122-ef56369a2564
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1006
+    source_category_name: Use Recent OS Version
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: New mobile operating system versions bring not only patches against discovered vulnerabilities but also often bring security architecture improvements that provide resilience against potential vulnerabilities or weaknesses that have not yet been discovered.
+    description: New mobile operating system versions bring not only patches against discovered vulnerabilities but also often bring security architecture improvements that provide resilience against potential vulnerabilities or weaknesses that have not yet been discovered. They may also bring improvements that block use of observed adversary techniques.
+    addresses_techniques:
+    - technique_id: T1424
+      technique_name: Process Discovery
+      description: 'Android 7 and later iOS versions introduced changes that prevent applications from performing Process Discovery without elevated privileges.  '
+    - technique_id: T1628.001
+      technique_name: Suppress Application Icon
+      description: 'Android 10 introduced changes to prevent malicious applications from fully suppressing their icon in the launcher.(Citation: Android 10 Limitations to Hiding App Icons)(Citation: LauncherApps getActivityList)'
+    - technique_id: T1635.001
+      technique_name: URI Hijacking
+      description: 'iOS 11 introduced a first-come-first-served principle for URIs, allowing only the prior installed app to be launched via the URI.(Citation: Trend Micro iOS URL Hijacking) Android 6 introduced App Links.'
+    - technique_id: T1417
+      technique_name: Input Capture
+      description: 'The `HIDE_OVERLAY_WINDOWS` permission was introduced in Android 12 allowing apps to hide overlay windows of type `TYPE_APPLICATION_OVERLAY` drawn by other apps with the `SYSTEM_ALERT_WINDOW` permission, preventing other applications from creating overlay windows on top of the current application.(Citation: Android 12 Features)'
+    - technique_id: T1632
+      technique_name: Subvert Trust Controls
+      description: 'Mobile OSes have implemented measures to make it more difficult to trick users into installing untrusted certificates and configurations. iOS 10.3 and higher add an additional step for users to install new trusted CA certificates and configuration profiles. On Android, apps that target compatibility with Android 7 and higher (API Level 24) default to only trusting CA certificates that are bundled with the operating system, not CA certificates that are added by the user or administrator, hence decreasing their susceptibility to successful adversary-in-the-middle attack.(Citation: Symantec-iOSProfile2)(Citation: Android-TrustedCA)'
+    - technique_id: T1641.001
+      technique_name: Transmitted Data Manipulation
+      description: 'Android 10 prevents applications from accessing clipboard data unless the application is on the foreground or is set as the device’s default input method editor (IME).(Citation: Android 10 Privacy Changes)'
+    - technique_id: T1638
+      technique_name: Adversary-in-the-Middle
+      description: 'Recent OS versions have made it more difficult for applications to register as VPN providers. '
+    - technique_id: T1418.001
+      technique_name: Security Software Discovery
+      description: 'Android 11 introduced privacy enhancements to package visibility, filtering results that are returned from the package manager. iOS 12 removed the private API that could previously be used to list installed applications on non-app store applications.(Citation: Android Package Visibility)'
+    - technique_id: T1430
+      technique_name: Location Tracking
+      description: 'On Android 11 and up, users are not prompted with the option to select “Allow all the time” and must navigate to the settings page to manually select this option. On iOS 14 and up, users can select whether to provide Precise Location for each installed application. '
+    - technique_id: T1417.002
+      technique_name: GUI Input Capture
+      description: 'The `HIDE_OVERLAY_WINDOWS` permission was introduced in Android 12 allowing apps to hide overlay windows of type `TYPE_APPLICATION_OVERLAY` drawn by other apps with the `SYSTEM_ALERT_WINDOW` permission, preventing other applications from creating overlay windows on top of the current application.(Citation: Android 12 Features)'
+    - technique_id: T1629.001
+      technique_name: Prevent Application Removal
+      description: Recent versions of Android modified how device administrator applications are uninstalled, making it easier for the user to remove them.
+    - technique_id: T1636
+      technique_name: Protected User Data
+      description: 'OS feature updates often enhance security and privacy around permissions. '
+    - technique_id: T1632.001
+      technique_name: Code Signing Policy Modification
+      description: 'Mobile OSes have implemented measures to make it more difficult to trick users into installing untrusted certificates and configurations. iOS 10.3 and higher add an additional step for users to install new trusted CA certificates and configuration profiles. On Android, apps that target compatibility with Android 7 and higher (API Level 24) default to only trusting CA certificates that are bundled with the operating system, not CA certificates that are added by the user or administrator, hence decreasing their susceptibility to successful adversary-in-the-middle attack.(Citation: Symantec-iOSProfile2)(Citation: Android-TrustedCA)'
+    - technique_id: T1626.001
+      technique_name: Device Administrator Permissions
+      description: 'Changes were introduced in Android 7 to make abuse of device administrator permissions more difficult.(Citation: GoogleIO2016)'
+    - technique_id: T1458
+      technique_name: Replication Through Removable Media
+      description: 'iOS 11.4.1 and higher introduce USB Restricted Mode, which disables data access through the device''s charging port under certain conditions (making the port only usable for power), likely preventing this technique from working.(Citation: Elcomsoft-iOSRestricted)'
+    - technique_id: T1409
+      technique_name: Stored Application Data
+      description: 'Android 9 introduced a new security policy that prevents applications from reading or writing data to other applications’ internal storage directories, regardless of permissions. '
+    - technique_id: T1407
+      technique_name: Download New Code at Runtime
+      description: 'Applications that target Android API level 29 or higher cannot execute native code stored in the application''s internal data storage directory, limiting the ability of applications to download and execute native code at runtime. (Citation: Android 10 Execute)'
+    - technique_id: T1627
+      technique_name: Execution Guardrails
+      description: New OS releases frequently contain additional limitations or controls around device location access.
+    - technique_id: T1635
+      technique_name: Steal Application Access Token
+      description: 'iOS 11 introduced a first-come-first-served principle for URIs, allowing only the prior installed app to be launched via the URI.(Citation: Trend Micro iOS URL Hijacking) Android 6 introduced App Links.'
+    - technique_id: T1577
+      technique_name: Compromise Application Executable
+      description: Many vulnerabilities related to injecting code into existing applications have been patched in previous Android releases.
+    - technique_id: T1512
+      technique_name: Video Capture
+      description: 'Android 9 and above restricts access to the mic, camera, and other device sensors from applications running in the background. iOS 14 and Android 12 introduced a visual indicator on the status bar (green dot) when an application is accessing the device’s camera.(Citation: Android Capture Sensor 2019)'
+    - technique_id: T1661
+      technique_name: Application Versioning
+      description: 'Android 11 and above implement application hibernation, which can hibernate an application that has not been used for a few months and can reset the application’s permission requests.(Citation: app_hibernation)'
+    - technique_id: T1641
+      technique_name: Data Manipulation
+      description: Recent OS versions have limited access to certain APIs unless certain conditions are met, making [Data Manipulation](https://attack.mitre.org/techniques/T1641) more difficult
+    - technique_id: T1624.001
+      technique_name: Broadcast Receivers
+      description: 'Android 8 introduced additional limitations on the implicit intents that an application can register for.(Citation: Android Changes to System Broadcasts)'
+    - technique_id: T1422
+      technique_name: System Network Configuration Discovery
+      description: 'Android 10 introduced changes that prevent normal applications from accessing sensitive device identifiers.(Citation: TelephonyManager) '
+    - technique_id: T1420
+      technique_name: File and Directory Discovery
+      description: Security architecture improvements in each new version of Android and iOS make it more difficult to escalate privileges. Additionally, newer versions of Android have strengthened the sandboxing applied to applications, restricting their ability to enumerate file system contents.
+    - technique_id: T1636.005
+      technique_name: Accounts
+      description: 'OS feature updates often enhance security and privacy around permissions. '
+    - technique_id: T1642
+      technique_name: Endpoint Denial of Service
+      description: Android 7 changed how the Device Administrator password APIs function.
+    - technique_id: T1629.002
+      technique_name: Device Lockout
+      description: Recent versions of Android modified how device administrator applications are uninstalled, making it easier for the user to remove them. Android 7 introduced updates that revoke standard device administrators’ ability to reset the device’s passcode.
+    - technique_id: T1429
+      technique_name: Audio Capture
+      description: 'Android 9 and above restricts access to microphone, camera, and other sensors from background applications.(Citation: Android Capture Sensor 2019) '
+    - technique_id: T1627.001
+      technique_name: Geofencing
+      description: New OS releases frequently contain additional limitations or controls around device location access.
+    - technique_id: T1418
+      technique_name: Software Discovery
+      description: 'Android 11 introduced privacy enhancements to package visibility, filtering results that are returned from the package manager. iOS 12 removed the private API that could previously be used to list installed applications on non-app store applications.(Citation: Android Package Visibility)'
+    - technique_id: T1624
+      technique_name: Event Triggered Execution
+      description: 'Android 8 introduced additional limitations on the implicit intents that an application can register for.(Citation: Android Changes to System Broadcasts) '
+    - technique_id: T1414
+      technique_name: Clipboard Data
+      description: 'Android 10 introduced changes to prevent applications from accessing clipboard data if they are not in the foreground or set as the device’s default IME.(Citation: Android 10 Privacy Changes) '
+    - technique_id: T1422.002
+      technique_name: Wi-Fi Discovery
+      description: 'Android 10 introduced changes that prevent normal applications from accessing sensitive device identifiers.(Citation: TelephonyManager) '
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1009
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1009
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1009
+  attack:
+    domain: mobile
+    mitigation_id: M1009
+    mitigation_name: Encrypt Network Traffic
+    object_type: mitigation
+    stix_id: course-of-action--8220b57e-c400-4525-bf69-f8edc6b389a8
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1009
+    source_category_name: Encrypt Network Traffic
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: Application developers should encrypt all of their application network traffic using the Transport Layer Security (TLS) protocol to ensure protection of sensitive data and deter network-based attacks.
+    description: 'Application developers should encrypt all of their application network traffic using the Transport Layer Security (TLS) protocol to ensure protection of sensitive data and deter network-based attacks. If desired, application developers could perform message-based encryption of data before passing it for TLS encryption.
+
+
+      iOS''s App Transport Security feature can be used to help ensure that all application network traffic is appropriately protected. Apple intends to mandate use of App Transport Security  (Citation: TechCrunch-ATS) for all apps in the Apple App Store unless appropriate justification is given.
+
+
+      Android''s Network Security Configuration feature similarly can be used by app developers to help ensure that all of their application network traffic is appropriately protected  (Citation: Android-NetworkSecurityConfig).
+
+
+      Use of Virtual Private Network (VPN) tunnels, e.g. using the IPsec protocol, can help mitigate some types of network attacks as well.'
+    addresses_techniques:
+    - technique_id: T1638
+      technique_name: Adversary-in-the-Middle
+      description: 'Applications that properly encrypt network traffic may evade some forms of AiTM behavior. '
+    - technique_id: T1422.001
+      technique_name: Internet Connection Discovery
+      description: 'Ensure that traffic is encrypted to reduce adversaries’ ability to intercept, decrypt and manipulate traffic. '
+    references:
+    - source_name: TechCrunch-ATS
+      url: https://techcrunch.com/2016/06/14/apple-will-require-https-connections-for-ios-apps-by-the-end-of-2016/
+      description: Kate Conger. (2016, June 14). Apple will require HTTPS connections for iOS apps by the end of 2016. Retrieved December 19, 2016.
+    - source_name: Android-NetworkSecurityConfig
+      url: https://developer.android.com/training/articles/security-config.html
+      description: Google. (n.d.). Network Security Configuration. Retrieved December 19, 2016.
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1010
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1010
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1010
+  attack:
+    domain: mobile
+    mitigation_id: M1010
+    mitigation_name: Deploy Compromised Device Detection Method
+    object_type: mitigation
+    stix_id: course-of-action--cf2cccb1-cab8-431a-8ecf-f7874d05f433
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1010
+    source_category_name: Deploy Compromised Device Detection Method
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: A variety of methods exist that can be used to enable enterprises to identify compromised (e.g.
+    description: A variety of methods exist that can be used to enable enterprises to identify compromised (e.g. rooted/jailbroken) devices, whether using security mechanisms built directly into the device, third-party mobile security applications, enterprise mobility management (EMM)/mobile device management (MDM) capabilities, or other methods. Some methods may be trivial to evade while others may be more sophisticated.
+    addresses_techniques:
+    - technique_id: T1629.003
+      technique_name: Disable or Modify Tools
+      description: Mobile security software can typically detect if a device has been rooted or jailbroken and can inform the user, who can then take appropriate action.
+    - technique_id: T1404
+      technique_name: Exploitation for Privilege Escalation
+      description: Mobile security products can potentially detect jailbroken or rooted devices.
+    - technique_id: T1634
+      technique_name: Credentials from Password Store
+      description: 'Mobile security products can take appropriate action when jailbroken devices are detected, potentially limiting the adversary’s access to password stores. '
+    - technique_id: T1617
+      technique_name: Hooking
+      description: Mobile security products can often detect rooted devices.
+    - technique_id: T1623.001
+      technique_name: Unix Shell
+      description: 'Mobile security products can typically detect jailbroken or rooted devices. '
+    - technique_id: T1628.002
+      technique_name: User Evasion
+      description: Mobile security products that are part of the Samsung Knox for Mobile Threat Defense program could examine running applications while the device is idle, potentially detecting malicious applications that are running primarily when the device is not being used.
+    - technique_id: T1623
+      technique_name: Command and Scripting Interpreter
+      description: 'Mobile security products can typically detect jailbroken or rooted devices. '
+    - technique_id: T1634.001
+      technique_name: Keychain
+      description: Mobile security products can take appropriate action when jailbroken devices are detected, potentially limiting the adversary’s access to password stores.
+    - technique_id: T1629
+      technique_name: Impair Defenses
+      description: Mobile security software can typically detect if a device has been rooted or jailbroken and can inform the user, who can then take appropriate action.
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1011
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1011
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1011
+  attack:
+    domain: mobile
+    mitigation_id: M1011
+    mitigation_name: User Guidance
+    object_type: mitigation
+    stix_id: course-of-action--653492e3-27be-4a0e-b08c-938dd2b7e0e1
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1011
+    source_category_name: User Guidance
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: Describes any guidance or training given to users to set particular configuration settings or avoid specific potentially risky behaviors.
+    description: Describes any guidance or training given to users to set particular configuration settings or avoid specific potentially risky behaviors.
+    addresses_techniques:
+    - technique_id: T1541
+      technique_name: Foreground Persistence
+      description: If a user sees a persistent notification they do not recognize, they should uninstall the source application and look for other unwanted applications or anomalies.
+    - technique_id: T1628.001
+      technique_name: Suppress Application Icon
+      description: Users should be shown what a synthetic activity looks like so they can scrutinize them in the future.
+    - technique_id: T1630.002
+      technique_name: File Deletion
+      description: Users should be trained on what device administrator permission request prompts look like, and how to avoid granting permissions on phishing popups.
+    - technique_id: T1635.001
+      technique_name: URI Hijacking
+      description: Users should be instructed to not open links in applications they don’t recognize.
+    - technique_id: T1660
+      technique_name: Phishing
+      description: Users can be trained to identify social engineering techniques and phishing emails.
+    - technique_id: T1629.003
+      technique_name: Disable or Modify Tools
+      description: Users should be taught the dangers of rooting or jailbreaking their device.
+    - technique_id: T1417
+      technique_name: Input Capture
+      description: Users should be wary of granting applications dangerous or privacy-intrusive permissions, such as keyboard registration or accessibility service access.
+    - technique_id: T1632
+      technique_name: Subvert Trust Controls
+      description: 'Typically, insecure or malicious configuration settings are not installed without the user''s consent. Users should be advised not to install unexpected configuration settings (CA certificates, iOS Configuration Profiles, Mobile Device Management server provisioning). '
+    - technique_id: T1630.001
+      technique_name: Uninstall Malicious Application
+      description: Inform users that device rooting or granting unnecessary access to the accessibility service presents security risks that could be taken advantage of without their knowledge.
+    - technique_id: T1516
+      technique_name: Input Injection
+      description: Users should be warned against granting access to accessibility features, and to carefully scrutinize applications that request this dangerous permission.
+    - technique_id: T1418.001
+      technique_name: Security Software Discovery
+      description: iOS users should be instructed to not download applications from unofficial sources, as applications distributed via the Apple App Store cannot list installed applications on a device.
+    - technique_id: T1430
+      technique_name: Location Tracking
+      description: 'Users should be wary of granting applications dangerous or privacy-intrusive permissions, such as access to location information. Users should also protect their account credentials and enable multi-factor authentication options when available. '
+    - technique_id: T1643
+      technique_name: Generate Traffic from Victim
+      description: Users should be advised that applications generally do not require permission to send SMS messages.
+    - technique_id: T1629.001
+      technique_name: Prevent Application Removal
+      description: Users should be warned against granting access to accessibility features and device administration services, and to carefully scrutinize applications that request these dangerous permissions. Users should be taught how to boot into safe mode to uninstall malicious applications that may be interfering with the uninstallation process.
+    - technique_id: T1636
+      technique_name: Protected User Data
+      description: 'Users should be taught the danger behind granting unnecessary permissions to an application and should be advised to use extra scrutiny when an application requests them. '
+    - technique_id: T1632.001
+      technique_name: Code Signing Policy Modification
+      description: 'Typically, insecure or malicious configuration settings are not installed without the user''s consent. Users should be advised not to install unexpected configuration settings (CA certificates, iOS Configuration Profiles, Mobile Device Management server provisioning). '
+    - technique_id: T1626.001
+      technique_name: Device Administrator Permissions
+      description: Users should scrutinize every device administration permission request. If the request is not expected or the user does not recognize the application, the application should be uninstalled immediately.
+    - technique_id: T1513
+      technique_name: Screen Capture
+      description: 'Users should be advised not to grant consent for screen captures to occur unless expected. Users should avoid enabling USB debugging (Android Debug Bridge) unless explicitly required. '
+    - technique_id: T1458
+      technique_name: Replication Through Removable Media
+      description: Users should be advised not to use public charging stations or computers to charge their devices. Instead, users should be issued a charger acquired from a trustworthy source. Users should be advised not to click on device prompts to trust attached computers unless absolutely necessary.
+    - technique_id: T1658
+      technique_name: Exploitation for Client Execution
+      description: 'Users should be wary of iMessages from unknown senders. Additionally, users should be instructed not to open unrecognized links or other attachments in text messages.  '
+    - technique_id: T1517
+      technique_name: Access Notifications
+      description: 'Users should be wary of granting applications dangerous or privacy-intrusive permissions, such as access to notifications. '
+    - technique_id: T1417.001
+      technique_name: Keylogging
+      description: Users should be wary of granting applications dangerous or privacy-intrusive permissions, such as keyboard registration or accessibility service access.
+    - technique_id: T1430.001
+      technique_name: Remote Device Management Services
+      description: 'Users should protect their account credentials and enable multi-factor authentication options when available. '
+    - technique_id: T1644
+      technique_name: Out of Band Data
+      description: 'Users should be instructed to not grant applications unexpected or unnecessary permissions. '
+    - technique_id: T1627
+      technique_name: Execution Guardrails
+      description: Users should be advised to be extra scrutinous of applications that request location or sensitive phone information permissions, and to deny any permissions requests for applications they do not recognize.
+    - technique_id: T1635
+      technique_name: Steal Application Access Token
+      description: Users should be instructed to not open links in applications they don’t recognize.
+    - technique_id: T1453
+      technique_name: Abuse Accessibility Features
+      description: 'First, users should be wary of clicking on suspicious text messages, links and emails. Secondly, users should be wary of granting applications accessibility features. Users may check applications that have been granted accessibility features by going to Settings, then Accessibility. Finally, users should be wary of downloading applications; although applications may be on the Google Play Store, they may not be benign (see [Application Versioning](https://attack.mitre.org/techniques/T1661)). '
+    - technique_id: T1451
+      technique_name: SIM Card Swap
+      description: 'The user should become familiar with social engineering tactics that ask for Personally Identifiable Information (PII). Additionally, the user should include the use of hardware tokens, biometrics, and other non-SMS based authentication mechanisms where possible. Finally, the user should enable SIM swapping protections offered by the mobile carrier, such as setting up a PIN or password to authorize any changes to the account.  '
+    - technique_id: T1521.003
+      technique_name: SSL Pinning
+      description: Users should be advised to not trust or install self-signed certificates.
+    - technique_id: T1640
+      technique_name: Account Access Removal
+      description: Users should be taught that Device Administrator permissions are very dangerous, and very few applications need it.
+    - technique_id: T1636.005
+      technique_name: Accounts
+      description: 'Access to accounts is an uncommonly needed permission, so users should be instructed to use extra scrutiny when granting access to their accounts. '
+    - technique_id: T1642
+      technique_name: Endpoint Denial of Service
+      description: Users should be cautioned against granting administrative access to applications.
+    - technique_id: T1429
+      technique_name: Audio Capture
+      description: 'Users should be wary of granting applications dangerous or privacy-intrusive permissions, such as access to microphone or audio output. '
+    - technique_id: T1627.001
+      technique_name: Geofencing
+      description: Users should be advised to be extra scrutinous of applications that request location, and to deny any permissions requests for applications they do not recognize.
+    - technique_id: T1629
+      technique_name: Impair Defenses
+      description: Providing user guidance around commonly abused features, such as the modal that requests for administrator permissions, should aid in preventing impairing defenses.
+    - technique_id: T1418
+      technique_name: Software Discovery
+      description: iOS users should be instructed to not download applications from unofficial sources, as applications distributed via the Apple App Store cannot list installed applications on a device.
+    - technique_id: T1676
+      technique_name: Linked Devices
+      description: "For Android devices, users should be advised to enable Google Play Protect, which checks the device itself and the applications for malicious behavior. For iOS devices, users who are concerned about being targeted should consider enabling Lockdown Mode, which provides extreme protection of the device as well as data stored and transmitted. \nIn general, users should be advised against scanning QR codes and/or clicking on suspicious links or text messages, which may masquerade as device-linking instructions by Signal or WhatsApp.\n"
+    - technique_id: T1636.002
+      technique_name: Call Log
+      description: 'Call Log access an uncommonly needed permission, so users should be instructedto use extra scrutiny when granting access to their call logs. '
+    - technique_id: T1662
+      technique_name: Data Destruction
+      description: Users should be trained on what device administrator permission request prompts look like, and how to avoid granting permissions on phishing popups.
+    - technique_id: T1582
+      technique_name: SMS Control
+      description: 'Users should be encouraged to be very careful with what applications they grant SMS access to. Further, users should not change their default SMS handler to applications they do not recognize.(Citation: SMS KitKat)'
+    - technique_id: T1630
+      technique_name: Indicator Removal on Host
+      description: Inform users that device rooting or granting unnecessary access to the accessibility service presents security risks that could be taken advantage of without their knowledge.
+    - technique_id: T1616
+      technique_name: Call Control
+      description: Users should be encouraged to be very careful with what applications they grant phone call-based permissions to. Further, users should not change their default call handler to applications they do not recognize.
+    - technique_id: T1655.001
+      technique_name: Match Legitimate Name or Location
+      description: Users should be encouraged to only install apps from authorized app stores, which are less likely to contain malicious repackaged apps.
+    - technique_id: T1663
+      technique_name: Remote Access Software
+      description: Users should be encouraged to be very careful with granting dangerous permissions, such as device administrator or access to device accessibility.
+    - technique_id: T1655
+      technique_name: Masquerading
+      description: Users should be encouraged to only install apps from authorized app stores, which are less likely to contain malicious repackaged apps.
+    - technique_id: T1636.004
+      technique_name: SMS Messages
+      description: 'Access to SMS messages is an uncommonly needed permission, so users should be instructed to use extra scrutiny when granting access to their SMS messages. '
+    - technique_id: T1636.001
+      technique_name: Calendar Entries
+      description: 'Calendar access is an uncommonly needed permission, so users should be instructed to use extra scrutiny when granting access to their device calendar. '
+    - technique_id: T1670
+      technique_name: Virtualization Solution
+      description: 'Users should be encouraged to only install apps from authorized app stores, which are less likely to contain malicious applications.  '
+    - technique_id: T1636.003
+      technique_name: Contact List
+      description: 'Contact list access is an uncommonly needed permission, so users should be instructed to use extra scrutiny when granting access to their contact list. '
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1012
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1012
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1012
+  attack:
+    domain: mobile
+    mitigation_id: M1012
+    mitigation_name: Enterprise Policy
+    object_type: mitigation
+    stix_id: course-of-action--649f7268-4c12-483b-ac84-4b7bca9fe2ee
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1012
+    source_category_name: Enterprise Policy
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: An enterprise mobility management (EMM), also known as mobile device management (MDM), system can be used to provision policies to mobile devices to control aspects of their allowed behavior.
+    description: An enterprise mobility management (EMM), also known as mobile device management (MDM), system can be used to provision policies to mobile devices to control aspects of their allowed behavior.
+    addresses_techniques:
+    - technique_id: T1417
+      technique_name: Input Capture
+      description: 'When using Samsung Knox, third-party keyboards must be explicitly added to an allow list in order to be available to the end-user.(Citation: Samsung Keyboards) An EMM/MDM can use the Android `DevicePolicyManager.setPermittedAccessibilityServices` method to set an explicit list of applications that are allowed to use Android''s accessibility features. '
+    - technique_id: T1632
+      technique_name: Subvert Trust Controls
+      description: 'On iOS, the `allowEnterpriseAppTrust` and `allowEnterpriseAppTrustModification` configuration profile restrictions can be used to prevent users from installing apps signed using enterprise distribution keys. '
+    - technique_id: T1516
+      technique_name: Input Injection
+      description: An EMM/MDM can use the Android `DevicePolicyManager.setPermittedAccessibilityServices` method to set an explicit list of applications that are allowed to use Android's accessibility features.
+    - technique_id: T1430
+      technique_name: Location Tracking
+      description: 'If devices are enrolled using Apple User Enrollment or using a profile owner enrollment mode for Android, device controls prevent the enterprise from accessing the device’s physical location. This is typically used for a Bring Your Own Device (BYOD) deployment. '
+    - technique_id: T1417.002
+      technique_name: GUI Input Capture
+      description: An EMM/MDM can use the Android `DevicePolicyManager.setPermittedAccessibilityServices` method to set an explicit list of applications that are allowed to use Android's accessibility features.
+    - technique_id: T1428
+      technique_name: Exploitation of Remote Services
+      description: Configuration of per-app VPN policies instead of device-wide VPN can restrict access to internal enterprise resource access via VPN to only enterprise-approved applications
+    - technique_id: T1629.001
+      technique_name: Prevent Application Removal
+      description: An EMM/MDM can use the Android `DevicePolicyManager.setPermittedAccessibilityServices` method to set an explicit list of applications that are allowed to use Android's accessibility features.
+    - technique_id: T1632.001
+      technique_name: Code Signing Policy Modification
+      description: 'On iOS, the `allowEnterpriseAppTrust` and `allowEnterpriseAppTrustModification` configuration profile restrictions can be used to prevent users from installing apps signed using enterprise distribution keys. '
+    - technique_id: T1513
+      technique_name: Screen Capture
+      description: 'Enterprise policies should block access to the Android Debug Bridge (ADB) by preventing users from enabling USB debugging on Android devices unless specifically needed (e.g., if the device is used for application development). An EMM/MDM can use the Android `DevicePolicyManager.setPermittedAccessibilityServices` method to set an explicit list of applications that are allowed to use Android''s accessibility features. '
+    - technique_id: T1458
+      technique_name: Replication Through Removable Media
+      description: Enterprise policies should prevent enabling USB debugging on Android devices unless specifically needed (e.g., if the device is used for application development).
+    - technique_id: T1517
+      technique_name: Access Notifications
+      description: 'On Android devices with a work profile, the `DevicePolicyManager.setPermittedCrossProfileNotificationListeners` method can be used to manage the list of applications running within the personal profile that can access notifications generated within the work profile. This policy would not affect notifications generated by the rest of the device. The `DevicePolicyManager.setApplicationHidden` method can be used to disable notification access for unwanted applications, but this method would also block that entire application from running.(Citation: Android Notification Listeners) '
+    - technique_id: T1417.001
+      technique_name: Keylogging
+      description: 'When using Samsung Knox, third-party keyboards must be explicitly added to an allow list in order to be available to the end-user.(Citation: Samsung Keyboards)'
+    - technique_id: T1430.001
+      technique_name: Remote Device Management Services
+      description: 'If devices are enrolled using Apple User Enrollment or using a profile owner enrollment mode for Android, device controls prevent the enterprise from accessing the device’s physical location. This is typically used for a Bring Your Own Device (BYOD) deployment. '
+    - technique_id: T1451
+      technique_name: SIM Card Swap
+      description: 'Enterprises should monitor for SIM card changes on the Enterprise Mobility Management (EMM) or the Mobile Device Management (MDM).  '
+    - technique_id: T1661
+      technique_name: Application Versioning
+      description: 'Enterprises can provision policies to mobile devices for application allow-listing, ensuring only approved applications are installed onto mobile devices.  '
+    - technique_id: T1521.003
+      technique_name: SSL Pinning
+      description: 'Certain enterprise policies can be applied to prevent users from adding certificates to the device and to prevent applications from being able to install their own certificates. '
+    - technique_id: T1461
+      technique_name: Lockscreen Bypass
+      description: 'Enterprises can provision policies to mobile devices that require a minimum complexity (length, character requirements, etc.) for the device passcode, and cause the device to wipe all data if an incorrect passcode is entered too many times. Both policies would mitigate brute-force, guessing, or shoulder surfing of the device passcode. Enterprises can also provision policies to disable biometric authentication, however, biometric authentication can help make using a longer, more complex passcode more practical because it does not need to be entered as frequently. '
+    - technique_id: T1629
+      technique_name: Impair Defenses
+      description: An EMM/MDM can use the Android `DevicePolicyManager.setPermittedAccessibilityServices` method to set an explicit list of applications that are allowed to use Android's accessibility features.
+    - technique_id: T1663
+      technique_name: Remote Access Software
+      description: 'When devices are enrolled in an EMM/MDM using device owner (iOS) or fully managed (Android) mode, the EMM/MDM can collect a list of installed applications on the device. An administrator can then act on, for example blocking, specific remote access applications from being installed on managed devices. '
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1013
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1013
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1013
+  attack:
+    domain: mobile
+    mitigation_id: M1013
+    mitigation_name: Application Developer Guidance
+    object_type: mitigation
+    stix_id: course-of-action--25dc1ce8-eb55-4333-ae30-a7cb4f5894a1
+    version: '1.2'
+  taxonomy:
+    source_category_id: M1013
+    source_category_name: Application Developer Guidance
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: Application Developer Guidance focuses on providing developers with the knowledge, tools, and best practices needed to write secure code, reduce vulnerabilities, and implement secure design principles.
+    description: "Application Developer Guidance focuses on providing developers with the knowledge, tools, and best practices needed to write secure code, reduce vulnerabilities, and implement secure design principles. By integrating security throughout the software development lifecycle (SDLC), this mitigation aims to prevent the introduction of exploitable weaknesses in applications, systems, and APIs. This mitigation can be implemented through the following measures:\n \nPreventing SQL Injection (Secure Coding Practice):\n\n- Implementation: Train developers to use parameterized queries or prepared statements instead of directly embedding user input into SQL queries.\n- Use Case: A web application accepts user input to search a database. By sanitizing and validating user inputs, developers can prevent attackers from injecting malicious SQL commands.\n\nCross-Site Scripting (XSS) Mitigation:\n\n- Implementation: Require developers to implement output encoding for all user-generated content displayed on a web page.\n- Use Case: An e-commerce site allows users to leave product reviews. Properly encoding and escaping user inputs prevents malicious scripts from being executed in other users’ browsers.\n\nSecure API Design:\n\n- Implementation: Train developers to authenticate all API endpoints and avoid exposing sensitive information in API responses.\n- Use Case: A mobile banking application uses APIs for account management. By enforcing token-based authentication for every API call, developers reduce the risk of unauthorized access.\n\nStatic Code Analysis in the Build Pipeline:\n\n- Implementation: Incorporate tools into CI/CD pipelines to automatically scan for vulnerabilities during the build process.\n- Use Case: A fintech company integrates static analysis tools to detect hardcoded credentials in their source code before deployment.\n\nThreat Modeling in the Design Phase:\n\n- Implementation: Use frameworks like STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) to assess threats during application design.\n- Use Case: Before launching a customer portal, a SaaS company identifies potential abuse cases, such as session hijacking, and designs mitigations like secure session management.\n\n**Tools for Implementation**:\n\n- Static Code Analysis Tools: Use tools that can scan for known vulnerabilities in source code.\n- Dynamic Application Security Testing (DAST): Use tools like Burp Suite or OWASP ZAP to simulate runtime attacks and identify vulnerabilities.\n- Secure Frameworks: Recommend secure-by-default frameworks (e.g., Django for Python, Spring Security for Java) that enforce security best practices."
+    addresses_techniques:
+    - technique_id: T1635.001
+      technique_name: URI Hijacking
+      description: 'Developers should use Android App Links(Citation: Android App Links) and iOS Universal Links(Citation: iOS Universal Links) to provide a secure binding between URIs and applications, preventing malicious applications from intercepting redirections. Additionally, for OAuth use cases, PKCE(Citation: IETF-PKCE) should be used to prevent use of stolen authorization codes. '
+    - technique_id: T1513
+      technique_name: Screen Capture
+      description: 'Application developers can apply the `FLAG_SECURE` property to sensitive screens within their apps to make it more difficult for the screen contents to be captured.(Citation: Nightwatch screencap April 2016) '
+    - technique_id: T1517
+      technique_name: Access Notifications
+      description: Application developers could be encouraged to avoid placing sensitive data in notification text.
+    - technique_id: T1635
+      technique_name: Steal Application Access Token
+      description: 'Developers should use Android App Links(Citation: Android App Links) and iOS Universal Links(Citation: iOS Universal Links) to provide a secure binding between URIs and applications, preventing malicious applications from intercepting redirections. Additionally, for OAuth use cases, PKCE(Citation: IETF-PKCE) should be used to prevent use of stolen authorization codes. '
+    - technique_id: T1474
+      technique_name: Supply Chain Compromise
+      description: Application developers should be cautious when selecting third-party libraries to integrate into their application.
+    - technique_id: T1626
+      technique_name: Abuse Elevation Control Mechanism
+      description: 'Applications very rarely require administrator permission. Developers should be cautioned against using this higher degree of access to avoid being flagged as a potentially malicious application. '
+    - technique_id: T1474.001
+      technique_name: Compromise Software Dependencies and Development Tools
+      description: Application developers should be cautious when selecting third-party libraries to integrate into their application.
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1014
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1014
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1014
+  attack:
+    domain: mobile
+    mitigation_id: M1014
+    mitigation_name: Interconnection Filtering
+    object_type: mitigation
+    stix_id: course-of-action--e829ee51-1caf-4665-ba15-7f8979634124
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1014
+    source_category_name: Interconnection Filtering
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: 'In order to mitigate Signaling System 7 (SS7) exploitation, the Communications, Security, Reliability, and Interoperability Council (CSRIC) describes filtering interconnections between network operators to block inappropriate requests (Citation: CSRIC5-WG10-FinalReport).'
+    description: 'In order to mitigate Signaling System 7 (SS7) exploitation, the Communications, Security, Reliability, and Interoperability Council (CSRIC) describes filtering interconnections between network operators to block inappropriate requests (Citation: CSRIC5-WG10-FinalReport).'
+    addresses_techniques:
+    - technique_id: T1430.002
+      technique_name: Impersonate SS7 Nodes
+      description: 'Filtering requests by checking request origin information may provide some defense against spurious operators.(Citation: CSRIC-WG1-FinalReport) '
+    - technique_id: T1430
+      technique_name: Location Tracking
+      description: 'Filtering requests by checking request origin information may provide some defense against spurious operators.(Citation: CSRIC5-WG10-FinalReport) '
+    references:
+    - source_name: CSRIC5-WG10-FinalReport
+      url: https://web.archive.org/web/20200330012714/https://www.fcc.gov/files/csric5-wg10-finalreport031517pdf
+      description: Communications Security, Reliability, Interoperability Council (CSRIC). (2017, March). Working Group 10 Legacy Systems Risk Reductions Final Report. Retrieved May 24, 2017.
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1058
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1058
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1058
+  attack:
+    domain: mobile
+    mitigation_id: M1058
+    mitigation_name: Antivirus/Antimalware
+    object_type: mitigation
+    stix_id: course-of-action--78671282-26aa-486c-a7a5-5921e1616b58
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1058
+    source_category_name: Antivirus/Antimalware
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: Mobile security products, such as Mobile Threat Defense (MTD), offer various device-based mitigations against certain behaviors.
+    description: Mobile security products, such as Mobile Threat Defense (MTD), offer various device-based mitigations against certain behaviors.
+    addresses_techniques:
+    - technique_id: T1660
+      technique_name: Phishing
+      description: Some mobile security products offer a loopback VPN used for inspecting traffic. This could proactively block traffic to websites that are known for phishing or appear to be conducting a phishing attack.
+    - technique_id: T1664
+      technique_name: Exploitation for Initial Access
+      description: 'Mobile security products can potentially detect if a device is vulnerable to a known exploit and can alert the user to update their device. '
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: M1059
+  source:
+    document_id: MITRE-ATTACK-MOBILE
+    document_title: MITRE ATT&CK for Mobile
+    publisher: MITRE
+    url: https://attack.mitre.org/mitigations/M1059
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: mitigations/M1059
+  attack:
+    domain: mobile
+    mitigation_id: M1059
+    mitigation_name: Do Not Mitigate
+    object_type: mitigation
+    stix_id: course-of-action--76a32151-5233-465f-a607-7e576c62c932
+    version: '1.0'
+  taxonomy:
+    source_category_id: M1059
+    source_category_name: Do Not Mitigate
+    normalized_category: ''
+    normalized_domain:
+    - mobile-attack
+    - mitigation
+    related_frameworks: []
+  source_derived:
+    summary: This category is to associate techniques that mitigation might increase risk of compromise and therefore mitigation is not recommended.
+    description: This category is to associate techniques that mitigation might increase risk of compromise and therefore mitigation is not recommended.
+    addresses_techniques:
+    - technique_id: T1628.003
+      technique_name: Conceal Multimedia Files
+      description: '[Conceal Multimedia Files](https://attack.mitre.org/techniques/T1628/003) likely should not be mitigated with preventative controls because the `.nomedia` file may be used legitimately.  '
+    references: []
+  analyst_enrichment:
+    mapped_d3fend: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''

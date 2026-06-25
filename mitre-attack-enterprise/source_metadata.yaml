@@ -1,0 +1,28 @@
+document_id: MITRE-ATTACK-ENTERPRISE
+document_title: MITRE ATT&CK for Enterprise
+publisher: MITRE
+url: https://attack.mitre.org/
+version: '19.1'
+domain: enterprise
+publication_date: null
+license: MITRE ATT&CK Terms of Use
+license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+canonical_repository: https://github.com/mitre-attack/attack-stix-data
+retrieval_url: https://github.com/mitre-attack/attack-stix-data/blob/master/enterprise-attack/enterprise-attack.json
+retrieval_timestamp_utc: '2026-06-25T17:03:46.759286+00:00'
+retrieval_sha256: bdf1ce86a4e604214c5076d37ae4dcb322678afc528df8492e6fdc1b554f5da3
+retrieval_size_bytes: 53277393
+source_format: stix-2.1-json
+counts:
+  tactics: 15
+  techniques_total: 697
+  sub_techniques: 475
+  parent_techniques: 222
+  mitigations: 44
+  detections: 803
+  groups: 174
+  software: 821
+  campaigns: 56
+  references: 4175
+  excluded_deprecated_or_revoked: 403
+extraction_notes: Converted from the official MITRE ATT&CK STIX 2.1 bundle. Deprecated and revoked objects are EXCLUDED so counts match the current published matrix. Detection is represented via x-mitre-detection-strategy and/or x-mitre-data-component objects carrying the STIX 'detects' relationship.

@@ -1,0 +1,1156 @@
+- id: G0032
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0032
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0032
+  attack:
+    domain: ics
+    group_id: G0032
+    group_name: Lazarus Group
+    aliases:
+    - Lazarus Group
+    - Labyrinth Chollima
+    - HIDDEN COBRA
+    - Guardians of Peace
+    - ZINC
+    - NICKEL ACADEMY
+    - Diamond Sleet
+    object_type: group
+    stix_id: intrusion-set--c93fccb1-e8e8-42cf-ae33-2ad1d183913a
+  source_derived:
+    summary: '[Lazarus Group](https://attack.mitre.org/groups/G0032) is a North Korean state-sponsored cyber threat group attributed to the Reconnaissance General Bureau (RGB).'
+    description: '[Lazarus Group](https://attack.mitre.org/groups/G0032) is a North Korean state-sponsored cyber threat group attributed to the Reconnaissance General Bureau (RGB). (Citation: US-CERT HIDDEN COBRA June 2017) (Citation: Treasury North Korean Cyber Groups September 2019) [Lazarus Group](https://attack.mitre.org/groups/G0032) has been active since at least 2009 and is reportedly responsible for the November 2014 destructive wiper attack on Sony Pictures Entertainment, identified by Novetta as part of Operation Blockbuster. Malware used by [Lazarus Group](https://attack.mitre.org/groups/G0032) correlates to other reported campaigns, including Operation Flame, Operation 1Mission, Operation Troy, DarkSeoul, and Ten Days of Rain.(Citation: Novetta Blockbuster)
+
+
+      North Korea’s cyber operations have shown a consistent pattern of adaptation, forming and reorganizing units as national priorities shift. These units frequently share personnel, infrastructure, malware, and tradecraft, making it difficult to attribute specific operations with high confidence. Public reporting often uses “Lazarus Group” as an umbrella term for multiple North Korean cyber operators conducting espionage, destructive attacks, and financially motivated campaigns.(Citation: Mandiant DPRK Laz Org Breakdown 2022)(Citation: Mandiant DPRK Groups 2023)(Citation: JPCert Blog Laz Subgroups 2025)
+
+
+      '
+    uses:
+    - target_id: S0366
+      target_name: WannaCry
+      target_type: malware
+      description: '(Citation: FireEye APT38 Oct 2018)(Citation: LogRhythm WannaCry)(Citation: FireEye WannaCry 2017)(Citation: SecureWorks WannaCry Analysis)'
+    references:
+    - source_name: Labyrinth Chollima
+      url: ''
+      description: '(Citation: CrowdStrike Labyrinth Chollima Feb 2022)'
+    - source_name: Diamond Sleet
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: ZINC
+      url: ''
+      description: '(Citation: Microsoft ZINC disruption Dec 2017)'
+    - source_name: Lazarus Group
+      url: ''
+      description: '(Citation: Novetta Blockbuster)'
+    - source_name: NICKEL ACADEMY
+      url: ''
+      description: '(Citation: Secureworks NICKEL ACADEMY Dec 2017)'
+    - source_name: Guardians of Peace
+      url: ''
+      description: '(Citation: US-CERT HIDDEN COBRA June 2017)'
+    - source_name: CrowdStrike Labyrinth Chollima Feb 2022
+      url: https://web.archive.org/web/20210723190317/https://adversary.crowdstrike.com/en-US/adversary/labyrinth-chollima/
+      description: CrowdStrike. (2022, February 1). CrowdStrike Adversary Labyrinth Chollima. Retrieved February 1, 2022.
+    - source_name: Mandiant DPRK Groups 2023
+      url: https://cloud.google.com/blog/topics/threat-intelligence/north-korea-cyber-structure-alignment-2023
+      description: Michael Barnhart, Austin Larsen, Jeff Johnson, Taylor Long, Michelle Cantos, Adrian Hernandez. (2023, October 10). Assessed Cyber Structure and Alignments of North Korea in 2023. Retrieved August 25, 2025.
+    - source_name: Mandiant DPRK Laz Org Breakdown 2022
+      url: https://cloud.google.com/blog/topics/threat-intelligence/mapping-dprk-groups-to-government/
+      description: 'Michael Barnhart, Michelle Cantos, Jeffery Johnson, Elias fox, Gary Freas, Dan Scott. (2022, March 23). Not So Lazarus: Mapping DPRK Cyber Threat Groups to Government Organizations. Retrieved September 9, 2025.'
+    - source_name: Microsoft Threat Actor Naming July 2023
+      url: https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide
+      description: Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+    - source_name: Novetta Blockbuster
+      url: https://web.archive.org/web/20160226161828/https://www.operationblockbuster.com/wp-content/uploads/2016/02/Operation-Blockbuster-Report.pdf
+      description: 'Novetta Threat Research Group. (2016, February 24). Operation Blockbuster: Unraveling the Long Thread of the Sony Attack. Retrieved February 25, 2016.'
+    - source_name: Secureworks NICKEL ACADEMY Dec 2017
+      url: https://www.secureworks.com/about/press/media-alert-secureworks-discovers-north-korean-cyber-threat-group-lazarus-spearphishing
+      description: Secureworks. (2017, December 15). Media Alert - Secureworks Discovers North Korean Cyber Threat Group, Lazarus, Spearphishing Financial Executives of Cryptocurrency Companies. Retrieved December 27, 2017.
+    - source_name: Microsoft ZINC disruption Dec 2017
+      url: https://blogs.microsoft.com/on-the-issues/2017/12/19/microsoft-facebook-disrupt-zinc-malware-attack-protect-customers-internet-ongoing-cyberthreats/
+      description: Smith, B. (2017, December 19). Microsoft and Facebook disrupt ZINC malware attack to protect customers and the internet from ongoing cyberthreats. Retrieved December 20, 2017.
+    - source_name: HIDDEN COBRA
+      url: ''
+      description: 'The U.S. Government refers to malicious cyber activity by the North Korean government as HIDDEN COBRA.(Citation: US-CERT HIDDEN COBRA June 2017)(Citation: US-CERT HOPLIGHT Apr 2019)'
+    - source_name: Treasury North Korean Cyber Groups September 2019
+      url: https://home.treasury.gov/news/press-releases/sm774
+      description: US Treasury . (2019, September 13). Treasury Sanctions North Korean State-Sponsored Malicious Cyber Groups. Retrieved September 29, 2021.
+    - source_name: US-CERT HIDDEN COBRA June 2017
+      url: https://www.us-cert.gov/ncas/alerts/TA17-164A
+      description: US-CERT. (2017, June 13). Alert (TA17-164A) HIDDEN COBRA – North Korea’s DDoS Botnet Infrastructure. Retrieved July 13, 2017.
+    - source_name: US-CERT HOPLIGHT Apr 2019
+      url: https://www.us-cert.gov/ncas/analysis-reports/AR19-100A
+      description: 'US-CERT. (2019, April 10). MAR-10135536-8 – North Korean Trojan: HOPLIGHT. Retrieved April 19, 2019.'
+    - source_name: JPCert Blog Laz Subgroups 2025
+      url: https://blogs.jpcert.or.jp/en/2025/03/classifying-lazaruss-subgroup.html
+      description: '佐々木勇人 Hayato Sasaki. (2025, March 25). Tempted to Classifying APT Actors: Practical Challenges of Attribution in the Case of Lazarus’s Subgroup. Retrieved August 25, 2025.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G0034
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0034
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0034
+  attack:
+    domain: ics
+    group_id: G0034
+    group_name: Sandworm Team
+    aliases:
+    - Sandworm Team
+    - ELECTRUM
+    - Telebots
+    - IRON VIKING
+    - BlackEnergy (Group)
+    - Quedagh
+    - Voodoo Bear
+    - IRIDIUM
+    - Seashell Blizzard
+    - FROZENBARENTS
+    - APT44
+    object_type: group
+    stix_id: intrusion-set--381fcf73-60f6-4ab2-9991-6af3cbc35192
+  source_derived:
+    summary: '[Sandworm Team](https://attack.mitre.org/groups/G0034) is a destructive threat group that has been attributed to Russia''s General Staff Main Intelligence Directorate (GRU) Main Center for Special Technologies (GTsST) military unit 74455.(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: UK NCSC Olympic Attacks October 2020) This group has been active since at least 2009.(Citation: iSIGHT Sandworm 2014)(Citation: CrowdStrike VOODOO BEAR)(Citation: USDOJ Sandworm Feb 2020)(Citation: NCSC Sandworm Feb 2020)'
+    description: '[Sandworm Team](https://attack.mitre.org/groups/G0034) is a destructive threat group that has been attributed to Russia''s General Staff Main Intelligence Directorate (GRU) Main Center for Special Technologies (GTsST) military unit 74455.(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: UK NCSC Olympic Attacks October 2020) This group has been active since at least 2009.(Citation: iSIGHT Sandworm 2014)(Citation: CrowdStrike VOODOO BEAR)(Citation: USDOJ Sandworm Feb 2020)(Citation: NCSC Sandworm Feb 2020)
+
+
+      In October 2020, the US indicted six GRU Unit 74455 officers associated with [Sandworm Team](https://attack.mitre.org/groups/G0034) for the following cyber operations: the 2015 and 2016 attacks against Ukrainian electrical companies and government organizations, the 2017 worldwide [NotPetya](https://attack.mitre.org/software/S0368) attack, targeting of the 2017 French presidential campaign, the 2018 [Olympic Destroyer](https://attack.mitre.org/software/S0365) attack against the Winter Olympic Games, the 2018 operation against the Organisation for the Prohibition of Chemical Weapons, and attacks against the country of Georgia in 2018 and 2019.(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: UK NCSC Olympic Attacks October 2020) Some of these were conducted with the assistance of GRU Unit 26165, which is also referred to as [APT28](https://attack.mitre.org/groups/G0007).(Citation: US District Court Indictment GRU Oct 2018)'
+    uses:
+    - target_id: S0606
+      target_name: Bad Rabbit
+      target_type: malware
+      description: '(Citation: Secureworks IRON VIKING )'
+    - target_id: S1010
+      target_name: VPNFilter
+      target_type: malware
+      description: '[VPNFilter](https://attack.mitre.org/software/S1010) is associated with [Sandworm Team](https://attack.mitre.org/groups/G0034) operations based on reporting on [VPNFilter](https://attack.mitre.org/software/S1010) replacement software, [Cyclops Blink](https://attack.mitre.org/software/S0687).(Citation: NCSC CISA Cyclops Blink Advisory February 2022)'
+    - target_id: S0604
+      target_name: Industroyer
+      target_type: malware
+      description: '(Citation: Dragos Crashoverride 2018)(Citation: Dragos Crashoverride 2017)(Citation: ESET Industroyer)(Citation: Secureworks IRON VIKING)(Citation: mandiant_apt44_unearthing_sandworm)'
+    - target_id: S1072
+      target_name: Industroyer2
+      target_type: malware
+      description: '(Citation: Industroyer2 ESET April 2022)(Citation: mandiant_apt44_unearthing_sandworm)'
+    - target_id: S0089
+      target_name: BlackEnergy
+      target_type: malware
+      description: '(Citation: iSIGHT Sandworm 2014)(Citation: F-Secure BlackEnergy 2014)(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: UK NCSC Olympic Attacks October 2020)(Citation: Secureworks IRON VIKING )'
+    - target_id: S0368
+      target_name: NotPetya
+      target_type: malware
+      description: '(Citation: NCSC Sandworm Feb 2020)(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: UK NCSC Olympic Attacks October 2020)(Citation: Secureworks IRON VIKING )(Citation: Trend Micro Cyclops Blink March 2022)(Citation: mandiant_apt44_unearthing_sandworm)'
+    - target_id: S0607
+      target_name: KillDisk
+      target_type: malware
+      description: '(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: Secureworks IRON VIKING )'
+    references:
+    - source_name: Voodoo Bear
+      url: ''
+      description: '(Citation: CrowdStrike VOODOO BEAR)(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: UK NCSC Olympic Attacks October 2020)'
+    - source_name: ELECTRUM
+      url: ''
+      description: '(Citation: Dragos ELECTRUM)(Citation: UK NCSC Olympic Attacks October 2020)'
+    - source_name: Sandworm Team
+      url: ''
+      description: '(Citation: iSIGHT Sandworm 2014) (Citation: F-Secure BlackEnergy 2014) (Citation: InfoSecurity Sandworm Oct 2014)(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: UK NCSC Olympic Attacks October 2020)'
+    - source_name: Quedagh
+      url: ''
+      description: '(Citation: iSIGHT Sandworm 2014) (Citation: F-Secure BlackEnergy 2014)(Citation: UK NCSC Olympic Attacks October 2020)'
+    - source_name: FROZENBARENTS
+      url: ''
+      description: '(Citation: Leonard TAG 2023)'
+    - source_name: APT44
+      url: ''
+      description: '(Citation: mandiant_apt44_unearthing_sandworm)'
+    - source_name: IRIDIUM
+      url: ''
+      description: '(Citation: Microsoft Prestige ransomware October 2022)'
+    - source_name: Seashell Blizzard
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: BlackEnergy (Group)
+      url: ''
+      description: '(Citation: NCSC Sandworm Feb 2020)(Citation: UK NCSC Olympic Attacks October 2020)'
+    - source_name: Telebots
+      url: ''
+      description: '(Citation: NCSC Sandworm Feb 2020)(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: UK NCSC Olympic Attacks October 2020)'
+    - source_name: IRON VIKING
+      url: ''
+      description: '(Citation: Secureworks IRON VIKING )(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: UK NCSC Olympic Attacks October 2020)'
+    - source_name: Leonard TAG 2023
+      url: https://blog.google/threat-analysis-group/ukraine-remains-russias-biggest-cyber-focus-in-2023/
+      description: Billy Leonard. (2023, April 19). Ukraine remains Russia’s biggest cyber focus in 2023. Retrieved March 1, 2024.
+    - source_name: US District Court Indictment GRU Oct 2018
+      url: https://www.justice.gov/opa/page/file/1098481/download
+      description: Brady, S . (2018, October 3). Indictment - United States vs Aleksei Sergeyevich Morenets, et al.. Retrieved October 1, 2020.
+    - source_name: Dragos ELECTRUM
+      url: https://www.dragos.com/resource/electrum/
+      description: Dragos. (2017, January 1). ELECTRUM Threat Profile. Retrieved June 10, 2020.
+    - source_name: F-Secure BlackEnergy 2014
+      url: https://blog-assets.f-secure.com/wp-content/uploads/2019/10/15163408/BlackEnergy_Quedagh.pdf
+      description: 'F-Secure Labs. (2014). BlackEnergy & Quedagh: The convergence of crimeware and APT attacks. Retrieved March 24, 2016.'
+    - source_name: iSIGHT Sandworm 2014
+      url: https://www.fireeye.com/blog/threat-research/2016/01/ukraine-and-sandworm-team.html
+      description: Hultquist, J.. (2016, January 7). Sandworm Team and the Ukrainian Power Authority Attacks. Retrieved October 6, 2017.
+    - source_name: CrowdStrike VOODOO BEAR
+      url: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-january-voodoo-bear/
+      description: 'Meyers, A. (2018, January 19). Meet CrowdStrike’s Adversary of the Month for January: VOODOO BEAR. Retrieved May 22, 2018.'
+    - source_name: Microsoft Threat Actor Naming July 2023
+      url: https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide
+      description: Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+    - source_name: Microsoft Prestige ransomware October 2022
+      url: https://www.microsoft.com/en-us/security/blog/2022/10/14/new-prestige-ransomware-impacts-organizations-in-ukraine-and-poland/
+      description: MSTIC. (2022, October 14). New “Prestige” ransomware impacts organizations in Ukraine and Poland. Retrieved January 19, 2023.
+    - source_name: InfoSecurity Sandworm Oct 2014
+      url: https://www.infosecurity-magazine.com/news/microsoft-zero-day-traced-russian/
+      description: Muncaster, P.. (2014, October 14). Microsoft Zero Day Traced to Russian ‘Sandworm’ Hackers. Retrieved October 6, 2017.
+    - source_name: NCSC Sandworm Feb 2020
+      url: https://www.ncsc.gov.uk/news/ncsc-supports-sandworm-advisory
+      description: NCSC. (2020, February 20). NCSC supports US advisory regarding GRU intrusion set Sandworm. Retrieved June 10, 2020.
+    - source_name: USDOJ Sandworm Feb 2020
+      url: https://2017-2021.state.gov/the-united-states-condemns-russian-cyber-attack-against-the-country-of-georgia/index.html
+      description: Pompeo, M. (2020, February 20). The United States Condemns Russian Cyber Attack Against the Country of Georgia. Retrieved September 12, 2024.
+    - source_name: mandiant_apt44_unearthing_sandworm
+      url: https://services.google.com/fh/files/misc/apt44-unearthing-sandworm.pdf
+      description: 'Roncone, G. et al. (n.d.). APT44: Unearthing Sandworm. Retrieved July 11, 2024.'
+    - source_name: US District Court Indictment GRU Unit 74455 October 2020
+      url: https://www.justice.gov/opa/press-release/file/1328521/download
+      description: Scott W. Brady. (2020, October 15). United States vs. Yuriy Sergeyevich Andrienko et al.. Retrieved November 25, 2020.
+    - source_name: 'Secureworks IRON VIKING '
+      url: https://www.secureworks.com/research/threat-profiles/iron-viking
+      description: Secureworks. (2020, May 1). IRON VIKING Threat Profile. Retrieved June 10, 2020.
+    - source_name: UK NCSC Olympic Attacks October 2020
+      url: https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games
+      description: UK NCSC. (2020, October 19). UK exposes series of Russian cyber attacks against Olympic and Paralympic Games . Retrieved November 30, 2020.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G0035
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0035
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0035
+  attack:
+    domain: ics
+    group_id: G0035
+    group_name: Dragonfly
+    aliases:
+    - Dragonfly
+    - TEMP.Isotope
+    - DYMALLOY
+    - Berserk Bear
+    - TG-4192
+    - Crouching Yeti
+    - IRON LIBERTY
+    - Energetic Bear
+    - Ghost Blizzard
+    - BROMINE
+    object_type: group
+    stix_id: intrusion-set--1c63d4ec-0a75-4daa-b1df-0d11af3d3cc1
+  source_derived:
+    summary: '[Dragonfly](https://attack.mitre.org/groups/G0035) is a cyber espionage group that has been attributed to Russia''s Federal Security Service (FSB) Center 16.(Citation: DOJ Russia Targeting Critical Infrastructure March 2022)(Citation: UK GOV FSB Factsheet April 2022) Active since at least 2010, [Dragonfly](https://attack.mitre.org/groups/G0035) has targeted defense and aviation companies, government entities, companies related to industrial control systems, and critical infrastructure sectors worldwide through supply chain, spearphishing, and drive-by compromise attacks.(Citation: Symantec Dragonfly)(Citation: Secureworks IRON LIBERTY July 2019)(Citation: Symantec Dragonfly Sept 2017)(Citation: Fortune Dragonfly 2.0 Sept 2017)(Citation: Gigamon Berserk Bear October 2021)(Citation: CISA AA20-296A Berserk Bear December 2020)(Citation: Symantec Dragonfly 2.0 October 2017)'
+    description: '[Dragonfly](https://attack.mitre.org/groups/G0035) is a cyber espionage group that has been attributed to Russia''s Federal Security Service (FSB) Center 16.(Citation: DOJ Russia Targeting Critical Infrastructure March 2022)(Citation: UK GOV FSB Factsheet April 2022) Active since at least 2010, [Dragonfly](https://attack.mitre.org/groups/G0035) has targeted defense and aviation companies, government entities, companies related to industrial control systems, and critical infrastructure sectors worldwide through supply chain, spearphishing, and drive-by compromise attacks.(Citation: Symantec Dragonfly)(Citation: Secureworks IRON LIBERTY July 2019)(Citation: Symantec Dragonfly Sept 2017)(Citation: Fortune Dragonfly 2.0 Sept 2017)(Citation: Gigamon Berserk Bear October 2021)(Citation: CISA AA20-296A Berserk Bear December 2020)(Citation: Symantec Dragonfly 2.0 October 2017)'
+    uses:
+    - target_id: S0093
+      target_name: Backdoor.Oldrea
+      target_type: malware
+      description: '(Citation: Symantec Dragonfly)(Citation: Gigamon Berserk Bear October 2021)'
+    references:
+    - source_name: DYMALLOY
+      url: ''
+      description: '(Citation: Dragos DYMALLOY )(Citation: UK GOV FSB Factsheet April 2022)'
+    - source_name: Berserk Bear
+      url: ''
+      description: '(Citation: Gigamon Berserk Bear October 2021)(Citation: DOJ Russia Targeting Critical Infrastructure March 2022)(Citation: UK GOV FSB Factsheet April 2022)'
+    - source_name: TEMP.Isotope
+      url: ''
+      description: '(Citation: Mandiant Ukraine Cyber Threats January 2022)(Citation: Gigamon Berserk Bear October 2021)'
+    - source_name: Ghost Blizzard
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: BROMINE
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: Crouching Yeti
+      url: ''
+      description: '(Citation: Secureworks IRON LIBERTY July 2019)(Citation: Gigamon Berserk Bear October 2021)(Citation: DOJ Russia Targeting Critical Infrastructure March 2022)(Citation: UK GOV FSB Factsheet April 2022)'
+    - source_name: IRON LIBERTY
+      url: ''
+      description: '(Citation: Secureworks IRON LIBERTY July 2019)(Citation: Secureworks MCMD July 2019)(Citation: Secureworks Karagany July 2019)(Citation: UK GOV FSB Factsheet April 2022)'
+    - source_name: TG-4192
+      url: ''
+      description: '(Citation: Secureworks IRON LIBERTY July 2019)(Citation: UK GOV FSB Factsheet April 2022)'
+    - source_name: Dragonfly
+      url: ''
+      description: '(Citation: Symantec Dragonfly)(Citation: Secureworks IRON LIBERTY July 2019)(Citation: Gigamon Berserk Bear October 2021)(Citation: DOJ Russia Targeting Critical Infrastructure March 2022)(Citation: UK GOV FSB Factsheet April 2022)'
+    - source_name: Energetic Bear
+      url: ''
+      description: '(Citation: Symantec Dragonfly)(Citation: Secureworks IRON LIBERTY July 2019)(Citation: Secureworks MCMD July 2019)(Citation: Secureworks Karagany July 2019)(Citation: Gigamon Berserk Bear October 2021)(Citation: DOJ Russia Targeting Critical Infrastructure March 2022)(Citation: UK GOV FSB Factsheet April 2022)'
+    - source_name: CISA AA20-296A Berserk Bear December 2020
+      url: https://www.cisa.gov/uscert/ncas/alerts/aa20-296a#revisions
+      description: CISA. (2020, December 1). Russian State-Sponsored Advanced Persistent Threat Actor Compromises U.S. Government Targets. Retrieved December 9, 2021.
+    - source_name: DOJ Russia Targeting Critical Infrastructure March 2022
+      url: https://www.justice.gov/opa/pr/four-russian-government-employees-charged-two-historical-hacking-campaigns-targeting-critical
+      description: Department of Justice. (2022, March 24). Four Russian Government Employees Charged in Two Historical Hacking Campaigns Targeting Critical Infrastructure Worldwide. Retrieved April 5, 2022.
+    - source_name: 'Dragos DYMALLOY '
+      url: https://www.dragos.com/threat/dymalloy/
+      description: Dragos. (n.d.). DYMALLOY. Retrieved August 20, 2020.
+    - source_name: Fortune Dragonfly 2.0 Sept 2017
+      url: http://fortune.com/2017/09/06/hack-energy-grid-symantec/
+      description: Hackett, R. (2017, September 6). Hackers Have Penetrated Energy Grid, Symantec Warns. Retrieved June 6, 2018.
+    - source_name: Mandiant Ukraine Cyber Threats January 2022
+      url: https://www.mandiant.com/resources/ukraine-crisis-cyber-threats
+      description: Hultquist, J. (2022, January 20). Anticipating Cyber Threats as the Ukraine Crisis Escalates. Retrieved January 24, 2022.
+    - source_name: Microsoft Threat Actor Naming July 2023
+      url: https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide
+      description: Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+    - source_name: Secureworks MCMD July 2019
+      url: https://www.secureworks.com/research/mcmd-malware-analysis
+      description: Secureworks. (2019, July 24). MCMD Malware Analysis. Retrieved August 13, 2020.
+    - source_name: Secureworks IRON LIBERTY July 2019
+      url: https://www.secureworks.com/research/resurgent-iron-liberty-targeting-energy-sector
+      description: Secureworks. (2019, July 24). Resurgent Iron Liberty Targeting Energy Sector. Retrieved August 12, 2020.
+    - source_name: Secureworks Karagany July 2019
+      url: https://www.secureworks.com/research/updated-karagany-malware-targets-energy-sector
+      description: Secureworks. (2019, July 24). Updated Karagany Malware Targets Energy Sector. Retrieved August 12, 2020.
+    - source_name: Gigamon Berserk Bear October 2021
+      url: https://vblocalhost.com/uploads/VB2021-Slowik.pdf
+      description: 'Slowik, J. (2021, October). THE BAFFLING BERSERK BEAR: A DECADE’S ACTIVITY TARGETING CRITICAL INFRASTRUCTURE. Retrieved December 6, 2021.'
+    - source_name: Symantec Dragonfly Sept 2017
+      url: https://docs.broadcom.com/doc/dragonfly_threat_against_western_energy_suppliers
+      description: 'Symantec Security Response. (2014, July 7). Dragonfly: Western energy sector targeted by sophisticated attack group. Retrieved September 9, 2017.'
+    - source_name: Symantec Dragonfly
+      url: https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=7382dce7-0260-4782-84cc-890971ed3f17&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments
+      description: 'Symantec Security Response. (2014, June 30). Dragonfly: Cyberespionage Attacks Against Energy Suppliers. Retrieved April 8, 2016.'
+    - source_name: Symantec Dragonfly 2.0 October 2017
+      url: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/dragonfly-energy-sector-cyber-attacks
+      description: 'Symantec. (2017, October 7). Dragonfly: Western energy sector targeted by sophisticated attack group. Retrieved April 19, 2022.'
+    - source_name: UK GOV FSB Factsheet April 2022
+      url: https://www.gov.uk/government/publications/russias-fsb-malign-cyber-activity-factsheet/russias-fsb-malign-activity-factsheet
+      description: 'UK Gov. (2022, April 5). Russia''s FSB malign activity: factsheet. Retrieved April 5, 2022.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G0037
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0037
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0037
+  attack:
+    domain: ics
+    group_id: G0037
+    group_name: FIN6
+    aliases:
+    - FIN6
+    - Magecart Group 6
+    - ITG08
+    - Skeleton Spider
+    - TAAL
+    - Camouflage Tempest
+    object_type: group
+    stix_id: intrusion-set--2a7914cf-dff3-428d-ab0f-1014d1c28aeb
+  source_derived:
+    summary: '[FIN6](https://attack.mitre.org/groups/G0037) is a cyber crime group that has stolen payment card data and sold it for profit on underground marketplaces.'
+    description: '[FIN6](https://attack.mitre.org/groups/G0037) is a cyber crime group that has stolen payment card data and sold it for profit on underground marketplaces. This group has aggressively targeted and compromised point of sale (PoS) systems in the hospitality and retail sectors.(Citation: FireEye FIN6 April 2016)(Citation: FireEye FIN6 Apr 2019)'
+    uses:
+    - target_id: S0372
+      target_name: LockerGoga
+      target_type: malware
+      description: '(Citation: FireEye FIN6 Apr 2019)'
+    - target_id: S0446
+      target_name: Ryuk
+      target_type: malware
+      description: '(Citation: FireEye FIN6 Apr 2019)'
+    references:
+    - source_name: Skeleton Spider
+      url: ''
+      description: '(Citation: Crowdstrike Global Threat Report Feb 2018)'
+    - source_name: FIN6
+      url: ''
+      description: '(Citation: FireEye FIN6 April 2016)'
+    - source_name: TAAL
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: Camouflage Tempest
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: Magecart Group 6
+      url: ''
+      description: '(Citation: Security Intelligence ITG08 April 2020)'
+    - source_name: ITG08
+      url: ''
+      description: '(Citation: Security Intelligence More Eggs Aug 2019)'
+    - source_name: Crowdstrike Global Threat Report Feb 2018
+      url: https://crowdstrike.lookbookhq.com/global-threat-report-2018-web/cs-2018-global-threat-report
+      description: CrowdStrike. (2018, February 26). CrowdStrike 2018 Global Threat Report. Retrieved October 10, 2018.
+    - source_name: FireEye FIN6 April 2016
+      url: https://web.archive.org/web/20190807112824/https://www2.fireeye.com/rs/848-DID-242/images/rpt-fin6.pdf
+      description: 'FireEye Threat Intelligence. (2016, April). Follow the Money: Dissecting the Operations of the Cyber Crime Group FIN6. Retrieved November 17, 2024.'
+    - source_name: FireEye FIN6 Apr 2019
+      url: https://www.fireeye.com/blog/threat-research/2019/04/pick-six-intercepting-a-fin6-intrusion.html
+      description: 'McKeague, B. et al. (2019, April 5). Pick-Six: Intercepting a FIN6 Intrusion, an Actor Recently Tied to Ryuk and LockerGoga Ransomware. Retrieved April 17, 2019.'
+    - source_name: Microsoft Threat Actor Naming July 2023
+      url: https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide
+      description: Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+    - source_name: Security Intelligence ITG08 April 2020
+      url: https://securityintelligence.com/posts/itg08-aka-fin6-partners-with-trickbot-gang-uses-anchor-framework/
+      description: Villadsen, O. (2020, April 7). ITG08 (aka FIN6) Partners With TrickBot Gang, Uses Anchor Framework. Retrieved October 8, 2020.
+    - source_name: Security Intelligence More Eggs Aug 2019
+      url: https://securityintelligence.com/posts/more_eggs-anyone-threat-actor-itg08-strikes-again/
+      description: Villadsen, O.. (2019, August 29). More_eggs, Anyone? Threat Actor ITG08 Strikes Again. Retrieved September 16, 2019.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G0046
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0046
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0046
+  attack:
+    domain: ics
+    group_id: G0046
+    group_name: FIN7
+    aliases:
+    - FIN7
+    - GOLD NIAGARA
+    - ITG14
+    - Carbon Spider
+    - ELBRUS
+    - Sangria Tempest
+    object_type: group
+    stix_id: intrusion-set--3753cc21-2dae-4dfb-8481-d004e74502cc
+  source_derived:
+    summary: '[FIN7](https://attack.mitre.org/groups/G0046) is a financially-motivated threat group that has been active since 2013.'
+    description: '[FIN7](https://attack.mitre.org/groups/G0046) is a financially-motivated threat group that has been active since 2013. [FIN7](https://attack.mitre.org/groups/G0046) has targeted the retail, restaurant, hospitality, software, consulting, financial services, medical equipment, cloud services, media, food and beverage, transportation, pharmaceutical, and utilities industries in the United States. A portion of [FIN7](https://attack.mitre.org/groups/G0046) was operated out of a front company called Combi Security and often used point-of-sale malware for targeting efforts. Since 2020, [FIN7](https://attack.mitre.org/groups/G0046) shifted operations to big game hunting (BGH), including use of [REvil](https://attack.mitre.org/software/S0496) ransomware and their own Ransomware-as-a-Service (RaaS), Darkside. FIN7 may be linked to the [Carbanak](https://attack.mitre.org/groups/G0008) Group, but multiple threat groups have been observed using [Carbanak](https://attack.mitre.org/software/S0030), leading these groups to be tracked separately.(Citation: FireEye FIN7 March 2017)(Citation: FireEye FIN7 April 2017)(Citation: FireEye CARBANAK June 2017)(Citation: FireEye FIN7 Aug 2018)(Citation: CrowdStrike Carbon Spider August 2021)(Citation: Mandiant FIN7 Apr 2022)(Citation: BiZone Lizar May 2021)'
+    uses:
+    - target_id: S0496
+      target_name: REvil
+      target_type: malware
+      description: '(Citation: IBM Ransomware Trends September 2020)(Citation: CrowdStrike Carbon Spider August 2021)(Citation: FBI Flash FIN7 USB)(Citation: Microsoft Ransomware as a Service)'
+    references:
+    - source_name: Carbon Spider
+      url: ''
+      description: '(Citation: CrowdStrike Carbon Spider August 2021)'
+    - source_name: FIN7
+      url: ''
+      description: '(Citation: FireEye FIN7 March 2017) (Citation: FireEye FIN7 April 2017) (Citation: Morphisec FIN7 June 2017) (Citation: FireEye FIN7 Shim Databases) (Citation: FireEye FIN7 Aug 2018)'
+    - source_name: ELBRUS
+      url: ''
+      description: '(Citation: Microsoft Ransomware as a Service)'
+    - source_name: Sangria Tempest
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: GOLD NIAGARA
+      url: ''
+      description: '(Citation: Secureworks GOLD NIAGARA Threat Profile)'
+    - source_name: Mandiant FIN7 Apr 2022
+      url: https://www.mandiant.com/resources/evolution-of-fin7
+      description: 'Abdo, B., et al. (2022, April 4). FIN7 Power Hour: Adversary Archaeology and the Evolution of FIN7. Retrieved April 5, 2022.'
+    - source_name: FireEye CARBANAK June 2017
+      url: https://www.fireeye.com/blog/threat-research/2017/06/behind-the-carbanak-backdoor.html
+      description: Bennett, J., Vengerik, B. (2017, June 12). Behind the CARBANAK Backdoor. Retrieved June 11, 2018.
+    - source_name: BiZone Lizar May 2021
+      url: https://bi-zone.medium.com/from-pentest-to-apt-attack-cybercriminal-group-fin7-disguises-its-malware-as-an-ethical-hackers-c23c9a75e319
+      description: 'BI.ZONE Cyber Threats Research Team. (2021, May 13). From pentest to APT attack: cybercriminal group FIN7 disguises its malware as an ethical hacker’s toolkit. Retrieved February 2, 2022.'
+    - source_name: FireEye FIN7 April 2017
+      url: https://www.fireeye.com/blog/threat-research/2017/04/fin7-phishing-lnk.html
+      description: Carr, N., et al. (2017, April 24). FIN7 Evolution and the Phishing LNK. Retrieved April 24, 2017.
+    - source_name: FireEye FIN7 Aug 2018
+      url: https://www.fireeye.com/blog/threat-research/2018/08/fin7-pursuing-an-enigmatic-and-evasive-global-criminal-operation.html
+      description: 'Carr, N., et al. (2018, August 01). On the Hunt for FIN7: Pursuing an Enigmatic and Evasive Global Criminal Operation. Retrieved August 23, 2018.'
+    - source_name: Secureworks GOLD NIAGARA Threat Profile
+      url: https://www.secureworks.com/research/threat-profiles/gold-niagara
+      description: CTU. (n.d.). GOLD NIAGARA. Retrieved September 21, 2021.
+    - source_name: FireEye FIN7 Shim Databases
+      url: https://www.fireeye.com/blog/threat-research/2017/05/fin7-shim-databases-persistence.html
+      description: 'Erickson, J., McWhirt, M., Palombo, D. (2017, May 3). To SDB, Or Not To SDB: FIN7 Leveraging Shim Databases for Persistence. Retrieved July 18, 2017.'
+    - source_name: Morphisec FIN7 June 2017
+      url: http://blog.morphisec.com/fin7-attacks-restaurant-industry
+      description: Gorelik, M.. (2017, June 9). FIN7 Takes Another Bite at the Restaurant Industry. Retrieved July 13, 2017.
+    - source_name: ITG14
+      url: ''
+      description: 'ITG14 shares campaign overlap with [FIN7](https://attack.mitre.org/groups/G0046).(Citation: IBM Ransomware Trends September 2020)'
+    - source_name: CrowdStrike Carbon Spider August 2021
+      url: https://www.crowdstrike.com/blog/carbon-spider-embraces-big-game-hunting-part-1/
+      description: Loui, E. and Reynolds, J. (2021, August 30). CARBON SPIDER Embraces Big Game Hunting, Part 1. Retrieved September 20, 2021.
+    - source_name: Microsoft Threat Actor Naming July 2023
+      url: https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide
+      description: Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+    - source_name: Microsoft Ransomware as a Service
+      url: https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/
+      description: 'Microsoft. (2022, May 9). Ransomware as a service: Understanding the cybercrime gig economy and how to protect yourself. Retrieved March 10, 2023.'
+    - source_name: FireEye FIN7 March 2017
+      url: https://web.archive.org/web/20180808125108/https:/www.fireeye.com/blog/threat-research/2017/03/fin7_spear_phishing.html
+      description: Miller, S., et al. (2017, March 7). FIN7 Spear Phishing Campaign Targets Personnel Involved in SEC Filings. Retrieved March 8, 2017.
+    - source_name: IBM Ransomware Trends September 2020
+      url: https://securityintelligence.com/posts/ransomware-2020-attack-trends-new-techniques-affecting-organizations-worldwide/
+      description: 'Singleton, C. and Kiefer, C. (2020, September 28). Ransomware 2020: Attack Trends Affecting Organizations Worldwide. Retrieved September 20, 2021.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G0049
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0049
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0049
+  attack:
+    domain: ics
+    group_id: G0049
+    group_name: OilRig
+    aliases:
+    - OilRig
+    - COBALT GYPSY
+    - IRN2
+    - APT34
+    - Helix Kitten
+    - Evasive Serpens
+    - Hazel Sandstorm
+    - EUROPIUM
+    - ITG13
+    - Earth Simnavaz
+    - Crambus
+    - TA452
+    object_type: group
+    stix_id: intrusion-set--4ca1929c-7d64-4aab-b849-badbfc0c760d
+  source_derived:
+    summary: '[OilRig](https://attack.mitre.org/groups/G0049) is a suspected Iranian threat group that has targeted Middle Eastern and international victims since at least 2014.'
+    description: '[OilRig](https://attack.mitre.org/groups/G0049) is a suspected Iranian threat group that has targeted Middle Eastern and international victims since at least 2014. The group has targeted a variety of sectors, including financial, government, energy, chemical, and telecommunications. It appears the group carries out supply chain attacks, leveraging the trust relationship between organizations to attack their primary targets. The group works on behalf of the Iranian government based on infrastructure details that contain references to Iran, use of Iranian infrastructure, and targeting that aligns with nation-state interests.(Citation: FireEye APT34 Dec 2017)(Citation: Palo Alto OilRig April 2017)(Citation: ClearSky OilRig Jan 2017)(Citation: Palo Alto OilRig May 2016)(Citation: Palo Alto OilRig Oct 2016)(Citation: Unit42 OilRig Playbook 2023)(Citation: Unit 42 QUADAGENT July 2018)'
+    uses: []
+    references:
+    - source_name: IRN2
+      url: ''
+      description: '(Citation: Crowdstrike Helix Kitten Nov 2018)'
+    - source_name: ITG13
+      url: ''
+      description: '(Citation: IBM ZeroCleare Wiper December 2019)'
+    - source_name: Hazel Sandstorm
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: EUROPIUM
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: OilRig
+      url: ''
+      description: '(Citation: Palo Alto OilRig April 2017) (Citation: ClearSky OilRig Jan 2017) (Citation: Palo Alto OilRig May 2016) (Citation: Palo Alto OilRig Oct 2016) (Citation: Unit 42 Playbook Dec 2017) (Citation: Unit 42 QUADAGENT July 2018)'
+    - source_name: TA452
+      url: ''
+      description: '(Citation: Proofpoint Iranian Aligned Attacks JAN 2020)'
+    - source_name: COBALT GYPSY
+      url: ''
+      description: '(Citation: Secureworks COBALT GYPSY Threat Profile)'
+    - source_name: Crambus
+      url: ''
+      description: '(Citation: Symantec Crambus OCT 2023)'
+    - source_name: Earth Simnavaz
+      url: ''
+      description: '(Citation: Trend Micro Earth Simnavaz October 2024)'
+    - source_name: Helix Kitten
+      url: ''
+      description: '(Citation: Unit 42 QUADAGENT July 2018)(Citation: Crowdstrike Helix Kitten Nov 2018)'
+    - source_name: Evasive Serpens
+      url: ''
+      description: '(Citation: Unit42 OilRig Playbook 2023)'
+    - source_name: Check Point APT34 April 2021
+      url: https://research.checkpoint.com/2021/irans-apt34-returns-with-an-updated-arsenal/
+      description: Check Point. (2021, April 8). Iran’s APT34 Returns with an Updated Arsenal. Retrieved May 5, 2021.
+    - source_name: ClearSky OilRig Jan 2017
+      url: http://www.clearskysec.com/oilrig/
+      description: ClearSky Cybersecurity. (2017, January 5). Iranian Threat Agent OilRig Delivers Digitally Signed Malware, Impersonates University of Oxford. Retrieved May 3, 2017.
+    - source_name: Trend Micro Earth Simnavaz October 2024
+      url: https://www.trendmicro.com/en_us/research/24/j/earth-simnavaz-cyberattacks.html
+      description: Fahmy, M. et al. (2024, October 11). Earth Simnavaz (aka APT34) Levies Advanced Cyberattacks Against Middle East. Retrieved November 27, 2024.
+    - source_name: Palo Alto OilRig May 2016
+      url: http://researchcenter.paloaltonetworks.com/2016/05/the-oilrig-campaign-attacks-on-saudi-arabian-organizations-deliver-helminth-backdoor/
+      description: 'Falcone, R. and Lee, B.. (2016, May 26). The OilRig Campaign: Attacks on Saudi Arabian Organizations Deliver Helminth Backdoor. Retrieved May 3, 2017.'
+    - source_name: Palo Alto OilRig April 2017
+      url: http://researchcenter.paloaltonetworks.com/2017/04/unit42-oilrig-actors-provide-glimpse-development-testing-efforts/
+      description: Falcone, R.. (2017, April 27). OilRig Actors Provide a Glimpse into Development and Testing Efforts. Retrieved May 3, 2017.
+    - source_name: Palo Alto OilRig Oct 2016
+      url: http://researchcenter.paloaltonetworks.com/2016/10/unit42-oilrig-malware-campaign-updates-toolset-and-expands-targets/
+      description: Grunzweig, J. and Falcone, R.. (2016, October 4). OilRig Malware Campaign Updates Toolset and Expands Targets. Retrieved May 3, 2017.
+    - source_name: IBM ZeroCleare Wiper December 2019
+      url: https://securityintelligence.com/posts/new-destructive-wiper-zerocleare-targets-energy-sector-in-the-middle-east/
+      description: Kessem, L. (2019, December 4). New Destructive Wiper ZeroCleare Targets Energy Sector in the Middle East. Retrieved September 4, 2024.
+    - source_name: Unit 42 QUADAGENT July 2018
+      url: https://researchcenter.paloaltonetworks.com/2018/07/unit42-oilrig-targets-technology-service-provider-government-agency-quadagent/
+      description: Lee, B., Falcone, R. (2018, July 25). OilRig Targets Technology Service Provider and Government Agency with QUADAGENT. Retrieved August 9, 2018.
+    - source_name: Crowdstrike Helix Kitten Nov 2018
+      url: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-november-helix-kitten/
+      description: 'Meyers, A. (2018, November 27). Meet CrowdStrike’s Adversary of the Month for November: HELIX KITTEN. Retrieved December 18, 2018.'
+    - source_name: Microsoft Threat Actor Naming July 2023
+      url: https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide
+      description: Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+    - source_name: Proofpoint Iranian Aligned Attacks JAN 2020
+      url: https://www.proofpoint.com/us/corporate-blog/post/iranian-state-sponsored-and-aligned-attacks-what-you-need-know-and-steps-protect
+      description: 'Proofpoint. (2020, January 10). Iranian State-Sponsored and Aligned Attacks: What You Need to Know and Steps to Protect Yourself. Retrieved January 16, 2025.'
+    - source_name: FireEye APT34 Dec 2017
+      url: https://www.fireeye.com/blog/threat-research/2017/12/targeted-attack-in-middle-east-by-apt34.html
+      description: Sardiwal, M, et al. (2017, December 7). New Targeted Attack in the Middle East by APT34, a Suspected Iranian Threat Group, Using CVE-2017-11882 Exploit. Retrieved December 20, 2017.
+    - source_name: Secureworks COBALT GYPSY Threat Profile
+      url: https://www.secureworks.com/research/threat-profiles/cobalt-gypsy
+      description: Secureworks. (n.d.). COBALT GYPSY Threat Profile. Retrieved April 14, 2021.
+    - source_name: Symantec Crambus OCT 2023
+      url: https://www.security.com/threat-intelligence/crambus-middle-east-government
+      description: 'Symantec Threat Hunter Team. (2023, October 19). Crambus: New Campaign Targets Middle Eastern Government. Retrieved November 27, 2024.'
+    - source_name: APT34
+      url: ''
+      description: 'This group was previously tracked under two distinct groups, APT34 and OilRig, but was combined due to additional reporting giving higher confidence about the overlap of the activity.(Citation: Unit 42 QUADAGENT July 2018)(Citation: FireEye APT34 Dec 2017)(Citation: Check Point APT34 April 2021)'
+    - source_name: Unit 42 Playbook Dec 2017
+      url: https://pan-unit42.github.io/playbook_viewer/
+      description: Unit 42. (2017, December 15). Unit 42 Playbook Viewer. Retrieved December 20, 2017.
+    - source_name: Unit42 OilRig Playbook 2023
+      url: https://pan-unit42.github.io/playbook_viewer/?pb=evasive-serpens
+      description: Unit42. (2016, May 1). Evasive Serpens Unit 42 Playbook Viewer. Retrieved February 6, 2023.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G0064
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0064
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0064
+  attack:
+    domain: ics
+    group_id: G0064
+    group_name: APT33
+    aliases:
+    - APT33
+    - HOLMIUM
+    - Elfin
+    - Peach Sandstorm
+    object_type: group
+    stix_id: intrusion-set--fbd29c89-18ba-4c2d-b792-51c0adee049f
+  source_derived:
+    summary: '[APT33](https://attack.mitre.org/groups/G0064) is a suspected Iranian threat group that has carried out operations since at least 2013.'
+    description: '[APT33](https://attack.mitre.org/groups/G0064) is a suspected Iranian threat group that has carried out operations since at least 2013. The group has targeted organizations across multiple industries in the United States, Saudi Arabia, and South Korea, with a particular interest in the aviation and energy sectors.(Citation: FireEye APT33 Sept 2017)(Citation: FireEye APT33 Webinar Sept 2017)'
+    uses: []
+    references:
+    - source_name: APT33
+      url: ''
+      description: '(Citation: FireEye APT33 Sept 2017) (Citation: FireEye APT33 Webinar Sept 2017)'
+    - source_name: HOLMIUM
+      url: ''
+      description: '(Citation: Microsoft Holmium June 2020)'
+    - source_name: Peach Sandstorm
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: Elfin
+      url: ''
+      description: '(Citation: Symantec Elfin Mar 2019)'
+    - source_name: FireEye APT33 Webinar Sept 2017
+      url: https://www.brighttalk.com/webcast/10703/275683
+      description: 'Davis, S. and Carr, N. (2017, September 21). APT33: New Insights into Iranian Cyber Espionage Group. Retrieved February 15, 2018.'
+    - source_name: Microsoft Threat Actor Naming July 2023
+      url: https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide
+      description: Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+    - source_name: Microsoft Holmium June 2020
+      url: https://www.microsoft.com/security/blog/2020/06/18/inside-microsoft-threat-protection-mapping-attack-chains-from-cloud-to-endpoint/
+      description: 'Microsoft Threat Protection Intelligence Team. (2020, June 18). Inside Microsoft Threat Protection: Mapping attack chains from cloud to endpoint. Retrieved June 22, 2020.'
+    - source_name: FireEye APT33 Sept 2017
+      url: https://www.fireeye.com/blog/threat-research/2017/09/apt33-insights-into-iranian-cyber-espionage.html
+      description: 'O''Leary, J., et al. (2017, September 20). Insights into Iranian Cyber Espionage: APT33 Targets Aerospace and Energy Sectors and has Ties to Destructive Malware. Retrieved February 15, 2018.'
+    - source_name: Symantec Elfin Mar 2019
+      url: https://www.symantec.com/blogs/threat-intelligence/elfin-apt33-espionage
+      description: 'Security Response attack Investigation Team. (2019, March 27). Elfin: Relentless Espionage Group Targets Multiple Organizations in Saudi Arabia and U.S.. Retrieved April 10, 2019.'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G0082
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0082
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0082
+  attack:
+    domain: ics
+    group_id: G0082
+    group_name: APT38
+    aliases:
+    - APT38
+    - NICKEL GLADSTONE
+    - BeagleBoyz
+    - Bluenoroff
+    - Stardust Chollima
+    - Sapphire Sleet
+    - COPERNICIUM
+    object_type: group
+    stix_id: intrusion-set--00f67a77-86a4-4adf-be26-1a54fc713340
+  source_derived:
+    summary: '[APT38](https://attack.mitre.org/groups/G0082) is a North Korean state-sponsored threat group that specializes in financial cyber operations; it has been attributed to the Reconnaissance General Bureau.(Citation: CISA AA20-239A BeagleBoyz August 2020) Active since at least 2014, [APT38](https://attack.mitre.org/groups/G0082) has targeted banks, financial institutions, casinos, cryptocurrency exchanges, SWIFT system endpoints, and ATMs in at least 38 countries worldwide.'
+    description: '[APT38](https://attack.mitre.org/groups/G0082) is a North Korean state-sponsored threat group that specializes in financial cyber operations; it has been attributed to the Reconnaissance General Bureau.(Citation: CISA AA20-239A BeagleBoyz August 2020) Active since at least 2014, [APT38](https://attack.mitre.org/groups/G0082) has targeted banks, financial institutions, casinos, cryptocurrency exchanges, SWIFT system endpoints, and ATMs in at least 38 countries worldwide. Significant operations include the 2016 Bank of Bangladesh heist, during which [APT38](https://attack.mitre.org/groups/G0082) stole $81 million, as well as attacks against Bancomext (Citation: FireEye APT38 Oct 2018) and Banco de Chile (Citation: FireEye APT38 Oct 2018); some of their attacks have been destructive.(Citation: CISA AA20-239A BeagleBoyz August 2020)(Citation: FireEye APT38 Oct 2018)(Citation: DOJ North Korea Indictment Feb 2021)(Citation: Kaspersky Lazarus Under The Hood Blog 2017)
+
+
+      North Korean group definitions are known to have significant overlap, and some security researchers report all North Korean state-sponsored cyber activity under the name [Lazarus Group](https://attack.mitre.org/groups/G0032) instead of tracking clusters or subgroups.'
+    uses:
+    - target_id: S0607
+      target_name: KillDisk
+      target_type: malware
+      description: '(Citation: ESET Lazarus KillDisk April 2018)'
+    references:
+    - source_name: BeagleBoyz
+      url: ''
+      description: '(Citation: CISA AA20-239A BeagleBoyz August 2020)'
+    - source_name: Stardust Chollima
+      url: ''
+      description: '(Citation: CrowdStrike Stardust Chollima Profile April 2018)(Citation: CrowdStrike GTR 2021 June 2021)'
+    - source_name: APT38
+      url: ''
+      description: '(Citation: FireEye APT38 Oct 2018)'
+    - source_name: Bluenoroff
+      url: ''
+      description: '(Citation: Kaspersky Lazarus Under The Hood Blog 2017)'
+    - source_name: Sapphire Sleet
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: COPERNICIUM
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: NICKEL GLADSTONE
+      url: ''
+      description: '(Citation: SecureWorks NICKEL GLADSTONE profile Sept 2021)'
+    - source_name: CrowdStrike GTR 2021 June 2021
+      url: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2021GTR.pdf
+      description: CrowdStrike. (2021, June 7). CrowdStrike 2021 Global Threat Report. Retrieved September 29, 2021.
+    - source_name: DOJ North Korea Indictment Feb 2021
+      url: https://www.justice.gov/opa/pr/three-north-korean-military-hackers-indicted-wide-ranging-scheme-commit-cyberattacks-and
+      description: Department of Justice. (2021, February 17). Three North Korean Military Hackers Indicted in Wide-Ranging Scheme to Commit Cyberattacks and Financial Crimes Across the Globe. Retrieved June 9, 2021.
+    - source_name: CISA AA20-239A BeagleBoyz August 2020
+      url: https://us-cert.cisa.gov/ncas/alerts/aa20-239a
+      description: 'DHS/CISA. (2020, August 26). FASTCash 2.0: North Korea''s BeagleBoyz Robbing Banks. Retrieved September 29, 2021.'
+    - source_name: FireEye APT38 Oct 2018
+      url: https://services.google.com/fh/files/misc/apt38-un-usual-suspects.pdf
+      description: 'FireEye. (2018, October 03). APT38: Un-usual Suspects. Retrieved November 17, 2024.'
+    - source_name: Kaspersky Lazarus Under The Hood Blog 2017
+      url: https://securelist.com/lazarus-under-the-hood/77908/
+      description: GReAT. (2017, April 3). Lazarus Under the Hood. Retrieved April 17, 2019.
+    - source_name: CrowdStrike Stardust Chollima Profile April 2018
+      url: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-april-stardust-chollima/
+      description: 'Meyers, Adam. (2018, April 6). Meet CrowdStrike’s Adversary of the Month for April: STARDUST CHOLLIMA. Retrieved September 29, 2021.'
+    - source_name: Microsoft Threat Actor Naming July 2023
+      url: https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide
+      description: Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+    - source_name: SecureWorks NICKEL GLADSTONE profile Sept 2021
+      url: https://www.secureworks.com/research/threat-profiles/nickel-gladstone
+      description: SecureWorks. (2021, September 29). NICKEL GLADSTONE Threat Profile. Retrieved September 29, 2021.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G0088
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0088
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0088
+  attack:
+    domain: ics
+    group_id: G0088
+    group_name: TEMP.Veles
+    aliases:
+    - TEMP.Veles
+    - XENOTIME
+    object_type: group
+    stix_id: intrusion-set--9538b1a4-4120-4e2d-bf59-3b11fcab05a4
+  source_derived:
+    summary: '[TEMP.Veles](https://attack.mitre.org/groups/G0088) is a Russia-based threat group that has targeted critical infrastructure.'
+    description: '[TEMP.Veles](https://attack.mitre.org/groups/G0088) is a Russia-based threat group that has targeted critical infrastructure. The group has been observed utilizing [TRITON](https://attack.mitre.org/software/S0609), a malware framework designed to manipulate industrial safety systems.(Citation: FireEye TRITON 2019)(Citation: FireEye TEMP.Veles 2018)(Citation: FireEye TEMP.Veles JSON April 2019)'
+    uses:
+    - target_id: S1009
+      target_name: Triton
+      target_type: malware
+      description: '(Citation: Dragos Xenotime 2018)'
+    references:
+    - source_name: TEMP.Veles
+      url: ''
+      description: '(Citation: FireEye TRITON 2019)'
+    - source_name: Dragos Xenotime 2018
+      url: https://dragos.com/resource/xenotime/
+      description: Dragos, Inc.. (n.d.). Xenotime. Retrieved April 16, 2019.
+    - source_name: FireEye TEMP.Veles 2018
+      url: https://www.fireeye.com/blog/threat-research/2018/10/triton-attribution-russian-government-owned-lab-most-likely-built-tools.html
+      description: 'FireEye Intelligence . (2018, October 23). TRITON Attribution: Russian Government-Owned Lab Most Likely Built Custom Intrusion Tools for TRITON Attackers. Retrieved April 16, 2019.'
+    - source_name: FireEye TRITON 2019
+      url: https://www.fireeye.com/blog/threat-research/2019/04/triton-actor-ttp-profile-custom-attack-tools-detections.html
+      description: Miller, S, et al. (2019, April 10). TRITON Actor TTP Profile, Custom Attack Tools, Detections, and ATT&CK Mapping. Retrieved April 16, 2019.
+    - source_name: FireEye TEMP.Veles JSON April 2019
+      url: https://www.fireeye.com/content/dam/fireeye-www/blog/files/TRITON_Appendix_C.html
+      description: Miller, S., et al. (2019, April 10). TRITON Appendix C. Retrieved April 29, 2019.
+    - source_name: Pylos Xenotime 2019
+      url: https://pylos.co/2019/04/12/a-xenotime-to-remember-veles-in-the-wild/
+      description: 'Slowik, J.. (2019, April 12). A XENOTIME to Remember: Veles in the Wild. Retrieved April 16, 2019.'
+    - source_name: XENOTIME
+      url: ''
+      description: 'The activity group XENOTIME, as defined by Dragos, has overlaps with activity reported upon by FireEye about TEMP.Veles as well as the actors behind [TRITON](https://attack.mitre.org/software/S0609).(Citation: Dragos Xenotime 2018)(Citation: Pylos Xenotime 2019)(Citation: FireEye TRITON 2019)(Citation: FireEye TEMP.Veles 2018)'
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G0102
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0102
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0102
+  attack:
+    domain: ics
+    group_id: G0102
+    group_name: Wizard Spider
+    aliases:
+    - Wizard Spider
+    - UNC1878
+    - TEMP.MixMaster
+    - Grim Spider
+    - FIN12
+    - GOLD BLACKBURN
+    - ITG23
+    - Periwinkle Tempest
+    - DEV-0193
+    - Pistachio Tempest
+    - DEV-0237
+    object_type: group
+    stix_id: intrusion-set--dd2d9ca6-505b-4860-a604-233685b802c7
+  source_derived:
+    summary: '[Wizard Spider](https://attack.mitre.org/groups/G0102) is a Russia-based financially motivated threat group originally known for the creation and deployment of [TrickBot](https://attack.mitre.org/software/S0266) since at least 2016.'
+    description: '[Wizard Spider](https://attack.mitre.org/groups/G0102) is a Russia-based financially motivated threat group originally known for the creation and deployment of [TrickBot](https://attack.mitre.org/software/S0266) since at least 2016. [Wizard Spider](https://attack.mitre.org/groups/G0102) possesses a diverse arsenal of tools and has conducted ransomware campaigns against a variety of organizations, ranging from major corporations to hospitals.(Citation: CrowdStrike Ryuk January 2019)(Citation: DHS/CISA Ransomware Targeting Healthcare October 2020)(Citation: CrowdStrike Wizard Spider October 2020)'
+    uses:
+    - target_id: S0446
+      target_name: Ryuk
+      target_type: malware
+      description: '(Citation: CrowdStrike Ryuk January 2019)(Citation: Red Canary Hospital Thwarted Ryuk October 2020)(Citation: DHS/CISA Ransomware Targeting Healthcare October 2020)(Citation: FireEye KEGTAP SINGLEMALT October 2020)(Citation: DFIR Ryuk''s Return October 2020)(Citation: DFIR Ryuk 2 Hour Speed Run November 2020)(Citation: DFIR Ryuk in 5 Hours October 2020)(Citation: Sophos New Ryuk Attack October 2020)(Citation: CrowdStrike Wizard Spider October 2020)(Citation: Mandiant FIN12 Oct 2021)(Citation: Microsoft Ransomware as a Service)'
+    references:
+    - source_name: Grim Spider
+      url: ''
+      description: '(Citation: CrowdStrike Ryuk January 2019)(Citation: CrowdStrike Grim Spider May 2019)'
+    - source_name: UNC1878
+      url: ''
+      description: '(Citation: FireEye KEGTAP SINGLEMALT October 2020)'
+    - source_name: TEMP.MixMaster
+      url: ''
+      description: '(Citation: FireEye Ryuk and Trickbot January 2019)'
+    - source_name: ITG23
+      url: ''
+      description: '(Citation: IBM X-Force ITG23 Oct 2021)'
+    - source_name: FIN12
+      url: ''
+      description: '(Citation: Mandiant FIN12 Oct 2021)'
+    - source_name: Periwinkle Tempest
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: DEV-0193
+      url: ''
+      description: '(Citation: Microsoft Threat Actor Naming July 2023)'
+    - source_name: Pistachio Tempest
+      url: ''
+      description: '(Citation: Microsoft_PistachioTempest_Jan2024)'
+    - source_name: DEV-0237
+      url: ''
+      description: '(Citation: Microsoft_PistachioTempest_Jan2024)'
+    - source_name: GOLD BLACKBURN
+      url: ''
+      description: '(Citation: Secureworks Gold Blackburn Mar 2022)'
+    - source_name: DHS/CISA Ransomware Targeting Healthcare October 2020
+      url: https://us-cert.cisa.gov/ncas/alerts/aa20-302a
+      description: DHS/CISA. (2020, October 28). Ransomware Activity Targeting the Healthcare and Public Health Sector. Retrieved October 28, 2020.
+    - source_name: FireEye Ryuk and Trickbot January 2019
+      url: https://www.fireeye.com/blog/threat-research/2019/01/a-nasty-trick-from-credential-theft-malware-to-business-disruption.html
+      description: 'Goody, K., et al (2019, January 11). A Nasty Trick: From Credential Theft Malware to Business Disruption. Retrieved May 12, 2020.'
+    - source_name: CrowdStrike Ryuk January 2019
+      url: https://www.crowdstrike.com/blog/big-game-hunting-with-ryuk-another-lucrative-targeted-ransomware/
+      description: 'Hanel, A. (2019, January 10). Big Game Hunting with Ryuk: Another Lucrative Targeted Ransomware. Retrieved May 12, 2020.'
+    - source_name: CrowdStrike Grim Spider May 2019
+      url: https://www.crowdstrike.com/blog/timelining-grim-spiders-big-game-hunting-tactics/
+      description: 'John, E. and Carvey, H. (2019, May 30). Unraveling the Spiderweb: Timelining ATT&CK Artifacts Used by GRIM SPIDER. Retrieved May 12, 2020.'
+    - source_name: FireEye KEGTAP SINGLEMALT October 2020
+      url: https://www.fireeye.com/blog/threat-research/2020/10/kegtap-and-singlemalt-with-a-ransomware-chaser.html
+      description: 'Kimberly Goody, Jeremy Kennelly, Joshua Shilko, Steve Elovitz, Douglas Bienstock. (2020, October 28). Unhappy Hour Special: KEGTAP and SINGLEMALT With a Ransomware Chaser. Retrieved October 28, 2020.'
+    - source_name: Microsoft Threat Actor Naming July 2023
+      url: https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide
+      description: Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+    - source_name: Microsoft_PistachioTempest_Jan2024
+      url: https://www.microsoft.com/en-us/security/security-insider/threat-landscape/pistachio-tempest
+      description: Microsoft. (2024, January 25). Financially Motivated Threat Actor Pistachio Tempest. Retrieved December 15, 2025.
+    - source_name: CrowdStrike Wizard Spider October 2020
+      url: https://www.crowdstrike.com/blog/wizard-spider-adversary-update/
+      description: 'Podlosky, A., Hanel, A. et al. (2020, October 16). WIZARD SPIDER Update: Resilient, Reactive and Resolute. Retrieved June 15, 2021.'
+    - source_name: Secureworks Gold Blackburn Mar 2022
+      url: https://www.secureworks.com/research/threat-profiles/gold-blackburn
+      description: Secureworks Counter Threat Unit. (2022, March 1). Gold Blackburn Threat Profile. Retrieved June 15, 2023.
+    - source_name: Mandiant FIN12 Oct 2021
+      url: https://web.archive.org/web/20220313061955/https://www.mandiant.com/sites/default/files/2021-10/fin12-group-profile.pdf
+      description: 'Shilko, J., et al. (2021, October 7). FIN12: The Prolific Ransomware Intrusion Threat Actor That Has Aggressively Pursued Healthcare Targets. Retrieved June 15, 2023.'
+    - source_name: IBM X-Force ITG23 Oct 2021
+      url: https://securityintelligence.com/posts/trickbot-gang-doubles-down-enterprise-infection/
+      description: Villadsen, O., et al. (2021, October 13). Trickbot Rising - Gang Doubles Down on Infection Efforts to Amass Network Footholds. Retrieved June 15, 2023.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G0115
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G0115
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G0115
+  attack:
+    domain: ics
+    group_id: G0115
+    group_name: GOLD SOUTHFIELD
+    aliases:
+    - GOLD SOUTHFIELD
+    - Pinchy Spider
+    object_type: group
+    stix_id: intrusion-set--c77c5576-ca19-42ed-a36f-4b4486a84133
+  source_derived:
+    summary: '[GOLD SOUTHFIELD](https://attack.mitre.org/groups/G0115) is a financially motivated threat group active since at least 2018 that operates the [REvil](https://attack.mitre.org/software/S0496) Ransomware-as-a Service (RaaS).'
+    description: '[GOLD SOUTHFIELD](https://attack.mitre.org/groups/G0115) is a financially motivated threat group active since at least 2018 that operates the [REvil](https://attack.mitre.org/software/S0496) Ransomware-as-a Service (RaaS). [GOLD SOUTHFIELD](https://attack.mitre.org/groups/G0115) provides backend infrastructure for affiliates recruited on underground forums to perpetrate high value deployments. By early 2020, [GOLD SOUTHFIELD](https://attack.mitre.org/groups/G0115) started capitalizing on the new trend of stealing data and further extorting the victim to pay for their data to not get publicly leaked.(Citation: Secureworks REvil September 2019)(Citation: Secureworks GandCrab and REvil September 2019)(Citation: Secureworks GOLD SOUTHFIELD)(Citation: CrowdStrike Evolution of Pinchy Spider July 2021)'
+    uses:
+    - target_id: S0496
+      target_name: REvil
+      target_type: malware
+      description: '(Citation: Secureworks REvil September 2019)(Citation: Secureworks GandCrab and REvil September 2019)'
+    references:
+    - source_name: Pinchy Spider
+      url: ''
+      description: '(Citation: CrowdStrike Evolution of Pinchy Spider July 2021)'
+    - source_name: Secureworks REvil September 2019
+      url: https://www.secureworks.com/research/revil-sodinokibi-ransomware
+      description: Counter Threat Unit Research Team. (2019, September 24). REvil/Sodinokibi Ransomware. Retrieved August 4, 2020.
+    - source_name: CrowdStrike Evolution of Pinchy Spider July 2021
+      url: https://www.crowdstrike.com/blog/the-evolution-of-revil-ransomware-and-pinchy-spider/
+      description: Meyers, Adam. (2021, July 6). The Evolution of PINCHY SPIDER from GandCrab to REvil. Retrieved March 28, 2023.
+    - source_name: Secureworks GandCrab and REvil September 2019
+      url: https://www.secureworks.com/blog/revil-the-gandcrab-connection
+      description: 'Secureworks . (2019, September 24). REvil: The GandCrab Connection. Retrieved August 4, 2020.'
+    - source_name: Secureworks GOLD SOUTHFIELD
+      url: https://www.secureworks.com/research/threat-profiles/gold-southfield
+      description: Secureworks. (n.d.). GOLD SOUTHFIELD. Retrieved October 6, 2020.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G1000
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G1000
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G1000
+  attack:
+    domain: ics
+    group_id: G1000
+    group_name: ALLANITE
+    aliases:
+    - ALLANITE
+    - Palmetto Fusion
+    object_type: group
+    stix_id: intrusion-set--190242d7-73fc-4738-af68-20162f7a5aae
+  source_derived:
+    summary: '[ALLANITE](https://attack.mitre.org/groups/G1000) is a suspected Russian cyber espionage group, that has primarily targeted the electric utility sector within the United States and United Kingdom.'
+    description: '[ALLANITE](https://attack.mitre.org/groups/G1000) is a suspected Russian cyber espionage group, that has primarily targeted the electric utility sector within the United States and United Kingdom. The group''s tactics and techniques are reportedly similar to [Dragonfly](https://attack.mitre.org/groups/G0035), although [ALLANITE](https://attack.mitre.org/groups/G1000)s technical capabilities have not exhibited disruptive or destructive abilities. It has been suggested that the group maintains a presence in ICS for the purpose of gaining understanding of processes and to maintain persistence. (Citation: Dragos)'
+    uses: []
+    references:
+    - source_name: Dragos
+      url: https://dragos.com/resource/allanite/
+      description: 'Dragos   Allanite Retrieved. 2019/10/27 '
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G1001
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G1001
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G1001
+  attack:
+    domain: ics
+    group_id: G1001
+    group_name: HEXANE
+    aliases:
+    - HEXANE
+    - Lyceum
+    - Siamesekitten
+    - Spirlin
+    object_type: group
+    stix_id: intrusion-set--f29b7c5e-2439-42ad-a86f-9f8984fafae3
+  source_derived:
+    summary: '[HEXANE](https://attack.mitre.org/groups/G1001) is a cyber espionage threat group that has targeted oil & gas, telecommunications, aviation, and internet service provider organizations since at least 2017.'
+    description: '[HEXANE](https://attack.mitre.org/groups/G1001) is a cyber espionage threat group that has targeted oil & gas, telecommunications, aviation, and internet service provider organizations since at least 2017. Targeted companies have been located in the Middle East and Africa, including Israel, Saudi Arabia, Kuwait, Morocco, and Tunisia. [HEXANE](https://attack.mitre.org/groups/G1001)''s TTPs appear similar to [APT33](https://attack.mitre.org/groups/G0064) and [OilRig](https://attack.mitre.org/groups/G0049) but due to differences in victims and tools it is tracked as a separate entity.(Citation: Dragos Hexane)(Citation: Kaspersky Lyceum October 2021)(Citation: ClearSky Siamesekitten August 2021)(Citation: Accenture Lyceum Targets November 2021)'
+    uses: []
+    references:
+    - source_name: Spirlin
+      url: ''
+      description: '(Citation: Accenture Lyceum Targets November 2021)'
+    - source_name: Siamesekitten
+      url: ''
+      description: '(Citation: ClearSky Siamesekitten August 2021)'
+    - source_name: Lyceum
+      url: ''
+      description: '(Citation: SecureWorks August 2019)'
+    - source_name: Accenture Lyceum Targets November 2021
+      url: https://www.accenture.com/us-en/blogs/cyber-defense/iran-based-lyceum-campaigns
+      description: Accenture. (2021, November 9). Who are latest targets of cyber group Lyceum?. Retrieved June 16, 2022.
+    - source_name: ClearSky Siamesekitten August 2021
+      url: https://www.clearskysec.com/siamesekitten/
+      description: ClearSky Cyber Security . (2021, August). New Iranian Espionage Campaign By “Siamesekitten” - Lyceum. Retrieved June 6, 2022.
+    - source_name: Dragos Hexane
+      url: https://dragos.com/resource/hexane/
+      description: Dragos. (n.d.). Hexane. Retrieved October 27, 2019.
+    - source_name: Kaspersky Lyceum October 2021
+      url: https://vblocalhost.com/uploads/VB2021-Kayal-etal.pdf
+      description: 'Kayal, A. et al. (2021, October). LYCEUM REBORN: COUNTERINTELLIGENCE IN THE MIDDLE EAST. Retrieved June 14, 2022.'
+    - source_name: SecureWorks August 2019
+      url: https://www.secureworks.com/blog/lyceum-takes-center-stage-in-middle-east-campaign
+      description: 'SecureWorks 2019, August 27 LYCEUM Takes Center Stage in Middle East Campaign Retrieved. 2019/11/19 '
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: G1027
+  source:
+    document_id: MITRE-ATTACK-ICS
+    document_title: MITRE ATT&CK for ICS
+    publisher: MITRE
+    url: https://attack.mitre.org/groups/G1027
+    version: '19.1'
+    publication_date: null
+    license: MITRE ATT&CK Terms of Use
+    license_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    page_start: null
+    page_end: null
+    section: groups/G1027
+  attack:
+    domain: ics
+    group_id: G1027
+    group_name: CyberAv3ngers
+    aliases:
+    - CyberAv3ngers
+    - Soldiers of Soloman
+    object_type: group
+    stix_id: intrusion-set--a07a367a-146c-45a8-a830-d3d337b9befa
+  source_derived:
+    summary: The [CyberAv3ngers](https://attack.mitre.org/groups/G1027) are a suspected Iranian Government Islamic Revolutionary Guard Corps (IRGC)-affiliated APT group.
+    description: 'The [CyberAv3ngers](https://attack.mitre.org/groups/G1027) are a suspected Iranian Government Islamic Revolutionary Guard Corps (IRGC)-affiliated APT group. The [CyberAv3ngers](https://attack.mitre.org/groups/G1027) have been known to be active since at least 2020, with disputed and false claims of critical infrastructure compromises in Israel.(Citation: CISA AA23-335A IRGC-Affiliated December 2023)
+
+
+      In 2023, the [CyberAv3ngers](https://attack.mitre.org/groups/G1027) engaged in a global targeting and hacking of the Unitronics [Programmable Logic Controller (PLC)](https://attack.mitre.org/assets/A0003) with [Human-Machine Interface (HMI)](https://attack.mitre.org/assets/A0002). This PLC can be found in multiple sectors, including water and wastewater, energy, food and beverage manufacturing, and healthcare. The most notable feature of this attack was the defacement of the devices user interface.(Citation: CISA AA23-335A IRGC-Affiliated December 2023)'
+    uses: []
+    references:
+    - source_name: Soldiers of Soloman
+      url: ''
+      description: 'CyberAv3ngers reportedly has connections to the IRGC-linked group Soldiers of Solomon.(Citation: CISA AA23-335A IRGC-Affiliated December 2023)'
+    - source_name: CISA AA23-335A IRGC-Affiliated December 2023
+      url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-335a
+      description: DHS/CISA. (2023, December 1). IRGC-Affiliated Cyber Actors Exploit PLCs in Multiple Sectors, Including U.S. Water and Wastewater Systems Facilities. Retrieved March 25, 2024.
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''

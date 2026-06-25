@@ -1,0 +1,1947 @@
+[
+  {
+    "source_name": "Morphisec FIN7 June 2017",
+    "url": "http://blog.morphisec.com/fin7-attacks-restaurant-industry",
+    "description": "Gorelik, M.. (2017, June 9). FIN7 Takes Another Bite at the Restaurant Industry. Retrieved July 13, 2017."
+  },
+  {
+    "source_name": "Common Weakness Enumeration January 2019",
+    "url": "http://cwe.mitre.org/data/definitions/400.html",
+    "description": "Common Weakness Enumeration 2019, January 03 CWE-400: Uncontrolled Resource Consumption Retrieved. 2019/03/14 "
+  },
+  {
+    "source_name": "Fortune Dragonfly 2.0 Sept 2017",
+    "url": "http://fortune.com/2017/09/06/hack-energy-grid-symantec/",
+    "description": "Hackett, R. (2017, September 6). Hackers Have Penetrated Energy Grid, Symantec Warns. Retrieved June 6, 2018."
+  },
+  {
+    "source_name": "Bonnie Zhu, Anthony Joseph, Shankar Sastry 2011",
+    "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6142258",
+    "description": "Bonnie Zhu, Anthony Joseph, Shankar Sastry 2011 A Taxonomy of Cyber Attacks on SCADA Systems Retrieved. 2018/01/12 "
+  },
+  {
+    "source_name": "Palo Alto OilRig May 2016",
+    "url": "http://researchcenter.paloaltonetworks.com/2016/05/the-oilrig-campaign-attacks-on-saudi-arabian-organizations-deliver-helminth-backdoor/",
+    "description": "Falcone, R. and Lee, B.. (2016, May 26). The OilRig Campaign: Attacks on Saudi Arabian Organizations Deliver Helminth Backdoor. Retrieved May 3, 2017."
+  },
+  {
+    "source_name": "Palo Alto OilRig Oct 2016",
+    "url": "http://researchcenter.paloaltonetworks.com/2016/10/unit42-oilrig-malware-campaign-updates-toolset-and-expands-targets/",
+    "description": "Grunzweig, J. and Falcone, R.. (2016, October 4). OilRig Malware Campaign Updates Toolset and Expands Targets. Retrieved May 3, 2017."
+  },
+  {
+    "source_name": "Palo Alto OilRig April 2017",
+    "url": "http://researchcenter.paloaltonetworks.com/2017/04/unit42-oilrig-actors-provide-glimpse-development-testing-efforts/",
+    "description": "Falcone, R.. (2017, April 27). OilRig Actors Provide a Glimpse into Development and Testing Efforts. Retrieved May 3, 2017."
+  },
+  {
+    "source_name": "ClearSky OilRig Jan 2017",
+    "url": "http://www.clearskysec.com/oilrig/",
+    "description": "ClearSky Cybersecurity. (2017, January 5). Iranian Threat Agent OilRig Delivers Digitally Signed Malware, Impersonates University of Oxford. Retrieved May 3, 2017."
+  },
+  {
+    "source_name": "Machine Information Systems 2007",
+    "url": "http://www.machine-information-systems.com/How_PLCs_Work.html",
+    "description": "Machine Information Systems 2007 How PLCs Work Retrieved. 2021/01/28 "
+  },
+  {
+    "source_name": "MITRE Copernicus",
+    "url": "http://www.mitre.org/capabilities/cybersecurity/overview/cybersecurity-blog/copernicus-question-your-assumptions-about",
+    "description": "Butterworth, J. (2013, July 30). Copernicus: Question Your Assumptions about BIOS Security. Retrieved December 11, 2015."
+  },
+  {
+    "source_name": "PLCdev",
+    "url": "http://www.plcdev.com/book/export/html/373",
+    "description": "PLCdev Nicolas Falliere, Liam O Murchu, Eric Chien 2011, February W32.Stuxnet Dossier (Version 1.4) Retrieved. 2017/09/22  Siemens SIMATIC Step 7 Programmer's Handbook Retrieved. 2019/11/21 "
+  },
+  {
+    "source_name": "Basnight, Zachry, et al.",
+    "url": "http://www.sciencedirect.com/science/article/pii/S1874548213000231",
+    "description": "Basnight, Zachry, et al. 2013 Retrieved. 2017/10/17 "
+  },
+  {
+    "source_name": "ESEST Black Energy Jan 2016",
+    "url": "http://www.welivesecurity.com/2016/01/03/blackenergy-sshbeardoor-details-2015-attacks-ukrainian-news-media-electric-industry/",
+    "description": "Cherepanov, A.. (2016, January 3). BlackEnergy by the SSHBearDoor: attacks against Ukrainian news media and electric industry. Retrieved May 18, 2016."
+  },
+  {
+    "source_name": "USDOJ Sandworm Feb 2020",
+    "url": "https://2017-2021.state.gov/the-united-states-condemns-russian-cyber-attack-against-the-country-of-georgia/index.html",
+    "description": "Pompeo, M. (2020, February 20). The United States Condemns Russian Cyber Attack Against the Country of Georgia. Retrieved September 12, 2024."
+  },
+  {
+    "source_name": "Dragos ELECTRUM JAN 2026",
+    "url": "https://5943619.hs-sites.com/hubfs/Reports/dragos-2025-poland-attack-report.pdf",
+    "description": "https://5943619.hs-sites.com/hubfs/Reports/dragos-2025-poland-attack-report.pdf. (2026, January). ELECTRUM: CYBER ATTACK ON POLAND’S ELECTRIC SYSTEM 2025. Retrieved April 22, 2026."
+  },
+  {
+    "source_name": "Frank Bajak and Marc Levy December 2023",
+    "url": "https://apnews.com/article/hackers-iran-israel-water-utilities-critical-infrastructure-cisa-554b2aa969c8220016ab2ef94bd7635b",
+    "description": "Frank Bajak and Marc Levy. (2023, December 2). Breaches by Iran-affiliated hackers spanned multiple U.S. states, federal agencies say. Retrieved March 25, 2024."
+  },
+  {
+    "source_name": "Wireless Intrusion Detection",
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA466332.pdf",
+    "description": "Tomko, A.; Rieser, C; Buell, H.; Zeret, D.; Turner, W.. (2007, March). Wireless Intrusion Detection. Retrieved September 26, 2022."
+  },
+  {
+    "source_name": "National Security Agency February 2016",
+    "url": "https://apps.nsa.gov/iaarchive/library/ia-guidance/security-configuration/industrial-control-systems/position-zero-integrity-checking-windows-based-ics-scada-systems.cfm",
+    "description": "National Security Agency 2016, February Position Zero: Integrity Checking Windows-Based ICS/SCADA Systems Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Sean Gallagher April 2016",
+    "url": "https://arstechnica.com/information-technology/2016/04/german-nuclear-plants-fuel-rod-system-swarming-with-old-malware/",
+    "description": "Sean Gallagher 2016, April 27 German nuclear plants fuel rod system swarming with old malware Retrieved. 2019/10/14 "
+  },
+  {
+    "source_name": "Dan Goodin March 2017",
+    "url": "https://arstechnica.com/information-technology/2017/03/hack-that-escapes-vm-by-exploiting-edge-browser-fetches-105000-at-pwn2own/",
+    "description": "Dan Goodin 2017, March Virtual machine escape fetches $105,000 at Pwn2Own hacking contest Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Gallagher, S. April 2017",
+    "url": "https://arstechnica.com/information-technology/2017/04/dallas-siren-hack-used-radio-signals-to-spoof-alarm-says-city-manager/",
+    "description": "Gallagher, S. 2017, April 12 Pirate radio: Signal spoof set off Dallas emergency sirens, not network hack Retrieved. 2020/12/01 "
+  },
+  {
+    "source_name": "University of Birmingham C2",
+    "url": "https://arxiv.org/ftp/arxiv/papers/1408/1408.1136.pdf",
+    "description": "Gardiner, J.,  Cova, M., Nagaraja, S. (2014, February). Command & Control Understanding, Denying and Detecting. Retrieved April 20, 2016."
+  },
+  {
+    "source_name": "Electricity Information Sharing and Analysis Center; SANS Industrial Control Systems March 2016",
+    "url": "https://assets.contentstack.io/v3/assets/blt36c2e63521272fdc/blt6a77276749b76a40/607f235992f0063e5c070fff/E-ISAC_SANS_Ukraine_DUC_5%5b73%5d.pdf",
+    "description": "Electricity Information Sharing and Analysis Center; SANS Industrial Control Systems 2016, March 18 Analysis of the Cyber Attack on the Ukranian Power Grid: Defense Use Case Retrieved. 2018/03/27 "
+  },
+  {
+    "source_name": "The MITRE Corporation",
+    "url": "https://attack.mitre.org/techniques/T1068/",
+    "description": "The MITRE Corporation The MITRE Corporation   ATT&CK T1068: Exploitation for Privilege Escalation Retrieved. 2021/04/12  ATT&CK T1068: Exploitation for Privilege Escalation Retrieved. 2021/04/12 "
+  },
+  {
+    "source_name": "The MITRE Corporation May 2017",
+    "url": "https://attack.mitre.org/techniques/T1106/",
+    "description": "The MITRE Corporation 2017, May 31 ATT&CK T1106: Native API Retrieved. 2021/04/26 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK",
+    "url": "https://attack.mitre.org/techniques/T1179/",
+    "description": "Enterprise ATT&CK   Hooking Retrieved. 2019/10/27 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK October 2019",
+    "url": "https://attack.mitre.org/techniques/T1193/",
+    "description": "Enterprise ATT&CK 2019, October 25 Spearphishing Attachment Retrieved. 2019/10/25 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK",
+    "url": "https://attack.mitre.org/techniques/T1210/",
+    "description": "Enterprise ATT&CK   Exploitation of Remote Services Retrieved. 2019/10/27 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK",
+    "url": "https://attack.mitre.org/techniques/T1489/",
+    "description": "Enterprise ATT&CK Enterprise ATT&CK   Service Stop Retrieved. 2019/10/29  Service Stop Retrieved. 2019/10/29 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK",
+    "url": "https://attack.mitre.org/techniques/T1570/",
+    "description": "Enterprise ATT&CK Enterprise ATT&CK   Lateral Tool Transfer Retrieved. 2019/10/27  Lateral Tool Transfer Retrieved. 2019/10/27 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK January 2018",
+    "url": "https://attack.mitre.org/wiki/Technique/T1014",
+    "description": "Enterprise ATT&CK 2018, January 11 Rootkit Retrieved. 2018/05/16 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK January 2018",
+    "url": "https://attack.mitre.org/wiki/Technique/T1018",
+    "description": "Enterprise ATT&CK 2018, January 11 Remote System Discovery Retrieved. 2018/05/17 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK January 2018",
+    "url": "https://attack.mitre.org/wiki/Technique/T1040",
+    "description": "Enterprise ATT&CK 2018, January 11 Network Sniffing Retrieved. 2018/05/17 "
+  },
+  {
+    "source_name": "MITRE",
+    "url": "https://attack.mitre.org/wiki/Technique/T1049",
+    "description": "MITRE   System Network Connections Discovery Retrieved. 2018/05/31 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK January 2018",
+    "url": "https://attack.mitre.org/wiki/Technique/T1059",
+    "description": "Enterprise ATT&CK 2018, January 11 Command-Line Interface Retrieved. 2018/05/17 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK January 2018",
+    "url": "https://attack.mitre.org/wiki/Technique/T1090",
+    "description": "Enterprise ATT&CK 2018, January 11 Connection Proxy Retrieved. 2018/05/17 "
+  },
+  {
+    "source_name": "Enterprise ATT&CK January 2018",
+    "url": "https://attack.mitre.org/wiki/Technique/T1107",
+    "description": "Enterprise ATT&CK 2018, January 11 File Deletion Retrieved. 2018/05/17 "
+  },
+  {
+    "source_name": "Daniel Oakley, Travis Smith, Tripwire",
+    "url": "https://attack.mitre.org/wiki/Technique/T1133",
+    "description": "Daniel Oakley, Travis Smith, Tripwire   Retrieved. 2018/05/30 "
+  },
+  {
+    "source_name": "Broadcasting BACnet",
+    "url": "https://bacnet.org/wp-content/uploads/sites/4/2022/06/Newman_2010.pdf",
+    "description": "H. Michael Newman. (2010, November). Broadcasting BACnet®. Retrieved April 23, 2026."
+  },
+  {
+    "source_name": "BiZone Lizar May 2021",
+    "url": "https://bi-zone.medium.com/from-pentest-to-apt-attack-cybercriminal-group-fin7-disguises-its-malware-as-an-ethical-hackers-c23c9a75e319",
+    "description": "BI.ZONE Cyber Threats Research Team. (2021, May 13). From pentest to APT attack: cybercriminal group FIN7 disguises its malware as an ethical hacker’s toolkit. Retrieved February 2, 2022."
+  },
+  {
+    "source_name": "F-Secure BlackEnergy 2014",
+    "url": "https://blog-assets.f-secure.com/wp-content/uploads/2019/10/15163408/BlackEnergy_Quedagh.pdf",
+    "description": "F-Secure Labs. (2014). BlackEnergy & Quedagh: The convergence of crimeware and APT attacks. Retrieved March 24, 2016."
+  },
+  {
+    "source_name": "Leonard TAG 2023",
+    "url": "https://blog.google/threat-analysis-group/ukraine-remains-russias-biggest-cyber-focus-in-2023/",
+    "description": "Billy Leonard. (2023, April 19). Ukraine remains Russia’s biggest cyber focus in 2023. Retrieved March 1, 2024."
+  },
+  {
+    "source_name": "Antiquated Mac Malware",
+    "url": "https://blog.malwarebytes.com/threat-analysis/2017/01/new-mac-backdoor-using-antiquated-code/",
+    "description": "Thomas Reed. (2017, January 18). New Mac backdoor using antiquated code. Retrieved July 5, 2017."
+  },
+  {
+    "source_name": "Talos Nyetya June 2017",
+    "url": "https://blog.talosintelligence.com/2017/06/worldwide-ransomware-variant.html",
+    "description": "Chiu, A. (2016, June 27). New Ransomware Variant \"Nyetya\" Compromises Systems Worldwide. Retrieved March 26, 2019."
+  },
+  {
+    "source_name": "William Largent June 2018",
+    "url": "https://blog.talosintelligence.com/2018/06/vpnfilter-update.html",
+    "description": "William Largent 2018, June 06 VPNFilter Update - VPNFilter exploits endpoints, targets new devices Retrieved. 2019/03/28 "
+  },
+  {
+    "source_name": "Talos Sodinokibi April 2019",
+    "url": "https://blog.talosintelligence.com/2019/04/sodinokibi-ransomware-exploits-weblogic.html",
+    "description": "Cadieux, P, et al (2019, April 30). Sodinokibi ransomware exploits WebLogic Server vulnerability. Retrieved August 4, 2020."
+  },
+  {
+    "source_name": "JPCert Blog Laz Subgroups 2025",
+    "url": "https://blogs.jpcert.or.jp/en/2025/03/classifying-lazaruss-subgroup.html",
+    "description": "佐々木勇人 Hayato Sasaki. (2025, March 25). Tempted to Classifying APT Actors: Practical Challenges of Attribution in the Case of Lazarus’s Subgroup. Retrieved August 25, 2025."
+  },
+  {
+    "source_name": "Microsoft ZINC disruption Dec 2017",
+    "url": "https://blogs.microsoft.com/on-the-issues/2017/12/19/microsoft-facebook-disrupt-zinc-malware-attack-protect-customers-internet-ongoing-cyberthreats/",
+    "description": "Smith, B. (2017, December 19). Microsoft and Facebook disrupt ZINC malware attack to protect customers and the internet from ongoing cyberthreats. Retrieved December 20, 2017."
+  },
+  {
+    "source_name": "Tyson Macaulay",
+    "url": "https://books.google.com/books?id=oXIYBAAAQBAJ&pg=PA249&lpg=PA249&dq=loss+denial+manipulation+of+view&source=bl&ots=dV1uQ8IUff&sig=ACfU3U2NIwGjhg051D_Ytw6npyEk9xcf4w&hl=en&sa=X&ved=2ahUKEwj2wJ7y4tDlAhVmplkKHSTaDnQQ6AEwAHoECAgQAQ#v=onepage&q=loss%20denial%20manipulation%20of%20view&f=false",
+    "description": "Tyson Macaulay Michael J. Assante and Robert M. Lee Corero   Industrial Control System (ICS) Security Retrieved. 2019/11/04  The Industrial Control System Cyber Kill Chain Retrieved. 2019/11/04  RIoT Control: Understanding and Managing Risks and the Internet of Things Retrieved. 2019/11/04 "
+  },
+  {
+    "source_name": "Schweitzer Engineering Laboratories August 2015",
+    "url": "https://cdn.selinc.com/assets/Literature/Publications/Application%20Notes/AN2015-08_20150817.pdf?",
+    "description": "Schweitzer Engineering Laboratories 2015, August Understanding When to Use LDAP or RADIUS for Centralized Authentication Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Colin Gray",
+    "url": "https://cdn.selinc.com/assets/Literature/Publications/Technical%20Papers/6891_HowSDN_CG_20180720_Web2.pdf?v=20190312-231901",
+    "description": "Colin Gray D. Parsons and D. Wylie 2019, September Practical Industrial Control System (ICS) Cybersecurity: IT and OT Have Converged  Discover and Defend Your Assets Retrieved. 2020/09/25  How SDN Can Improve Cybersecurity in OT Networks Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "CERT Polska",
+    "url": "https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf",
+    "description": "CERT Polska. (2026, January 30). Energy Sector Incident  Report – 29 December. Retrieved April 22, 2026."
+  },
+  {
+    "source_name": "Claroty Fuxnet 2024",
+    "url": "https://claroty.com/team82/research/unpacking-the-blackjack-groups-fuxnet-malware",
+    "description": "Team82. (2024, April 12). Unpacking the Blackjack Group's Fuxnet Malware. Retrieved September 11, 2024."
+  },
+  {
+    "source_name": "Mandiant DPRK Laz Org Breakdown 2022",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/mapping-dprk-groups-to-government/",
+    "description": "Michael Barnhart, Michelle Cantos, Jeffery Johnson, Elias fox, Gary Freas, Dan Scott. (2022, March 23). Not So Lazarus: Mapping DPRK Cyber Threat Groups to Government Organizations. Retrieved September 9, 2025."
+  },
+  {
+    "source_name": "Mandiant DPRK Groups 2023",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/north-korea-cyber-structure-alignment-2023",
+    "description": "Michael Barnhart, Austin Larsen, Jeff Johnson, Taylor Long, Michelle Cantos, Adrian Hernandez. (2023, October 10). Assessed Cyber Structure and Alignments of North Korea in 2023. Retrieved August 25, 2025."
+  },
+  {
+    "source_name": "Symantec Dragonfly",
+    "url": "https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=7382dce7-0260-4782-84cc-890971ed3f17&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments",
+    "description": "Symantec Security Response. (2014, June 30). Dragonfly: Cyberespionage Attacks Against Energy Suppliers. Retrieved April 8, 2016."
+  },
+  {
+    "source_name": "Atlassian Confluence Logging",
+    "url": "https://confluence.atlassian.com/confkb/how-to-enable-user-access-logging-182943.html",
+    "description": "Atlassian. (2018, January 9). How to Enable User Access Logging. Retrieved April 4, 2018."
+  },
+  {
+    "source_name": "Crowdstrike Global Threat Report Feb 2018",
+    "url": "https://crowdstrike.lookbookhq.com/global-threat-report-2018-web/cs-2018-global-threat-report",
+    "description": "CrowdStrike. (2018, February 26). CrowdStrike 2018 Global Threat Report. Retrieved October 10, 2018."
+  },
+  {
+    "source_name": "MITRE June 2020",
+    "url": "https://cwe.mitre.org/data/definitions/227.html",
+    "description": "MITRE 2020, June CWE CATEGORY: 7PK - API Abuse Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Symantec Dragonfly Sept 2017",
+    "url": "https://docs.broadcom.com/doc/dragonfly_threat_against_western_energy_suppliers",
+    "description": "Symantec Security Response. (2014, July 7). Dragonfly: Western energy sector targeted by sophisticated attack group. Retrieved September 9, 2017."
+  },
+  {
+    "source_name": "Symantec Security Response July 2014",
+    "url": "https://docs.broadcom.com/doc/dragonfly_threat_against_western_energy_suppliers#:~:text=The%20attackers%2C%20known%20to%20Symantec,supply%20in%20the%20affected%20countries.",
+    "description": "Symantec Security Response 2014, July 7 Dragonfly: Cyberespionage Attacks Against Energy Suppliers Retrieved. 2016/04/08 "
+  },
+  {
+    "source_name": "Nicolas Falliere, Liam O Murchu, Eric Chien February 2011",
+    "url": "https://docs.broadcom.com/doc/security-response-w32-stuxnet-dossier-11-en",
+    "description": "Nicolas Falliere, Liam O Murchu, Eric Chien 2011, February W32.Stuxnet Dossier (Version 1.4) Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Symantec",
+    "url": "https://docs.broadcom.com/doc/w32-duqu-11-en",
+    "description": "Symantec   W32.Duqu The precursor to the next Stuxnet Retrieved. 2019/11/03 "
+  },
+  {
+    "source_name": "CopyFromScreen .NET",
+    "url": "https://docs.microsoft.com/en-us/dotnet/api/system.drawing.graphics.copyfromscreen?view=netframework-4.8",
+    "description": "Microsoft. (n.d.). Graphics.CopyFromScreen Method. Retrieved March 24, 2020."
+  },
+  {
+    "source_name": "Sharepoint Sharing Events",
+    "url": "https://docs.microsoft.com/en-us/microsoft-365/compliance/use-sharing-auditing?view=o365-worldwide#sharepoint-sharing-events",
+    "description": "Microsoft. (n.d.). Sharepoint Sharing Events. Retrieved October 8, 2021."
+  },
+  {
+    "source_name": "Microsoft Anti Spoofing",
+    "url": "https://docs.microsoft.com/en-us/microsoft-365/security/office-365-security/anti-spoofing-protection?view=o365-worldwide",
+    "description": "Microsoft. (2020, October 13). Anti-spoofing protection in EOP. Retrieved October 19, 2020."
+  },
+  {
+    "source_name": "Microsoft May 2017",
+    "url": "https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/attractive-accounts-for-credential-theft",
+    "description": "Microsoft 2017, May Attractive Accounts for Credential Theft Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Microsoft August 2018",
+    "url": "https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/implementing-least-privilege-administrative-models",
+    "description": "Microsoft 2018, August Implementing Least-Privilege Administrative Models Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Microsoft February 2019",
+    "url": "https://docs.microsoft.com/en-us/windows-server/identity/securing-privileged-access/securing-privileged-access-reference-material#a-nameesaebmaesae-administrative-forest-design-approach",
+    "description": "Microsoft 2019, February Active Directory administrative tier model Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Nzyme Alerts Intro",
+    "url": "https://docs.nzyme.org/wifi/monitoring/network-monitoring/",
+    "description": "Koopmann, Lennart. (n.d.). Nzyme Alerts Introduction. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Stephen Hilt, Federico Maggi, Charles Perine, Lord Remorin, Martin Rsler, and Rainer Vosseler",
+    "url": "https://documents.trendmicro.com/assets/white_papers/wp-caught-in-the-act-running-a-realistic-factory-honeypot-to-capture-real-threats.pdf",
+    "description": "Stephen Hilt, Federico Maggi, Charles Perine, Lord Remorin, Martin Rsler, and Rainer Vosseler Mark Thompson 2016, March 24 Iranian Cyber Attack on New York Dam Shows Future of War Retrieved. 2019/11/07  Caught in the Act: Running a Realistic Factory Honeypot to Capture Real Threats Retrieved. 2021/04/12 "
+  },
+  {
+    "source_name": "McCarthy, J et al. July 2018",
+    "url": "https://doi.org/10.6028/NIST.SP.1800-2",
+    "description": "McCarthy, J et al. 2018, July NIST SP 1800-2 Identity and Access Management for Electric Utilities Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "Kevin Beaumont",
+    "url": "https://doublepulsar.com/how-lockergoga-took-down-hydro-ransomware-used-in-targeted-attacks-aimed-at-big-business-c666551f5880",
+    "description": "Kevin Beaumont   How Lockergoga took down Hydro  ransomware used in targeted attacks aimed at big business Retrieved. 2019/10/16 "
+  },
+  {
+    "source_name": "Schneider-Incontroller",
+    "url": "https://download.schneider-electric.com/files?p_Doc_Ref=SESB-2022-01",
+    "description": "Schneider Electric. (2022, April 14). Schneider Electric Security Bulletin: “APT Cyber Tools Targeting ICS/SCADA Devices” . Retrieved September 28, 2022."
+  },
+  {
+    "source_name": "Schneider December 2018",
+    "url": "https://download.schneider-electric.com/files?p_enDocType=Technical+leaflet&p_File_Name=SEVD-2017-347-01+Triconex+V3.pdf&p_Doc_Ref=SEVD-2017-347-01",
+    "description": "Schneider 2018, December 14 Security Notification  EcoStruxure Triconex Tricon V3 Retrieved. 2019/03/08 "
+  },
+  {
+    "source_name": "Dragos Crashoverride 2017",
+    "url": "https://dragos.com/blog/crashoverride/CrashOverride-01.pdf",
+    "description": "Dragos Inc.. (2017, June 13). CRASHOVERRIDE Analysis of the Threat to Electric Grid Operations. Retrieved December 18, 2020."
+  },
+  {
+    "source_name": "Dragos Apr 2019",
+    "url": "https://dragos.com/blog/industry-news/implications-of-it-ransomware-for-ics-environments/",
+    "description": "Joe Slowik. (2019, April 10). Implications of IT Ransomware for ICS Environments. Retrieved October 27, 2019."
+  },
+  {
+    "source_name": "Dragos December 2017",
+    "url": "https://dragos.com/blog/trisis/TRISIS-01.pdf",
+    "description": "Dragos 2017, December 13 TRISIS Malware Analysis of Safety System Targeted Malware Retrieved. 2018/01/12 "
+  },
+  {
+    "source_name": "Dragos",
+    "url": "https://dragos.com/resource/allanite/",
+    "description": "Dragos   Allanite Retrieved. 2019/10/27 "
+  },
+  {
+    "source_name": "Dragos",
+    "url": "https://dragos.com/resource/chrysene/",
+    "description": "Dragos   Chrysene Retrieved. 2019/10/27 "
+  },
+  {
+    "source_name": "Dragos Hexane",
+    "url": "https://dragos.com/resource/hexane/",
+    "description": "Dragos. (n.d.). Hexane. Retrieved October 27, 2019."
+  },
+  {
+    "source_name": "Dragos",
+    "url": "https://dragos.com/resource/magnallium/",
+    "description": "Dragos Symantec 2019, March 27 Elfin: Relentless Espionage Group Targets Multiple Organizations in Saudi Arabia and U.S. Retrieved. 2019/12/02  Magnallium Retrieved. 2019/10/27 "
+  },
+  {
+    "source_name": "Dragos Xenotime 2018",
+    "url": "https://dragos.com/resource/xenotime/",
+    "description": "Dragos, Inc.. (n.d.). Xenotime. Retrieved April 16, 2019."
+  },
+  {
+    "source_name": "Joe Slowik August 2019",
+    "url": "https://dragos.com/wp-content/uploads/CRASHOVERRIDE.pdf",
+    "description": "Joe Slowik 2019, August 15 CRASHOVERRIDE: Reassessing the 2016 Ukraine Electric Power Event as a Protection-Focused Attack Retrieved. 2019/10/22 "
+  },
+  {
+    "source_name": "Dragos October 2018",
+    "url": "https://dragos.com/wp-content/uploads/CRASHOVERRIDE2018.pdf",
+    "description": "Dragos 2018, October 12 Anatomy of an Attack: Detecting and Defeating CRASHOVERRIDE Retrieved. 2019/10/14 "
+  },
+  {
+    "source_name": "Dragos Threat Intelligence August 2019",
+    "url": "https://dragos.com/wp-content/uploads/Dragos-Oil-and-Gas-Threat-Perspective-2019.pdf",
+    "description": "Dragos Threat Intelligence 2019, August Global Oil and Gas Cyber Threat Perspective Retrieved. 2020/01/03 "
+  },
+  {
+    "source_name": "Mark Loveless April 2017",
+    "url": "https://duo.com/decipher/the-dallas-county-siren-hack",
+    "description": "Mark Loveless 2017, April 11 THE DALLAS COUNTY SIREN HACK Retrieved. 2020/11/06 "
+  },
+  {
+    "source_name": "Emerson Exchange",
+    "url": "https://emersonexchange365.com/products/control-safety-systems/f/plc-pac-systems-industrial-computing-forum/8383/increase-security-with-tpm-secure-boot-and-trusted-boot",
+    "description": "Emerson Exchange   Increase Security with TPM, Secure Boot, and Trusted Boot Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Control-flow_integrity",
+    "description": "Wikipedia Microsoft Security Response Center 2017, August Moving Beyond EMET II  Windows Defender Exploit Guard Retrieved. 2020/09/25  Control-flow integrity Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Netstat",
+    "url": "https://en.wikipedia.org/wiki/Netstat",
+    "description": "Wikipedia. (n.d.). Netstat. Retrieved May 23, 2022."
+  },
+  {
+    "source_name": "EyeofRa Detecting Hooking June 2017",
+    "url": "https://eyeofrablog.wordpress.com/2017/06/27/windows-keylogger-part-2-defense-against-user-land/",
+    "description": "Eye of Ra. (2017, June 27). Windows Keylogger Part 2: Defense against user-land. Retrieved December 12, 2017."
+  },
+  {
+    "source_name": "Selena Larson, Camille Singleton December 2020",
+    "url": "https://f.hubspotusercontent10.net/hubfs/5943619/Whitepaper-Downloads/Ransomware_in_ICS_Environments_Whitepaper_10_12_20.pdf?utm_referrer=https%3A%2F%2Fwww.dragos.com%2Fresource%2Fransomware-in-ics-environments%2F",
+    "description": "Selena Larson, Camille Singleton 2020, December RANSOMWARE IN ICS ENVIRONMENTS Retrieved. 2021/04/12 "
+  },
+  {
+    "source_name": "N.A. October 2017",
+    "url": "https://forumautomation.com/t/what-are-the-different-operating-modes-in-plc/2489",
+    "description": "N.A. 2017, October What are the different operating modes in PLC? Retrieved. 2021/01/28 "
+  },
+  {
+    "source_name": "LOLBAS Project",
+    "url": "https://github.com/LOLBAS-Project/LOLBAS#criteria",
+    "description": "Oddvar Moe et al. (2022, February).  Living Off The Land Binaries, Scripts and Libraries. Retrieved March 7, 2022."
+  },
+  {
+    "source_name": "MDudek-ICS",
+    "url": "https://github.com/MDudek-ICS/TRISIS-TRITON-HATMAN/tree/master/decompiled_code/library",
+    "description": "MDudek-ICS   TRISIS-TRITON-HATMAN Retrieved. 2019/11/03 "
+  },
+  {
+    "source_name": "Github CHIPSEC",
+    "url": "https://github.com/chipsec/chipsec",
+    "description": "Intel. (2017, March 18). CHIPSEC Platform Security Assessment Framework. Retrieved March 20, 2017."
+  },
+  {
+    "source_name": "Jay GetHooks Sept 2011",
+    "url": "https://github.com/jay/gethooks",
+    "description": "Satiro, J. (2011, September 14). GetHooks. Retrieved December 12, 2017."
+  },
+  {
+    "source_name": "PreKageo Winhook Jul 2011",
+    "url": "https://github.com/prekageo/winhook",
+    "description": "Prekas, G. (2011, July 11). Winhook. Retrieved December 12, 2017."
+  },
+  {
+    "source_name": "CrowdStrike GTR 2021 June 2021",
+    "url": "https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2021GTR.pdf",
+    "description": "CrowdStrike. (2021, June 7). CrowdStrike 2021 Global Threat Report. Retrieved September 29, 2021."
+  },
+  {
+    "source_name": "GTFO split",
+    "url": "https://gtfobins.github.io/gtfobins/split/",
+    "description": "GTFOBins. (2020, November 13). split. Retrieved April 18, 2022."
+  },
+  {
+    "source_name": "Treasury North Korean Cyber Groups September 2019",
+    "url": "https://home.treasury.gov/news/press-releases/sm774",
+    "description": "US Treasury . (2019, September 13). Treasury Sanctions North Korean State-Sponsored Malicious Cyber Groups. Retrieved September 29, 2021."
+  },
+  {
+    "source_name": "Dragos-Pipedream",
+    "url": "https://hub.dragos.com/hubfs/116-Whitepapers/Dragos_ChernoviteWP_v2b.pdf?hsLang=en",
+    "description": "DRAGOS. (2022, April 13). Pipedream: Chernovite’s Emerging Malware Targeting Industrial Control Systems. Retrieved September 28, 2022."
+  },
+  {
+    "source_name": "Dragos FROSTYGOOP 2024",
+    "url": "https://hub.dragos.com/hubfs/Reports/Dragos-FrostyGoop-ICS-Malware-Intel-Brief-0724_r2.pdf",
+    "description": "Mark Graham, Carolyn Ahlers, Kyle O'Meara; Dragos. (2024, July). Impact of FrostyGoop ICS Malware on Connected OT Systems. Retrieved November 20, 2024."
+  },
+  {
+    "source_name": "ICS-CERT August 2018",
+    "url": "https://ics-cert.us-cert.gov/advisories/ICSA-14-178-01",
+    "description": "ICS-CERT 2018, August 22 Advisory (ICSA-14-178-01) Retrieved. 2019/04/01 "
+  },
+  {
+    "source_name": "ICS-CERT August 2018",
+    "url": "https://ics-cert.us-cert.gov/advisories/ICSA-15-202-01",
+    "description": "ICS-CERT 2018, August 27 Advisory (ICSA-15-202-01) - Siemens SIPROTEC Denial-of-Service Vulnerability Retrieved. 2019/03/14 "
+  },
+  {
+    "source_name": "ICS-CERT December 2018",
+    "url": "https://ics-cert.us-cert.gov/advisories/ICSA-18-107-02",
+    "description": "ICS-CERT 2018, December 18 Advisory (ICSA-18-107-02) - Schneider Electric Triconex Tricon (Update B) Retrieved. 2019/03/08 "
+  },
+  {
+    "source_name": "DHS CISA February 2019",
+    "url": "https://ics-cert.us-cert.gov/sites/default/files/documents/MAR-17-352-01%20HatMan%20-%20Safety%20System%20Targeted%20Malware%20%28Update%20B%29.pdf",
+    "description": "DHS CISA 2019, February 27 MAR-17-352-01 HatManSafety System Targeted Malware (Update B) Retrieved. 2019/03/08 "
+  },
+  {
+    "source_name": "Michael J. Assante and Robert M. Lee",
+    "url": "https://icscsi.org/library/Documents/White_Papers/SANS%20-%20ICS%20Cyber%20Kill%20Chain.pdf",
+    "description": "Michael J. Assante and Robert M. Lee SANS Industrial Control System (ICS) Security; The Industrial Control System Cyber Kill Chain Retrieved 2024/11/25"
+  },
+  {
+    "source_name": "M. Rentschler and H. Heine",
+    "url": "https://ieeexplore.ieee.org/document/6505877",
+    "description": "M. Rentschler and H. Heine   The Parallel Redundancy Protocol for industrial IP networks Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Beckhoff",
+    "url": "https://infosys.beckhoff.com/english.php?content=../content/1033/tc3_sourcecontrol/18014398915785483.html&id=",
+    "description": "Beckhoff   TwinCAT 3 Source Control: Project Files Retrieved. 2019/11/21 "
+  },
+  {
+    "source_name": "Shelley Smith February 2008",
+    "url": "https://inhomelandsecurity.com/teen_hacker_in_poland_plays_tr/",
+    "description": "Shelley Smith 2008, February 12 Teen Hacker in Poland Plays Trains and Derails City Tram System Retrieved. 2019/10/17 "
+  },
+  {
+    "source_name": "Intel 471 REvil March 2020",
+    "url": "https://intel471.com/blog/revil-ransomware-as-a-service-an-analysis-of-a-ransomware-affiliate-operation/",
+    "description": "Intel 471 Malware Intelligence team. (2020, March 31). REvil Ransomware-as-a-Service – An analysis of a ransomware affiliate operation. Retrieved August 4, 2020."
+  },
+  {
+    "source_name": "Microsoft Threat Actor Naming July 2023",
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide",
+    "description": "Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023."
+  },
+  {
+    "source_name": "Lion Corporation June 2020",
+    "url": "https://lionco.com/2020/06/26/lion-update-re-cyber-issue/",
+    "description": "Lion Corporation 2020, June 26 Lion Cyber incident update: 26 June 2020 Retrieved. 2021/10/08 "
+  },
+  {
+    "source_name": "split man page",
+    "url": "https://man7.org/linux/man-pages/man1/split.1.html",
+    "description": "Torbjorn Granlund, Richard M. Stallman. (2020, March null). split(1) — Linux manual page. Retrieved March 25, 2022."
+  },
+  {
+    "source_name": "Wylie-22",
+    "url": "https://media.defcon.org/DEF%20CON%2030/DEF%20CON%2030%20presentations/Jimmy%20Wylie%20-%20Analyzing%20PIPEDREAM%20Challenges%20in%20testing%20an%20ICS%20attack%20toolkit.pdf",
+    "description": "Jimmy Wylie. (2022, August). Analyzing PIPEDREAM: Challenges in Testing an ICS Attack Toolkit. Defcon 30."
+  },
+  {
+    "source_name": "Microsoft Hook Overview",
+    "url": "https://msdn.microsoft.com/library/windows/desktop/ms644959.aspx",
+    "description": "Microsoft. (n.d.). Hooks Overview. Retrieved December 12, 2017."
+  },
+  {
+    "source_name": "Microsoft Security Response Center August 2017",
+    "url": "https://msrc-blog.microsoft.com/2017/08/09/moving-beyond-emet-ii-windows-defender-exploit-guard/",
+    "description": "Microsoft Security Response Center 2017, August Moving Beyond EMET II  Windows Defender Exploit Guard Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Conficker Nuclear Power Plant",
+    "url": "https://news.softpedia.com/news/on-chernobyl-s-30th-anniversary-malware-shuts-down-german-nuclear-power-plant-503429.shtml",
+    "description": "Cimpanu, C. (2016, April 26). Malware Shuts Down German Nuclear Power Plant on Chernobyl's 30th Anniversary. Retrieved February 18, 2021."
+  },
+  {
+    "source_name": "Sophos New Ryuk Attack October 2020",
+    "url": "https://news.sophos.com/en-us/2020/10/14/inside-a-new-ryuk-ransomware-attack/",
+    "description": "Sean Gallagher, Peter Mackenzie, Elida Leite, Syed Shahram, Bill Kearney, Anand Aijan, Sivagnanam Gn, Suraj Mundalik. (2020, October 14). They’re back: inside a new Ryuk ransomware attack. Retrieved October 14, 2020."
+  },
+  {
+    "source_name": "Ukraine15 - EISAC - 201603",
+    "url": "https://nsarchive.gwu.edu/sites/default/files/documents/3891751/SANS-and-Electricity-Information-Sharing-and.pdf",
+    "description": "Electricity Information Sharing and Analysis Center; SANS Industrial Control Systems. (2016, March 18). Analysis of the Cyber Attack on the Ukranian Power Grid: Defense Use Case. Retrieved March 27, 2018."
+  },
+  {
+    "source_name": "MITRE March 2018",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-5374",
+    "description": "MITRE 2018, March 22 CVE-2015-5374 Retrieved. 2019/03/14 "
+  },
+  {
+    "source_name": "Karen Scarfone; Paul Hoffman September 2009",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-41r1.pdf",
+    "description": "Karen Scarfone; Paul Hoffman 2009, September Guidelines on Firewalls and Firewall Policy Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "National Institute of Standards and Technology April 2013",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf",
+    "description": "National Institute of Standards and Technology 2013, April Security and Privacy Controls for Federal Information Systems and Organizations Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "Keith Stouffer May 2015",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r2.pdf",
+    "description": "Keith Stouffer 2015, May Guide to Industrial Control Systems (ICS) Security Retrieved. 2018/03/28 "
+  },
+  {
+    "source_name": "NIST SP 800-82r3",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf",
+    "description": "Keith Stouffer. (2023, September). Guide to Operational Technology  (OT) Security. Retrieved April 22, 2026."
+  },
+  {
+    "source_name": "Candell, R., Hany, M., Lee, K. B., Liu,Y., Quimby, J., Remley, K. April 2018",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.300-4.pdf",
+    "description": "Candell, R., Hany, M., Lee, K. B., Liu,Y., Quimby, J., Remley, K. 2018, April Guide to Industrial Wireless Systems Deployments Retrieved. 2020/12/01 "
+  },
+  {
+    "source_name": "OWASP",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "description": "OWASP   Top 10 Web Application Security Risks Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Unit 42 Playbook Dec 2017",
+    "url": "https://pan-unit42.github.io/playbook_viewer/",
+    "description": "Unit 42. (2017, December 15). Unit 42 Playbook Viewer. Retrieved December 20, 2017."
+  },
+  {
+    "source_name": "Unit42 OilRig Playbook 2023",
+    "url": "https://pan-unit42.github.io/playbook_viewer/?pb=evasive-serpens",
+    "description": "Unit42. (2016, May 1). Evasive Serpens Unit 42 Playbook Viewer. Retrieved February 6, 2023."
+  },
+  {
+    "source_name": "Julian Rrushi, Hassan Farhangi, Clay Howey, Kelly Carmichael, Joey Dabell December 2015",
+    "url": "https://pdfs.semanticscholar.org/18df/43ef1690b0fae15a36f770001160aefbc6c5.pdf",
+    "description": "Julian Rrushi, Hassan Farhangi, Clay Howey, Kelly Carmichael, Joey Dabell 2015, December 08 A Quantitative Evaluation of the Target Selection of Havex ICS Malware Plugin Retrieved. 2019/04/01 "
+  },
+  {
+    "source_name": "PLCTop20 Mar 2023",
+    "url": "https://plc-security.com/content/Top_20_Secure_PLC_Coding_Practices_V1.0.pdf",
+    "description": "PLC Security, Top 20 Community. (2021, June 15). Secure PLC Coding Practices: Top 20 version 1.0. Retrieved March 22, 2023."
+  },
+  {
+    "source_name": "Pylos Xenotime 2019",
+    "url": "https://pylos.co/2019/04/12/a-xenotime-to-remember-veles-in-the-wild/",
+    "description": "Slowik, J.. (2019, April 12). A XENOTIME to Remember: Veles in the Wild. Retrieved April 16, 2019."
+  },
+  {
+    "source_name": "Red Canary Hospital Thwarted Ryuk October 2020",
+    "url": "https://redcanary.com/blog/how-one-hospital-thwarted-a-ryuk-ransomware-outbreak/",
+    "description": "Brian Donohue, Katie Nickels, Paul Michaud, Adina Bodkins, Taylor Chapman, Tony Lambert, Jeff Felling, Kyle Rainey, Mike Haag, Matt Graeber, Aaron Didier.. (2020, October 29). A Bazar start: How one hospital thwarted a Ryuk ransomware outbreak. Retrieved October 30, 2020."
+  },
+  {
+    "source_name": "Check Point APT34 April 2021",
+    "url": "https://research.checkpoint.com/2021/irans-apt34-returns-with-an-updated-arsenal/",
+    "description": "Check Point. (2021, April 8). Iran’s APT34 Returns with an Updated Arsenal. Retrieved May 5, 2021."
+  },
+  {
+    "source_name": "Unit 42 QUADAGENT July 2018",
+    "url": "https://researchcenter.paloaltonetworks.com/2018/07/unit42-oilrig-targets-technology-service-provider-government-agency-quadagent/",
+    "description": "Lee, B., Falcone, R. (2018, July 25). OilRig Targets Technology Service Provider and Government Agency with QUADAGENT. Retrieved August 9, 2018."
+  },
+  {
+    "source_name": "Secure List Bad Rabbit",
+    "url": "https://securelist.com/bad-rabbit-ransomware/82851/",
+    "description": "Mamedov, O. Sinitsyn, F.  Ivanov, A.. (2017, October 24). Bad Rabbit ransomware. Retrieved January 28, 2021."
+  },
+  {
+    "source_name": "Kaspersky Lazarus Under The Hood Blog 2017",
+    "url": "https://securelist.com/lazarus-under-the-hood/77908/",
+    "description": "GReAT. (2017, April 3). Lazarus Under the Hood. Retrieved April 17, 2019."
+  },
+  {
+    "source_name": "Kaspersky Sodin July 2019",
+    "url": "https://securelist.com/sodin-ransomware/91473/",
+    "description": "Mamedov, O, et al. (2019, July 3). Sodin ransomware exploits Windows vulnerability and processor architecture. Retrieved August 4, 2020."
+  },
+  {
+    "source_name": "Kaspersky Flame",
+    "url": "https://securelist.com/the-flame-questions-and-answers-51/34344/",
+    "description": "Gostev, A. (2012, May 28). The Flame: Questions and Answers. Retrieved March 1, 2017."
+  },
+  {
+    "source_name": "McAfee CHIPSEC Blog",
+    "url": "https://securingtomorrow.mcafee.com/business/chipsec-support-vault-7-disclosure-scanning/",
+    "description": "Beek, C., Samani, R. (2017, March 8). CHIPSEC Support Against Vault 7 Disclosure Scanning. Retrieved March 13, 2017."
+  },
+  {
+    "source_name": "Paganini, Pierluigi June 2020",
+    "url": "https://securityaffairs.co/wordpress/104749/cyber-crime/ransomware-attack-hit-lion.html",
+    "description": "Paganini, Pierluigi 2020, June 14 Ransomware attack disrupts operations at Australian beverage company Lion Retrieved. 2021/10/08 "
+  },
+  {
+    "source_name": "Security Intelligence ITG08 April 2020",
+    "url": "https://securityintelligence.com/posts/itg08-aka-fin6-partners-with-trickbot-gang-uses-anchor-framework/",
+    "description": "Villadsen, O. (2020, April 7). ITG08 (aka FIN6) Partners With TrickBot Gang, Uses Anchor Framework. Retrieved October 8, 2020."
+  },
+  {
+    "source_name": "Security Intelligence More Eggs Aug 2019",
+    "url": "https://securityintelligence.com/posts/more_eggs-anyone-threat-actor-itg08-strikes-again/",
+    "description": "Villadsen, O.. (2019, August 29). More_eggs, Anyone? Threat Actor ITG08 Strikes Again. Retrieved September 16, 2019."
+  },
+  {
+    "source_name": "IBM ZeroCleare Wiper December 2019",
+    "url": "https://securityintelligence.com/posts/new-destructive-wiper-zerocleare-targets-energy-sector-in-the-middle-east/",
+    "description": "Kessem, L. (2019, December 4). New Destructive Wiper ZeroCleare Targets Energy Sector in the Middle East. Retrieved September 4, 2024."
+  },
+  {
+    "source_name": "IBM Ransomware Trends September 2020",
+    "url": "https://securityintelligence.com/posts/ransomware-2020-attack-trends-new-techniques-affecting-organizations-worldwide/",
+    "description": "Singleton, C. and Kiefer, C. (2020, September 28). Ransomware 2020: Attack Trends Affecting Organizations Worldwide. Retrieved September 20, 2021."
+  },
+  {
+    "source_name": "IBM X-Force ITG23 Oct 2021",
+    "url": "https://securityintelligence.com/posts/trickbot-gang-doubles-down-enterprise-infection/",
+    "description": "Villadsen, O., et al. (2021, October 13). Trickbot Rising - Gang Doubles Down on Infection Efforts to Amass Network Footholds. Retrieved June 15, 2023."
+  },
+  {
+    "source_name": "FireEye APT38 Oct 2018",
+    "url": "https://services.google.com/fh/files/misc/apt38-un-usual-suspects.pdf",
+    "description": "FireEye. (2018, October 03). APT38: Un-usual Suspects. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "mandiant_apt44_unearthing_sandworm",
+    "url": "https://services.google.com/fh/files/misc/apt44-unearthing-sandworm.pdf",
+    "description": "Roncone, G. et al. (n.d.). APT44: Unearthing Sandworm. Retrieved July 11, 2024."
+  },
+  {
+    "source_name": "SIGTTO ESD 2021",
+    "url": "https://sigtto.org/media/3457/sigtto-2021-esd-systems.pdf",
+    "description": "Society of International Gas Tanker & Terminal Operators Ltd. (2021). ESD Systems: Recommendations for Emergency Shutdown and Related Safety Systems (Second Edition). Retrieved September 28, 2023."
+  },
+  {
+    "source_name": "Institute of Electrical and Electronics Engineers January 2014",
+    "url": "https://standards.ieee.org/standard/1686-2013.html",
+    "description": "Institute of Electrical and Electronics Engineers 2014, January 1686-2013 - IEEE Standard for Intelligent Electronic Devices Cyber Security Capabilities Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "Benjamin Freed March 2019",
+    "url": "https://statescoop.com/tornado-sirens-in-dallas-suburbs-deactivated-after-being-hacked-and-set-off/",
+    "description": "Benjamin Freed 2019, March 13 Tornado sirens in Dallas suburbs deactivated after being hacked and set off Retrieved. 2020/11/06 "
+  },
+  {
+    "source_name": "Microsoft SharePoint Logging",
+    "url": "https://support.office.com/en-us/article/configure-audit-settings-for-a-site-collection-a9920c97-38c0-44f2-8bcb-4cf1e2ae22d2",
+    "description": "Microsoft. (2017, July 19). Configure audit settings for a site collection. Retrieved April 4, 2018."
+  },
+  {
+    "source_name": "Symantec June 2015",
+    "url": "https://support.symantec.com/us/en/article.tech93179.html",
+    "description": "Symantec 2015, June 30 Simple steps to protect yourself from the Conficker Worm Retrieved. 2019/12/05 "
+  },
+  {
+    "source_name": "Symantec Dragonfly 2.0 October 2017",
+    "url": "https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/dragonfly-energy-sector-cyber-attacks",
+    "description": "Symantec. (2017, October 7). Dragonfly: Western energy sector targeted by sophisticated attack group. Retrieved April 19, 2022."
+  },
+  {
+    "source_name": "DFIR Ryuk's Return October 2020",
+    "url": "https://thedfirreport.com/2020/10/08/ryuks-return/",
+    "description": "The DFIR Report. (2020, October 8). Ryuk’s Return. Retrieved October 9, 2020."
+  },
+  {
+    "source_name": "DFIR Ryuk in 5 Hours October 2020",
+    "url": "https://thedfirreport.com/2020/10/18/ryuk-in-5-hours/",
+    "description": "The DFIR Report. (2020, October 18). Ryuk in 5 Hours. Retrieved October 19, 2020."
+  },
+  {
+    "source_name": "DFIR Ryuk 2 Hour Speed Run November 2020",
+    "url": "https://thedfirreport.com/2020/11/05/ryuk-speed-run-2-hours-to-ransom/",
+    "description": "The DFIR Report. (2020, November 5). Ryuk Speed Run, 2 Hours to Ransom. Retrieved November 6, 2020."
+  },
+  {
+    "source_name": "FBI Flash FIN7 USB",
+    "url": "https://therecord.media/fbi-fin7-hackers-target-us-companies-with-badusb-devices-to-install-ransomware/",
+    "description": "The Record. (2022, January 7). FBI: FIN7 hackers target US companies with BadUSB devices to install ransomware. Retrieved January 14, 2022."
+  },
+  {
+    "source_name": "Cylance Sodinokibi July 2019",
+    "url": "https://threatvector.cylance.com/en_us/home/threat-spotlight-sodinokibi-ransomware.html",
+    "description": "Cylance. (2019, July 3). hreat Spotlight: Sodinokibi Ransomware. Retrieved August 4, 2020."
+  },
+  {
+    "source_name": "Mark Thompson March 2016",
+    "url": "https://time.com/4270728/iran-cyber-attack-dam-fbi/",
+    "description": "Mark Thompson 2016, March 24 Iranian Cyber Attack on New York Dam Shows Future of War Retrieved. 2019/11/07 "
+  },
+  {
+    "source_name": "Jos Wetzels, Marina Krotofil 2019",
+    "url": "https://troopers.de/downloads/troopers19/TROOPERS19_NGI_IoT_diet_poisoned_fruit.pdf",
+    "description": "Jos Wetzels, Marina Krotofil 2019 A Diet of Poisoned Fruit: Designing Implants & OT Payloads for ICS Embedded Devices Retrieved. 2019/11/01 "
+  },
+  {
+    "source_name": "Unit42 LockerGoga 2019",
+    "url": "https://unit42.paloaltonetworks.com/born-this-way-origins-of-lockergoga/",
+    "description": "Harbison, M. (2019, March 26). Born This Way? Origins of LockerGoga. Retrieved April 16, 2019."
+  },
+  {
+    "source_name": "Robert Falcone, Bryan Lee May 2016",
+    "url": "https://unit42.paloaltonetworks.com/the-oilrig-campaign-attacks-on-saudi-arabian-organizations-deliver-helminth-backdoor/",
+    "description": "Robert Falcone, Bryan Lee 2016, May 26 The OilRig Campaign: Attacks on Saudi Arabian Organizations Deliver Helminth Backdoor Retrieved. 2019/11/19 "
+  },
+  {
+    "source_name": "Palo Alto Unit 42 EKANS",
+    "url": "https://unit42.paloaltonetworks.com/threat-assessment-ekans-ransomware/",
+    "description": "Hinchliffe, A. Santos, D. (2020, June 26). Threat Assessment: EKANS Ransomware. Retrieved February 9, 2021."
+  },
+  {
+    "source_name": "CISA ICS Advisory ICSA-10-272-01",
+    "url": "https://us-cert.cisa.gov/ics/advisories/ICSA-10-272-01",
+    "description": "CISA. (2010, September 10). ICS Advisory (ICSA-10-272-01). Retrieved December 7, 2020."
+  },
+  {
+    "source_name": "CISA June 2013",
+    "url": "https://us-cert.cisa.gov/ncas/alerts/TA13-175A",
+    "description": "CISA 2013, June Risks of Default Passwords on the Internet Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Cybersecurity & Infrastructure Security Agency March 2018",
+    "url": "https://us-cert.cisa.gov/ncas/alerts/TA18-074A",
+    "description": "Cybersecurity & Infrastructure Security Agency 2018, March 15 Alert (TA18-074A) Russian Government Cyber Activity Targeting Energy and Other Critical Infrastructure Sectors Retrieved. 2019/10/11 "
+  },
+  {
+    "source_name": "CISA AA20-239A BeagleBoyz August 2020",
+    "url": "https://us-cert.cisa.gov/ncas/alerts/aa20-239a",
+    "description": "DHS/CISA. (2020, August 26). FASTCash 2.0: North Korea's BeagleBoyz Robbing Banks. Retrieved September 29, 2021."
+  },
+  {
+    "source_name": "DHS/CISA Ransomware Targeting Healthcare October 2020",
+    "url": "https://us-cert.cisa.gov/ncas/alerts/aa20-302a",
+    "description": "DHS/CISA. (2020, October 28). Ransomware Activity Targeting the Healthcare and Public Health Sector. Retrieved October 28, 2020."
+  },
+  {
+    "source_name": "CISA March 2010",
+    "url": "https://us-cert.cisa.gov/ncas/tips/ST05-003",
+    "description": "CISA 2010, March Securing Wireless Networks Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "CISA AA21-201A Pipeline Intrusion July 2021",
+    "url": "https://us-cert.cisa.gov/sites/default/files/publications/AA21-201A_Chinese_Gas_Pipeline_Intrusion_Campaign_2011_to_2013%20(1).pdf",
+    "description": "Department of Justice (DOJ), DHS Cybersecurity & Infrastructure Security Agency (CISA) 2021, July 20 Chinese Gas Pipeline Intrusion Campaign, 2011 to 2013 Retrieved. 2021/10/08 "
+  },
+  {
+    "source_name": "Department of Homeland Security September 2016",
+    "url": "https://us-cert.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf",
+    "description": "Department of Homeland Security 2016, September Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Centre for the Protection of National Infrastructure November 2010",
+    "url": "https://us-cert.cisa.gov/sites/default/files/recommended_practices/RP_Managing_Remote_Access_S508NC.pdf",
+    "description": "Centre for the Protection of National Infrastructure 2010, November Configuring and Managing Remote Access for Industrial Control Systems Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "NCCIC August 2018",
+    "url": "https://us-cert.cisa.gov/sites/default/files/recommended_practices/Recommended%20Practice%20Updating%20Antivirus%20in%20an%20Industrial%20Control%20System_S508C.pdf",
+    "description": "NCCIC 2018, August 2 Recommended Practice: Updating Antivirus in an Industrial Control System Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "Department of Homeland Security October 2009",
+    "url": "https://us-cert.cisa.gov/sites/default/files/recommended_practices/final-RP_ics_cybersecurity_incident_response_100609.pdf",
+    "description": "Department of Homeland Security 2009, October Developing an Industrial Control Systems Cybersecurity Incident Response Capability Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "Kaspersky Lyceum October 2021",
+    "url": "https://vblocalhost.com/uploads/VB2021-Kayal-etal.pdf",
+    "description": "Kayal, A. et al. (2021, October). LYCEUM REBORN: COUNTERINTELLIGENCE IN THE MIDDLE EAST. Retrieved June 14, 2022."
+  },
+  {
+    "source_name": "Gigamon Berserk Bear October 2021",
+    "url": "https://vblocalhost.com/uploads/VB2021-Slowik.pdf",
+    "description": "Slowik, J. (2021, October). THE BAFFLING BERSERK BEAR: A DECADE’S ACTIVITY TARGETING CRITICAL INFRASTRUCTURE. Retrieved December 6, 2021."
+  },
+  {
+    "source_name": "Lisa Zahner December 2023",
+    "url": "https://veronews.com/2023/12/15/hackers-in-iran-attack-computer-at-vero-utilities/",
+    "description": "Lisa Zahner. (2023, December 15). Hackers in Iran attack computer at Vero Utilities. Retrieved March 25, 2024."
+  },
+  {
+    "source_name": "Volatility Detecting Hooks Sept 2012",
+    "url": "https://volatility-labs.blogspot.com/2012/09/movp-31-detecting-malware-hooks-in.html",
+    "description": "Volatility Labs. (2012, September 24). MoVP 3.1 Detecting Malware Hooks in the Windows GUI Subsystem. Retrieved December 12, 2017."
+  },
+  {
+    "source_name": "ESET Stuxnet Under the Microscope",
+    "url": "https://web-assets.esetstatic.com/wls/2012/11/Stuxnet_Under_the_Microscope.pdf",
+    "description": "Matrosov, A., Rodionov, E., Harley, D., Malcho, J.. (n.d.). Stuxnet Under the Microscope. Retrieved December 7, 2020."
+  },
+  {
+    "source_name": "Novetta Blockbuster",
+    "url": "https://web.archive.org/web/20160226161828/https://www.operationblockbuster.com/wp-content/uploads/2016/02/Operation-Blockbuster-Report.pdf",
+    "description": "Novetta Threat Research Group. (2016, February 24). Operation Blockbuster: Unraveling the Long Thread of the Sony Attack. Retrieved February 25, 2016."
+  },
+  {
+    "source_name": "Lee Mathews April 2016",
+    "url": "https://web.archive.org/web/20160430041256/https://www.geek.com/apps/german-nuclear-plant-found-riddled-with-conficker-other-viruses-1653415/",
+    "description": "Lee Mathews 2016, April 27 German nuclear plant found riddled with Conficker, other viruses. Retrieved November 17, 2024. "
+  },
+  {
+    "source_name": "Intel HackingTeam UEFI Rootkit",
+    "url": "https://web.archive.org/web/20170313124421/http://www.intelsecurity.com/advanced-threat-research/content/data/HT-UEFI-rootkit.html",
+    "description": "Intel Security. (2005, July 16). HackingTeam's UEFI Rootkit Details. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "FireEye FIN7 March 2017",
+    "url": "https://web.archive.org/web/20180808125108/https:/www.fireeye.com/blog/threat-research/2017/03/fin7_spear_phishing.html",
+    "description": "Miller, S., et al. (2017, March 7). FIN7 Spear Phishing Campaign Targets Personnel Involved in SEC Filings. Retrieved March 8, 2017."
+  },
+  {
+    "source_name": "FireEye FIN6 April 2016",
+    "url": "https://web.archive.org/web/20190807112824/https://www2.fireeye.com/rs/848-DID-242/images/rpt-fin6.pdf",
+    "description": "FireEye Threat Intelligence. (2016, April). Follow the Money: Dissecting the Operations of the Cyber Crime Group FIN6. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Kevin Savage and Branko Spasojevic",
+    "url": "https://web.archive.org/web/20190930124504/https:/www.symantec.com/security-center/writeup/2012-052811-0308-99",
+    "description": "Kevin Savage and Branko Spasojevic   W32.Flamer Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "SANS Conficker",
+    "url": "https://web.archive.org/web/20200125132645/https://www.sans.org/security-resources/malwarefaq/conficker-worm",
+    "description": "Burton, K. (n.d.). The Conficker Worm. Retrieved February 18, 2021."
+  },
+  {
+    "source_name": "FireEye TRITON 2018",
+    "url": "https://web.archive.org/web/20200618231942/https://www.fireeye.com/blog/threat-research/2018/06/totally-tubular-treatise-on-triton-and-tristation.html",
+    "description": "Miller, S. Reese, E. (2018, June 7). A Totally Tubular Treatise on TRITON and TriStation. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Tetra Defense Sodinokibi March 2020",
+    "url": "https://web.archive.org/web/20210414101816/https://tetradefense.com/incident-response-services/cause-and-effect-sodinokibi-ransomware-analysis/",
+    "description": "Tetra Defense. (2020, March). CAUSE AND EFFECT: SODINOKIBI RANSOMWARE ANALYSIS. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "ACSC Email Spoofing",
+    "url": "https://web.archive.org/web/20210708014107/https://www.cyber.gov.au/sites/default/files/2019-03/spoof_email_sender_policy_framework.pdf",
+    "description": "Australian Cyber Security Centre. (2012, December). Mitigating Spoofed Emails Using Sender Policy Framework. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "CrowdStrike Labyrinth Chollima Feb 2022",
+    "url": "https://web.archive.org/web/20210723190317/https://adversary.crowdstrike.com/en-US/adversary/labyrinth-chollima/",
+    "description": "CrowdStrike. (2022, February 1). CrowdStrike Adversary Labyrinth Chollima. Retrieved February 1, 2022."
+  },
+  {
+    "source_name": "Eduard Kovacs May 2018",
+    "url": "https://web.archive.org/web/20220120001230/https://www.cyberviser.com/2018/05/group-linked-to-shamoon-attacks-targeting-ics-networks-in-middle-east-and-uk/",
+    "description": "Eduard Kovacs 2018, May 21 Group linked to Shamoon attacks targeting ICS networks in Middle East and UK Retrieved September 12, 2024."
+  },
+  {
+    "source_name": "Mandiant FIN12 Oct 2021",
+    "url": "https://web.archive.org/web/20220313061955/https://www.mandiant.com/sites/default/files/2021-10/fin12-group-profile.pdf",
+    "description": "Shilko, J., et al. (2021, October 7). FIN12: The Prolific Ransomware Intrusion Threat Actor That Has Aggressively Pursued Healthcare Targets. Retrieved June 15, 2023."
+  },
+  {
+    "source_name": "Novetta Threat Research Group February 2016",
+    "url": "https://web.archive.org/web/20220707091904/https://www.operationblockbuster.com/wp-content/uploads/2016/02/Operation-Blockbuster-Report.pdf",
+    "description": "Novetta Threat Research Group 2016, February 24 Operation Blockbuster: Unraveling the Long Thread of the Sony Attack Retrieved. 2016/02/25 "
+  },
+  {
+    "source_name": "LogRhythm WannaCry",
+    "url": "https://web.archive.org/web/20230522041200/https://logrhythm.com/blog/a-technical-analysis-of-wannacry-ransomware/",
+    "description": "Noerenberg, E., Costis, A., and Quist, N. (2017, May 16). A Technical Analysis of WannaCry Ransomware. Retrieved December 8, 2024."
+  },
+  {
+    "source_name": "IEC February 2019",
+    "url": "https://webstore.iec.ch/publication/34421",
+    "description": "IEC 2019, February Security for industrial automation and control systems - Part 4-2: Technical security requirements for IACS components Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "IEC February 2013",
+    "url": "https://webstore.iec.ch/publication/4552",
+    "description": "IEC 2013, February 20 IEC 61131-3:2013  Programmable controllers - Part 3: Programming languages Retrieved. 2019/10/22 "
+  },
+  {
+    "source_name": "International Electrotechnical Commission July 2020",
+    "url": "https://webstore.iec.ch/publication/6912",
+    "description": "International Electrotechnical Commission 2020, July 17 IEC 62351 - Power systems management and associated information exchange - Data and communications security Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "IEC August 2013",
+    "url": "https://webstore.iec.ch/publication/7033",
+    "description": "IEC 2013, August Industrial communication networks - Network and system security - Part 3-3: System security requirements and security levels Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Accenture Lyceum Targets November 2021",
+    "url": "https://www.accenture.com/us-en/blogs/cyber-defense/iran-based-lyceum-campaigns",
+    "description": "Accenture. (2021, November 9). Who are latest targets of cyber group Lyceum?. Retrieved June 16, 2022."
+  },
+  {
+    "source_name": "Bastille April 2017",
+    "url": "https://www.bastille.net/blogs/2017/4/17/dallas-siren-attack",
+    "description": "Bastille 2017, April 17 Dallas Siren Attack Retrieved. 2020/11/06 "
+  },
+  {
+    "source_name": "BBC April 2016",
+    "url": "https://www.bbc.com/news/technology-36158606",
+    "description": "BBC 2016, April 28 German nuclear plant hit by computer viruses Retrieved. 2019/10/14 "
+  },
+  {
+    "source_name": "Spenneberg, Ralf, Maik Brggemann, and Hendrik Schwartke March 2016",
+    "url": "https://www.blackhat.com/docs/asia-16/materials/asia-16-Spenneberg-PLC-Blaster-A-Worm-Living-Solely-In-The-PLC-wp.pdf",
+    "description": "Spenneberg, Ralf, Maik Brggemann, and Hendrik Schwartke 2016, March 31 Plc-blaster: A worm living solely in the plc. Retrieved. 2017/09/19 "
+  },
+  {
+    "source_name": "Spenneberg, Ralf 2016",
+    "url": "https://www.blackhat.com/docs/asia-16/materials/asia-16-Spenneberg-PLC-Blaster-A-Worm-Living-Solely-In-The-PLC.pdf",
+    "description": "Spenneberg, Ralf 2016 PLC-Blaster Retrieved. 2019/06/06 "
+  },
+  {
+    "source_name": "Alexander Bolshev, Gleb Cherbov July 2014",
+    "url": "https://www.blackhat.com/docs/us-14/materials/us-14-Bolshev-ICSCorsair-How-I-Will-PWN-Your-ERP-Through-4-20mA-Current-Loop-WP.pdf",
+    "description": "Alexander Bolshev, Gleb Cherbov 2014, July 08 ICSCorsair: How I will PWN your ERP through 4-20 mA current loop Retrieved. 2020/01/05 "
+  },
+  {
+    "source_name": "KillDisk Ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/killdisk-disk-wiping-malware-adds-ransomware-component/",
+    "description": "Catalin Cimpanu. (2016, December 29). KillDisk Disk-Wiping Malware Adds Ransomware Component. Retrieved January 12, 2021."
+  },
+  {
+    "source_name": "Bleeping Computer - Ryuk WoL",
+    "url": "https://www.bleepingcomputer.com/news/security/ryuk-ransomware-uses-wake-on-lan-to-encrypt-offline-devices/",
+    "description": "Abrams, L. (2021, January 14). Ryuk Ransomware Uses Wake-on-Lan To Encrypt Offline Devices. Retrieved February 11, 2021."
+  },
+  {
+    "source_name": "Jamie Tarabay and Katrina Manson December 2023",
+    "url": "https://www.bloomberg.com/news/articles/2023-12-22/iranian-linked-hacks-expose-failure-to-safeguard-us-water-system",
+    "description": "Jamie Tarabay and Katrina Manson. (2023, December 22). Iranian-Linked Hacks Expose Failure to Safeguard US Water System. Retrieved March 25, 2024."
+  },
+  {
+    "source_name": "David Voreacos, Katherine Chinglinsky, Riley Griffin December 2019",
+    "url": "https://www.bloomberg.com/news/features/2019-12-03/merck-cyberattack-s-1-3-billion-question-was-it-an-act-of-war",
+    "description": "David Voreacos, Katherine Chinglinsky, Riley Griffin 2019, December 03 Merck Cyberattacks $1.3 Billion Question: Was It an Act of War? Retrieved. 2019/12/06 "
+  },
+  {
+    "source_name": "Booz Allen Hamilton",
+    "url": "https://www.boozallen.com/content/dam/boozallen/documents/2016/09/ukraine-report-when-the-lights-went-out.pdf",
+    "description": "Booz Allen Hamilton. (2016). When The Lights Went Out. Retrieved December 18, 2024."
+  },
+  {
+    "source_name": "FireEye APT33 Webinar Sept 2017",
+    "url": "https://www.brighttalk.com/webcast/10703/275683",
+    "description": "Davis, S. and Carr, N. (2017, September 21). APT33: New Insights into Iranian Cyber Espionage Group. Retrieved February 15, 2018."
+  },
+  {
+    "source_name": "BSI State of IT Security 2014",
+    "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/Securitysituation/IT-Security-Situation-in-Germany-2014.pdf?__blob=publicationFile&v=3",
+    "description": "Bundesamt fr Sicherheit in der Informationstechnik (BSI) (German Federal Office for Information Security) 2014 Die Lage der IT-Sicherheit in Deutschland 2014 (The State of IT Security in Germany) Retrieved. 2019/10/30 "
+  },
+  {
+    "source_name": "CarbonBlack LockerGoga 2019",
+    "url": "https://www.carbonblack.com/2019/03/22/tau-threat-intelligence-notification-lockergoga-ransomware/",
+    "description": "CarbonBlack Threat Analysis Unit. (2019, March 22). TAU Threat Intelligence Notification – LockerGoga Ransomware. Retrieved April 16, 2019."
+  },
+  {
+    "source_name": "CISA Unitronics November 2023",
+    "url": "https://www.cisa.gov/news-events/alerts/2023/11/28/exploitation-unitronics-plcs-used-water-and-wastewater-systems",
+    "description": "DHS/CISA. (2023, November 28). Exploitation of Unitronics PLCs used in Water and Wastewater Systems. Retrieved March 25, 2024."
+  },
+  {
+    "source_name": "CISA AA23-335A IRGC-Affiliated December 2023",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-335a",
+    "description": "DHS/CISA. (2023, December 1). IRGC-Affiliated Cyber Actors Exploit PLCs in Multiple Sectors, Including U.S. Water and Wastewater Systems Facilities. Retrieved March 25, 2024."
+  },
+  {
+    "source_name": "ICS-ALERT-13-164-01",
+    "url": "https://www.cisa.gov/news-events/ics-alerts/ics-alert-13-164-01",
+    "description": "Cybersecurity and Infrastructure Security Agency (CISA). (2013, October 29). Medical Devices Hard-Coded Passwords. Retrieved April 23, 2026."
+  },
+  {
+    "source_name": "CISA AA20-296A Berserk Bear December 2020",
+    "url": "https://www.cisa.gov/uscert/ncas/alerts/aa20-296a#revisions",
+    "description": "CISA. (2020, December 1). Russian State-Sponsored Advanced Persistent Threat Actor Compromises U.S. Government Targets. Retrieved December 9, 2021."
+  },
+  {
+    "source_name": "CISA-AA22-103A",
+    "url": "https://www.cisa.gov/uscert/ncas/alerts/aa22-103a",
+    "description": "DHS/CISA. (2022, May 25). Alert (AA22-103A) APT Cyber Tools Targeting ICS/SCADA Devices. Retrieved September 28, 2022."
+  },
+  {
+    "source_name": "Cisco Active Discovery",
+    "url": "https://www.cisco.com/c/en/us/td/docs/security/cyber_vision/publications/Active-Discovery/Release-4-3-0/b_Cisco_Cyber_Vision_Active_Discovery_Configuration_Guide.pdf",
+    "description": "Cisco Systems, Inc.. (2024, March 5). Cisco Cyber Vision Active Discovery Configuration Guide, Release 4.3.0. Retrieved April 23, 2026."
+  },
+  {
+    "source_name": "ClearSky Siamesekitten August 2021",
+    "url": "https://www.clearskysec.com/siamesekitten/",
+    "description": "ClearSky Cyber Security . (2021, August). New Iranian Espionage Campaign By “Siamesekitten” - Lyceum. Retrieved June 6, 2022."
+  },
+  {
+    "source_name": "Colonial Pipeline Company May 2021",
+    "url": "https://www.colpipe.com/news/press-releases/media-statement-colonial-pipeline-system-disruption",
+    "description": "Colonial Pipeline Company 2021, May Media Statement Update: Colonial Pipeline System Disruption Retrieved. 2021/10/08 "
+  },
+  {
+    "source_name": "Control Global May 2019",
+    "url": "https://www.controlglobal.com/industrynews/2019/yokogawa-announcement-warns-of-counterfeit-transmitters/",
+    "description": "Control Global 2019, May 29 Yokogawa announcement warns of counterfeit transmitters Retrieved. 2021/04/09 "
+  },
+  {
+    "source_name": "Corero",
+    "url": "https://www.corero.com/resources/files/whitepapers/cns_whitepaper_ics.pdf",
+    "description": "Corero   Industrial Control System (ICS) Security Retrieved. 2019/11/04 "
+  },
+  {
+    "source_name": "CrowdStrike Ryuk January 2019",
+    "url": "https://www.crowdstrike.com/blog/big-game-hunting-with-ryuk-another-lucrative-targeted-ransomware/",
+    "description": "Hanel, A. (2019, January 10). Big Game Hunting with Ryuk: Another Lucrative Targeted Ransomware. Retrieved May 12, 2020."
+  },
+  {
+    "source_name": "CrowdStrike Carbon Spider August 2021",
+    "url": "https://www.crowdstrike.com/blog/carbon-spider-embraces-big-game-hunting-part-1/",
+    "description": "Loui, E. and Reynolds, J. (2021, August 30). CARBON SPIDER Embraces Big Game Hunting, Part 1. Retrieved September 20, 2021."
+  },
+  {
+    "source_name": "CrowdStrike Stardust Chollima Profile April 2018",
+    "url": "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-april-stardust-chollima/",
+    "description": "Meyers, Adam. (2018, April 6). Meet CrowdStrike’s Adversary of the Month for April: STARDUST CHOLLIMA. Retrieved September 29, 2021."
+  },
+  {
+    "source_name": "CrowdStrike VOODOO BEAR",
+    "url": "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-january-voodoo-bear/",
+    "description": "Meyers, A. (2018, January 19). Meet CrowdStrike’s Adversary of the Month for January: VOODOO BEAR. Retrieved May 22, 2018."
+  },
+  {
+    "source_name": "Crowdstrike Helix Kitten Nov 2018",
+    "url": "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-november-helix-kitten/",
+    "description": "Meyers, A. (2018, November 27). Meet CrowdStrike’s Adversary of the Month for November: HELIX KITTEN. Retrieved December 18, 2018."
+  },
+  {
+    "source_name": "CrowdStrike Evolution of Pinchy Spider July 2021",
+    "url": "https://www.crowdstrike.com/blog/the-evolution-of-revil-ransomware-and-pinchy-spider/",
+    "description": "Meyers, Adam. (2021, July 6). The Evolution of PINCHY SPIDER from GandCrab to REvil. Retrieved March 28, 2023."
+  },
+  {
+    "source_name": "CrowdStrike Grim Spider May 2019",
+    "url": "https://www.crowdstrike.com/blog/timelining-grim-spiders-big-game-hunting-tactics/",
+    "description": "John, E. and Carvey, H. (2019, May 30). Unraveling the Spiderweb: Timelining ATT&CK Artifacts Used by GRIM SPIDER. Retrieved May 12, 2020."
+  },
+  {
+    "source_name": "CrowdStrike Wizard Spider October 2020",
+    "url": "https://www.crowdstrike.com/blog/wizard-spider-adversary-update/",
+    "description": "Podlosky, A., Hanel, A. et al. (2020, October 16). WIZARD SPIDER Update: Resilient, Reactive and Resolute. Retrieved June 15, 2021."
+  },
+  {
+    "source_name": "Crysys Skywiper",
+    "url": "https://www.crysys.hu/publications/files/skywiper.pdf",
+    "description": "sKyWIper Analysis Team. (2012, May 31). sKyWIper (a.k.a. Flame a.k.a. Flamer):  A complex malware for targeted attacks. Retrieved September 6, 2018."
+  },
+  {
+    "source_name": "D. Parsons and D. Wylie September 2019",
+    "url": "https://www.csiac.org/journal-article/practical-industrial-control-system-ics-cybersecurity-it-and-ot-have-converged-discover-and-defend-your-assets/",
+    "description": "D. Parsons and D. Wylie 2019, September Practical Industrial Control System (ICS) Cybersecurity: IT and OT Have Converged  Discover and Defend Your Assets Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Tom Fakterman August 2019",
+    "url": "https://www.cybereason.com/blog/the-sodinokibi-ransomware-attack",
+    "description": "Tom Fakterman 2019, August 05 Sodinokibi: The Crown Prince of Ransomware Retrieved. 2021/04/12 "
+  },
+  {
+    "source_name": "Chris Bing May 2018",
+    "url": "https://www.cyberscoop.com/xenotime-ics-cyber-attacks-trisis-dragos/",
+    "description": "Chris Bing 2018, May 24 Trisis masterminds have expanded operations to target U.S. industrial firms Retrieved. 2020/01/03 "
+  },
+  {
+    "source_name": "Kelly Jackson Higgins",
+    "url": "https://www.darkreading.com/attacks-breaches/how-a-manufacturing-firm-recovered-from-a-devastating-ransomware-attack/d/d-id/1334760",
+    "description": "Kelly Jackson Higgins   How a Manufacturing Firm Recovered from a Devastating Ransomware Attack Retrieved. 2019/11/03 "
+  },
+  {
+    "source_name": "German BAS Lockout Dec 2021",
+    "url": "https://www.darkreading.com/attacks-breaches/lights-out-cyberattacks-shut-down-building-automation-systems",
+    "description": "Kelly Jackson Higgins. (2021, December 20). Lights Out: Cyberattacks Shut Down Building Automation Systems. Retrieved March 30, 2023."
+  },
+  {
+    "source_name": "Dark Reading Staff April 2016",
+    "url": "https://www.darkreading.com/endpoint/german-nuclear-power-plant-infected-with-malware/d/d-id/1325298",
+    "description": "Dark Reading Staff 2016, April 28 German Nuclear Power Plant Infected With Malware Retrieved. 2019/10/14 "
+  },
+  {
+    "source_name": "Max Heinemeyer February 2020",
+    "url": "https://www.darktrace.com/en/blog/post-mortem-of-a-targeted-sodinokibi-ransomware-attack/",
+    "description": "Max Heinemeyer 2020, February 21 Post-mortem of a targeted Sodinokibi ransomware attack Retrieved. 2021/04/12 "
+  },
+  {
+    "source_name": "Defense Advanced Research Projects Agency",
+    "url": "https://www.darpa.mil/program/rapid-attack-detection-isolation-and-characterization-systems",
+    "description": "Defense Advanced Research Projects Agency National Institute of Standards and Technology 2013, April Security and Privacy Controls for Federal Information Systems and Organizations Retrieved. 2020/09/17  Rapid Attack Detection, Isolation and Characterization Systems (RADICS) Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "DHS  National Urban Security Technology Laboratory April 2019",
+    "url": "https://www.dhs.gov/sites/default/files/saver-msr-rf-detection_cod-508_10july2019.pdf",
+    "description": "DHS  National Urban Security Technology Laboratory 2019, April Radio Frequency Detection, Spectrum Analysis, and Direction Finding Equipment Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "Dragos EKANS",
+    "url": "https://www.dragos.com/blog/industry-news/ekans-ransomware-and-ics-operations/",
+    "description": "Dragos. (2020, February 3). EKANS Ransomware and ICS Operations. Retrieved February 9, 2021."
+  },
+  {
+    "source_name": "LockerGoga Revisited",
+    "url": "https://www.dragos.com/blog/industry-news/spyware-stealer-locker-wiper-lockergoga-revisited/",
+    "description": "Joe Slowik. (2020, March 17). Spyware Stealer Locker Wiper: LockerGoga Revisited. Retrieved April 22, 2026."
+  },
+  {
+    "source_name": "Dragos-Sandworm-Ukraine-2022",
+    "url": "https://www.dragos.com/blog/new-details-electrum-ukraine-electric-sector-compromise-2022/",
+    "description": "Dragos, Inc.. (2023, December 11). ELECTRUM Targeted Ukrainian Electric Entity Using Custom Tools and CaddyWiper Malware, October 2022. Retrieved March 28, 2024."
+  },
+  {
+    "source_name": "Dragos ELECTRUM",
+    "url": "https://www.dragos.com/resource/electrum/",
+    "description": "Dragos. (2017, January 1). ELECTRUM Threat Profile. Retrieved June 10, 2020."
+  },
+  {
+    "source_name": "Dragos DYMALLOY ",
+    "url": "https://www.dragos.com/threat/dymalloy/",
+    "description": "Dragos. (n.d.). DYMALLOY. Retrieved August 20, 2020."
+  },
+  {
+    "source_name": "Dragos Crashoverride 2018",
+    "url": "https://www.dragos.com/wp-content/uploads/CRASHOVERRIDE2018.pdf",
+    "description": "Joe Slowik. (2018, October 12). Anatomy of an Attack: Detecting and Defeating CRASHOVERRIDE. Retrieved December 18, 2020."
+  },
+  {
+    "source_name": "Triton-EENews-2017",
+    "url": "https://www.eenews.net/articles/the-inside-story-of-the-worlds-most-dangerous-malware/",
+    "description": "Blake Sobczak. (2019, March 7). The inside story of the world’s most dangerous malware. Retrieved March 25, 2024."
+  },
+  {
+    "source_name": "Jeff Jones May 2018",
+    "url": "https://www.eisac.com/public-news-detail?id=115909",
+    "description": "Jeff Jones 2018, May 10 Dragos Releases Details on Suspected Russian Infrastructure Hacking Team ALLANITE Retrieved. 2020/01/03 "
+  },
+  {
+    "source_name": "Elastic - Koadiac Detection with EQL",
+    "url": "https://www.elastic.co/security-labs/embracing-offensive-tooling-building-detections-against-koadic-using-eql",
+    "description": "Stepanic, D.. (2020, January 13). Embracing offensive tooling: Building detections against Koadic using EQL. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Centre for the Protection of National Infrastructure February 2005",
+    "url": "https://www.energy.gov/sites/prod/files/Good%20Practices%20Guide%20for%20Firewall%20Deployment.pdf",
+    "description": "Centre for the Protection of National Infrastructure 2005, February FIREWALL DEPLOYMENT FOR SCADA AND PROCESS CONTROL NETWORKS Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "ESET DynoWiper JAN 2026",
+    "url": "https://www.eset.com/us/about/newsroom/research/eset-research-russian-sandwormapt-attacks-energy-company-poland-with-dynowiper/",
+    "description": "ESET. (2026, January 30). Russian Sandworm group attacks energy company in Poland with DynoWiper, ESET Research discovers. Retrieved April 22, 2026."
+  },
+  {
+    "source_name": "N/A",
+    "url": "https://www.exida.com/images/uploads/18492275-Alarm-Management-for-Process-Control.pdf",
+    "description": "N/A Department of Homeland Security 2016, September Retrieved. 2020/09/25  Alarm Management for Process Control Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Nanjundaiah, Vaidyanath",
+    "url": "https://www.ezautomation.net/industry-articles/plc-ladder-logic-basics.htm",
+    "description": "Nanjundaiah, Vaidyanath Dr. Kelvin T. Erickson 2010, December Programmable logic controller hardware Retrieved. 2018/03/29  PLC Ladder Logic Basics Retrieved. 2021/10/11 "
+  },
+  {
+    "source_name": "Daavid Hentunen, Antti Tikkanen June 2014",
+    "url": "https://www.f-secure.com/weblog/archives/00002718.html",
+    "description": "Daavid Hentunen, Antti Tikkanen 2014, June 23 Havex Hunts For ICS/SCADA Systems Retrieved. 2019/04/01 "
+  },
+  {
+    "source_name": "iSIGHT Sandworm 2014",
+    "url": "https://www.fireeye.com/blog/threat-research/2016/01/ukraine-and-sandworm-team.html",
+    "description": "Hultquist, J.. (2016, January 7). Sandworm Team and the Ukrainian Power Authority Attacks. Retrieved October 6, 2017."
+  },
+  {
+    "source_name": "FireEye FIN7 April 2017",
+    "url": "https://www.fireeye.com/blog/threat-research/2017/04/fin7-phishing-lnk.html",
+    "description": "Carr, N., et al. (2017, April 24). FIN7 Evolution and the Phishing LNK. Retrieved April 24, 2017."
+  },
+  {
+    "source_name": "FireEye FIN7 Shim Databases",
+    "url": "https://www.fireeye.com/blog/threat-research/2017/05/fin7-shim-databases-persistence.html",
+    "description": "Erickson, J., McWhirt, M., Palombo, D. (2017, May 3). To SDB, Or Not To SDB: FIN7 Leveraging Shim Databases for Persistence. Retrieved July 18, 2017."
+  },
+  {
+    "source_name": "FireEye WannaCry 2017",
+    "url": "https://www.fireeye.com/blog/threat-research/2017/05/wannacry-malware-profile.html",
+    "description": "Berry, A., Homan, J., and Eitzman, R. (2017, May 23). WannaCry Malware Profile. Retrieved March 15, 2019."
+  },
+  {
+    "source_name": "FireEye CARBANAK June 2017",
+    "url": "https://www.fireeye.com/blog/threat-research/2017/06/behind-the-carbanak-backdoor.html",
+    "description": "Bennett, J., Vengerik, B. (2017, June 12). Behind the CARBANAK Backdoor. Retrieved June 11, 2018."
+  },
+  {
+    "source_name": "FireEye APT33 Sept 2017",
+    "url": "https://www.fireeye.com/blog/threat-research/2017/09/apt33-insights-into-iranian-cyber-espionage.html",
+    "description": "O'Leary, J., et al. (2017, September 20). Insights into Iranian Cyber Espionage: APT33 Targets Aerospace and Energy Sectors and has Ties to Destructive Malware. Retrieved February 15, 2018."
+  },
+  {
+    "source_name": "Blake Johnson, Dan Caban, Marina Krotofil, Dan Scali, Nathan Brubaker, Christopher Glyer December 2017",
+    "url": "https://www.fireeye.com/blog/threat-research/2017/12/attackers-deploy-new-ics-attack-framework-triton.html",
+    "description": "Blake Johnson, Dan Caban, Marina Krotofil, Dan Scali, Nathan Brubaker, Christopher Glyer 2017, December 14 Attackers Deploy New ICS Attack Framework TRITON and Cause Operational Disruption to Critical Infrastructure Retrieved. 2018/01/12 "
+  },
+  {
+    "source_name": "FireEye APT34 Dec 2017",
+    "url": "https://www.fireeye.com/blog/threat-research/2017/12/targeted-attack-in-middle-east-by-apt34.html",
+    "description": "Sardiwal, M, et al. (2017, December 7). New Targeted Attack in the Middle East by APT34, a Suspected Iranian Threat Group, Using CVE-2017-11882 Exploit. Retrieved December 20, 2017."
+  },
+  {
+    "source_name": "FireEye FIN7 Aug 2018",
+    "url": "https://www.fireeye.com/blog/threat-research/2018/08/fin7-pursuing-an-enigmatic-and-evasive-global-criminal-operation.html",
+    "description": "Carr, N., et al. (2018, August 01). On the Hunt for FIN7: Pursuing an Enigmatic and Evasive Global Criminal Operation. Retrieved August 23, 2018."
+  },
+  {
+    "source_name": "FireEye TEMP.Veles 2018",
+    "url": "https://www.fireeye.com/blog/threat-research/2018/10/triton-attribution-russian-government-owned-lab-most-likely-built-tools.html",
+    "description": "FireEye Intelligence . (2018, October 23). TRITON Attribution: Russian Government-Owned Lab Most Likely Built Custom Intrusion Tools for TRITON Attackers. Retrieved April 16, 2019."
+  },
+  {
+    "source_name": "FireEye Ryuk and Trickbot January 2019",
+    "url": "https://www.fireeye.com/blog/threat-research/2019/01/a-nasty-trick-from-credential-theft-malware-to-business-disruption.html",
+    "description": "Goody, K., et al (2019, January 11). A Nasty Trick: From Credential Theft Malware to Business Disruption. Retrieved May 12, 2020."
+  },
+  {
+    "source_name": "FireEye FIN6 Apr 2019",
+    "url": "https://www.fireeye.com/blog/threat-research/2019/04/pick-six-intercepting-a-fin6-intrusion.html",
+    "description": "McKeague, B. et al. (2019, April 5). Pick-Six: Intercepting a FIN6 Intrusion, an Actor Recently Tied to Ryuk and LockerGoga Ransomware. Retrieved April 17, 2019."
+  },
+  {
+    "source_name": "FireEye TRITON 2019",
+    "url": "https://www.fireeye.com/blog/threat-research/2019/04/triton-actor-ttp-profile-custom-attack-tools-detections.html",
+    "description": "Miller, S, et al. (2019, April 10). TRITON Actor TTP Profile, Custom Attack Tools, Detections, and ATT&CK Mapping. Retrieved April 16, 2019."
+  },
+  {
+    "source_name": "FireEye Ransomware Feb 2020",
+    "url": "https://www.fireeye.com/blog/threat-research/2020/02/ransomware-against-machine-learning-to-disrupt-industrial-production.html",
+    "description": "Zafra, D., et al. (2020, February 24). Ransomware Against the Machine: How Adversaries are Learning to Disrupt Industrial Production by Targeting IT and OT. Retrieved March 2, 2021."
+  },
+  {
+    "source_name": "FireEye KEGTAP SINGLEMALT October 2020",
+    "url": "https://www.fireeye.com/blog/threat-research/2020/10/kegtap-and-singlemalt-with-a-ransomware-chaser.html",
+    "description": "Kimberly Goody, Jeremy Kennelly, Joshua Shilko, Steve Elovitz, Douglas Bienstock. (2020, October 28). Unhappy Hour Special: KEGTAP and SINGLEMALT With a Ransomware Chaser. Retrieved October 28, 2020."
+  },
+  {
+    "source_name": "FireEye TEMP.Veles JSON April 2019",
+    "url": "https://www.fireeye.com/content/dam/fireeye-www/blog/files/TRITON_Appendix_C.html",
+    "description": "Miller, S., et al. (2019, April 10). TRITON Appendix C. Retrieved April 29, 2019."
+  },
+  {
+    "source_name": "Davey Winder June 2020",
+    "url": "https://www.forbes.com/sites/daveywinder/2020/06/10/honda-hacked-japanese-car-giant-confirms-cyber-attack-on-global-operations-snake-ransomware/?sh=2725c35753ad",
+    "description": "Davey Winder 2020, June 10 Honda Hacked: Japanese Car Giant Confirms Cyber Attack On Global Operations Retrieved. 2021/04/12 "
+  },
+  {
+    "source_name": "Industroyer2 Forescout July 2022",
+    "url": "https://www.forescout.com/resources/industroyer2-and-incontroller-report/",
+    "description": "Forescout. (2022, July 14). Industroyer2 and  INCONTROLLER In-depth Technical Analysis of the Most Recent ICS-specific Malware. Retrieved March 30, 2023."
+  },
+  {
+    "source_name": "OT IceFall",
+    "url": "https://www.forescout.com/resources/ot-icefall-report/",
+    "description": "Forescout Vedere Labs. (2022, June). OT: IceFall Report. Retrieved April 23, 2026."
+  },
+  {
+    "source_name": "Ben Hunter and Fred Gutierrez July 2020",
+    "url": "https://www.fortinet.com/blog/threat-research/ekans-ransomware-targeting-ot-ics-systems",
+    "description": "Ben Hunter and Fred Gutierrez 2020, July 01 EKANS Ransomware Targeting OT ICS Systems Retrieved. 2021/04/12 "
+  },
+  {
+    "source_name": "G Data Sodinokibi June 2019",
+    "url": "https://www.gdatasoftware.com/blog/2019/06/31724-strange-bits-sodinokibi-spam-cinarat-and-fake-g-data",
+    "description": "Han, Karsten. (2019, June 4). Strange Bits: Sodinokibi Spam, CinaRAT, and Fake G DATA. Retrieved August 4, 2020."
+  },
+  {
+    "source_name": "UK NCSC Olympic Attacks October 2020",
+    "url": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games",
+    "description": "UK NCSC. (2020, October 19). UK exposes series of Russian cyber attacks against Olympic and Paralympic Games . Retrieved November 30, 2020."
+  },
+  {
+    "source_name": "UK GOV FSB Factsheet April 2022",
+    "url": "https://www.gov.uk/government/publications/russias-fsb-malign-cyber-activity-factsheet/russias-fsb-malign-activity-factsheet",
+    "description": "UK Gov. (2022, April 5). Russia's FSB malign activity: factsheet. Retrieved April 5, 2022."
+  },
+  {
+    "source_name": "Group IB Ransomware May 2020",
+    "url": "https://www.group-ib.com/whitepapers/ransomware-uncovered.html",
+    "description": "Group IB. (2020, May). Ransomware Uncovered: Attackers’ Latest Methods. Retrieved August 5, 2020."
+  },
+  {
+    "source_name": "Aditya K Sood July 2019",
+    "url": "https://www.helpnetsecurity.com/2019/07/10/bacnet-devices/",
+    "description": "Aditya K Sood 2019, July Discovering and fingerprinting BACnet devices Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Hydro",
+    "url": "https://www.hydro.com/en/media/on-the-agenda/cyber-attack/",
+    "description": "Hydro Kevin Beaumont   How Lockergoga took down Hydro  ransomware used in targeted attacks aimed at big business Retrieved. 2019/10/16  Retrieved. 2019/10/16 "
+  },
+  {
+    "source_name": "A G Foord, W G Gulland, C R Howard, T Kellacher, W H Smith 2004",
+    "url": "https://www.icheme.org/media/9906/xviii-paper-23.pdf",
+    "description": "A G Foord, W G Gulland, C R Howard, T Kellacher, W H Smith 2004 APPLYING THE LATEST STANDARD FOR FUNCTIONAL SAFETY  IEC 61511 Retrieved. 2020/09/17 "
+  },
+  {
+    "source_name": "IETF RFC4949 2007",
+    "url": "https://www.ietf.org/rfc/rfc4949.txt",
+    "description": "Internet Engineering Task Force. (2007, August). Internet Security Glossary, Version 2. Retrieved September 29, 2023."
+  },
+  {
+    "source_name": "InfoSecurity Sandworm Oct 2014",
+    "url": "https://www.infosecurity-magazine.com/news/microsoft-zero-day-traced-russian/",
+    "description": "Muncaster, P.. (2014, October 14). Microsoft Zero Day Traced to Russian ‘Sandworm’ Hackers. Retrieved October 6, 2017."
+  },
+  {
+    "source_name": "Intel",
+    "url": "https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/security-technologies-4th-gen-core-retail-paper.pdf",
+    "description": "Intel ESET Research Whitepapers 2018, September LOJAX First UEFI rootkit found in the wild, courtesy of the Sednit group Retrieved. 2020/09/25  Intel Hardware-based Security Technologies for Intelligent Retail Devices Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "US District Court Indictment GRU Oct 2018",
+    "url": "https://www.justice.gov/opa/page/file/1098481/download",
+    "description": "Brady, S . (2018, October 3). Indictment - United States vs Aleksei Sergeyevich Morenets, et al.. Retrieved October 1, 2020."
+  },
+  {
+    "source_name": "DOJ Russia Targeting Critical Infrastructure March 2022",
+    "url": "https://www.justice.gov/opa/pr/four-russian-government-employees-charged-two-historical-hacking-campaigns-targeting-critical",
+    "description": "Department of Justice. (2022, March 24). Four Russian Government Employees Charged in Two Historical Hacking Campaigns Targeting Critical Infrastructure Worldwide. Retrieved April 5, 2022."
+  },
+  {
+    "source_name": "DOJ North Korea Indictment Feb 2021",
+    "url": "https://www.justice.gov/opa/pr/three-north-korean-military-hackers-indicted-wide-ranging-scheme-commit-cyberattacks-and",
+    "description": "Department of Justice. (2021, February 17). Three North Korean Military Hackers Indicted in Wide-Ranging Scheme to Commit Cyberattacks and Financial Crimes Across the Globe. Retrieved June 9, 2021."
+  },
+  {
+    "source_name": "US District Court Indictment GRU Unit 74455 October 2020",
+    "url": "https://www.justice.gov/opa/press-release/file/1328521/download",
+    "description": "Scott W. Brady. (2020, October 15). United States vs. Yuriy Sergeyevich Andrienko et al.. Retrieved November 25, 2020."
+  },
+  {
+    "source_name": "Kernkraftwerk Gundremmingen April 2016",
+    "url": "https://www.kkw-gundremmingen.de/presse.php?id=571",
+    "description": "Kernkraftwerk Gundremmingen 2016, April 25 Detektion von Bro-Schadsoftware an mehreren Rechnern Retrieved. 2019/10/14 "
+  },
+  {
+    "source_name": "Langner November 2018",
+    "url": "https://www.langner.com/2018/11/why-ethernet-ip-changes-the-ot-asset-discovery-game/",
+    "description": "Langner 2018, November Why Ethernet/IP changes the OT asset discovery game Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Langer Stuxnet",
+    "url": "https://www.langner.com/wp-content/uploads/2017/03/to-kill-a-centrifuge.pdf",
+    "description": "Ralph Langner. (2013, November). To Kill a Centrifuge: A Technical Analysis of What Stuxnet's Creators Tried to Achieve. Retrieved December 7, 2020."
+  },
+  {
+    "source_name": "John Bill May 2017",
+    "url": "https://www.londonreconnections.com/2017/hacked-cyber-security-railways/",
+    "description": "John Bill 2017, May 12 Hacked Cyber Security Railways Retrieved. 2019/10/17 "
+  },
+  {
+    "source_name": "Industroyer2 Mandiant April 2022",
+    "url": "https://www.mandiant.com/resources/blog/industroyer-v2-old-malware-new-tricks",
+    "description": "Daniel Kapellmann Zafra, Raymond Leong, Chris Sistrunk, Ken Proska, Corey Hildebrandt, Keith Lunden, Nathan Brubaker. (2022, April 25). INDUSTROYER.V2: Old Malware Learns New Tricks. Retrieved March 30, 2023."
+  },
+  {
+    "source_name": "Mandiant-Sandworm-Ukraine-2022",
+    "url": "https://www.mandiant.com/resources/blog/sandworm-disrupts-power-ukraine-operational-technology",
+    "description": "Ken Proska, John Wolfram, Jared Wilson, Dan Black, Keith Lunden, Daniel Kapellmann Zafra, Nathan Brubaker, Tyler Mclellan, Chris Sistrunk. (2023, November 9). Sandworm Disrupts Power in Ukraine Using a Novel Attack Against Operational Technology. Retrieved March 28, 2024."
+  },
+  {
+    "source_name": "Mandiant FIN7 Apr 2022",
+    "url": "https://www.mandiant.com/resources/evolution-of-fin7",
+    "description": "Abdo, B., et al. (2022, April 4). FIN7 Power Hour: Adversary Archaeology and the Evolution of FIN7. Retrieved April 5, 2022."
+  },
+  {
+    "source_name": "Brubaker-Incontroller",
+    "url": "https://www.mandiant.com/resources/incontroller-state-sponsored-ics-tool",
+    "description": "Nathan Brubaker, Keith Lunden, Ken Proska, Muhammad Umair, Daniel Kapellmann Zafra, Corey Hildebrandt, Rob Caldwell. (2022, April 13). INCONTROLLER: New State-Sponsored Cyber Attack Tools Target Multiple Industrial Control Systems. Retrieved September 28, 2022."
+  },
+  {
+    "source_name": "Mandiant Ukraine Cyber Threats January 2022",
+    "url": "https://www.mandiant.com/resources/ukraine-crisis-cyber-threats",
+    "description": "Hultquist, J. (2022, January 20). Anticipating Cyber Threats as the Ukraine Crisis Escalates. Retrieved January 24, 2022."
+  },
+  {
+    "source_name": "McAfee REvil October 2019",
+    "url": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/mcafee-atr-analyzes-sodinokibi-aka-revil-ransomware-as-a-service-crescendo/",
+    "description": "Saavedra-Morales, J, et al. (2019, October 20). McAfee ATR Analyzes Sodinokibi aka REvil Ransomware-as-a-Service – Crescendo. Retrieved August 5, 2020."
+  },
+  {
+    "source_name": "McAfee Labs October 2019",
+    "url": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/mcafee-atr-analyzes-sodinokibi-aka-revil-ransomware-as-a-service-what-the-code-tells-us",
+    "description": "McAfee Labs 2019, October 02 McAfee ATR Analyzes Sodinokibi aka REvil Ransomware-as-a-Service  What The Code Tells Us Retrieved. 2021/04/12 "
+  },
+  {
+    "source_name": "McAfee Sodinokibi October 2019",
+    "url": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/mcafee-atr-analyzes-sodinokibi-aka-revil-ransomware-as-a-service-what-the-code-tells-us/",
+    "description": "McAfee. (2019, October 2). McAfee ATR Analyzes Sodinokibi aka REvil Ransomware-as-a-Service – What The Code Tells Us. Retrieved August 4, 2020."
+  },
+  {
+    "source_name": "Microsoft Ransomware as a Service",
+    "url": "https://www.microsoft.com/en-us/security/blog/2022/05/09/ransomware-as-a-service-understanding-the-cybercrime-gig-economy-and-how-to-protect-yourself/",
+    "description": "Microsoft. (2022, May 9). Ransomware as a service: Understanding the cybercrime gig economy and how to protect yourself. Retrieved March 10, 2023."
+  },
+  {
+    "source_name": "Microsoft Prestige ransomware October 2022",
+    "url": "https://www.microsoft.com/en-us/security/blog/2022/10/14/new-prestige-ransomware-impacts-organizations-in-ukraine-and-poland/",
+    "description": "MSTIC. (2022, October 14). New “Prestige” ransomware impacts organizations in Ukraine and Poland. Retrieved January 19, 2023."
+  },
+  {
+    "source_name": "Microsoft_PistachioTempest_Jan2024",
+    "url": "https://www.microsoft.com/en-us/security/security-insider/threat-landscape/pistachio-tempest",
+    "description": "Microsoft. (2024, January 25). Financially Motivated Threat Actor Pistachio Tempest. Retrieved December 15, 2025."
+  },
+  {
+    "source_name": "Microsoft Holmium June 2020",
+    "url": "https://www.microsoft.com/security/blog/2020/06/18/inside-microsoft-threat-protection-mapping-attack-chains-from-cloud-to-endpoint/",
+    "description": "Microsoft Threat Protection Intelligence Team. (2020, June 18). Inside Microsoft Threat Protection: Mapping attack chains from cloud to endpoint. Retrieved June 22, 2020."
+  },
+  {
+    "source_name": "Jos Wetzels January 2018",
+    "url": "https://www.midnightbluelabs.com/blog/2018/1/16/analyzing-the-triton-industrial-malware",
+    "description": "Jos Wetzels 2018, January 16 Analyzing the TRITON industrial malware Retrieved. 2019/10/22 "
+  },
+  {
+    "source_name": "Marshall Abrams July 2008",
+    "url": "https://www.mitre.org/sites/default/files/pdf/08_1145.pdf",
+    "description": "Marshall Abrams 2008, July 23 Malicious Control System Cyber Security Attack Case Study Maroochy Water Services, Australia Retrieved. 2018/03/27 "
+  },
+  {
+    "source_name": "Robert A. Martin January 2021",
+    "url": "https://www.mitre.org/sites/default/files/publications/pr-20-01465-37-trusting-our-supply-chains-a-comprehensive-data-driven-approach.pdf",
+    "description": "Robert A. Martin 2021, January TRUSTING OUR SUPPLY CHAINS: A COMPREHENSIVE DATA-DRIVEN APPROACH Retrieved. 2021/04/12 "
+  },
+  {
+    "source_name": "North America Transmission Forum December 2019",
+    "url": "https://www.natf.net/docs/natf/documents/resources/security/natf-transient-cyber-asset-guidance.pdf",
+    "description": "North America Transmission Forum 2019, December NATF Transient Cyber Asset Guidance Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "NCSC CISA Cyclops Blink Advisory February 2022",
+    "url": "https://www.ncsc.gov.uk/news/joint-advisory-shows-new-sandworm-malware-cyclops-blink-replaces-vpnfilter",
+    "description": "NCSC, CISA, FBI, NSA. (2022, February 23). New Sandworm malware Cyclops Blink replaces VPNFilter. Retrieved March 3, 2022."
+  },
+  {
+    "source_name": "NCSC Sandworm Feb 2020",
+    "url": "https://www.ncsc.gov.uk/news/ncsc-supports-sandworm-advisory",
+    "description": "NCSC. (2020, February 20). NCSC supports US advisory regarding GRU intrusion set Sandworm. Retrieved June 10, 2020."
+  },
+  {
+    "source_name": "North American Electric Reliability Corporation June 2021",
+    "url": "https://www.nerc.com/pa/Stand/Glossary%20of%20Terms/Glossary_of_Terms.pdf",
+    "description": "North American Electric Reliability Corporation 2021, June 28 Glossary of Terms Used in NERC Reliability Standards Retrieved. 2021/10/11 "
+  },
+  {
+    "source_name": "Nozomi BUSTLEBERM 2024",
+    "url": "https://www.nozominetworks.com/blog/protecting-against-frostygoop-bustleberm-malware",
+    "description": "Nozomi Networks Labs. (2024, July 24). Cyberwarfare Targeting OT: Protecting Against FrostyGoop/BUSTLEBERM Malware. Retrieved November 20, 2024."
+  },
+  {
+    "source_name": "The Office of Nuclear Reactor Regulation",
+    "url": "https://www.nrc.gov/docs/ML1209/ML120900890.pdf",
+    "description": "The Office of Nuclear Reactor Regulation Schneider Electric 2018, January 23 TRITON - Schneider Electric Analysis and Disclosure Retrieved. 2019/03/14  Triconex Topical Report 7286-545-1 Retrieved. 2018/05/30 "
+  },
+  {
+    "source_name": "Omron",
+    "url": "https://www.omron-ap.com/service_support/FAQ/FAQ00002/index.asp#:~:text=In%20PROGRAM%20mode%2C%20the%20CPU,can%20be%20created%20or%20modified.",
+    "description": "Omron Machine Information Systems 2007 How PLCs Work Retrieved. 2021/01/28  PLC Different Operating Modes Retrieved. 2021/01/28 "
+  },
+  {
+    "source_name": "Picus Sodinokibi January 2020",
+    "url": "https://www.picussecurity.com/blog/a-brief-history-and-further-technical-analysis-of-sodinokibi-ransomware",
+    "description": "Ozarslan, S. (2020, January 15). A Brief History of Sodinokibi. Retrieved August 5, 2020."
+  },
+  {
+    "source_name": "PLCgurus 2021",
+    "url": "https://www.plcgurus.net/plc-basics/",
+    "description": "PLCgurus 2021 PLC Basics  Modes Of Operation Retrieved. 2021/01/28 "
+  },
+  {
+    "source_name": "Proofpoint Iranian Aligned Attacks JAN 2020",
+    "url": "https://www.proofpoint.com/us/corporate-blog/post/iranian-state-sponsored-and-aligned-attacks-what-you-need-know-and-steps-protect",
+    "description": "Proofpoint. (2020, January 10). Iranian State-Sponsored and Aligned Attacks: What You Need to Know and Steps to Protect Yourself. Retrieved January 16, 2025."
+  },
+  {
+    "source_name": "Dennis L. Sloatman September 2016",
+    "url": "https://www.radioworld.com/industry/understanding-plc-programming-methods-and-the-tag-database-system",
+    "description": "Dennis L. Sloatman 2016, September 16 Understanding PLC Programming Methods and the Tag Database System Retrieved. 2017/12/19 "
+  },
+  {
+    "source_name": "Daniel Peck,  Dale Peterson January 2009",
+    "url": "https://www.researchgate.net/publication/228849043_Leveraging_ethernet_card_vulnerabilities_in_field_devices",
+    "description": "Daniel Peck,  Dale Peterson 2009, January 28 Leveraging Ethernet Card Vulnerabilities in Field Devices Retrieved. 2017/12/19 "
+  },
+  {
+    "source_name": "Christoph Steitz, Eric Auchard April 2016",
+    "url": "https://www.reuters.com/article/us-nuclearpower-cyber-germany/german-nuclear-plant-infected-with-computer-viruses-operator-says-idUSKCN0XN2OS",
+    "description": "Christoph Steitz, Eric Auchard 2016, April 26 German nuclear plant infected with computer viruses, operator says Retrieved. 2019/10/14 "
+  },
+  {
+    "source_name": "Josh Rinaldi April 2016",
+    "url": "https://www.rtautomation.com/rtas-blog/still-a-thrill-opc-ua-device-discovery/",
+    "description": "Josh Rinaldi 2016, April Still a Thrill: OPC UA Device Discovery Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Gabriel Sanchez October 2017",
+    "url": "https://www.sans.org/reading-room/whitepapers/ICS/man-in-the-middle-attack-modbus-tcp-illustrated-wireshark-38095",
+    "description": "Gabriel Sanchez 2017, October Man-In-The-Middle Attack Against Modbus TCP Illustrated with Wireshark Retrieved. 2020/01/05 "
+  },
+  {
+    "source_name": "Dwight Anderson 2014",
+    "url": "https://www.sans.org/reading-room/whitepapers/ICS/protect-critical-infrastructure-systems-whitelisting-35312",
+    "description": "Dwight Anderson 2014 Protect Critical Infrastructure Systems With Whitelisting Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Bruce Schneier January 2008",
+    "url": "https://www.schneier.com/blog/archives/2008/01/hacking_the_pol.html",
+    "description": "Bruce Schneier 2008, January 17 Hacking Polish Trams Retrieved. 2019/10/17 "
+  },
+  {
+    "source_name": "Peter Dockrill April 2016",
+    "url": "https://www.sciencealert.com/multiple-computer-viruses-have-been-discovered-in-this-german-nuclear-plant",
+    "description": "Peter Dockrill 2016, April 28 Multiple Computer Viruses Have Been Discovered in This German Nuclear Plant Retrieved. 2019/10/14 "
+  },
+  {
+    "source_name": "Dr. Kelvin T. Erickson December 2010",
+    "url": "https://www.scribd.com/document/458637574/Programmable-Logic-Controllers",
+    "description": "Dr. Kelvin T. Erickson 2010, December Programmable logic controller hardware Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Secureworks NICKEL ACADEMY Dec 2017",
+    "url": "https://www.secureworks.com/about/press/media-alert-secureworks-discovers-north-korean-cyber-threat-group-lazarus-spearphishing",
+    "description": "Secureworks. (2017, December 15). Media Alert - Secureworks Discovers North Korean Cyber Threat Group, Lazarus, Spearphishing Financial Executives of Cryptocurrency Companies. Retrieved December 27, 2017."
+  },
+  {
+    "source_name": "SecureWorks August 2019",
+    "url": "https://www.secureworks.com/blog/lyceum-takes-center-stage-in-middle-east-campaign",
+    "description": "SecureWorks 2019, August 27 LYCEUM Takes Center Stage in Middle East Campaign Retrieved. 2019/11/19 "
+  },
+  {
+    "source_name": "Secureworks GandCrab and REvil September 2019",
+    "url": "https://www.secureworks.com/blog/revil-the-gandcrab-connection",
+    "description": "Secureworks . (2019, September 24). REvil: The GandCrab Connection. Retrieved August 4, 2020."
+  },
+  {
+    "source_name": "Secureworks MCMD July 2019",
+    "url": "https://www.secureworks.com/research/mcmd-malware-analysis",
+    "description": "Secureworks. (2019, July 24). MCMD Malware Analysis. Retrieved August 13, 2020."
+  },
+  {
+    "source_name": "Secureworks IRON LIBERTY July 2019",
+    "url": "https://www.secureworks.com/research/resurgent-iron-liberty-targeting-energy-sector",
+    "description": "Secureworks. (2019, July 24). Resurgent Iron Liberty Targeting Energy Sector. Retrieved August 12, 2020."
+  },
+  {
+    "source_name": "Secureworks REvil September 2019",
+    "url": "https://www.secureworks.com/research/revil-sodinokibi-ransomware",
+    "description": "Counter Threat Unit Research Team. (2019, September 24). REvil/Sodinokibi Ransomware. Retrieved August 4, 2020."
+  },
+  {
+    "source_name": "Secureworks COBALT GYPSY Threat Profile",
+    "url": "https://www.secureworks.com/research/threat-profiles/cobalt-gypsy",
+    "description": "Secureworks. (n.d.). COBALT GYPSY Threat Profile. Retrieved April 14, 2021."
+  },
+  {
+    "source_name": "Secureworks Gold Blackburn Mar 2022",
+    "url": "https://www.secureworks.com/research/threat-profiles/gold-blackburn",
+    "description": "Secureworks Counter Threat Unit. (2022, March 1). Gold Blackburn Threat Profile. Retrieved June 15, 2023."
+  },
+  {
+    "source_name": "Secureworks GOLD NIAGARA Threat Profile",
+    "url": "https://www.secureworks.com/research/threat-profiles/gold-niagara",
+    "description": "CTU. (n.d.). GOLD NIAGARA. Retrieved September 21, 2021."
+  },
+  {
+    "source_name": "Secureworks GOLD SOUTHFIELD",
+    "url": "https://www.secureworks.com/research/threat-profiles/gold-southfield",
+    "description": "Secureworks. (n.d.). GOLD SOUTHFIELD. Retrieved October 6, 2020."
+  },
+  {
+    "source_name": "Secureworks IRON VIKING ",
+    "url": "https://www.secureworks.com/research/threat-profiles/iron-viking",
+    "description": "Secureworks. (2020, May 1). IRON VIKING Threat Profile. Retrieved June 10, 2020."
+  },
+  {
+    "source_name": "SecureWorks NICKEL GLADSTONE profile Sept 2021",
+    "url": "https://www.secureworks.com/research/threat-profiles/nickel-gladstone",
+    "description": "SecureWorks. (2021, September 29). NICKEL GLADSTONE Threat Profile. Retrieved September 29, 2021."
+  },
+  {
+    "source_name": "Secureworks Karagany July 2019",
+    "url": "https://www.secureworks.com/research/updated-karagany-malware-targets-energy-sector",
+    "description": "Secureworks. (2019, July 24). Updated Karagany Malware Targets Energy Sector. Retrieved August 12, 2020."
+  },
+  {
+    "source_name": "SecureWorks WannaCry Analysis",
+    "url": "https://www.secureworks.com/research/wcry-ransomware-analysis",
+    "description": "Counter Threat Unit Research Team. (2017, May 18). WCry Ransomware Analysis. Retrieved March 26, 2019."
+  },
+  {
+    "source_name": "Symantec Crambus OCT 2023",
+    "url": "https://www.security.com/threat-intelligence/crambus-middle-east-government",
+    "description": "Symantec Threat Hunter Team. (2023, October 19). Crambus: New Campaign Targets Middle Eastern Government. Retrieved November 27, 2024."
+  },
+  {
+    "source_name": "Eduard Kovacs March 2018",
+    "url": "https://www.securityweek.com/five-threat-groups-target-industrial-systems-dragos",
+    "description": "Eduard Kovacs 2018, March 1 Five Threat Groups Target Industrial Systems: Dragos Retrieved. 2020/01/03 "
+  },
+  {
+    "source_name": "Detecting LockerGoga",
+    "url": "https://www.securonix.com/wp-content/uploads/2021/07/Securonix-Threat-Research-Report-Detecting-LockerGoga.pdf",
+    "description": "Oleg Kolesnikov and Harshvardhan Parashar. (2019, April 30). Detecting LockerGoga Targeted IT/OT Cyber Sabotage/Ransomware Attacks. Retrieved April 22, 2026."
+  },
+  {
+    "source_name": "Alexander Bolshev March 2014",
+    "url": "https://www.slideshare.net/slideshow/17-bolshev-1-13/32178888",
+    "description": "Alexander Bolshev 2014, March 11 S4x14: HART As An Attack Vector Retrieved November 17, 2024. "
+  },
+  {
+    "source_name": "Symantec Elfin Mar 2019",
+    "url": "https://www.symantec.com/blogs/threat-intelligence/elfin-apt33-espionage",
+    "description": "Security Response attack Investigation Team. (2019, March 27). Elfin: Relentless Espionage Group Targets Multiple Organizations in Saudi Arabia and U.S.. Retrieved April 10, 2019."
+  },
+  {
+    "source_name": "Symantec Beetlejuice",
+    "url": "https://www.symantec.com/connect/blogs/flamer-recipe-bluetoothache",
+    "description": "Symantec Security Response. (2012, May 31). Flamer: A Recipe for Bluetoothache. Retrieved February 25, 2017."
+  },
+  {
+    "source_name": "Symantec W32.Duqu",
+    "url": "https://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/w32_duqu_the_precursor_to_the_next_stuxnet.pdf",
+    "description": "Symantec Security Response. (2011, November). W32.Duqu: The precursor to the next Stuxnet. Retrieved September 17, 2015."
+  },
+  {
+    "source_name": "Junnosuke Yagi March 2017",
+    "url": "https://www.symantec.com/security-center/writeup/2017-030708-4403-99",
+    "description": "Junnosuke Yagi 2017, March 07 Trojan.Stonedrill Retrieved. 2019/12/05 "
+  },
+  {
+    "source_name": "Trend Micro KillDisk 2",
+    "url": "https://www.trendmicro.com/en_us/research/18/a/new-killdisk-variant-hits-financial-organizations-in-latin-america.html",
+    "description": "Gilbert Sison, Rheniel Ramos, Jay Yaneza, Alfredo Oliveira. (2018, January 15). KillDisk Variant Hits Latin American Financial Groups. Retrieved January 12, 2021."
+  },
+  {
+    "source_name": "Trend Micro KillDisk 1",
+    "url": "https://www.trendmicro.com/en_us/research/18/f/new-killdisk-variant-hits-latin-american-financial-organizations-again.html",
+    "description": "Fernando Merces, Byron Gelera, Martin Co. (2018, June 7). KillDisk Variant Hits Latin American Finance Industry. Retrieved January 12, 2021."
+  },
+  {
+    "source_name": "Trend Micro Cyclops Blink March 2022",
+    "url": "https://www.trendmicro.com/en_us/research/22/c/cyclops-blink-sets-sights-on-asus-routers--.html",
+    "description": "Haquebord, F. et al. (2022, March 17). Cyclops Blink Sets Sights on Asus Routers. Retrieved March 17, 2022."
+  },
+  {
+    "source_name": "Trend Micro Earth Simnavaz October 2024",
+    "url": "https://www.trendmicro.com/en_us/research/24/j/earth-simnavaz-cyberattacks.html",
+    "description": "Fahmy, M. et al. (2024, October 11). Earth Simnavaz (aka APT34) Levies Advanced Cyberattacks Against Middle East. Retrieved November 27, 2024."
+  },
+  {
+    "source_name": "Trend Micro April 2016",
+    "url": "https://www.trendmicro.com/vinfo/us/security/news/cyber-attacks/malware-discovered-in-german-nuclear-power-plant",
+    "description": "Trend Micro 2016, April 27 Malware Discovered in German Nuclear Power Plant Retrieved. 2019/10/14 "
+  },
+  {
+    "source_name": "N/A",
+    "url": "https://www.trustedcomputinggroup.org/wp-content/uploads/Trusted-Platform-Module-Summary_04292008.pdf",
+    "description": "N/A   Trusted Platform Module (TPM) Summary Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "ICS CERT September 2018",
+    "url": "https://www.us-cert.gov/ics/advisories/ICSA-11-094-02B",
+    "description": "ICS CERT 2018, September 06 Advantech/Broadwin WebAccess RPC Vulnerability (Update B) Retrieved. 2019/12/05 "
+  },
+  {
+    "source_name": "ICS-CERT December 2014",
+    "url": "https://www.us-cert.gov/ics/alerts/ICS-ALERT-14-281-01B",
+    "description": "ICS-CERT 2014, December 10 ICS Alert (ICS-ALERT-14-281-01E) Ongoing Sophisticated Malware Campaign Compromising ICS (Update E) Retrieved. 2019/10/11 "
+  },
+  {
+    "source_name": "ICS-CERT April 2017",
+    "url": "https://www.us-cert.gov/ics/alerts/ICS-ALERT-17-102-01A",
+    "description": "ICS-CERT 2017, April 18 CS Alert (ICS-ALERT-17-102-01A) BrickerBot Permanent Denial-of-Service Attack Retrieved. 2019/10/24 "
+  },
+  {
+    "source_name": "US-CERT WannaCry 2017",
+    "url": "https://www.us-cert.gov/ncas/alerts/TA17-132A",
+    "description": "US-CERT. (2017, May 12). Alert (TA17-132A): Indicators Associated With WannaCry Ransomware. Retrieved March 25, 2019."
+  },
+  {
+    "source_name": "US-CERT HIDDEN COBRA June 2017",
+    "url": "https://www.us-cert.gov/ncas/alerts/TA17-164A",
+    "description": "US-CERT. (2017, June 13). Alert (TA17-164A) HIDDEN COBRA – North Korea’s DDoS Botnet Infrastructure. Retrieved July 13, 2017."
+  },
+  {
+    "source_name": "US-CERT NotPetya 2017",
+    "url": "https://www.us-cert.gov/ncas/alerts/TA17-181A",
+    "description": "US-CERT. (2017, July 1). Alert (TA17-181A): Petya Ransomware. Retrieved March 15, 2019."
+  },
+  {
+    "source_name": "ICS-CERT October 2017",
+    "url": "https://www.us-cert.gov/ncas/alerts/TA17-293A",
+    "description": "ICS-CERT 2017, October 21 Advanced Persistent Threat Activity Targeting Energy and Other Critical Infrastructure Sectors Retrieved. 2017/10/23 "
+  },
+  {
+    "source_name": "US-CERT HOPLIGHT Apr 2019",
+    "url": "https://www.us-cert.gov/ncas/analysis-reports/AR19-100A",
+    "description": "US-CERT. (2019, April 10). MAR-10135536-8 – North Korean Trojan: HOPLIGHT. Retrieved April 19, 2019."
+  },
+  {
+    "source_name": "NCCIC January 2014",
+    "url": "https://www.us-cert.gov/sites/default/files/Monitors/ICS-CERT_Monitor_Jan-April2014.pdf",
+    "description": "NCCIC 2014, January 1 Internet Accessible Control Systems At Risk Retrieved. 2019/11/07 "
+  },
+  {
+    "source_name": "Washington Post WannaCry 2017",
+    "url": "https://www.washingtonpost.com/business/economy/more-than-150-countries-affected-by-massive-cyberattack-europol-says/2017/05/14/5091465e-3899-11e7-9e48-c4f199710b69_story.html?utm_term=.7fa16b41cad4",
+    "description": "Dwoskin, E. and Adam, K. (2017, May 14). More than 150 countries affected by massive cyberattack, Europol says. Retrieved March 25, 2019."
+  },
+  {
+    "source_name": "Anton Cherepanov",
+    "url": "https://www.welivesecurity.com/2016/01/03/blackenergy-sshbeardoor-details-2015-attacks-ukrainian-news-media-electric-industry/",
+    "description": "Anton Cherepanov   BlackEnergy by the SSHBearDoor: attacks against Ukrainian news media and electric industry Retrieved. 2019/10/29 "
+  },
+  {
+    "source_name": "ESET April 2016",
+    "url": "https://www.welivesecurity.com/2016/04/28/malware-found-german-nuclear-power-plant/",
+    "description": "ESET 2016, April 28 Malware found at a German nuclear power plant Retrieved. 2019/10/14 "
+  },
+  {
+    "source_name": "ESET Telebots June 2017",
+    "url": "https://www.welivesecurity.com/2017/06/30/telebots-back-supply-chain-attacks-against-ukraine/",
+    "description": "Cherepanov, A.. (2017, June 30). TeleBots are back: Supply chain attacks against Ukraine. Retrieved June 11, 2020."
+  },
+  {
+    "source_name": "ESET Bad Rabbit",
+    "url": "https://www.welivesecurity.com/2017/10/24/bad-rabbit-not-petya-back/",
+    "description": "M.Léveille, M-E.. (2017, October 24). Bad Rabbit: Not‑Petya is back with improved ransomware. Retrieved January 28, 2021."
+  },
+  {
+    "source_name": "ESET Lazarus KillDisk April 2018",
+    "url": "https://www.welivesecurity.com/2018/04/03/lazarus-killdisk-central-american-casino/",
+    "description": "Kálnai, P., Cherepanov A. (2018, April 03). Lazarus KillDisks Central American casino. Retrieved May 17, 2018."
+  },
+  {
+    "source_name": "Industroyer2 ESET April 2022",
+    "url": "https://www.welivesecurity.com/2022/04/12/industroyer2-industroyer-reloaded/",
+    "description": "ESET. (2022, April 12). Industroyer2: Industroyer reloaded. Retrieved March 30, 2023."
+  },
+  {
+    "source_name": "ESET DynoWiper Update JAN 2026",
+    "url": "https://www.welivesecurity.com/en/eset-research/dynowiper-update-technical-analysis-attribution/",
+    "description": "ESET. (2026, January 30). DynoWiper update: Technical analysis and attribution. Retrieved April 22, 2026."
+  },
+  {
+    "source_name": "ESET",
+    "url": "https://www.welivesecurity.com/wp-content/uploads/200x/white-papers/ESET_ACAD_Medre_A_whitepaper.pdf",
+    "description": "ESET   ACAD/Medre.A: 10000s of AutoCAD Designs Leaked in Suspected Industrial Espionage Retrieved. 2021/04/13 "
+  },
+  {
+    "source_name": "ESET Industroyer",
+    "url": "https://www.welivesecurity.com/wp-content/uploads/2017/06/Win32_Industroyer.pdf",
+    "description": "Anton Cherepanov. (2017, June 12). Win32/Industroyer: A new threat for industrial controls systems. Retrieved December 18, 2020."
+  },
+  {
+    "source_name": "ESET Research Whitepapers September 2018",
+    "url": "https://www.welivesecurity.com/wp-content/uploads/2018/09/ESET-LoJax.pdf",
+    "description": "ESET Research Whitepapers 2018, September LOJAX First UEFI rootkit found in the wild, courtesy of the Sednit group Retrieved. 2020/09/25 "
+  },
+  {
+    "source_name": "Andy Greenburg June 2019",
+    "url": "https://www.wired.com/story/iran-hackers-us-phishing-tensions/",
+    "description": "Andy Greenburg 2019, June 20 Iranian Hackers Launch a New US-Targeted Campaign as Tensions Mount Retrieved. 2020/01/03 "
+  },
+  {
+    "source_name": "Andy Greenberg June 2017",
+    "url": "https://www.wired.com/story/russian-hackers-attack-ukraine/",
+    "description": "Andy Greenberg. (2017, June 28). How an Entire Nation Became Russia's Test Lab for Cyberwar. Retrieved September 27, 2023."
+  },
+  {
+    "source_name": "WPXI Aliquippa Water November 2023",
+    "url": "https://www.wpxi.com/news/local/officials-investigating-cyberattack-municipal-water-authority-aliquippa/K5A3BEW35RAXJPMNHNE35RZ7WA/",
+    "description": "WPXI. (2023, November 27). Officials investigating cyberattack on Municipal Water Authority of Aliquippa. Retrieved March 25, 2024."
+  },
+  {
+    "source_name": "Danny Yadron December 2015",
+    "url": "https://www.wsj.com/articles/iranian-hackers-infiltrated-new-york-dam-in-2013-1450662559",
+    "description": "Danny Yadron 2015, December 20 Iranian Hackers Infiltrated New York Dam in 2013 Retrieved. 2019/11/07 "
+  },
+  {
+    "source_name": "Julian Gutmanis March 2019",
+    "url": "https://www.youtube.com/watch?v=XwSJ8hloGvY",
+    "description": "Julian Gutmanis 2019, March 11 Triton - A Report From The Trenches Retrieved. 2019/03/11 "
+  },
+  {
+    "source_name": "Kyle Wilhoit",
+    "url": "https://www.youtube.com/watch?v=eywmb7UDODY&feature=youtu.be&t=939",
+    "description": "Kyle Wilhoit Daavid Hentunen, Antti Tikkanen 2014, June 23 Havex Hunts For ICS/SCADA Systems Retrieved. 2019/04/01  ICS Malware: Havex and Black Energy Retrieved. 2019/10/22 "
+  },
+  {
+    "source_name": "Schneider Electric January 2018",
+    "url": "https://www.youtube.com/watch?v=f09E75bWvkk&index=3&list=PL8OWO1qWXF4qYG19p7An4Vw3N2YZ86aRS&t=0s",
+    "description": "Schneider Electric 2018, January 23 TRITON - Schneider Electric Analysis and Disclosure Retrieved. 2019/03/14 "
+  },
+  {
+    "source_name": "Industroyer2 Blackhat ESET",
+    "url": "https://www.youtube.com/watch?v=xC9iM5wVedQ",
+    "description": "Anton Cherepanov, Robert Lipovsky. (2022, August). Industroyer2: Sandworm's Cyberwarfare Targets Ukraine's Power Grid. Retrieved April 6, 2023."
+  },
+  {
+    "source_name": "Carl Hurd March 2019",
+    "url": "https://www.youtube.com/watch?v=yuZazP22rpI",
+    "description": "Carl Hurd 2019, March 26 VPNFilter Deep Dive Retrieved. 2019/03/28 "
+  },
+  {
+    "source_name": "Zack Whittaker April 2017",
+    "url": "https://www.zdnet.com/article/experts-think-they-know-how-dallas-emergency-sirens-were-hacked/",
+    "description": "Zack Whittaker 2017, April 12 Dallas' emergency sirens were hacked with a rogue radio signal Retrieved. 2020/11/06 "
+  },
+  {
+    "source_name": "Charles McLellan March 2016",
+    "url": "https://www.zdnet.com/article/how-hackers-attacked-ukraines-power-grid-implications-for-industrial-iot-security/",
+    "description": "Charles McLellan. (2016, March 4). How hackers attacked Ukraine's power grid: Implications for Industrial IoT security. Retrieved September 27, 2023."
+  },
+  {
+    "source_name": "Twitter ItsReallyNick Masquerading Update",
+    "url": "https://x.com/ItsReallyNick/status/1055321652777619457",
+    "description": "Carr, N.. (2018, October 25). Nick Carr Status Update Masquerading. Retrieved September 12, 2024."
+  },
+  {
+    "source_name": "Zairon Hooking Dec 2006",
+    "url": "https://zairon.wordpress.com/2006/12/06/any-application-defined-hook-procedure-on-my-machine/",
+    "description": "Felici, M. (2006, December 6). Any application-defined hook procedure on my machine?. Retrieved December 12, 2017."
+  }
+]

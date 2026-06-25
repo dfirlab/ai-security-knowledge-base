@@ -1,0 +1,602 @@
+[
+  {
+    "id": "TA0027",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0027",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0027"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0027",
+      "tactic_name": "Initial Access",
+      "shortname": "initial-access",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--0a93fd8e-4a83-4c15-8203-db290e5f2ac6",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:48.923Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0027",
+      "source_category_name": "Initial Access",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to get into your device.",
+      "description": "The adversary is trying to get into your device.\n\nThe initial access tactic represents the vectors adversaries use to gain an initial foothold onto a mobile device.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0028",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0028",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0028"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0028",
+      "tactic_name": "Persistence",
+      "shortname": "persistence",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--363bbeff-bb2a-4734-ac74-d6d37202fe54",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:49.660Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0028",
+      "source_category_name": "Persistence",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to maintain their foothold.",
+      "description": " The adversary is trying to maintain their foothold.\n\nPersistence is any access, action, or configuration change to a mobile device that gives an attacker a persistent presence on the device. Attackers often will need to maintain access to mobile devices through interruptions such as device reboots and potentially even factory data resets.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0029",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0029",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0029"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0029",
+      "tactic_name": "Privilege Escalation",
+      "shortname": "privilege-escalation",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--3e962de5-3280-43b7-bc10-334fbc1d6fa8",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:50.023Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0029",
+      "source_category_name": "Privilege Escalation",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to gain higher-level permissions.",
+      "description": " The adversary is trying to gain higher-level permissions.\n\nPrivilege escalation includes techniques that allow an attacker to obtain a higher level of permissions on the mobile device. Attackers may enter the mobile device with very limited privileges and may be required to take advantage of a device weakness to obtain higher privileges necessary to successfully carry out their mission objectives.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0030",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0030",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0030"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0030",
+      "tactic_name": "Defense Evasion",
+      "shortname": "defense-evasion",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--987cda6d-eb77-406b-bf68-bcb5f3d2e1df",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:52.568Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0030",
+      "source_category_name": "Defense Evasion",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to avoid being detected.",
+      "description": " The adversary is trying to avoid being detected.\n\nDefense evasion consists of techniques an adversary may use to evade detection or avoid other defenses. Sometimes these actions are the same as or variations of techniques in other categories that have the added benefit of subverting a particular defense or mitigation. Defense evasion may be considered a set of attributes the adversary applies to all other phases of the operation.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0031",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0031",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0031"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0031",
+      "tactic_name": "Credential Access",
+      "shortname": "credential-access",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--6fcb36b8-3776-483b-8699-42215714fb10",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:51.482Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0031",
+      "source_category_name": "Credential Access",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to steal account names, passwords, or other secrets that enable access to resources.",
+      "description": "The adversary is trying to steal account names, passwords, or other secrets that enable access to resources.\n\nCredential access represents techniques that can be used by adversaries to obtain access to or control over passwords, tokens, cryptographic keys, or other values that could be used by an adversary to gain unauthorized access to resources. Credential access allows the adversary to assume the identity of an account, with all of that account's permissions on the system and network, and makes it harder for defenders to detect the adversary. With sufficient access within a network, an adversary can create accounts for later use within the environment.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0032",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0032",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0032"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0032",
+      "tactic_name": "Discovery",
+      "shortname": "discovery",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--d418cdeb-1b9f-4a6b-a15d-2f89f549f8c1",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:53.105Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0032",
+      "source_category_name": "Discovery",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to figure out your environment.",
+      "description": "The adversary is trying to figure out your environment.\n\nDiscovery consists of techniques that allow the adversary to gain knowledge about the characteristics of the mobile device and potentially other networked systems. When adversaries gain access to a new system, they must orient themselves to what they now have control of and what benefits operating from that system give to their current objective or overall goals during the intrusion. The operating system may provide capabilities that aid in this post-compromise information-gathering phase.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0033",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0033",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0033"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0033",
+      "tactic_name": "Lateral Movement",
+      "shortname": "lateral-movement",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--7be441c2-0095-4b1e-8125-fa8ffda29b0f",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:52.207Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0033",
+      "source_category_name": "Lateral Movement",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to move through your environment.",
+      "description": "The adversary is trying to move through your environment.\n\nLateral movement consists of techniques that enable an adversary to access and control remote systems on a network and could, but does not necessarily, include execution of tools on remote systems. The lateral movement techniques could allow an adversary to gather information from a system without needing additional tools, such as a remote access tool.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0034",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0034",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0034"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0034",
+      "tactic_name": "Impact",
+      "shortname": "impact",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--6ebce653-294a-444a-bffb-14c04c8d137e",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:51.127Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0034",
+      "source_category_name": "Impact",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to manipulate, interrupt, or destroy your devices and data.",
+      "description": "The adversary is trying to manipulate, interrupt, or destroy your devices and data.\n\nThe impact tactic consists of techniques used by the adversary to execute his or her mission objectives but that do not cleanly fit into another category such as Collection. Mission objectives vary based on each adversary's goals, but examples include toll fraud, destruction of device data, or locking the user out of his or her device until a ransom is paid.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0035",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0035",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0035"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0035",
+      "tactic_name": "Collection",
+      "shortname": "collection",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--7a0d25d3-f0c0-40bf-bf90-c743871b19ba",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:51.847Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0035",
+      "source_category_name": "Collection",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to gather data of interest to their goal.",
+      "description": "The adversary is trying to gather data of interest to their goal.\n\nCollection consists of techniques used to identify and gather information, such as sensitive files, from a target network prior to exfiltration. This category also covers locations on a system or network where the adversary may look for information to exfiltrate.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0036",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0036",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0036"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0036",
+      "tactic_name": "Exfiltration",
+      "shortname": "exfiltration",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--10fa8d8d-1b04-4176-917e-738724239981",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:49.291Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0036",
+      "source_category_name": "Exfiltration",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to steal data.",
+      "description": "The adversary is trying to steal data.\n\nExfiltration refers to techniques and attributes that result or aid in the adversary removing files and information from the targeted mobile device.\n\nIn the mobile environment, mobile devices are frequently connected to networks outside enterprise control such as cellular networks or public Wi-Fi networks. Adversaries could attempt to evade detection by communicating on these networks, and potentially even by using non-Internet Protocol mechanisms such as Short Message Service (SMS). However, cellular networks often have data caps and/or extra data charges that could increase the potential for adversarial communication to be detected.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0037",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0037",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0037"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0037",
+      "tactic_name": "Command and Control",
+      "shortname": "command-and-control",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--3f660805-fa2e-42e8-8851-57f9e9b653e3",
+      "created_date": "2018-10-17T00:14:20.652Z",
+      "modified_date": "2025-04-25T14:40:50.386Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0037",
+      "source_category_name": "Command and Control",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to communicate with compromised devices to control them.",
+      "description": "The adversary is trying to communicate with compromised devices to control them.\n\nThe command and control tactic represents how adversaries communicate with systems under their control within a target network. There are many ways an adversary can establish command and control with various levels of covertness, depending on system configuration and network topology. Due to the wide degree of variation available to the adversary at the network level, only the most common factors were used to describe the differences in command and control. There are still a great many specific techniques within the documented methods, largely due to how easy it is to define new protocols and use existing, legitimate protocols and network services for communication. \n\nThe resulting breakdown should help convey the concept that detecting intrusion through command and control protocols without prior knowledge is a difficult proposition over the long term. Adversaries' main constraints in network-level defense avoidance are testing and deployment of tools to rapidly change their protocols, awareness of existing defensive technologies, and access to legitimate Web services that, when used appropriately, make their tools difficult to distinguish from benign traffic.\n\nAdditionally, in the mobile environment, mobile devices are frequently connected to networks outside enterprise control such as cellular networks or public Wi-Fi networks. Adversaries could attempt to evade detection by communicating on these networks, and potentially even by using non-Internet Protocol mechanisms such as Short Message Service (SMS). However, cellular networks often have data caps and/or extra data charges that could increase the potential for adversarial communication to be detected.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "TA0041",
+    "source": {
+      "document_id": "MITRE-ATTACK-MOBILE",
+      "document_title": "MITRE ATT&CK for Mobile",
+      "publisher": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0041",
+      "version": "19.1",
+      "publication_date": null,
+      "license": "MITRE ATT&CK Terms of Use",
+      "license_url": "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/",
+      "page_start": null,
+      "page_end": null,
+      "section": "tactics/TA0041"
+    },
+    "attack": {
+      "domain": "mobile",
+      "tactic_id": "TA0041",
+      "tactic_name": "Execution",
+      "shortname": "execution",
+      "object_type": "tactic",
+      "stix_id": "x-mitre-tactic--4a800987-a3a8-4d56-a1bd-0d7171431756",
+      "created_date": "2020-01-27T14:00:49.089Z",
+      "modified_date": "2025-04-25T14:40:50.761Z"
+    },
+    "taxonomy": {
+      "source_category_id": "TA0041",
+      "source_category_name": "Execution",
+      "normalized_category": "",
+      "normalized_domain": [
+        "mobile-attack",
+        "ttp"
+      ],
+      "related_frameworks": []
+    },
+    "source_derived": {
+      "summary": "The adversary is trying to run malicious code.",
+      "description": "The adversary is trying to run malicious code.\n\nExecution consists of techniques that result in adversary-controlled code running on a mobile device. Techniques that run malicious code are often paired with techniques from all other tactics to achieve broader goals, like exploring a network or stealing data.",
+      "references": []
+    },
+    "analyst_enrichment": {
+      "normalized_tags": [],
+      "related_atlas_techniques": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  }
+]

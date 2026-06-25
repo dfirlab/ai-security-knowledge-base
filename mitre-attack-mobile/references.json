@@ -1,0 +1,2542 @@
+[
+  {
+    "source_name": "ArsTechnica-HummingBad",
+    "url": "http://arstechnica.com/security/2016/07/virulent-auto-rooting-malware-takes-control-of-10-million-android-devices/",
+    "description": "Dan Goodin. (2016, July 7). 10 million Android phones infected by all-powerful auto-rooting apps. Retrieved January 24, 2017."
+  },
+  {
+    "source_name": "ArsTechnica-HummingWhale",
+    "url": "http://arstechnica.com/security/2017/01/virulent-android-malware-returns-gets-2-million-downloads-on-google-play/",
+    "description": "Dan Goodin. (2017, January 23). Virulent Android malware returns, gets >2 million downloads on Google Play. Retrieved January 24, 2017."
+  },
+  {
+    "source_name": "CheckPoint-BrainTest",
+    "url": "http://blog.checkpoint.com/2015/09/21/braintest-a-new-level-of-sophistication-in-mobile-malware/",
+    "description": "Andrey Polkovnichenko and Alon Boxiner. (2015, September 21). BrainTest – A New Level of Sophistication in Mobile Malware. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "Gooligan Citation",
+    "url": "http://blog.checkpoint.com/2016/11/30/1-million-google-accounts-breached-gooligan/",
+    "description": "Check Point Research Team. (2016, November 30). More Than 1 Million Google Accounts Breached by Gooligan. Retrieved December 12, 2016."
+  },
+  {
+    "source_name": "CheckPoint-Charger",
+    "url": "http://blog.checkpoint.com/2017/01/24/charger-malware/",
+    "description": "Oren Koriat and Andrey Polkovnichenko. (2017, January 24). Charger Malware Calls and Raises the Risk on Google Play. Retrieved January 24, 2017."
+  },
+  {
+    "source_name": "TrendMicro-Anserver",
+    "url": "http://blog.trendmicro.com/trendlabs-security-intelligence/android-malware-uses-blog-posts-as-cc/",
+    "description": "Karl Dominguez. (2011, October 2). Android Malware Uses Blog Posts as C&C. Retrieved February 6, 2017."
+  },
+  {
+    "source_name": "TrendMicro-Obad",
+    "url": "http://blog.trendmicro.com/trendlabs-security-intelligence/cybercriminals-improve-android-malware-stealth-routines-with-obad/",
+    "description": "Veo Zhang. (2013, June 13). Cybercriminals Improve Android Malware Stealth Routines with OBAD. Retrieved December 9, 2016."
+  },
+  {
+    "source_name": "TrendMicro-DressCode",
+    "url": "http://blog.trendmicro.com/trendlabs-security-intelligence/dresscode-potential-impact-enterprises/",
+    "description": "Echo Duan. (2016, September 29). DressCode and its Potential Impact for Enterprises. Retrieved December 22, 2016."
+  },
+  {
+    "source_name": "TrendMicro-RCSAndroid",
+    "url": "http://blog.trendmicro.com/trendlabs-security-intelligence/hacking-team-rcsandroid-spying-tool-listens-to-calls-roots-devices-to-get-in/",
+    "description": "Veo Zhang. (2015, July 21). Hacking Team RCSAndroid Spying Tool Listens to Calls; Roots Devices to Get In. Retrieved December 22, 2016."
+  },
+  {
+    "source_name": "NIST-SP800187",
+    "url": "http://csrc.nist.gov/publications/drafts/800-187/sp800_187_draft.pdf",
+    "description": "Jeffrey Cichonski, Joshua M Franklin, Michael Bartock. (2017, December). Guide to LTE Security. Retrieved January 20, 2017."
+  },
+  {
+    "source_name": "Microsoft SIR Vol 21",
+    "url": "http://download.microsoft.com/download/E/B/0/EB0F50CC-989C-4B66-B7F6-68CD3DC90DE3/Microsoft_Security_Intelligence_Report_Volume_21_English.pdf",
+    "description": "Anthe, C. et al. (2016, December 14). Microsoft Security Intelligence Report Volume 21. Retrieved November 27, 2017."
+  },
+  {
+    "source_name": "Krebs-JuiceJacking",
+    "url": "http://krebsonsecurity.com/2011/08/beware-of-juice-jacking/",
+    "description": "Brian Krebs. (2011, August 17). Beware of Juice-Jacking. Retrieved December 23, 2016."
+  },
+  {
+    "source_name": "PTRACE man",
+    "url": "http://man7.org/linux/man-pages/man2/ptrace.2.html",
+    "description": "Kerrisk, M. (2020, February 9). PTRACE(2) - Linux Programmer's Manual. Retrieved February 21, 2020."
+  },
+  {
+    "source_name": "Rastogi",
+    "url": "http://pages.cs.wisc.edu/~vrastogi/static/papers/rcj13b.pdf",
+    "description": "Vaibhav Rastogi, Yan Chen, and Xuxian Jiang. (2013, May). DroidChameleon: Evaluating Android Anti-malware against Transformation Attacks. Retrieved December 9, 2016."
+  },
+  {
+    "source_name": "Xiao-KeyRaider",
+    "url": "http://researchcenter.paloaltonetworks.com/2015/08/keyraider-ios-malware-steals-over-225000-apple-accounts-to-create-free-app-utopia/",
+    "description": "Claud Xiao. (2015, August 30). KeyRaider: iOS Malware Steals Over 225,000 Apple Accounts to Create Free App Utopia. Retrieved December 12, 2016."
+  },
+  {
+    "source_name": "PaloAlto-XcodeGhost1",
+    "url": "http://researchcenter.paloaltonetworks.com/2015/09/novel-malware-xcodeghost-modifies-xcode-infects-apple-ios-apps-and-hits-app-store/",
+    "description": "Claud Xiao. (2015, September 17). Novel Malware XcodeGhost Modifies Xcode, Infects Apple iOS Apps and Hits App Store. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "PaloAlto-XcodeGhost",
+    "url": "http://researchcenter.paloaltonetworks.com/2015/09/update-xcodeghost-attacker-can-phish-passwords-and-open-urls-though-infected-apps/",
+    "description": "Claud Xiao. (2015, September 18). Update: XcodeGhost Attacker Can Phish Passwords and Open URLs through Infected Apps. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "PaloAlto-Xbot",
+    "url": "http://researchcenter.paloaltonetworks.com/2016/02/new-android-trojan-xbot-phishes-credit-cards-and-bank-accounts-encrypts-devices-for-ransom/",
+    "description": "Cong Zheng, Claud Xiao and Zhi Xu. (2016, February 18). New Android Trojan “Xbot” Phishes Credit Cards and Bank Accounts, Encrypts Devices for Ransom. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "Xiao-ZergHelper",
+    "url": "http://researchcenter.paloaltonetworks.com/2016/02/pirated-ios-app-stores-client-successfully-evaded-apple-ios-code-review/",
+    "description": "Claud Xiao. (2016, February 21). Pirated iOS App Store’s Client Successfully Evaded Apple iOS Code Review. Retrieved December 12, 2016."
+  },
+  {
+    "source_name": "HackerNews-OldBoot",
+    "url": "http://thehackernews.com/2014/01/first-widely-distributed-android.html",
+    "description": "Sudhir K Bansal. (2014, January 28). First widely distributed Android bootkit Malware infects more than 350,000 Devices. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "Felt-PhishingOnMobileDevices",
+    "url": "http://w2spconf.com/2011/papers/felt-mobilephishing.pdf",
+    "description": "A.P. Felt and D. Wagner. (2011, May 26). Phishing on Mobile Devices. Retrieved August 25, 2016."
+  },
+  {
+    "source_name": "3GPP-Security",
+    "url": "http://www.3gpp.org/ftp/tsg_sa/wg3_security/_specs/33900-120.pdf",
+    "description": "3GPP. (2000, January). A Guide to 3rd Generation Security. Retrieved December 19, 2016."
+  },
+  {
+    "source_name": "BankInfoSecurity-BackDoor",
+    "url": "http://www.bankinfosecurity.com/did-chinese-spyware-linger-in-us-phones-a-9534",
+    "description": "Jeremy Kirk. (2016, November 16). Why Did Chinese Spyware Linger in U.S. Phones?. Retrieved February 6, 2017."
+  },
+  {
+    "source_name": "Tan",
+    "url": "http://www.blackhat.com/us-16/briefings.html#bad-for-enterprise-attacking-byod-enterprise-mobile-security-solutions",
+    "description": "Vincent Tan. (2016, August). BAD FOR ENTERPRISE: ATTACKING BYOD ENTERPRISE MOBILE SECURITY SOLUTIONS. Retrieved February 4, 2017."
+  },
+  {
+    "source_name": "CyberMerchants-FlexiSpy",
+    "url": "http://www.cybermerchantsofdeath.com/blog/2017/04/22/FlexiSpy.html",
+    "description": "Actis B. (2017, April 22). FlexSpy Application Analysis. Retrieved September 4, 2019."
+  },
+  {
+    "source_name": "Symantec Patchwork",
+    "url": "http://www.symantec.com/connect/blogs/patchwork-cyberespionage-group-expands-targets-governments-wide-range-industries",
+    "description": "Hamada, J.. (2016, July 25). Patchwork cyberespionage group expands targets from governments to wide range of industries. Retrieved August 17, 2016."
+  },
+  {
+    "source_name": "ESET-Twitoor",
+    "url": "http://www.welivesecurity.com/2016/08/24/first-twitter-controlled-android-botnet-discovered/",
+    "description": "ESET. (2016, August 24). First Twitter-controlled Android botnet discovered. Retrieved December 22, 2016."
+  },
+  {
+    "source_name": "ESET Sednit Part 3",
+    "url": "http://www.welivesecurity.com/wp-content/uploads/2016/10/eset-sednit-part3.pdf",
+    "description": "ESET. (2016, October). En Route with Sednit - Part 3: A Mysterious Downloader. Retrieved November 21, 2016."
+  },
+  {
+    "source_name": "USDOJ Sandworm Feb 2020",
+    "url": "https://2017-2021.state.gov/the-united-states-condemns-russian-cyber-attack-against-the-country-of-georgia/index.html",
+    "description": "Pompeo, M. (2020, February 20). The United States Condemns Russian Cyber Attack Against the Country of Georgia. Retrieved September 12, 2024."
+  },
+  {
+    "source_name": "Meta Adversarial Threat Report 2022",
+    "url": "https://about.fb.com/wp-content/uploads/2022/04/Meta-Quarterly-Adversarial-Threat-Report_Q1-2022.pdf",
+    "description": "Agranovich, D., et al. (2022, April). Adversarial Threat Report. Retrieved April 2, 2024."
+  },
+  {
+    "source_name": "SMS KitKat",
+    "url": "https://android-developers.googleblog.com/2013/10/getting-your-sms-apps-ready-for-kitkat.html",
+    "description": "S.Main, D. Braun. (2013, October 14).  Getting Your SMS Apps Ready for KitKat. Retrieved September 11, 2020."
+  },
+  {
+    "source_name": "Android-TrustedCA",
+    "url": "https://android-developers.googleblog.com/2016/07/changes-to-trusted-certificate.html",
+    "description": "Chad Brubaker. (2016, July 7). Changes to Trusted Certificate Authorities in Android Nougat. Retrieved September 24, 2018."
+  },
+  {
+    "source_name": "Google-Chrysaor",
+    "url": "https://android-developers.googleblog.com/2017/04/an-investigation-of-chrysaor-malware-on.html",
+    "description": "Rich Cannings et al.. (2017, April 3). An investigation of Chrysaor Malware on Android. Retrieved April 16, 2017."
+  },
+  {
+    "source_name": "Android SmsProvider",
+    "url": "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/7e7c274/src/com/android/providers/telephony/SmsProvider.java",
+    "description": "Google. (n.d.). SmsProvider.java. Retrieved September 11, 2020."
+  },
+  {
+    "source_name": "ArcticWolf_DroppingElephant_July2025",
+    "url": "https://arcticwolf.com/resources/blog/dropping-elephant-apt-group-targets-turkish-defense-industry/",
+    "description": "ArcticWolf. (2025, July 23). Dropping Elephant APT Group Targets Turkish Defense Industry With New Campaign and Capabilities: LOLBAS, VLC Player, and Encrypted Shellcode. Retrieved November 3, 2025."
+  },
+  {
+    "source_name": "Ars Technica GRU indictment Jul 2018",
+    "url": "https://arstechnica.com/information-technology/2018/07/from-bitly-to-x-agent-how-gru-hackers-targeted-the-2016-presidential-election/",
+    "description": "Gallagher, S. (2018, July 27). How they did it (and will likely try again): GRU hackers vs. US elections. Retrieved September 13, 2018."
+  },
+  {
+    "source_name": "Arstechnica-Celljam",
+    "url": "https://arstechnica.com/tech-policy/2016/03/man-accused-of-jamming-passengers-cell-phones-on-chicago-subway/",
+    "description": "David Kravets. (2016, March 10). Man accused of jamming passengers’ cell phones on Chicago subway. Retrieved November 8, 2018."
+  },
+  {
+    "source_name": "Netscout Stolen Pencil Dec 2018",
+    "url": "https://asert.arbornetworks.com/stolen-pencil-campaign-targets-academia/",
+    "description": "ASERT team. (2018, December 5). STOLEN PENCIL Campaign Targets Academia. Retrieved February 5, 2019."
+  },
+  {
+    "source_name": "Auth0 - Why You Should Always Use Access Tokens to Secure APIs Sept 2019",
+    "url": "https://auth0.com/blog/why-should-use-accesstokens-to-secure-an-api/",
+    "description": "Auth0. (n.d.). Why You Should Always Use Access Tokens to Secure APIs. Retrieved September 12, 2019."
+  },
+  {
+    "source_name": "Engel-SS7",
+    "url": "https://berlin.ccc.de/~tobias/31c3-ss7-locate-track-manipulate.pdf",
+    "description": "Tobias Engel. (2014, December). SS7: Locate. Track. Manipulate.. Retrieved December 19, 2016."
+  },
+  {
+    "source_name": "F-Secure BlackEnergy 2014",
+    "url": "https://blog-assets.f-secure.com/wp-content/uploads/2019/10/15163408/BlackEnergy_Quedagh.pdf",
+    "description": "F-Secure Labs. (2014). BlackEnergy & Quedagh: The convergence of crimeware and APT attacks. Retrieved March 24, 2016."
+  },
+  {
+    "source_name": "EST Kimsuky April 2019",
+    "url": "https://blog.alyac.co.kr/2234",
+    "description": "Alyac. (2019, April 3). Kimsuky Organization Steals Operation Stealth Power. Retrieved August 13, 2019."
+  },
+  {
+    "source_name": "EST Kimsuky SmokeScreen April 2019",
+    "url": "https://blog.alyac.co.kr/attachment/cfile5.uf@99A0CD415CB67E210DCEB3.pdf",
+    "description": "ESTSecurity. (2019, April 17). Analysis of the APT Campaign ‘Smoke Screen’ targeting to Korea and US  출처: https://blog.alyac.co.kr/2243 [이스트시큐리티 알약 블로그]. Retrieved September 29, 2021."
+  },
+  {
+    "source_name": "CheckPoint-Judy",
+    "url": "https://blog.checkpoint.com/2017/05/25/judy-malware-possibly-largest-malware-campaign-found-google-play/",
+    "description": "CheckPoint. (2017, May 25). The Judy Malware: Possibly the largest malware campaign found on Google Play. Retrieved September 18, 2018."
+  },
+  {
+    "source_name": "Check Point Scattered Spider JUL 2025",
+    "url": "https://blog.checkpoint.com/research/exposing-scattered-spider-new-indicators-highlight-growing-threat-to-enterprises-and-aviation/",
+    "description": "Check Point Team. (2025, July 7). Exposing Scattered Spider: New Indicators Highlight Growing Threat to Enterprises and Aviation. Retrieved October 13, 2025."
+  },
+  {
+    "source_name": "mitd_checkpoint",
+    "url": "https://blog.checkpoint.com/security/man-in-the-disk-a-new-attack-surface-for-android-apps/",
+    "description": "Check Point Research Team. (2018, August 12). Man-in-the-Disk: A New Attack Surface for Android Apps. Retrieved October 31, 2023."
+  },
+  {
+    "source_name": "Cloudflare 2026 Threat Report New Threat Actors March 2026",
+    "url": "https://blog.cloudflare.com/2026-threat-report/",
+    "description": " Cloudflare. (2026, March 3). Introducing the 2026 Cloudflare Threat Report. Retrieved April 18, 2026."
+  },
+  {
+    "source_name": "Elcomsoft-iOSRestricted",
+    "url": "https://blog.elcomsoft.com/2018/09/ios-12-enhances-usb-restricted-mode/",
+    "description": "Oleg Afonin. (2018, September 20). iOS 12 Enhances USB Restricted Mode. Retrieved September 21, 2018."
+  },
+  {
+    "source_name": "Elcomsoft Decrypt Keychain",
+    "url": "https://blog.elcomsoft.com/2018/12/six-ways-to-decrypt-iphone-passwords-from-the-keychain/",
+    "description": "V. Katalov. (2018, December 18). Six Ways to Decrypt iPhone Passwords from the Keychain. Retrieved June 24, 2020."
+  },
+  {
+    "source_name": "Google TAG COLDRIVER January 2024",
+    "url": "https://blog.google/threat-analysis-group/google-tag-coldriver-russian-phishing-malware/",
+    "description": "Shields, W. (2024, January 18). Russian threat group COLDRIVER expands its targeting of Western officials to include the use of malware. Retrieved June 13, 2024."
+  },
+  {
+    "source_name": "Leonard TAG 2023",
+    "url": "https://blog.google/threat-analysis-group/ukraine-remains-russias-biggest-cyber-focus-in-2023/",
+    "description": "Billy Leonard. (2023, April 19). Ukraine remains Russia’s biggest cyber focus in 2023. Retrieved March 1, 2024."
+  },
+  {
+    "source_name": "Lookout-Dendroid",
+    "url": "https://blog.lookout.com/blog/2014/03/06/dendroid/",
+    "description": "Marc Rogers. (2014, March 6). Dendroid malware can take over your camera, record audio, and sneak into Google Play. Retrieved December 22, 2016."
+  },
+  {
+    "source_name": "Lookout-NotCompatible",
+    "url": "https://blog.lookout.com/blog/2014/11/19/notcompatible/",
+    "description": "Tim Strazzere. (2014, November 19). The new NotCompatible: Sophisticated and evasive threat harbors the potential to compromise enterprise networks. Retrieved December 22, 2016."
+  },
+  {
+    "source_name": "Lookout-Adware",
+    "url": "https://blog.lookout.com/blog/2015/11/04/trojanized-adware/",
+    "description": "Michael Bentley. (2015, November 4). Lookout discovers new trojanized adware; 20K popular apps caught in the crossfire. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "Lookout-BrainTest",
+    "url": "https://blog.lookout.com/blog/2016/01/06/brain-test-re-emerges/",
+    "description": "Chris Dehghanpoor. (2016, January 6). Brain Test re-emerges: 13 apps found in Google Play  Read more: Brain Test re-emerges: 13 apps found in Google Play. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "Lookout-EnterpriseApps",
+    "url": "https://blog.lookout.com/blog/2016/05/25/spoofed-apps/",
+    "description": "Lookout. (2016, May 25). 5 active mobile threats spoofing enterprise apps. Retrieved December 19, 2016."
+  },
+  {
+    "source_name": "Lookout-Gooligan",
+    "url": "https://blog.lookout.com/blog/2016/12/01/ghost-push-gooligan/",
+    "description": "Lookout. (2016, December 1). Ghost Push and Gooligan: One and the same. Retrieved December 12, 2016."
+  },
+  {
+    "source_name": "Lookout-PegasusAndroid",
+    "url": "https://blog.lookout.com/blog/2017/04/03/pegasus-android/",
+    "description": "Mike Murray. (2017, April 3). Pegasus for Android: the other side of the story emerges. Retrieved April 16, 2017."
+  },
+  {
+    "source_name": "Lookout Desert Scorpion",
+    "url": "https://blog.lookout.com/desert-scorpion-google-play",
+    "description": "A. Blaich, M. Flossman. (2018, April 16). Lookout finds new surveillanceware in Google Play with ties to known threat actor targeting the Middle East. Retrieved September 11, 2020."
+  },
+  {
+    "source_name": "Lookout eSurv",
+    "url": "https://blog.lookout.com/esurv-research",
+    "description": "A. Bauer. (2019, April 8). Lookout discovers phishing sites distributing new iOS and Android surveillanceware. Retrieved September 11, 2020."
+  },
+  {
+    "source_name": "Lookout FrozenCell",
+    "url": "https://blog.lookout.com/frozencell-mobile-threat",
+    "description": "Michael Flossman. (2017, October 5). FrozenCell: Multi-platform surveillance campaign against Palestinians. Retrieved November 11, 2020."
+  },
+  {
+    "source_name": "Lookout ViperRAT",
+    "url": "https://blog.lookout.com/viperrat-mobile-apt",
+    "description": "M. Flossman. (2017, February 16). ViperRAT: The mobile APT targeting the Israeli Defense Force that should be on your radar. Retrieved September 11, 2020."
+  },
+  {
+    "source_name": "Malwarebytes Kimsuky June 2021",
+    "url": "https://blog.malwarebytes.com/threat-analysis/2021/06/kimsuky-apt-continues-to-target-south-korean-government-using-appleseed-backdoor/",
+    "description": "Jazi, H. (2021, June 1). Kimsuky APT continues to target South Korean government using AppleSeed backdoor. Retrieved June 10, 2021."
+  },
+  {
+    "source_name": "Talos Seduploader Oct 2017",
+    "url": "https://blog.talosintelligence.com/2017/10/cyber-conflict-decoy-document.html",
+    "description": "Mercer, W., et al. (2017, October 22). \"Cyber Conflict\" Decoy Document Used in Real Cyber Conflict. Retrieved November 2, 2018."
+  },
+  {
+    "source_name": "Talos GPlayed",
+    "url": "https://blog.talosintelligence.com/2018/10/gplayedtrojan.html",
+    "description": "V. Ventura. (2018, October 11).  GPlayed Trojan - .Net playing with Google Market . Retrieved November 24, 2020."
+  },
+  {
+    "source_name": "Talos Gustuff Apr 2019",
+    "url": "https://blog.talosintelligence.com/2019/04/gustuff-targets-australia.html",
+    "description": "Vitor Ventura. (2019, April 9).  Gustuff banking botnet targets Australia . Retrieved September 3, 2019."
+  },
+  {
+    "source_name": "Talos-WolfRAT",
+    "url": "https://blog.talosintelligence.com/2020/05/the-wolf-is-back.html",
+    "description": "W. Mercer, P. Rascagneres, V. Ventura. (2020, May 19).  The wolf is back... . Retrieved July 20, 2020."
+  },
+  {
+    "source_name": "Talos Promethium June 2020",
+    "url": "https://blog.talosintelligence.com/2020/06/promethium-extends-with-strongpity3.html",
+    "description": "Mercer, W. et al. (2020, June 29). PROMETHIUM extends global reach with StrongPity3 APT. Retrieved July 20, 2020."
+  },
+  {
+    "source_name": "Talos MuddyWater Jan 2022",
+    "url": "https://blog.talosintelligence.com/2022/01/iranian-apt-muddywater-targets-turkey.html",
+    "description": "Malhortra, A and Ventura, V. (2022, January 31). Iranian APT MuddyWater targets Turkish users via malicious PDFs, executables. Retrieved June 22, 2022."
+  },
+  {
+    "source_name": "Cisco Talos Bitter Bangladesh May 2022",
+    "url": "https://blog.talosintelligence.com/2022/05/bitter-apt-adds-bangladesh-to-their.html",
+    "description": "Raghuprasad, C . (2022, May 11). Bitter APT adds Bangladesh to their targets. Retrieved June 1, 2022."
+  },
+  {
+    "source_name": "TrendMicro Coronavirus Updates",
+    "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/coronavirus-update-app-leads-to-project-spy-android-and-ios-spyware/",
+    "description": "T. Bao, J. Lu. (2020, April 14).  Coronavirus Update App Leads to Project Spy Android and iOS Spyware. Retrieved April 24, 2020."
+  },
+  {
+    "source_name": "TrendMicro-Yellow Camera",
+    "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/fake-photo-beautification-apps-on-google-play-can-read-sms-verification-code-to-trigger-wireless-application-protocol-wap-carrier-billing/",
+    "description": "Song Wang. (2019, October 18). Fake Photo Beautification Apps on Google Play can Read SMS Verification Code to Trigger Wireless Application Protocol (WAP)/Carrier Billing. Retrieved November 19, 2019."
+  },
+  {
+    "source_name": "Trend Micro ScreenCap July 2015",
+    "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/hacking-team-rcsandroid-spying-tool-listens-to-calls-roots-devices-to-get-in/",
+    "description": "Zhang, V. (2015, July 21). Hacking Team RCSAndroid Spying Tool Listens to Calls; Roots Devices to Get In. Retrieved August 8, 2019."
+  },
+  {
+    "source_name": "Trend Micro Bouncing Golf 2019",
+    "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/mobile-cyberespionage-campaign-bouncing-golf-affects-middle-east/",
+    "description": "E. Xu, G. Guo. (2019, June 28).  Mobile Cyberespionage Campaign ‘Bouncing Golf’ Affects Middle East. Retrieved January 27, 2020."
+  },
+  {
+    "source_name": "TrendMicro-XLoader-FakeSpy",
+    "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/new-version-of-xloader-that-disguises-as-android-apps-and-an-ios-profile-holds-new-links-to-fakespy/",
+    "description": "Hiroaki, H., Wu, L., Wu, L.. (2019, April 2). XLoader Disguises as Android Apps, Has FakeSpy Links. Retrieved July 20, 2020."
+  },
+  {
+    "source_name": "TrendMicro-XLoader",
+    "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/xloader-android-spyware-and-banking-trojan-distributed-via-dns-spoofing/",
+    "description": "Lorin Wu. (2018, April 19). XLoader Android Spyware and Banking Trojan Distributed via DNS Spoofing. Retrieved July 6, 2018."
+  },
+  {
+    "source_name": "iOS Mic Spyware",
+    "url": "https://blog.zecops.com/research/how-ios-malware-can-spy-on-users-silently/",
+    "description": "ZecOps Research Team. (2021, November 4). How iOS Malware Can Spy on Users Silently. Retrieved April 1, 2022."
+  },
+  {
+    "source_name": "Zimperium z9",
+    "url": "https://blog.zimperium.com/how-zimperiums-z9-detected-unknown-mobile-malware-overlooked-by-the-av-industry/",
+    "description": "zLabs. (2019, November 12).  How Zimperium’s z9 Detected Unknown Mobile Malware Overlooked by the AV Industry . Retrieved January 20, 2021."
+  },
+  {
+    "source_name": "MelikovBlackBerry LightSpy 2024",
+    "url": "https://blogs.blackberry.com/en/2024/04/lightspy-returns-renewed-espionage-campaign-targets-southern-asia-possibly-india",
+    "description": "Melikov, D. (2024, April 11). LightSpy Returns: Renewed Espionage Campaign Targets Southern Asia, Possibly India. Retrieved January 14, 2025."
+  },
+  {
+    "source_name": "Microsoft NEODYMIUM Dec 2016",
+    "url": "https://blogs.technet.microsoft.com/mmpc/2016/12/14/twin-zero-day-attacks-promethium-and-neodymium-target-individuals-in-europe/",
+    "description": "Microsoft. (2016, December 14). Twin zero-day attacks: PROMETHIUM and NEODYMIUM target individuals in Europe. Retrieved November 27, 2017."
+  },
+  {
+    "source_name": "DOJ GRU Indictment Jul 2018",
+    "url": "https://cdn.cnn.com/cnn/2018/images/07/13/gru.indictment.pdf",
+    "description": "Mueller, R. (2018, July 13). Indictment - United States of America vs. VIKTOR BORISOVICH NETYKSHO, et al. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "PegasusCitizenLab",
+    "url": "https://citizenlab.ca/2016/08/million-dollar-dissident-iphone-zero-day-nso-group-uae/",
+    "description": "Bill Marczak and John Scott-Railton. (2016, August 24). The Million Dollar Dissident: NSO Group’s iPhone Zero-Days used against a UAE Human Rights Defender. Retrieved December 12, 2016."
+  },
+  {
+    "source_name": "CitizenLab Circles",
+    "url": "https://citizenlab.ca/2020/12/running-in-circles-uncovering-the-clients-of-cyberespionage-firm-circles/",
+    "description": "Bill Marczak, John Scott-Railton, Siddharth Prakash Rao, Siena Anstis, and Ron Deibert. (2020, December 1). Running in Circles Uncovering the Clients of Cyberespionage Firm Circles. Retrieved December 23, 2020."
+  },
+  {
+    "source_name": "CitizenLab Great iPwn",
+    "url": "https://citizenlab.ca/2020/12/the-great-ipwn-journalists-hacked-with-suspected-nso-group-imessage-zero-click-exploit/",
+    "description": "Marczak, B., et al. (2020, December 20). The Great iPwn. Retrieved April 3, 2024."
+  },
+  {
+    "source_name": "Scott-Railton_TheCitizenLab Pegasus Apr2022",
+    "url": "https://citizenlab.ca/2022/04/catalangate-extensive-mercenary-spyware-operation-against-catalans-using-pegasus-candiru/",
+    "description": "Scott-Railton, J., et al. (2022, April 18). Extensive Mercenary Spyware Operation against Catalans Using Pegasus and Candiru. Retrieved April 18, 2024."
+  },
+  {
+    "source_name": "Cloak and Dagger",
+    "url": "https://cloak-and-dagger.org/",
+    "description": "Fratantonio, Y., et al.. (2017). Cloak & Dagger. Retrieved September 12, 2024."
+  },
+  {
+    "source_name": "Mandiant VMware vSphere JUL 2025",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/defending-vsphere-from-unc3944",
+    "description": "Mandiant Incident Response. (2025, July 23). From Help Desk to Hypervisor: Defending Your VMware vSphere Estate from UNC3944. Retrieved October 13, 2025."
+  },
+  {
+    "source_name": "GTIG_SignalAbuse_Feb2025",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger",
+    "description": "Black, D. (2025, February 19). Signals of Trouble: Multiple Russia-Aligned Threat Actors Actively Targeting Signal Messenger. Retrieved April 30, 2025."
+  },
+  {
+    "source_name": "Mandiant UNC3944 May 2025",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc3944-proactive-hardening-recommendations",
+    "description": "Mandiant Incident Response. (2025, May 6). Defending Against UNC3944: Cybercrime Hardening Guidance from the Frontlines. Retrieved October 13, 2025."
+  },
+  {
+    "source_name": "Microsoft FinFisher March 2018",
+    "url": "https://cloudblogs.microsoft.com/microsoftsecure/2018/03/01/finfisher-exposed-a-researchers-tale-of-defeating-traps-tricks-and-complex-virtual-machines/",
+    "description": "Allievi, A.,Flori, E. (2018, March 01). FinFisher exposed: A researcher’s tale of defeating traps, tricks, and complex virtual machines. Retrieved July 9, 2018."
+  },
+  {
+    "source_name": "Android-SELinuxChanges",
+    "url": "https://code.google.com/p/android/issues/detail?id=205565",
+    "description": "Various. (2016, March 31). Overly restrictive SELinux filesystem permissions in Android N. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "Hassell-ExploitingAndroid",
+    "url": "https://conference.hitb.org/hitbsecconf2011kul/materials/D1T1%20-%20Riley%20Hassell%20-%20Exploiting%20Androids%20for%20Fun%20and%20Profit.pdf",
+    "description": "R. Hassell. (2011, October 12-13). Exploiting Androids for Fun and Profit. Retrieved October 10, 2019."
+  },
+  {
+    "source_name": "cyble_chameleon_0423",
+    "url": "https://cyble.com/blog/chameleon-a-new-android-malware-spotted-in-the-wild/",
+    "description": "Cyble Research & Intelligence Labs. (2023, April 13). Banking Trojan targeting mobile users in Australia and Poland. Retrieved August 16, 2023."
+  },
+  {
+    "source_name": "Cyble_Anubis_May2021",
+    "url": "https://cyble.com/blog/mobile-malware-app-anubis-strikes-again-continues-to-lure-users-disguised-as-a-fake-antivirus/",
+    "description": "Cyble. (2021, May 2). Mobile Malware App Anubis Strikes Again, Continues to Lure Users Disguised as a Fake Antivirus. Retrieved April 24, 2025."
+  },
+  {
+    "source_name": "FortiGuard-FlexiSpy",
+    "url": "https://d3gpjj9d20n0p3.cloudfront.net/fortiguard/research/Dig%20Deep%20into%20FlexiSpy%20for%20Android%28white%20paper%29_KaiLu.pdf",
+    "description": "K. Lu. (n.d.). Deep Technical Analysis of the Spyware FlexiSpy for Android. Retrieved September 10, 2019."
+  },
+  {
+    "source_name": "Data Driven Security DGA",
+    "url": "https://datadrivensecurity.info/blog/posts/2014/Oct/dga-part2/",
+    "description": "Jacobs, J. (2014, October 2). Building a DGA Classifier: Part 2, Feature Engineering. Retrieved February 18, 2019."
+  },
+  {
+    "source_name": "Android 10 Execute",
+    "url": "https://developer.android.com/about/versions/10/behavior-changes-all#execute-permission",
+    "description": "Android Developers. (n.d.). Behavior changes: all apps - Removed execute permission for app home directory. Retrieved September 20, 2019."
+  },
+  {
+    "source_name": "Android 10 Privacy Changes",
+    "url": "https://developer.android.com/about/versions/10/privacy/changes#clipboard-data",
+    "description": "Android Developers. (n.d.). Privacy changes in Android 10. Retrieved September 11, 2019."
+  },
+  {
+    "source_name": "Android 12 Features",
+    "url": "https://developer.android.com/about/versions/12/features",
+    "description": "Google. (2022, April 4). Features and APIs Overview. Retrieved April 5, 2022."
+  },
+  {
+    "source_name": "Android Capture Sensor 2019",
+    "url": "https://developer.android.com/about/versions/pie/android-9.0-changes-all#bg-sensor-access",
+    "description": "Android Developers. (, January). Android 9+ Privacy Changes . Retrieved August 27, 2019."
+  },
+  {
+    "source_name": "Android Background",
+    "url": "https://developer.android.com/guide/components/activities/background-starts",
+    "description": "Android Developers. (n.d.). Restrictions on starting activities from the background. Retrieved September 18, 2019."
+  },
+  {
+    "source_name": "Android Changes to System Broadcasts",
+    "url": "https://developer.android.com/guide/components/broadcasts#changes-system-broadcasts",
+    "description": "Google. (2019, December 27). Broadcasts Overview. Retrieved January 27, 2020."
+  },
+  {
+    "source_name": "Android-ForegroundServices",
+    "url": "https://developer.android.com/guide/components/services.html#Foreground",
+    "description": "Google. (n.d.). Services overview. Retrieved November 19, 2019."
+  },
+  {
+    "source_name": "Android-SensorsOverview",
+    "url": "https://developer.android.com/guide/topics/sensors/sensors_overview#sensors-practices",
+    "description": "Google. (n.d.). Sensors Overview. Retrieved November 19, 2019."
+  },
+  {
+    "source_name": "Google NDK Getting Started",
+    "url": "https://developer.android.com/ndk/guides",
+    "description": "Google. (2019, December 27). Getting Started with the NDK. Retrieved April 28, 2020."
+  },
+  {
+    "source_name": "Android_UnsafeURILoading_Sept2024",
+    "url": "https://developer.android.com/privacy-and-security/risks/unsafe-uri-loading",
+    "description": "Android Developers. (2024, September 24). Webviews – Unsafe URI Loading. Retrieved March 2, 2026."
+  },
+  {
+    "source_name": "Android Permissions",
+    "url": "https://developer.android.com/reference/android/Manifest.permission",
+    "description": "Google. (2021, August 11). Manifest.permission. Retrieved September 22, 2021."
+  },
+  {
+    "source_name": "Android_AccountManager_Feb2025",
+    "url": "https://developer.android.com/reference/android/accounts/AccountManager",
+    "description": "Android. (2025, February 13). AccountManager. Retrieved September 2, 2025."
+  },
+  {
+    "source_name": "Android Notification Listeners",
+    "url": "https://developer.android.com/reference/android/app/admin/DevicePolicyManager#setPermittedCrossProfileNotificationListeners(android.content.ComponentName,%20java.util.List%3Cjava.lang.String%3E)",
+    "description": "Android. (n.d.).  DevicePolicyManager. Retrieved September 15, 2019."
+  },
+  {
+    "source_name": "Android DevicePolicyManager 2019",
+    "url": "https://developer.android.com/reference/android/app/admin/DevicePolicyManager.html",
+    "description": "Android Developers. (n.d.). DevicePolicyManager. Retrieved September 22, 2019."
+  },
+  {
+    "source_name": "Android resetPassword",
+    "url": "https://developer.android.com/reference/android/app/admin/DevicePolicyManager.html#resetPassword(java.lang.String,%20int)",
+    "description": "Google. (n.d.). DevicePolicyManager. Retrieved October 1, 2019."
+  },
+  {
+    "source_name": "Manifest.permission",
+    "url": "https://developer.android.com/reference/android/media/MediaRecorder.AudioSource#VOICE_CALL",
+    "description": "Android Developers. (2022, March 17). Voice Call. Retrieved April 1, 2022."
+  },
+  {
+    "source_name": "Android ScreenCap1 2019",
+    "url": "https://developer.android.com/reference/android/media/projection/MediaProjectionManager",
+    "description": "Android Developers. (n.d.). Android MediaProjectionManager. Retrieved August 8, 2019."
+  },
+  {
+    "source_name": "Android-Build",
+    "url": "https://developer.android.com/reference/android/os/Build",
+    "description": "Android. (n.d.). Build. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "TelephonyManager",
+    "url": "https://developer.android.com/reference/android/telephony/TelephonyManager.html",
+    "description": "Android. (n.d.). TelephonyManager. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "NetworkInterface",
+    "url": "https://developer.android.com/reference/java/net/NetworkInterface.html",
+    "description": "Android. (n.d.). NetworkInterface. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "LauncherApps getActivityList",
+    "url": "https://developer.android.com/reference/kotlin/android/content/pm/LauncherApps#getactivitylist",
+    "description": "Android. (n.d.). LauncherApps: getActivityList. Retrieved March 30, 2022."
+  },
+  {
+    "source_name": "Android ScreenCap2 2019",
+    "url": "https://developer.android.com/studio/command-line/adb",
+    "description": "Android Developers. (n.d.). Android Debug Bridge (adb). Retrieved August 8, 2019."
+  },
+  {
+    "source_name": "Android WorkManager",
+    "url": "https://developer.android.com/topic/libraries/architecture/workmanager",
+    "description": "Google. (n.d.). Schedule tasks with WorkManager. Retrieved November 4, 2020."
+  },
+  {
+    "source_name": "app_hibernation",
+    "url": "https://developer.android.com/topic/performance/app-hibernation",
+    "description": "Android Developers. (2023, August 28). App hibernation. Retrieved September 21, 2023."
+  },
+  {
+    "source_name": "Android-AppLinks",
+    "url": "https://developer.android.com/training/app-links/index.html",
+    "description": "Android. (n.d.). Handling App Links. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "Android App Links",
+    "url": "https://developer.android.com/training/app-links/verify-site-associations",
+    "description": "Google. (n.d.). Verify Android App Links. Retrieved September 11, 2020."
+  },
+  {
+    "source_name": "Android-NetworkSecurityConfig",
+    "url": "https://developer.android.com/training/articles/security-config.html",
+    "description": "Google. (n.d.). Network Security Configuration. Retrieved December 19, 2016."
+  },
+  {
+    "source_name": "Android Request Location Permissions",
+    "url": "https://developer.android.com/training/location/permissions",
+    "description": "Android Developers. (2022, March 24). Request Location Permissions. Retrieved April 1, 2022."
+  },
+  {
+    "source_name": "Android Package Visibility",
+    "url": "https://developer.android.com/training/package-visibility",
+    "description": "Google. (n.d.). Package visibility filtering on Android. Retrieved April 11, 2022."
+  },
+  {
+    "source_name": "Requesting Auth-Media Capture",
+    "url": "https://developer.apple.com/documentation/avfoundation/cameras_and_media_capture/requesting_authorization_for_media_capture_on_ios",
+    "description": "Apple Developers. (n.d.). Requesting Authorization for Media Capture on iOS. Retrieved April 1, 2022."
+  },
+  {
+    "source_name": "Apple Requesting Authorization for Location Services",
+    "url": "https://developer.apple.com/documentation/corelocation/requesting_authorization_for_location_services",
+    "description": "Apple Developers. (n.d.). Requesting Authorization for Location Services. Retrieved April 1, 2022."
+  },
+  {
+    "source_name": "Apple NSBackgroundActivityScheduler",
+    "url": "https://developer.apple.com/documentation/foundation/nsbackgroundactivityscheduler",
+    "description": "Apple. (n.d.). NSBackgroundActivityScheduler. Retrieved November 4, 2020."
+  },
+  {
+    "source_name": "Apple Keychain Services",
+    "url": "https://developer.apple.com/documentation/security/keychain_services",
+    "description": "Apple, Inc.. (n.d.). Keychain Services. Retrieved June 24, 2020."
+  },
+  {
+    "source_name": "UIPPasteboard",
+    "url": "https://developer.apple.com/documentation/uikit/uipasteboard",
+    "description": "Apple Developer. (n.d.). UIPasteboard. Retrieved April 1, 2022."
+  },
+  {
+    "source_name": "iOS Universal Links",
+    "url": "https://developer.apple.com/ios/universal-links/",
+    "description": "Apple. (n.d.). Universal Links for Developers. Retrieved September 11, 2020."
+  },
+  {
+    "source_name": "Grace-Advertisement",
+    "url": "https://dl.acm.org/doi/10.1145/2185448.2185464",
+    "description": "M. Grace et al. (2012, April 16-18). Unsafe exposure analysis of mobile in-app advertisements. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Microsoft Identity Platform Protocols May 2019",
+    "url": "https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-protocols",
+    "description": "Microsoft. (n.d.). Retrieved September 12, 2019."
+  },
+  {
+    "source_name": "Microsoft - OAuth Code Authorization flow - June 2019",
+    "url": "https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow",
+    "description": "Microsoft. (n.d.). Microsoft identity platform and OAuth 2.0 authorization code flow. Retrieved September 12, 2019."
+  },
+  {
+    "source_name": "SecureAuth_iOSOAuth_2025",
+    "url": "https://docs.secureauth.com/ciam/en/build-an-ios-app-using-oauth-2-0-and-pkce.html",
+    "description": "SecureAuth. (2025). Build an iOS App Using OAuth 2.0 and PKCE. Retrieved March 2, 2026."
+  },
+  {
+    "source_name": "TrendMicro Patchwork Dec 2017",
+    "url": "https://documents.trendmicro.com/assets/tech-brief-untangling-the-patchwork-cyberespionage-group.pdf",
+    "description": "Lunghi, D., et al. (2017, December). Untangling the Patchwork Cyberespionage Group. Retrieved July 10, 2018."
+  },
+  {
+    "source_name": "FalconFeeds_Iran_Mar2026",
+    "url": "https://falconfeeds.io/blogs/the-digital-redoubt-irans-national-information-network-cyber-conflict",
+    "description": "FalconFeeds.io. (2026, March 5). The Digital Redoubt: Iran’s National Information Network and the Asymmetry of Modern Cyber Conflict. Retrieved March 9, 2026."
+  },
+  {
+    "source_name": "WhatsApp_LinkDevice_NoDate",
+    "url": "https://faq.whatsapp.com/1317564962315842/?helpref=faq_content&cms_platform=web",
+    "description": "WhatsApp. (n.d.). How to link a device. Retrieved May 9, 2025."
+  },
+  {
+    "source_name": "adb_commands",
+    "url": "https://gist.github.com/Pulimet/5013acf2cd5b28e55036c82c91bd56d8",
+    "description": "Pulimet. (2017, September 11). AdbCommands. Retrieved December 14, 2023."
+  },
+  {
+    "source_name": "BH Linux Inject",
+    "url": "https://github.com/gaffe23/linux-inject/blob/master/slides_BHArsenal2015.pdf",
+    "description": "Colgan, T. (2015, August 15). Linux-Inject. Retrieved February 21, 2020."
+  },
+  {
+    "source_name": "Github Capture Clipboard 2019",
+    "url": "https://github.com/grepx/android-clipboard-security",
+    "description": "Pearce, G. (, January). Retrieved August 8, 2019."
+  },
+  {
+    "source_name": "AhnLab Kimsuky Kabar Cobra Feb 2019",
+    "url": "https://global.ahnlab.com/global/upload/download/techreport/%5BAnalysis_Report%5DOperation%20Kabar%20Cobra.pdf",
+    "description": "AhnLab. (2019, February 28). Operation Kabar Cobra - Tenacious cyber-espionage campaign by Kimsuky Group. Retrieved September 29, 2021."
+  },
+  {
+    "source_name": "Crowdstrike GTR2020 Mar 2020",
+    "url": "https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2020CrowdStrikeGlobalThreatReport.pdf",
+    "description": "Crowdstrike. (2020, March 2). 2020 Global Threat Report. Retrieved December 11, 2020."
+  },
+  {
+    "source_name": "Recorded Future RedHotel August 2023",
+    "url": "https://go.recordedfuture.com/hubfs/reports/cta-2023-0808.pdf",
+    "description": "Insikt Group. (2023, August 8). RedHotel: A Prolific, Chinese State-Sponsored Group Operating at a Global Scale. Retrieved March 11, 2024."
+  },
+  {
+    "source_name": "GoogleProjectZero-OATmeal",
+    "url": "https://googleprojectzero.blogspot.com/2018/09/oatmeal-on-universal-cereal-bus.html",
+    "description": "Jann Horn. (2018, September 10). OATmeal on the Universal Cereal Bus: Exploiting Android phones over USB. Retrieved September 18, 2018."
+  },
+  {
+    "source_name": "Google Project Zero Insomnia",
+    "url": "https://googleprojectzero.blogspot.com/2019/08/implant-teardown.html",
+    "description": "I. Beer. (2019, August 29). Implant Teardown. Retrieved June 2, 2020."
+  },
+  {
+    "source_name": "bitwarden autofill logins",
+    "url": "https://help.bitwarden.com/article/auto-fill-android/",
+    "description": "Bitwarden. (n.d.).  Auto-fill logins on Android . Retrieved September 15, 2019."
+  },
+  {
+    "source_name": "Huntio_IranInfra_Mar2026",
+    "url": "https://hunt.io/blog/iranian-apt-infrastructure-state-aligned-clusters",
+    "description": "Hunt.io. (2026, March 4). Iranian APT Infrastructure in Focus:  Mapping State-Aligned Clusters During Geopolitical Escalation. Retrieved April 16, 2026."
+  },
+  {
+    "source_name": "BlackHat Sutter Android Foreground 2019",
+    "url": "https://i.blackhat.com/eu-19/Thursday/eu-19-Sutter-Simple-Spyware-Androids-Invisible-Foreground-Services-And-How-To-Abuse-Them.pdf",
+    "description": "Thomas Sutter. (2019, December). Simple Spyware Androids Invisible Foreground Services and How to (Ab)use Them. Retrieved December 26, 2019."
+  },
+  {
+    "source_name": "Lookout Dark Caracal Jan 2018",
+    "url": "https://info.lookout.com/rs/051-ESQ-475/images/Lookout_Dark-Caracal_srr_20180118_us_v.1.0.pdf",
+    "description": "Blaich, A., et al. (2018, January 18). Dark Caracal: Cyber-espionage at a Global Scale. Retrieved April 11, 2018."
+  },
+  {
+    "source_name": "Lookout-Pegasus",
+    "url": "https://info.lookout.com/rs/051-ESQ-475/images/lookout-pegasus-technical-analysis.pdf",
+    "description": "Lookout. (2016). Technical Analysis of Pegasus Spyware. Retrieved December 12, 2016."
+  },
+  {
+    "source_name": "Lookout-StealthMango",
+    "url": "https://info.lookout.com/rs/051-ESQ-475/images/lookout-stealth-mango-srr-us.pdf",
+    "description": "Lookout. (n.d.). Stealth Mango & Tangelo. Retrieved September 27, 2018."
+  },
+  {
+    "source_name": "Krebs-Location",
+    "url": "https://krebsonsecurity.com/2018/05/tracking-firm-locationsmart-leaked-location-data-for-customers-of-all-major-u-s-mobile-carriers-in-real-time-via-its-web-site/",
+    "description": "Brian Krebs. (2018, May 17). Tracking Firm LocationSmart Leaked Location Data for Customers of All Major U.S. Mobile Carriers Without Consent in Real Time Via Its Web Site. Retrieved November 8, 2018."
+  },
+  {
+    "source_name": "Krebs-Triada June 2019",
+    "url": "https://krebsonsecurity.com/2019/06/tracing-the-supply-chain-attack-on-android-2/",
+    "description": "Krebs, B. (2019, June 25). Tracing the Supply Chain Attack on Android. Retrieved July 16, 2019."
+  },
+  {
+    "source_name": "Krebs LAPUSS Mar2022",
+    "url": "https://krebsonsecurity.com/2022/03/a-closer-look-at-the-lapsus-data-extortion-group/",
+    "description": "Krebs, B. (2022, March 23). A Closer Look at the LAPSUS$ Data Extortion Group. Retrieved January 27, 2025."
+  },
+  {
+    "source_name": "Lab52 WIRTE Apr 2019",
+    "url": "https://lab52.io/blog/wirte-group-attacking-the-middle-east/",
+    "description": "S2 Grupo. (2019, April 2). WIRTE Group attacking the Middle East. Retrieved May 24, 2019."
+  },
+  {
+    "source_name": "Bitdefender - Triout 2018",
+    "url": "https://labs.bitdefender.com/2018/08/triout-spyware-framework-for-android-with-extensive-surveillance-capabilities/",
+    "description": "L. Arsene, C. Ochinca. (2018, August 20). Triout – Spyware Framework for Android with Extensive Surveillance Capabilities. Retrieved January 21, 2020."
+  },
+  {
+    "source_name": "K7Dhanalakshmi_VajraSpy_April2022",
+    "url": "https://labs.k7computing.com/index.php/vajraspy-an-android-rat/",
+    "description": "Dhanalakshmi. (2022, April 19).  VajraSpy – An Android RAT. Retrieved November 5, 2025."
+  },
+  {
+    "source_name": "Microsoft Threat Actor Naming July 2023",
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide",
+    "description": "Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023."
+  },
+  {
+    "source_name": "Brodie",
+    "url": "https://media.blackhat.com/eu-13/briefings/Brodie/bh-eu-13-lacoon-attacks-mdm-brodie-wp.pdf",
+    "description": "Daniel Brodie. (2016). Practical Attacks against Mobile Device Management (MDM). Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "Lau-Mactans",
+    "url": "https://media.blackhat.com/us-13/US-13-Lau-Mactans-Injecting-Malware-into-iOS-Devices-via-Malicious-Chargers-WP.pdf",
+    "description": "Lau et al.. (2013). Mactans: Injecting Malware Into iOS Devices Via Malicious Chargers. Retrieved December 23, 2016."
+  },
+  {
+    "source_name": "NSA/FBI Drovorub August 2020",
+    "url": "https://media.defense.gov/2020/Aug/13/2002476465/-1/-1/0/CSA_DROVORUB_RUSSIAN_GRU_MALWARE_AUG_2020.PDF",
+    "description": "NSA/FBI. (2020, August). Russian GRU 85th GTsSS Deploys Previously Undisclosed Drovorub Malware. Retrieved August 25, 2020."
+  },
+  {
+    "source_name": "Cybersecurity Advisory GRU Brute Force Campaign July 2021",
+    "url": "https://media.defense.gov/2021/Jul/01/2002753896/-1/-1/1/CSA_GRU_GLOBAL_BRUTE_FORCE_CAMPAIGN_UOO158036-21.PDF",
+    "description": "NSA, CISA, FBI, NCSC. (2021, July). Russian GRU Conducting Global Brute Force Campaign to Compromise Enterprise and Cloud Environments. Retrieved July 26, 2021."
+  },
+  {
+    "source_name": "Medium Ptrace JUL 2018",
+    "url": "https://medium.com/@jain.sm/code-injection-in-running-process-using-ptrace-d3ea7191a4be",
+    "description": "Jain, S. (2018, July 25). Code injection in running process using ptrace. Retrieved February 21, 2020."
+  },
+  {
+    "source_name": "S2W_DocSwap_Mar2025",
+    "url": "https://medium.com/s2wblog/detailed-analysis-of-docswap-malware-disguised-as-security-document-viewer-218a728c36ff",
+    "description": "Kim, H., S2W TALON. (2025, March 13). Detailed Analysis of DocSwap Malware Disguised as Security Document Viewer. Retrieved January 12, 2026."
+  },
+  {
+    "source_name": "Microsoft STRONTIUM Aug 2019",
+    "url": "https://msrc-blog.microsoft.com/2019/08/05/corporate-iot-a-path-to-intrusion/",
+    "description": "MSRC Team. (2019, August 5). Corporate IoT – a path to intrusion. Retrieved August 16, 2019."
+  },
+  {
+    "source_name": "Sophos Red Alert 2.0",
+    "url": "https://news.sophos.com/en-us/2018/07/23/red-alert-2-0-android-trojan-targets-security-seekers/",
+    "description": "J. Chandraiah. (2018, July 23). Red Alert 2.0: Android Trojan targets security-seekers. Retrieved December 14, 2020."
+  },
+  {
+    "source_name": "Trend Micro FlyTrap",
+    "url": "https://news.trendmicro.com/2021/08/17/flytrap-android-malware-is-taking-over-facebook-accounts-protect-yourself-with-a-malware-scanner/",
+    "description": "Trend Micro. (2021, August 17). FlyTrap Android Malware Is Taking Over Facebook Accounts — Protect Yourself With a Malware Scanner. Retrieved September 28, 2023."
+  },
+  {
+    "source_name": "objective-see windtail1 dec 2018",
+    "url": "https://objective-see.com/blog/blog_0x3B.html",
+    "description": "Wardle, Patrick. (2018, December 20). Middle East Cyber-Espionage analyzing WindShift's implant: OSX.WindTail (part 1). Retrieved October 3, 2019."
+  },
+  {
+    "source_name": "objective-see windtail2 jan 2019",
+    "url": "https://objective-see.com/blog/blog_0x3D.html",
+    "description": "Wardle, Patrick. (2019, January 15). Middle East Cyber-Espionage analyzing WindShift's implant: OSX.WindTail (part 2). Retrieved October 3, 2019."
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-0.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-1.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-12.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-13.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-14.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-16.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-19.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-20.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-21.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-22.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-24.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-26.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-27.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-28.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-29.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-30.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-31.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-32.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-35.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-40.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-41.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-43.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-6.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/application-threats/APP-8.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-0.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-11.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-13.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/authentication-threats/AUT-9.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/cellular-threats/CEL-18.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/cellular-threats/CEL-22.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/cellular-threats/CEL-3.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/cellular-threats/CEL-36.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/cellular-threats/CEL-38.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/cellular-threats/CEL-41.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/cellular-threats/CEL-42.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/cellular-threats/CEL-7.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/cellular-threats/CEL-8.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/ecosystem-threats/ECO-12.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/ecosystem-threats/ECO-5.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/emm-threats/EMM-5.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/emm-threats/EMM-7.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/gps-threats/GPS-0.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/lan-pan-threats/LPN-5.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/physical-threats/PHY-1.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/physical-threats/PHY-2.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/stack-threats/STA-22.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/stack-threats/STA-41.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/stack-threats/STA-6.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/stack-threats/STA-7.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-0.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-1.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-10.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-11.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-12.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-13.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-14.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-15.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-16.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-17.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-18.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-19.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-2.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-20.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-21.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-3.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-4.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-5.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-6.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-7.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-8.html",
+    "description": ""
+  },
+  {
+    "source_name": "NIST Mobile Threat Catalogue",
+    "url": "https://pages.nist.gov/mobile-threat-catalogue/supply-chain-threats/SPC-9.html",
+    "description": ""
+  },
+  {
+    "source_name": "Samsung Knox Mobile Threat Defense",
+    "url": "https://partner.samsungknox.com/mtd",
+    "description": "Samsung Knox Partner Program. (n.d.). Knox for Mobile Threat Defense. Retrieved March 30, 2022."
+  },
+  {
+    "source_name": "Ludwig-GhostPush",
+    "url": "https://plus.google.com/+AdrianLudwig/posts/GXzJ8vaAFsi",
+    "description": "Adrian Ludwig. (2016, November 29). The fight against Ghost Push continues. Retrieved December 12, 2016."
+  },
+  {
+    "source_name": "Promon FjordPhantom Oct2024",
+    "url": "https://promon.io/security-news/fjordphantom-android-malware",
+    "description": "Promon Security Research Team. (2024, October 1). Retrieved February 19, 2025."
+  },
+  {
+    "source_name": "Reaqta MuddyWater November 2017",
+    "url": "https://reaqta.com/2017/11/muddywater-apt-targeting-middle-east/",
+    "description": "Reaqta. (2017, November 22). A dive into MuddyWater APT targeting Middle-East. Retrieved May 18, 2020."
+  },
+  {
+    "source_name": "CheckPoint Agent Smith",
+    "url": "https://research.checkpoint.com/2019/agent-smith-a-new-species-of-mobile-malware/",
+    "description": "A. Hazum, F. He, I. Marom, B. Melnykov, A. Polkovnichenko. (2019, July 10). Agent Smith: A New Species of Mobile Malware. Retrieved May 7, 2020."
+  },
+  {
+    "source_name": "CheckPoint Cerberus",
+    "url": "https://research.checkpoint.com/2020/mobile-as-attack-vector-using-mdm/",
+    "description": "A. Hazum, B. Melnykov, C. Efrati, D. Golubenko, I. Wernik, L. Kuperman, O. Mana. (2020, April 29). First seen in the wild – Malware uses Corporate MDM as attack vector. Retrieved June 26, 2020."
+  },
+  {
+    "source_name": "Check Point-Joker",
+    "url": "https://research.checkpoint.com/2020/new-joker-variant-hits-google-play-with-an-old-trick/",
+    "description": "Hazum, A., Melnykov, B., Wernik, I.. (2020, July 9). New Joker variant hits Google Play with an old trick. Retrieved July 20, 2020."
+  },
+  {
+    "source_name": "checkpoint_flixonline_0421",
+    "url": "https://research.checkpoint.com/2021/new-wormable-android-malware-spreads-by-creating-auto-replies-to-messages-in-whatsapp/",
+    "description": "Aviran Hazum, Bodgan Melnykov, Israel Wenik. (2021, April 7). New Wormable Android Malware Spreads by Creating Auto-Replies to Messages in WhatsApp. Retrieved January 26, 2024."
+  },
+  {
+    "source_name": "Check Point Wirte NOV 2024",
+    "url": "https://research.checkpoint.com/2024/hamas-affiliated-threat-actor-expands-to-disruptive-activity/",
+    "description": "Check Point. (2024, November 12). Hamas-affiliated Threat Actor WIRTE Continues its Middle East Operations and Moves to Disruptive Activity. Retrieved April 20, 2026."
+  },
+  {
+    "source_name": "mitd_checkpoint_research",
+    "url": "https://research.checkpoint.com/androids-man-in-the-disk/",
+    "description": "Makkaveev, S. (2018, August 12). Man-in-the-Disk: Android Apps Exposed via External Storage. Retrieved October 31, 2023."
+  },
+  {
+    "source_name": "CheckPoint SimBad 2019",
+    "url": "https://research.checkpoint.com/simbad-a-rogue-adware-campaign-on-google-play/",
+    "description": "Elena Root, Andrey Polkovnichenko. (2019, March 13). SimBad: A Rogue Adware Campaign On Google Play. Retrieved November 21, 2019."
+  },
+  {
+    "source_name": "nccgroup_sharkbot_0322",
+    "url": "https://research.nccgroup.com/2022/03/03/sharkbot-a-new-generation-android-banking-trojan-being-distributed-on-google-play-store/",
+    "description": "RIFT: Research and Intelligence Fusion Team. (2022, March 3). SharkBot: a “new” generation Android banking Trojan being distributed on Google Play Store. Retrieved January 18, 2023."
+  },
+  {
+    "source_name": "PaloAlto-WireLurker",
+    "url": "https://researchcenter.paloaltonetworks.com/2014/11/wirelurker-new-era-os-x-ios-malware/",
+    "description": "Claud Xiao. (2014, November 5). WireLurker: A New Era in OS X and iOS Malware. Retrieved January 24, 2017."
+  },
+  {
+    "source_name": "PaloAlto-DualToy",
+    "url": "https://researchcenter.paloaltonetworks.com/2016/09/dualtoy-new-windows-trojan-sideloads-risky-apps-to-android-and-ios-devices/",
+    "description": "Claud Xiao. (2016, September 13). DualToy: New Windows Trojan Sideloads Risky Apps to Android and iOS Devices. Retrieved January 24, 2017."
+  },
+  {
+    "source_name": "PaloAlto-SpyDealer",
+    "url": "https://researchcenter.paloaltonetworks.com/2017/07/unit42-spydealer-android-trojan-spying-40-apps/",
+    "description": "Wenjun Hu, Cong Zheng and Zhi Xu. (2017, July 6). SpyDealer: Android Trojan Spying on More Than 40 Apps. Retrieved September 18, 2018."
+  },
+  {
+    "source_name": "Unit 42 MuddyWater Nov 2017",
+    "url": "https://researchcenter.paloaltonetworks.com/2017/11/unit42-muddying-the-water-targeted-attacks-in-the-middle-east/",
+    "description": "Lancaster, T.. (2017, November 14). Muddying the Water: Targeted Attacks in the Middle East. Retrieved March 15, 2018."
+  },
+  {
+    "source_name": "PaloAlto Patchwork Mar 2018",
+    "url": "https://researchcenter.paloaltonetworks.com/2018/03/unit42-patchwork-continues-deliver-badnews-indian-subcontinent/",
+    "description": "Levene, B. et al.. (2018, March 7). Patchwork Continues to Deliver BADNEWS to the Indian Subcontinent. Retrieved March 31, 2018."
+  },
+  {
+    "source_name": "Sofacy DealersChoice",
+    "url": "https://researchcenter.paloaltonetworks.com/2018/03/unit42-sofacy-uses-dealerschoice-target-european-government-agency/",
+    "description": "Falcone, R. (2018, March 15). Sofacy Uses DealersChoice to Target European Government Agency. Retrieved June 4, 2018."
+  },
+  {
+    "source_name": "Palo Alto Sofacy 06-2018",
+    "url": "https://researchcenter.paloaltonetworks.com/2018/06/unit42-sofacy-groups-parallel-attacks/",
+    "description": "Lee, B., Falcone, R. (2018, June 06). Sofacy Group’s Parallel Attacks. Retrieved June 18, 2018."
+  },
+  {
+    "source_name": "Cylance Dust Storm",
+    "url": "https://s7d2.scene7.com/is/content/cylance/prod/cylance-web/en-us/resources/knowledge-center/resource-library/reports/Op_Dust_Storm_Report.pdf",
+    "description": "Gross, J. (2016, February 23). Operation Dust Storm. Retrieved December 22, 2021."
+  },
+  {
+    "source_name": "Fahl-Clipboard",
+    "url": "https://saschafahl.de/static/paper/pwmanagers2013.pdf",
+    "description": "Fahl, S, et al.. (2013). Hey, You, Get Off of My Clipboard. Retrieved September 12, 2024."
+  },
+  {
+    "source_name": "Securelist Sofacy Feb 2018",
+    "url": "https://securelist.com/a-slice-of-2017-sofacy-activity/83930/",
+    "description": "Kaspersky Lab's Global Research & Analysis Team. (2018, February 20). A Slice of 2017 Sofacy Activity. Retrieved November 27, 2018."
+  },
+  {
+    "source_name": "Kaspersky-WUC",
+    "url": "https://securelist.com/android-trojan-found-in-targeted-attack-58/35552/",
+    "description": "Costin Raiu, Denis Maslennikov, Kurt Baumgartner. (2013, March 26). Android Trojan Found in Targeted Attack. Retrieved December 23, 2016."
+  },
+  {
+    "source_name": "Securelist BlackOasis Oct 2017",
+    "url": "https://securelist.com/blackoasis-apt-and-new-targeted-attacks-leveraging-zero-day-exploit/82732/",
+    "description": "Kaspersky Lab's Global Research & Analysis Team. (2017, October 16). BlackOasis APT and new targeted attacks leveraging zero-day exploit. Retrieved February 15, 2018."
+  },
+  {
+    "source_name": "SecureList BusyGasper",
+    "url": "https://securelist.com/busygasper-the-unfriendly-spy/87627/",
+    "description": "Alexey Firsh. (2018, August 29). BusyGasper – the unfriendly spy. Retrieved October 1, 2021."
+  },
+  {
+    "source_name": "SecureList DVMap June 2017",
+    "url": "https://securelist.com/dvmap-the-first-android-malware-with-code-injection/78648/",
+    "description": "R. Unuchek. (2017, June 8). Dvmap: the first Android malware with code injection. Retrieved December 10, 2019."
+  },
+  {
+    "source_name": "Kaspersky Triada June 2016",
+    "url": "https://securelist.com/everyone-sees-not-what-they-want-to-see/74997/",
+    "description": "Kivva, A. (2016, June 6). Everyone sees not what they want to see. Retrieved July 16, 2019."
+  },
+  {
+    "source_name": "SecureList - ViceLeaker 2019",
+    "url": "https://securelist.com/fanning-the-flames-viceleaker-operation/90877/",
+    "description": "GReAT. (2019, June 26).  ViceLeaker Operation: mobile espionage targeting Middle East. Retrieved November 21, 2019."
+  },
+  {
+    "source_name": "FirshSecureList LightSpy 2020",
+    "url": "https://securelist.com/ios-exploit-chain-deploys-lightspy-malware/96407/",
+    "description": "Firsh, A., et al. (2020, March 26). iOS exploit chain deploys LightSpy feature-rich malware. Retrieved January 13, 2025."
+  },
+  {
+    "source_name": "Kaspersky Riltok June 2019",
+    "url": "https://securelist.com/mobile-banker-riltok/91374/",
+    "description": "Tatyana Shishkova. (2019, June 25). Riltok mobile Trojan: A banker with global reach. Retrieved August 7, 2019."
+  },
+  {
+    "source_name": "Kaspersky-MobileMalware",
+    "url": "https://securelist.com/mobile-malware-evolution-2013/58335/",
+    "description": "Roman Unuchek and Victor Chebyshev. (2014, February 24). Mobile Malware Evolution: 2013. Retrieved December 22, 2016."
+  },
+  {
+    "source_name": "securelist_strongpity",
+    "url": "https://securelist.com/on-the-strongpity-waterhole-attacks-targeting-italian-and-belgian-encryption-users/76147/",
+    "description": "Baumgartner, K. (2016, October 3). On the StrongPity Waterhole Attacks Targeting Italian and Belgian Encryption Users. Retrieved March 28, 2024."
+  },
+  {
+    "source_name": "SecureList OpTriangulation Dec2023",
+    "url": "https://securelist.com/operation-triangulation-the-last-hardware-mystery/111669/",
+    "description": "Larin, B. (2023, December 27). Operation Triangulation: The last (hardware) mystery. Retrieved April 18, 2024."
+  },
+  {
+    "source_name": "SecureList OpTriangulation 01Jun2023",
+    "url": "https://securelist.com/operation-triangulation/109842/",
+    "description": "Kuznetsov, I., et al. (2023, June 1). Operation Triangulation: iOS devices targeted with previously unknown malware. Retrieved April 18, 2024."
+  },
+  {
+    "source_name": "Kaspersky-Skygofree",
+    "url": "https://securelist.com/skygofree-following-in-the-footsteps-of-hackingteam/83603/",
+    "description": "Nikita Buchka and Alexey Firsh. (2018, January 16). Skygofree: Following in the footsteps of HackingTeam. Retrieved September 24, 2018."
+  },
+  {
+    "source_name": "Kaspersky Sofacy",
+    "url": "https://securelist.com/sofacy-apt-hits-high-profile-targets-with-updated-toolset/72924/",
+    "description": "Kaspersky Lab's Global Research and Analysis Team. (2015, December 4). Sofacy APT hits high profile targets with updated toolset. Retrieved December 10, 2015."
+  },
+  {
+    "source_name": "securelist_brata_0819",
+    "url": "https://securelist.com/spying-android-rat-from-brazil-brata/92775/",
+    "description": "Securelist. (2019, August 29). Fully equipped Spying Android RAT from Brazil: BRATA. Retrieved December 18, 2023."
+  },
+  {
+    "source_name": "Securelist Dropping Elephant",
+    "url": "https://securelist.com/the-dropping-elephant-actor/75328/",
+    "description": "Kaspersky Lab's Global Research & Analysis Team. (2016, July 8). The Dropping Elephant – aggressive cyber-espionage in the Asian region. Retrieved August 3, 2016."
+  },
+  {
+    "source_name": "Securelist Kimsuky Sept 2013",
+    "url": "https://securelist.com/the-kimsuky-operation-a-north-korean-apt/57915/",
+    "description": "Tarakanov , D.. (2013, September 11). The “Kimsuky” Operation: A North Korean APT?. Retrieved August 13, 2019."
+  },
+  {
+    "source_name": "Securelist Asacub",
+    "url": "https://securelist.com/the-rise-of-mobile-banker-asacub/87591/",
+    "description": "T. Shishkova. (2018, August 28).  The rise of mobile banker Asacub. Retrieved December 14, 2020."
+  },
+  {
+    "source_name": "securelist rotexy 2018",
+    "url": "https://securelist.com/the-rotexy-mobile-trojan-banker-and-ransomware/88893/",
+    "description": "T. Shishkova, L. Pikman. (2018, November 22).  The Rotexy mobile Trojan – banker and ransomware. Retrieved September 23, 2019."
+  },
+  {
+    "source_name": "SecureList OpTriangulation 21Jun2023",
+    "url": "https://securelist.com/triangledb-triangulation-implant/110050/",
+    "description": "Kucherin, G., et al. (2023, June 21). Dissecting TriangleDB, a Triangulation spyware implant. Retrieved April 18, 2024."
+  },
+  {
+    "source_name": "SecureList OpTriangulation 23Oct2023",
+    "url": "https://securelist.com/triangulation-validators-modules/110847/",
+    "description": "Kucherin, G., et al. (2023, October 23). The outstanding stealth of Operation Triangulation. Retrieved April 18, 2024."
+  },
+  {
+    "source_name": "Kaspersky WIRTE November 2021",
+    "url": "https://securelist.com/wirtes-campaign-in-the-middle-east-living-off-the-land-since-at-least-2019/105044",
+    "description": "Yamout, M. (2021, November 29). WIRTE’s campaign in the Middle East ‘living off the land’ since at least 2019. Retrieved February 1, 2022."
+  },
+  {
+    "source_name": "Google Security Zen",
+    "url": "https://security.googleblog.com/2019/01/pha-family-highlights-zen-and-its.html",
+    "description": "Siewierski, L. (2019, January 11). PHA Family Highlights: Zen and its cousins . Retrieved July 27, 2020."
+  },
+  {
+    "source_name": "Google Triada June 2019",
+    "url": "https://security.googleblog.com/2019/06/pha-family-highlights-triada.html",
+    "description": "Lukasz Siewierski. (2019, June 6). PHA Family Highlights: Triada. Retrieved July 16, 2019."
+  },
+  {
+    "source_name": "Google Bread",
+    "url": "https://security.googleblog.com/2020/01/pha-family-highlights-bread-and-friends.html",
+    "description": "A. Guertin, V. Kotov, Android Security & Privacy Team. (2020, January 9). PHA Family Highlights: Bread (and Friends) . Retrieved April 27, 2020."
+  },
+  {
+    "source_name": "IBM-NexusUSB",
+    "url": "https://securityintelligence.com/android-vulnerabilities-attacking-nexus-6-and-6p-custom-boot-modes/",
+    "description": "Roee Hay. (2017, January 5). Android Vulnerabilities: Attacking Nexus 6 and 6P Custom Boot Modes. Retrieved January 11, 2017."
+  },
+  {
+    "source_name": "SecurityIntelligence TrickMo",
+    "url": "https://securityintelligence.com/posts/trickbot-pushing-a-2fa-bypass-app-to-bank-customers-in-germany/",
+    "description": "P. Asinovsky. (2020, March 24). TrickBot Pushing a 2FA Bypass App to Bank Customers in Germany. Retrieved April 24, 2020."
+  },
+  {
+    "source_name": "Mandiant APT43 March 2024",
+    "url": "https://services.google.com/fh/files/misc/apt43-report-en.pdf",
+    "description": "Mandiant. (2024, March 14). APT43: North Korean Group Uses Cybercrime to Fund Espionage Operations. Retrieved May 3, 2024."
+  },
+  {
+    "source_name": "mandiant_apt44_unearthing_sandworm",
+    "url": "https://services.google.com/fh/files/misc/apt44-unearthing-sandworm.pdf",
+    "description": "Roncone, G. et al. (n.d.). APT44: Unearthing Sandworm. Retrieved July 11, 2024."
+  },
+  {
+    "source_name": "Cyware APT-C-23 2020",
+    "url": "https://social.cyware.com/news/aptc23-is-still-active-and-enhancing-its-mobile-spying-capabilities-82e0cea4",
+    "description": "Cyware. (2020, October 2). APT‑C‑23 is Still Active and Enhancing its Mobile Spying Capabilities. Retrieved December 2, 2024."
+  },
+  {
+    "source_name": "Android Privacy Indicators",
+    "url": "https://source.android.com/devices/tech/config/privacy-indicators",
+    "description": "Google. (n.d.). Privacy Indicators. Retrieved April 20, 2022."
+  },
+  {
+    "source_name": "Android AVF Overview",
+    "url": "https://source.android.com/docs/core/virtualization",
+    "description": "Android Open Source Project. (n.d.). Android Virtualization Framework (AVF) overview. Retrieved February 26, 2025."
+  },
+  {
+    "source_name": "Android Application Sandbox",
+    "url": "https://source.android.com/docs/security/app-sandbox",
+    "description": "Android Open Source Project. (n.d.). Application Sandbox. Retrieved February 26, 2025."
+  },
+  {
+    "source_name": "Android-VerifiedBoot",
+    "url": "https://source.android.com/security/verifiedboot/",
+    "description": "Android. (n.d.). Verified Boot. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "Android 10 Limitations to Hiding App Icons",
+    "url": "https://source.android.com/setup/start/android-10-release#limitations_to_hiding_app_icons",
+    "description": "Android. (n.d.). Android 10 Release Notes: Limitations to hiding app icons. Retrieved March 30, 2022."
+  },
+  {
+    "source_name": "SRLabs-Fingerprint",
+    "url": "https://srlabs.de/bites/spoofing-fingerprints/",
+    "description": "SRLabs. (n.d.). Fingerprints are not fit for secure device unlocking. Retrieved December 23, 2016."
+  },
+  {
+    "source_name": "Google_AndroidAcsOverview",
+    "url": "https://support.google.com/accessibility/android/answer/6006564?hl=en&ref_topic=6007234&sjid=9936713164149272548-NA",
+    "description": "Google. (n.d.). Android accessibility overview. Retrieved April 17, 2025."
+  },
+  {
+    "source_name": "Signal_LinkedDevices_NoDate",
+    "url": "https://support.signal.org/hc/en-us/articles/360007320551-Linked-Devices",
+    "description": "Signal. (n.d.). Linked Devices. Retrieved May 9, 2025."
+  },
+  {
+    "source_name": "Symantec GoldenCup",
+    "url": "https://symantec-enterprise-blogs.security.com/blogs/expert-perspectives/goldencup-new-cyber-threat-targeting-world-cup-fans",
+    "description": "R. Iarchy, E. Rynkowski. (2018, July 5). GoldenCup: New Cyber Threat Targeting World Cup Fans. Retrieved October 29, 2020."
+  },
+  {
+    "source_name": "TechCrunch-ATS",
+    "url": "https://techcrunch.com/2016/06/14/apple-will-require-https-connections-for-ios-apps-by-the-end-of-2016/",
+    "description": "Kate Conger. (2016, June 14). Apple will require HTTPS connections for iOS apps by the end of 2016. Retrieved December 19, 2016."
+  },
+  {
+    "source_name": "HackerNews-Allwinner",
+    "url": "https://thehackernews.com/2016/05/android-kernal-exploit.html",
+    "description": "Mohit Kumar. (2016, May 11). Kernel Backdoor found in Gadgets Powered by Popular Chinese ARM Maker. Retrieved September 18, 2018."
+  },
+  {
+    "source_name": "ThreatConnect Kimsuky September 2020",
+    "url": "https://threatconnect.com/blog/kimsuky-phishing-operations-putting-in-work/",
+    "description": "ThreatConnect. (2020, September 28). Kimsuky Phishing Operations Putting In Work. Retrieved October 30, 2020."
+  },
+  {
+    "source_name": "Kaspersky-iOSBypass",
+    "url": "https://threatpost.com/ios-10-passcode-bypass-can-access-photos-contacts/122033/",
+    "description": "Chris Brook. (2016, November 17). iOS 10 Passcode Bypass Can Access Photos, Contacts. Retrieved December 23, 2016."
+  },
+  {
+    "source_name": "threatpost AndroidSpyware 2020",
+    "url": "https://threatpost.com/new-android-spyware-whatsapp-telegram/159694/",
+    "description": "O'Donnell, L. (2020, September 30). Android Spyware Variant Snoops on WhatsApp, Telegram Messages. Retrieved January 10, 2025."
+  },
+  {
+    "source_name": "IETF-PKCE",
+    "url": "https://tools.ietf.org/html/rfc7636",
+    "description": "N. Sakimura, J. Bradley, and N. Agarwal. (2015, September). IETF RFC 7636: Proof Key for Code Exchange by OAuth Public Clients. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "IETF-OAuthNativeApps",
+    "url": "https://tools.ietf.org/html/rfc8252",
+    "description": "W. Denniss and J. Bradley. (2017, October). IETF RFC 8252: OAuth 2.0 for Native Apps. Retrieved November 30, 2018."
+  },
+  {
+    "source_name": "Palo Alto Ashen Lepus DEC 2025",
+    "url": "https://unit42.paloaltonetworks.com/hamas-affiliate-ashen-lepus-uses-new-malware-suite-ashtag/",
+    "description": "Unit 42. (2025, December 11). Hamas-Affiliated Ashen Lepus Targets Middle Eastern Diplomatic Entities With New AshTag Malware Suite. Retrieved April 20, 2026."
+  },
+  {
+    "source_name": "UNIT 42 LAPSUS Mar 2022",
+    "url": "https://unit42.paloaltonetworks.com/lapsus-group/",
+    "description": "UNIT 42. (2022, March 24). Threat Brief: Lapsus$ Group. Retrieved May 17, 2022."
+  },
+  {
+    "source_name": "rootnik_rooting_tool",
+    "url": "https://unit42.paloaltonetworks.com/rootnik-android-trojan-abuses-commercial-rooting-tool-and-steals-private-information/",
+    "description": "Hu, W., et al. (2015, December 4). Rootnik Android Trojan Abuses Commercial Rooting Tool and Steals Private Information. Retrieved September 26, 2023."
+  },
+  {
+    "source_name": "unit42_strat_aged_domain_det",
+    "url": "https://unit42.paloaltonetworks.com/strategically-aged-domain-detection/",
+    "description": "Chen, Z. et al. (2021, December 29). Strategically Aged Domain Detection: Capture APT Attacks With DNS Traffic Trends. Retrieved July 31, 2023."
+  },
+  {
+    "source_name": "Palo Alto HenBox",
+    "url": "https://unit42.paloaltonetworks.com/unit42-henbox-chickens-come-home-roost/",
+    "description": "A. Hinchliffe, M. Harbison, J. Miller-Osborn, et al. (2018, March 13). HenBox: The Chickens Come Home to Roost. Retrieved September 9, 2019."
+  },
+  {
+    "source_name": "Unit42 VAMP 2017",
+    "url": "https://unit42.paloaltonetworks.com/unit42-targeted-attacks-middle-east-using-kasperagent-micropsia/",
+    "description": "Bar, T., Lancaster, T. (2017, April 5). Targeted Attacks in the Middle East Using KASPERAGENT and MICROPSIA. Retrieved March 4, 2024."
+  },
+  {
+    "source_name": "Unit 42 BackConfig May 2020",
+    "url": "https://unit42.paloaltonetworks.com/updated-backconfig-malware-targeting-government-and-military-organizations/",
+    "description": "Hinchliffe, A. and Falcone, R. (2020, May 11). Updated BackConfig Malware Targeting Government and Military Organizations in South Asia. Retrieved June 17, 2020."
+  },
+  {
+    "source_name": "paloalto_yispecter_1015",
+    "url": "https://unit42.paloaltonetworks.com/yispecter-first-ios-malware-attacks-non-jailbroken-ios-devices-by-abusing-private-apis/",
+    "description": "Claud Xiao. (2015, October 4). YiSpecter: First iOS Malware That Attacks Non-jailbroken Apple iOS Devices by Abusing Private APIs. Retrieved March 3, 2023."
+  },
+  {
+    "source_name": "CISA AA20-301A Kimsuky",
+    "url": "https://us-cert.cisa.gov/ncas/alerts/aa20-301a",
+    "description": "CISA, FBI, CNMF. (2020, October 27). https://us-cert.cisa.gov/ncas/alerts/aa20-301a. Retrieved November 4, 2020."
+  },
+  {
+    "source_name": "Shoshin_Kaspersky LightSpy 2020",
+    "url": "https://usa.kaspersky.com/blog/lightspy-watering-hole-attack/21301/",
+    "description": "Shoshin, P. (2020, March 27). LightSpy spyware targets iPhone users in Hong Kong. Retrieved February 12, 2025."
+  },
+  {
+    "source_name": "mitd_kaspersky",
+    "url": "https://usa.kaspersky.com/blog/man-in-the-disk/16089/",
+    "description": "Drozhzhin, A. (2018, August 27). Man-in-the-Disk: A new and dangerous way to hack Android. Retrieved October 31, 2023."
+  },
+  {
+    "source_name": "Operation Hangover May 2013",
+    "url": "https://web.archive.org/web/20140424084220/http://enterprise-manage.norman.c.bitbit.net/resources/files/Unveiling_an_Indian_Cyberattack_Infrastructure.pdf",
+    "description": "Fagerland, S., et al. (2013, May). Operation Hangover: Unveiling an Indian Cyberattack Infrastructure. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Skycure-Profiles",
+    "url": "https://web.archive.org/web/20150203010257/https://www.skycure.com/blog/malicious-profiles-the-sleeping-giant-of-ios-security/",
+    "description": "Yair Amit. (2013, March 12). Malicious Profiles - The Sleeping Giant of iOS Security. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "FireEye APT28",
+    "url": "https://web.archive.org/web/20151022204649/https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/rpt-apt28.pdf",
+    "description": "FireEye. (2015). APT28: A WINDOW INTO RUSSIA’S CYBER ESPIONAGE OPERATIONS?. Retrieved August 19, 2015."
+  },
+  {
+    "source_name": "Skycure-Accessibility",
+    "url": "https://web.archive.org/web/20170211204349/https://www.skycure.com/blog/accessibility-clickjacking/",
+    "description": "Yair Amit. (2016, March 3). “Accessibility Clickjacking” – The Next Evolution in Android Malware that Impacts More Than 500 Million Devices. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "FinFisher Citation",
+    "url": "https://web.archive.org/web/20171222050934/http://www.finfisher.com/FinFisher/index.html",
+    "description": "FinFisher. (n.d.). Retrieved September 12, 2024."
+  },
+  {
+    "source_name": "Wandera-RedDrop",
+    "url": "https://web.archive.org/web/20180618225805/https://www.wandera.com/reddrop-malware/",
+    "description": "Nell Campbell. (2018, February 27). RedDrop: the blackmailing mobile malware family lurking in app stores. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Cymmetria Patchwork",
+    "url": "https://web.archive.org/web/20180825085952/https:/s3-us-west-2.amazonaws.com/cymmetria-blog/public/Unveiling_Patchwork.pdf",
+    "description": "Cymmetria. (2016). Unveiling Patchwork - The Copy-Paste APT. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "SWB Exodus March 2019",
+    "url": "https://web.archive.org/web/20200314194610/https://securitywithoutborders.org/blog/2019/03/29/exodus.html",
+    "description": "Security Without Borders. (2019, March 29). Exodus: New Android Spyware Made in Italy. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "CSRIC5-WG10-FinalReport",
+    "url": "https://web.archive.org/web/20200330012714/https://www.fcc.gov/files/csric5-wg10-finalreport031517pdf",
+    "description": "Communications Security, Reliability, Interoperability Council (CSRIC). (2017, March). Working Group 10 Legacy Systems Risk Reductions Final Report. Retrieved May 24, 2017."
+  },
+  {
+    "source_name": "Samsung Keyboards",
+    "url": "https://web.archive.org/web/20201112021547/https://support.samsungknox.com/hc/en-us/articles/360001485027-3rd-party-keyboards-must-be-whitelisted-",
+    "description": "Samsung. (2019, August 16). 3rd party keyboards must be whitelisted.. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "welivesecurity_apt-c-23",
+    "url": "https://web.archive.org/web/20201123042131/www.welivesecurity.com/2020/09/30/aptc23-group-evolves-its-android-spyware/",
+    "description": "Stefanko, L. (2020, September 30). APT‑C‑23 group evolves its Android spyware. Retrieved March 4, 2024."
+  },
+  {
+    "source_name": "Trend Micro iOS URL Hijacking",
+    "url": "https://web.archive.org/web/20211023221110/https://blog.trendmicro.com/trendlabs-security-intelligence/ios-url-scheme-susceptible-to-hijacking/",
+    "description": "L. Wu, Y. Zhou, M. Li. (2019, July 12).  iOS URL Scheme Susceptible to Hijacking. Retrieved September 11, 2020."
+  },
+  {
+    "source_name": "forcepoint_bitter",
+    "url": "https://web.archive.org/web/20220706125432/https://www.forcepoint.com/blog/x-labs/bitter-targeted-attack-against-pakistan",
+    "description": "Dela Paz, R. (2016, October 21). BITTER: a targeted attack against Pakistan. Retrieved March 1, 2024."
+  },
+  {
+    "source_name": "github_androrat",
+    "url": "https://web.archive.org/web/20221013124327/https:/github.com/The404Hacking/AndroRAT",
+    "description": "The404Hacking. (n.d.). AndroRAT. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "cyble_drinik_1022",
+    "url": "https://web.archive.org/web/20221114031945/https://blog.cyble.com/2022/10/27/drinik-malware-returns-with-advanced-capabilities-targeting-indian-taxpayers/",
+    "description": "Cyble. (2022, October 27). Drinik Malware Returns With Advanced Capabilities Targeting Indian Taxpayers. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "checkpoint_interactive_map_apt-c-23",
+    "url": "https://web.archive.org/web/20230604112435/https://research.checkpoint.com/2018/interactive-mapping-of-apt-c-23/",
+    "description": "Kayal, A. (2018, August 26). Interactive Mapping of APT-C-23. Retrieved March 4, 2024."
+  },
+  {
+    "source_name": "fb_arid_viper",
+    "url": "https://web.archive.org/web/20231126111812/https:/about.fb.com/wp-content/uploads/2021/04/Technical-threat-report-Arid-Viper-April-2021.pdf",
+    "description": "Flossman, M., Scott, M. (2021, April). Technical Paper // Taking Action Against Arid Viper. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "sophos_android_apt_spyware",
+    "url": "https://web.archive.org/web/20231208015605/https:/news.sophos.com/en-us/2021/11/23/android-apt-spyware-targeting-middle-east-victims-improves-its-capabilities/",
+    "description": "Kohli, P. (2021, November 23). Android APT spyware, targeting Middle East victims, enhances evasiveness. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Cofense Anubis",
+    "url": "https://web.archive.org/web/20231222134431/https://cofense.com/blog/infostealer-keylogger-ransomware-one-anubis-targets-250-android-applications/",
+    "description": "M. Feller. (2020, February 5). Infostealer, Keylogger, and Ransomware in One: Anubis Targets More than 250 Android Applications. Retrieved September 25, 2024."
+  },
+  {
+    "source_name": "symantec_mantis",
+    "url": "https://web.archive.org/web/20231227054130/https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/mantis-palestinian-attacks",
+    "description": "Symantec Threat Hunter Team. (2023, April 4). Mantis: New Tooling Used in Attacks Against Palestinian Targets. Retrieved March 4, 2024."
+  },
+  {
+    "source_name": "sentinelone_israel_hamas_war",
+    "url": "https://web.archive.org/web/20240208234008/www.sentinelone.com/labs/the-israel-hamas-war-cyber-domain-state-sponsored-activity-of-interest/",
+    "description": "Hegel, T., Milenkoski, A. (2023, October 24). The Israel-Hamas War | Cyber Domain State-Sponsored Activity of Interest. Retrieved March 4, 2024."
+  },
+  {
+    "source_name": "checkpoint_hamas_android_malware",
+    "url": "https://web.archive.org/web/20240226125457/https:/research.checkpoint.com/2020/hamas-android-malware-on-idf-soldiers-this-is-how-it-happened/",
+    "description": "CheckPoint Research. (2020, February 16). Hamas Android Malware On IDF Soldiers-This is How it Happened. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Accenture SNAKEMACKEREL Nov 2018",
+    "url": "https://www.accenture.com/t20181129T203820Z__w__/us-en/_acnmedia/PDF-90/Accenture-snakemackerel-delivers-zekapab-malware.pdf#zoom=50",
+    "description": "Accenture Security. (2018, November 29). SNAKEMACKEREL. Retrieved April 15, 2019."
+  },
+  {
+    "source_name": "Anomali Static Kitten February 2021",
+    "url": "https://www.anomali.com/blog/probable-iranian-cyber-actors-static-kitten-conducting-cyberespionage-campaign-targeting-uae-and-kuwait-government-agencies",
+    "description": "Mele, G. et al. (2021, February 10). Probable Iranian Cyber Actors, Static Kitten, Conducting Cyberespionage Campaign Targeting UAE and Kuwait Government Agencies. Retrieved March 17, 2021."
+  },
+  {
+    "source_name": "BBC LAPSUS Apr 2022",
+    "url": "https://www.bbc.com/news/technology-60953527",
+    "description": "BBC. (2022, April 1). LAPSUS: Two UK Teenagers Charged with Hacking for Gang. Retrieved June 9, 2022."
+  },
+  {
+    "source_name": "bitdefender_flubot_0524",
+    "url": "https://www.bitdefender.com/blog/labs/new-flubot-campaign-sweeps-through-europe-targeting-android-and-ios-users-alike/",
+    "description": "Filip TRUȚĂ, Răzvan GOSA, Adrian Mihai GOZOB. (2022, May 24). New FluBot Campaign Sweeps through Europe Targeting Android and iOS Users Alike. Retrieved February 28, 2023."
+  },
+  {
+    "source_name": "Bitdefender Mandrake",
+    "url": "https://www.bitdefender.com/files/News/CaseStudies/study/329/Bitdefender-PR-Whitepaper-Mandrake-creat4464-en-EN-interactive.pdf",
+    "description": "R. Gevers, M. Tivadar, R. Bleotu, A. M. Barbatei, et al.. (2020, May 14). Uprooting Mandrake: The Story of an Advanced Android Spyware Framework That Went Undetected for 4 Years. Retrieved July 15, 2020."
+  },
+  {
+    "source_name": "Bitdefender StrongPity June 2020",
+    "url": "https://www.bitdefender.com/files/News/CaseStudies/study/353/Bitdefender-Whitepaper-StrongPity-APT.pdf",
+    "description": "Tudorica, R. et al. (2020, June 30). StrongPity APT - Revealing Trojanized Tools, Working Hours and Infrastructure. Retrieved July 20, 2020."
+  },
+  {
+    "source_name": "blackberry_mobile_malware_apt_esp",
+    "url": "https://www.blackberry.com/us/en/pdfviewer?file=/content/dam/blackberry-com/asset/enterprise/pdf/direct/mobile-malware-report.pdf",
+    "description": "BlackBerry Research and Insights Team. (n.d.). Mobile Malware and APT Espionage. Retrieved March 1, 2024."
+  },
+  {
+    "source_name": "BlackBerry Bahamut",
+    "url": "https://www.blackberry.com/us/en/pdfviewer?file=/content/dam/blackberry-com/asset/enterprise/pdf/direct/report-spark-bahamut.pdf",
+    "description": "The BlackBerry Research & Intelligence Team. (2020, October). BAHAMUT: Hack-for-Hire Masters of Phishing, Fake News, and Fake Apps. Retrieved February 8, 2021."
+  },
+  {
+    "source_name": "Bleeipng Computer Escobar",
+    "url": "https://www.bleepingcomputer.com/news/security/android-malware-escobar-steals-your-google-authenticator-mfa-codes/",
+    "description": "B. Toulas. (2022, March 12). Android malware Escobar steals your Google Authenticator MFA codes. Retrieved September 28, 2023."
+  },
+  {
+    "source_name": "CISA Scattered Spider Advisory November 2023",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a",
+    "description": "CISA. (2023, November 16). Cybersecurity Advisory: Scattered Spider (AA23-320A). Retrieved March 18, 2024."
+  },
+  {
+    "source_name": "CISA Star Blizzard Advisory December 2023",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-341a",
+    "description": "CISA, et al. (2023, December 7). Russian FSB Cyber Actor Star Blizzard Continues Worldwide Spear-phishing Campaigns. Retrieved June 13, 2024."
+  },
+  {
+    "source_name": "DHS CISA AA22-055A MuddyWater February 2022",
+    "url": "https://www.cisa.gov/uscert/ncas/alerts/aa22-055a",
+    "description": "FBI, CISA, CNMF, NCSC-UK. (2022, February 24). Iranian Government-Sponsored Actors Conduct Cyber Operations Against Global Government and Commercial Networks. Retrieved September 27, 2022."
+  },
+  {
+    "source_name": "cleafy_brata_0122",
+    "url": "https://www.cleafy.com/cleafy-labs/how-brata-is-monitoring-your-bank-account",
+    "description": "Federico Valentini, Francesco Lubatti. (2022, January 24). How BRATA is monitoring your bank account. Retrieved December 18, 2023."
+  },
+  {
+    "source_name": "cleafy_sova_1122",
+    "url": "https://www.cleafy.com/cleafy-labs/sova-malware-is-back-and-is-evolving-rapidly",
+    "description": "Francesco Lubatti, Federico Valentini. (2022, November 8). SOVA malware is back and is evolving rapidly. Retrieved March 30, 2023."
+  },
+  {
+    "source_name": "ClearSky MuddyWater Nov 2018",
+    "url": "https://www.clearskysec.com/wp-content/uploads/2018/11/MuddyWater-Operations-in-Lebanon-and-Oman.pdf",
+    "description": "ClearSky Cyber Security. (2018, November). MuddyWater Operations in Lebanon and Oman: Using an Israeli compromised domain for a two-stage campaign. Retrieved November 29, 2018."
+  },
+  {
+    "source_name": "ClearSky MuddyWater June 2019",
+    "url": "https://www.clearskysec.com/wp-content/uploads/2019/06/Clearsky-Iranian-APT-group-%E2%80%98MuddyWater%E2%80%99-Adds-Exploits-to-Their-Arsenal.pdf",
+    "description": "ClearSky. (2019, June). Iranian APT group ‘MuddyWater’ Adds Exploits to Their Arsenal. Retrieved May 14, 2020."
+  },
+  {
+    "source_name": "cloudmark_tanglebot_0921",
+    "url": "https://www.cloudmark.com/en/blog/malware/tanglebot-new-advanced-sms-malware-targets-mobile-users-across-us-and-canada-covid-19",
+    "description": "Felipe Naves, Andrew Conway, W. Stuart Jones, Adam McNeil . (2021, September 23). TangleBot: New Advanced SMS Malware Targets Mobile Users Across U.S. and Canada with COVID-19 Lures. Retrieved February 28, 2023."
+  },
+  {
+    "source_name": "CNET-Celljammer",
+    "url": "https://www.cnet.com/news/man-put-cell-phone-jammer-in-car-to-stop-driver-calls-fcc-says/",
+    "description": "Chris Matyszczyk. (2014, May 1). FCC: Man used device to jam drivers' cell phone calls. Retrieved November 8, 2018."
+  },
+  {
+    "source_name": "CrowdStrike Scattered Spider Profile",
+    "url": "https://www.crowdstrike.com/adversaries/scattered-spider/",
+    "description": "CrowdStrike. (n.d.). Scattered Spider. Retrieved July 5, 2023."
+  },
+  {
+    "source_name": "Crowdstrike TELCO BPO Campaign December 2022",
+    "url": "https://www.crowdstrike.com/blog/analysis-of-intrusion-campaign-targeting-telecom-and-bpo-companies/",
+    "description": "Parisi, T. (2022, December 2). Not a SIMulation: CrowdStrike Investigations Reveal Intrusion Campaign Targeting Telco and BPO Companies. Retrieved June 30, 2023."
+  },
+  {
+    "source_name": "Crowdstrike DNC June 2016",
+    "url": "https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-committee/",
+    "description": "Alperovitch, D.. (2016, June 15). Bears in the Midst: Intrusion into the Democratic National Committee. Retrieved August 3, 2016."
+  },
+  {
+    "source_name": "CrowdStrike VOODOO BEAR",
+    "url": "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-january-voodoo-bear/",
+    "description": "Meyers, A. (2018, January 19). Meet CrowdStrike’s Adversary of the Month for January: VOODOO BEAR. Retrieved May 22, 2018."
+  },
+  {
+    "source_name": "CrowdStrike Scattered Spider BYOVD January 2023",
+    "url": "https://www.crowdstrike.com/blog/scattered-spider-attempts-to-avoid-detection-with-bring-your-own-vulnerable-driver-tactic/",
+    "description": "CrowdStrike. (2023, January 10). SCATTERED SPIDER Exploits Windows Security Deficiencies with Bring-Your-Own-Vulnerable-Driver Tactic in Attempt to Bypass Endpoint Security. Retrieved July 5, 2023."
+  },
+  {
+    "source_name": "CrowdStrike Scattered Spider JUL 2025",
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-services-observes-scattered-spider-escalate-attacks/",
+    "description": " Counter Adversary Operations. (2025, July 2). CrowdStrike Services Observes SCATTERED SPIDER Escalate Attacks Across Industries. Retrieved October 13, 2025."
+  },
+  {
+    "source_name": "CrowdStrike-Android",
+    "url": "https://www.crowdstrike.com/wp-content/brochures/FancyBearTracksUkrainianArtillery.pdf",
+    "description": "CrowdStrike Global Intelligence Team. (2016). Use of Fancy Bear Android Malware in Tracking of Ukrainian FIeld Artillery Units. Retrieved February 6, 2017."
+  },
+  {
+    "source_name": "bankbot-spybanker",
+    "url": "https://www.cyber.nj.gov/threat-landscape/malware/trojans/bankbot-spy-banker",
+    "description": "NJCCIC. (2017, March 2). BankBot/Spy Banker. Retrieved September 12, 2024."
+  },
+  {
+    "source_name": "CYBERCOM Iranian Intel Cyber January 2022",
+    "url": "https://www.cybercom.mil/Media/News/Article/2897570/iranian-intel-cyber-suite-of-malware-uses-open-source-tools/",
+    "description": "Cyber National Mission Force. (2022, January 12). Iranian intel cyber suite of malware uses open source tools. Retrieved September 30, 2022."
+  },
+  {
+    "source_name": "Cybereason Kimsuky November 2020",
+    "url": "https://www.cybereason.com/blog/back-to-the-future-inside-the-kimsuky-kgh-spyware-suite",
+    "description": "Dahan, A. et al. (2020, November 2). Back to the Future: Inside the Kimsuky KGH Spyware Suite. Retrieved November 6, 2020."
+  },
+  {
+    "source_name": "Cybereason EventBot",
+    "url": "https://www.cybereason.com/blog/eventbot-a-new-mobile-banking-trojan-is-born",
+    "description": "D. Frank, L. Rochberger, Y. Rimmer, A. Dahan. (2020, April 30). EventBot: A New Mobile Banking Trojan is Born. Retrieved June 26, 2020."
+  },
+  {
+    "source_name": "Cybereason FakeSpy",
+    "url": "https://www.cybereason.com/blog/fakespy-masquerades-as-postal-service-apps-around-the-world",
+    "description": "O. Almkias. (2020, July 1). FakeSpy Masquerades as Postal Service Apps Around the World. Retrieved September 15, 2020."
+  },
+  {
+    "source_name": "Cyfirma Bahamut",
+    "url": "https://www.cyfirma.com/outofband/apt-bahamut-attacks-indian-intelligence-operative-using-android-malware/",
+    "description": "Cyfirma. (2023, February 10). APT Bahamut Attacks Indian Intelligence Operative using Android Malware. Retrieved February 23, 2024."
+  },
+  {
+    "source_name": "Digitaltrends-Celljam",
+    "url": "https://www.digitaltrends.com/mobile/florida-teacher-punished-after-signal-jamming-his-students-cell-phones/",
+    "description": "Trevor Mogg. (2015, June 5). Florida teacher punished after signal-jamming his students’ cell phones. Retrieved November 8, 2018."
+  },
+  {
+    "source_name": "Dragos ELECTRUM",
+    "url": "https://www.dragos.com/resource/electrum/",
+    "description": "Dragos. (2017, January 1). ELECTRUM Threat Profile. Retrieved June 10, 2020."
+  },
+  {
+    "source_name": "EnkiWhiteHat_KimsukyDOCSWAP_Dec2025",
+    "url": "https://www.enki.co.kr/en/media-center/blog/kimsuky-distributing-malicious-mobile-app-via-qr-code",
+    "description": "EnkiWhiteHat. (2025, December 16). Kimsuky Distributing Malicious Mobile App via QR Code. Retrieved January 8, 2026."
+  },
+  {
+    "source_name": "ESET Clipboard Modification February 2019",
+    "url": "https://www.eset.com/uk/about/newsroom/press-releases/first-clipper-malware-discovered-on-google-play-1/",
+    "description": "ESET. (2019, February 11). First clipper malware discovered on Google Play.. Retrieved July 26, 2019."
+  },
+  {
+    "source_name": "Europol FluBot Jun2022",
+    "url": "https://www.europol.europa.eu/media-press/newsroom/news/takedown-of-sms-based-flubot-spyware-infecting-android-phones",
+    "description": "Europol. (2022, June 1). Takedown of SMS-based FluBot spyware infecting Android phones. Retrieved April 18, 2024."
+  },
+  {
+    "source_name": "FireEye-JSPatch",
+    "url": "https://www.fireeye.com/blog/threat-research/2016/01/hot_or_not_the_bene.html",
+    "description": "Jing Xie, Zhaofeng Chen, Jimmy Su. (2016, January 27). HOT OR NOT? THE BENEFITS AND RISKS OF IOS REMOTE HOT PATCHING. Retrieved December 9, 2016."
+  },
+  {
+    "source_name": "iSIGHT Sandworm 2014",
+    "url": "https://www.fireeye.com/blog/threat-research/2016/01/ukraine-and-sandworm-team.html",
+    "description": "Hultquist, J.. (2016, January 7). Sandworm Team and the Ukrainian Power Authority Attacks. Retrieved October 6, 2017."
+  },
+  {
+    "source_name": "FireEye-RuMMS",
+    "url": "https://www.fireeye.com/blog/threat-research/2016/04/rumms-android-malware.html",
+    "description": "Wu Zhou, Deyu Hu, Jimmy Su, Yong Kang. (2016, April 26). RUMMS: THE LATEST FAMILY OF ANDROID MALWARE ATTACKING USERS IN RUSSIA VIA SMS PHISHING. Retrieved February 6, 2017."
+  },
+  {
+    "source_name": "FireEye FinSpy Sept 2017",
+    "url": "https://www.fireeye.com/blog/threat-research/2017/09/zero-day-used-to-distribute-finspy.html",
+    "description": "Jiang, G., et al. (2017, September 12). FireEye Uncovers CVE-2017-8759: Zero-Day Used in the Wild to Distribute FINSPY. Retrieved February 15, 2018."
+  },
+  {
+    "source_name": "FireEye MuddyWater Mar 2018",
+    "url": "https://www.fireeye.com/blog/threat-research/2018/03/iranian-threat-group-updates-ttps-in-spear-phishing-campaign.html",
+    "description": "Singh, S. et al.. (2018, March 13). Iranian Threat Group Updates Tactics, Techniques and Procedures in Spear Phishing Campaign. Retrieved April 11, 2018."
+  },
+  {
+    "source_name": "FlexiSpy-Website",
+    "url": "https://www.flexispy.com/",
+    "description": "FlexiSpy. (n.d.). FlexiSpy. Retrieved September 4, 2019."
+  },
+  {
+    "source_name": "FlexiSpy-Features",
+    "url": "https://www.flexispy.com/en/features-overview.htm",
+    "description": "FlexiSpy. (n.d.). FlexiSpy Monitoring Features. Retrieved September 4, 2019."
+  },
+  {
+    "source_name": "Forbes Cerberus",
+    "url": "https://www.forbes.com/sites/zakdoffman/2019/08/16/dangerous-new-android-trojan-hides-from-malware-researchers-and-taunts-them-on-twitter/#1563fef26d9c",
+    "description": "Z. Doffman. (2019, August 16). Warning As Devious New Android Malware Hides In Fake Adobe Flash Player Installations (Updated). Retrieved June 26, 2020."
+  },
+  {
+    "source_name": "Forcepoint BITTER Pakistan Oct 2016",
+    "url": "https://www.forcepoint.com/blog/x-labs/bitter-targeted-attack-against-pakistan",
+    "description": "Dela Paz, R. (2016, October 21). BITTER: a targeted attack against Pakistan. Retrieved June 1, 2022."
+  },
+  {
+    "source_name": "Forcepoint Monsoon",
+    "url": "https://www.forcepoint.com/sites/default/files/resources/files/forcepoint-security-labs-monsoon-analysis-report.pdf",
+    "description": "Settle, A., et al. (2016, August 8). MONSOON - Analysis Of An APT Campaign. Retrieved September 22, 2016."
+  },
+  {
+    "source_name": "Fortinet screencap July 2019",
+    "url": "https://www.fortinet.com/blog/threat-research/new-wave-bianlian-malware.html",
+    "description": "Dario Durando. (2019, July 3). BianLian: A New Wave Emerges. Retrieved September 4, 2019."
+  },
+  {
+    "source_name": "UK NCSC Olympic Attacks October 2020",
+    "url": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games",
+    "description": "UK NCSC. (2020, October 19). UK exposes series of Russian cyber attacks against Olympic and Paralympic Games . Retrieved November 30, 2020."
+  },
+  {
+    "source_name": "Group IB APT 41 June 2021",
+    "url": "https://www.group-ib.com/blog/colunmtk-apt41/",
+    "description": "Rostovcev, N. (2021, June 10). Big airline heist APT41 likely behind a third-party attack on Air India. Retrieved August 26, 2021."
+  },
+  {
+    "source_name": "Group IB Gustuff Mar 2019",
+    "url": "https://www.group-ib.com/blog/gustuff",
+    "description": "Group-IB. (2019, March 28). Group-IB uncovers Android Trojan named «Gustuff» capable of targeting more than 100 global banking apps, cryptocurrency and marketplace applications. Retrieved September 3, 2019."
+  },
+  {
+    "source_name": "Guardsquare Janus",
+    "url": "https://www.guardsquare.com/en/blog/new-android-vulnerability-allows-attackers-modify-apps-without-affecting-their-signatures",
+    "description": "Guarsquare. (2017, November 13). New Android vulnerability allows attackers to modify apps without affecting their signatures. Retrieved May 7, 2020."
+  },
+  {
+    "source_name": "FBI_KimsukyQR_Jan2026",
+    "url": "https://www.ic3.gov/CSA/2026/260108.pdf",
+    "description": "FBI. (2026, January 8). FBI Flash AC-000001-MW North Korean Kimsuky Actors Leverage Malicious QR  Codes in Spearphishing Campaigns Targeting U.S. Entities. Retrieved April 18, 2026."
+  },
+  {
+    "source_name": "InfoSecurity Sandworm Oct 2014",
+    "url": "https://www.infosecurity-magazine.com/news/microsoft-zero-day-traced-russian/",
+    "description": "Muncaster, P.. (2014, October 14). Microsoft Zero Day Traced to Russian ‘Sandworm’ Hackers. Retrieved October 6, 2017."
+  },
+  {
+    "source_name": "US District Court Indictment GRU Oct 2018",
+    "url": "https://www.justice.gov/opa/page/file/1098481/download",
+    "description": "Brady, S . (2018, October 3). Indictment - United States vs Aleksei Sergeyevich Morenets, et al.. Retrieved October 1, 2020."
+  },
+  {
+    "source_name": "US District Court Indictment GRU Unit 74455 October 2020",
+    "url": "https://www.justice.gov/opa/press-release/file/1328521/download",
+    "description": "Scott W. Brady. (2020, October 15). United States vs. Yuriy Sergeyevich Andrienko et al.. Retrieved November 25, 2020."
+  },
+  {
+    "source_name": "kaspersky_fakecalls_0422",
+    "url": "https://www.kaspersky.com/blog/fakecalls-banking-trojan/44072/",
+    "description": "Igor Golovin. (2022, April 11). Fakecalls: a talking Trojan. Retrieved July 21, 2023."
+  },
+  {
+    "source_name": "Kaspersky Triada March 2016",
+    "url": "https://www.kaspersky.com/blog/triada-trojan/11481/",
+    "description": "Snow, J. (2016, March 3). Triada: organized crime on Android. Retrieved July 16, 2019."
+  },
+  {
+    "source_name": "LinkedIn Dmitry LightSpy 2025",
+    "url": "https://www.linkedin.com/pulse/coordinated-kill-switch-lightspys-ios-destructive-plugin-bestuzhev-zhoye/",
+    "description": "Dmitry Bestuzhev. (2025, April 7). The Coordinated Kill Switch: LightSpy's iOS Destructive Plugin Architecture Manages Device Disablement. Retrieved April 14, 2025."
+  },
+  {
+    "source_name": "lookout_bouldspy_0423",
+    "url": "https://www.lookout.com/blog/iranian-spyware-bouldspy",
+    "description": "Kyle Schmittle, Alemdar Islamoglu, Paul Shunk, Justin Albrecht. (2023, April 27). Lookout Discovers Android Spyware Tied to Iranian Police Targeting Minorities: BouldSpy. Retrieved July 21, 2023."
+  },
+  {
+    "source_name": "lookout_abstractemu_1021",
+    "url": "https://www.lookout.com/blog/lookout-discovers-global-rooting-malware-campaign",
+    "description": "P Shunk, K Balaam. (2021, October 28). Rooting Malware Makes a Comeback: Lookout Discovers Global Campaign. Retrieved February 6, 2023."
+  },
+  {
+    "source_name": "lookout_hornbill_sunbird_0221",
+    "url": "https://www.lookout.com/blog/lookout-discovers-novel-confucius-apt-android-spyware-linked-to-india-pakistan-conflict",
+    "description": "Apurva Kumar, Kristin Del Rosso. (2021, February 10). Novel Confucius APT Android Spyware Linked to India-Pakistan Conflict. Retrieved June 9, 2023."
+  },
+  {
+    "source_name": "Lookout-Monokle",
+    "url": "https://www.lookout.com/documents/threat-reports/lookout-discovers-monokle-threat-report.pdf",
+    "description": "Bauer A., Kumar A., Hebeisen C., et al. (2019, July). Monokle: The Mobile Surveillance Tooling of the Special Technology Center. Retrieved September 4, 2019."
+  },
+  {
+    "source_name": "Lookout Uyghur Campaign",
+    "url": "https://www.lookout.com/documents/threat-reports/us/lookout-uyghur-malware-tr-us.pdf",
+    "description": "A. Kumar, K. Del Rosso, J. Albrecht, C. Hebeisen. (2020, June 1). Mobile APT Surveillance Campaigns Targeting Uyghurs - A collection of long-running Android tooling connected to a Chinese mAPT actor. Retrieved November 10, 2020."
+  },
+  {
+    "source_name": "Lookout_DCHSpy_July2025",
+    "url": "https://www.lookout.com/threat-intelligence/article/lookout-discovers-iranian-dchsy-surveillanceware",
+    "description": "Albrecht, J., Islamoglu, A. (2025, July 21). Lookout Discovers Iranian APT MuddyWater Leveraging DCHSpy During Israel-Iran Conflict . Retrieved September 19, 2025."
+  },
+  {
+    "source_name": "FireEye APT28 January 2017",
+    "url": "https://www.mandiant.com/sites/default/files/2021-09/APT28-Center-of-Storm-2017.pdf",
+    "description": "FireEye iSIGHT Intelligence. (2017, January 11). APT28: At the Center of the Storm. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "FireEye APT41 2019",
+    "url": "https://www.mandiant.com/sites/default/files/2022-02/rt-apt41-dual-operation.pdf",
+    "description": "FireEye. (2019). Double DragonAPT41, a dual espionage andcyber crime operationAPT41. Retrieved September 23, 2019."
+  },
+  {
+    "source_name": "mcafee_brata_0421",
+    "url": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/brata-keeps-sneaking-into-google-play-now-targeting-usa-and-spain/",
+    "description": "Fernando Ruiz. (2021, April 12). BRATA Keeps Sneaking into Google Play, Now Targeting USA and Spain. Retrieved December 18, 2023."
+  },
+  {
+    "source_name": "McAfee MoqHao 2019",
+    "url": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/moqhao-related-android-spyware-targeting-japan-and-korea-found-on-google-play/",
+    "description": "Pak, C. (2019, August 7). MoqHao Related Android Spyware Targeting Japan and Korea Found on Google Play. Retrieved November 13, 2024."
+  },
+  {
+    "source_name": "MerkleScience_Godfather_April2023",
+    "url": "https://www.merklescience.com/blog/the-godfather-android-malware-threat-under-the-lens",
+    "description": "Merkle Science. (2023, April 25). The Godfather Android Malware: Threat under the lens. Retrieved July 16, 2025."
+  },
+  {
+    "source_name": "Microsoft DEV-0537 Mar2022",
+    "url": "https://www.microsoft.com/en-us/security/blog/2022/03/22/dev-0537-criminal-actor-targeting-organizations-for-data-exfiltration-and-destruction/",
+    "description": "Microsoft Incident Response, Microsoft Threat Intelligence . (2022, March 22). DEV-0537 criminal actor targeting organizations for data exfiltration and destruction. Retrieved January 27, 2025."
+  },
+  {
+    "source_name": "Microsoft Star Blizzard August 2022",
+    "url": "https://www.microsoft.com/en-us/security/blog/2022/08/15/disrupting-seaborgiums-ongoing-phishing-operations/",
+    "description": "Microsoft Threat Intelligence. (2022, August 15). Disrupting SEABORGIUM’s ongoing phishing operations. Retrieved June 13, 2024."
+  },
+  {
+    "source_name": "Microsoft Prestige ransomware October 2022",
+    "url": "https://www.microsoft.com/en-us/security/blog/2022/10/14/new-prestige-ransomware-impacts-organizations-in-ukraine-and-poland/",
+    "description": "MSTIC. (2022, October 14). New “Prestige” ransomware impacts organizations in Ukraine and Poland. Retrieved January 19, 2023."
+  },
+  {
+    "source_name": "MSTIC Octo Tempest Operations October 2023",
+    "url": "https://www.microsoft.com/en-us/security/blog/2023/10/25/octo-tempest-crosses-boundaries-to-facilitate-extortion-encryption-and-destruction/",
+    "description": "Microsoft. (2023, October 25). Octo Tempest crosses boundaries to facilitate extortion, encryption, and destruction. Retrieved March 18, 2024."
+  },
+  {
+    "source_name": "StarBlizzard",
+    "url": "https://www.microsoft.com/en-us/security/blog/2023/12/07/star-blizzard-increases-sophistication-and-evasion-in-ongoing-attacks/",
+    "description": "Microsoft Threat Intelligence. (2023, December 7). Star Blizzard increases sophistication and evasion in ongoing attacks. Retrieved February 13, 2024."
+  },
+  {
+    "source_name": "MSFT-AI",
+    "url": "https://www.microsoft.com/en-us/security/blog/2024/02/14/staying-ahead-of-threat-actors-in-the-age-of-ai/",
+    "description": "Microsoft Threat Intelligence. (2024, February 14). Staying ahead of threat actors in the age of AI. Retrieved March 11, 2024."
+  },
+  {
+    "source_name": "MSTI_StarBlizzard_Jan2025",
+    "url": "https://www.microsoft.com/en-us/security/blog/2025/01/16/new-star-blizzard-spear-phishing-campaign-targets-whatsapp-accounts/",
+    "description": "Microsoft Threat Intelligence. (2025, January 16). New Star Blizzard spear-phishing campaign targets WhatsApp accounts. Retrieved May 2, 2025."
+  },
+  {
+    "source_name": "Microsoft STRONTIUM New Patterns Cred Harvesting Sept 2020",
+    "url": "https://www.microsoft.com/security/blog/2020/09/10/strontium-detecting-new-patters-credential-harvesting/",
+    "description": "Microsoft Threat Intelligence Center (MSTIC). (2020, September 10). STRONTIUM: Detecting new patterns in credential harvesting. Retrieved September 11, 2020."
+  },
+  {
+    "source_name": "Microsoft MalLockerB",
+    "url": "https://www.microsoft.com/security/blog/2020/10/08/sophisticated-new-android-malware-marks-the-latest-evolution-of-mobile-ransomware/",
+    "description": "D. Venkatesan. (2020, October 8). Sophisticated new Android malware marks the latest evolution of mobile ransomware . Retrieved October 29, 2020."
+  },
+  {
+    "source_name": "MSTIC DEV-0537 Mar 2022",
+    "url": "https://www.microsoft.com/security/blog/2022/03/22/dev-0537-criminal-actor-targeting-organizations-for-data-exfiltration-and-destruction/",
+    "description": "MSTIC, DART, M365 Defender. (2022, March 24). DEV-0537 Criminal Actor Targeting Organizations for Data Exfiltration and Destruction. Retrieved May 17, 2022."
+  },
+  {
+    "source_name": "MITRE App Vetting Effectiveness",
+    "url": "https://www.mitre.org/sites/default/files/publications/pr-16-4772-analyzing-effectiveness-mobile-app-vetting-tools-report.pdf",
+    "description": "M. Peck, C. Northern. (2016, August 22). Analyzing the Effectiveness of App Vetting Tools in the Enterprise. Retrieved April 28, 2020."
+  },
+  {
+    "source_name": "Mphasis SS_SIM_Swap Apr2024",
+    "url": "https://www.mphasis.com/content/dam/mphasis-com/global/en/home/services/cybersecurity/scattered-spider-conducts-sim-swapping-attacks-12.pdf",
+    "description": "Mphasis. (2024, April 17). Scattered Spider conducts SIM swapping attacks. Retrieved February 3, 2025."
+  },
+  {
+    "source_name": "NCSC Sandworm Feb 2020",
+    "url": "https://www.ncsc.gov.uk/news/ncsc-supports-sandworm-advisory",
+    "description": "NCSC. (2020, February 20). NCSC supports US advisory regarding GRU intrusion set Sandworm. Retrieved June 10, 2020."
+  },
+  {
+    "source_name": "NowSecure-RemoteCode",
+    "url": "https://www.nowsecure.com/blog/2015/06/15/a-pattern-for-remote-code-execution-using-arbitrary-file-writes-and-multidex-applications/",
+    "description": "Ryan Welton. (2015, June 15). A Pattern for Remote Code Execution using Arbitrary File Writes and MultiDex Applications. Retrieved December 22, 2016."
+  },
+  {
+    "source_name": "NowSecure Android Overlay",
+    "url": "https://www.nowsecure.com/blog/2017/05/25/android-overlay-malware-system-alert-window-permission/",
+    "description": "Ramirez, T.. (2017, May 25). ‘SAW’-ing through the UI: Android overlay malware and the System Alert Window permission explained. Retrieved September 18, 2019."
+  },
+  {
+    "source_name": "NSC_Android",
+    "url": "https://www.nowsecure.com/blog/2018/08/15/a-security-analysts-guide-to-network-security-configuration-in-android-p/",
+    "description": "Lee, A., Ramirez, T. (2018, August 15). A Security Analyst’s Guide to Network Security Configuration in Android P . Retrieved February 7, 2024."
+  },
+  {
+    "source_name": "NYTimes-Celljam",
+    "url": "https://www.nytimes.com/2007/11/04/technology/04jammer.html",
+    "description": "Matt Richtel. (2007, November 4). Devices Enforce Silence of Cellphones, Illegally. Retrieved November 8, 2018."
+  },
+  {
+    "source_name": "NYTimes-BackDoor",
+    "url": "https://www.nytimes.com/2016/11/16/us/politics/china-phones-software-security.html",
+    "description": "Matt Apuzzo and Michael S. Schmidt. (2016, November 15). Secret Back Door in Some U.S. Phones Sent Data to China, Analysts Say. Retrieved February 6, 2017."
+  },
+  {
+    "source_name": "WireLurker",
+    "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/reports/Unit_42/unit42-wirelurker.pdf",
+    "description": "Claud Xiao. (n.d.). WireLurker: A New Era in iOS and OS X Malware. Retrieved July 10, 2017."
+  },
+  {
+    "source_name": "NaumaanProofpoint_GlobalClickFix_April2025",
+    "url": "https://www.proofpoint.com/us/blog/threat-insight/around-world-90-days-state-sponsored-actors-try-clickfix",
+    "description": "Naumaan, S., et al. (2025, April 17). Around the World in 90 Days: State-Sponsored Actors Try ClickFix . Retrieved January 21, 2026."
+  },
+  {
+    "source_name": "proofpoint_flubot_0421",
+    "url": "https://www.proofpoint.com/us/blog/threat-insight/flubot-android-malware-spreading-rapidly-through-europe-may-hit-us-soon",
+    "description": "Crista Giering, F. Naves, Andrew Conway, Adam McNeil . (2021, April 27). FluBot Android Malware Spreading Rapidly Through Europe, May Hit U.S. Soon. Retrieved February 28, 2023."
+  },
+  {
+    "source_name": "Proofpoint TA450 Phishing March 2024",
+    "url": "https://www.proofpoint.com/us/blog/threat-insight/security-brief-ta450-uses-embedded-links-pdf-attachments-latest-campaign",
+    "description": "Miller, J. et al. (2024, March 21). Security Brief: TA450 Uses Embedded Links in PDF Attachments in Latest Campaign. Retrieved March 27, 2024."
+  },
+  {
+    "source_name": "Proofpoint TA427 April 2024",
+    "url": "https://www.proofpoint.com/us/blog/threat-insight/social-engineering-dmarc-abuse-ta427s-art-information-gathering",
+    "description": "Lesnewich, G. et al. (2024, April 16). From Social Engineering to DMARC Abuse: TA427’s Art of Information Gathering. Retrieved May 3, 2024."
+  },
+  {
+    "source_name": "Proofpoint-Droidjack",
+    "url": "https://www.proofpoint.com/us/threat-insight/post/droidjack-uses-side-load-backdoored-pokemon-go-android-app",
+    "description": "Proofpoint. (2016, July 7). DroidJack Uses Side-Load…It's Super Effective! Backdoored Pokemon GO Android App Found. Retrieved January 20, 2017."
+  },
+  {
+    "source_name": "Positive-SS7",
+    "url": "https://www.ptsecurity.com/upload/ptcom/PT-SS7-AD-Data-Sheet-eng.pdf",
+    "description": "Positive Technologies. (n.d.). SS7 Attack Discovery. Retrieved December 19, 2016."
+  },
+  {
+    "source_name": "Rapid7 Threat Landscape Actors March 2026",
+    "url": "https://www.rapid7.com/cdn/assets/bltc1ddd6561ab54a26/69ba67de50ca691edcd3f5b7/rapid7-threat-landscape-report-2026.pdf",
+    "description": "Rapid7. (2026, March 18). 2026 GLOBAL  THREAT LANDSCAPE  REPORT: Decoding the Accelerated Cyber Attack Cycle. Retrieved April 18, 2026."
+  },
+  {
+    "source_name": "Recorded Future TAG-22 July 2021",
+    "url": "https://www.recordedfuture.com/research/chinese-group-tag-22-targets-nepal-philippines-taiwan",
+    "description": "INSIKT GROUP. (2021, July 8). Chinese State-Sponsored Activity Group TAG-22 Targets Nepal, the Philippines, and Taiwan Using Winnti and Other Tooling. Retrieved September 16, 2024."
+  },
+  {
+    "source_name": "ATT SIM Swap Scams",
+    "url": "https://www.research.att.com/sites/cyberaware/ni/blog/sim_swap.html",
+    "description": "AT&T. (n.d.). UPDATE: Secure Your Number to Reduce SIM Swap Scams. Retrieved January 27, 2025."
+  },
+  {
+    "source_name": "SANS Windshift August 2018",
+    "url": "https://www.scribd.com/document/661837258/WINDSHIFT-summit-archive-1554718868",
+    "description": "Karim, T. (2018, August). TRAILS OF WINDSHIFT. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "Secureworks IRON TWILIGHT Active Measures March 2017",
+    "url": "https://www.secureworks.com/research/iron-twilight-supports-active-measures",
+    "description": "Secureworks CTU. (2017, March 30). IRON TWILIGHT Supports Active Measures. Retrieved February 28, 2022."
+  },
+  {
+    "source_name": "SecureWorks TG-4127",
+    "url": "https://www.secureworks.com/research/threat-group-4127-targets-hillary-clinton-presidential-campaign",
+    "description": "SecureWorks Counter Threat Unit Threat Intelligence. (2016, June 16). Threat Group-4127 Targets Hillary Clinton Presidential Campaign. Retrieved August 3, 2016."
+  },
+  {
+    "source_name": "Secureworks IRON TWILIGHT Profile",
+    "url": "https://www.secureworks.com/research/threat-profiles/iron-twilight",
+    "description": "Secureworks CTU. (n.d.). IRON TWILIGHT. Retrieved February 28, 2022."
+  },
+  {
+    "source_name": "Secureworks IRON VIKING ",
+    "url": "https://www.secureworks.com/research/threat-profiles/iron-viking",
+    "description": "Secureworks. (2020, May 1). IRON VIKING Threat Profile. Retrieved June 10, 2020."
+  },
+  {
+    "source_name": "SymantecCarbonBlack_Seedworm_Mar2026",
+    "url": "https://www.security.com/threat-intelligence/iran-cyber-threat-activity-us",
+    "description": "Threat Hunter Team. (2026, March 5). Seedworm: Iranian APT on Networks of U.S. Bank, Airport, Software Company. Retrieved March 5, 2026."
+  },
+  {
+    "source_name": "Symantec Troll Stealer 2024",
+    "url": "https://www.security.com/threat-intelligence/springtail-kimsuky-backdoor-espionage",
+    "description": "Symantec Threat Hunter Team. (2024, May 16). Springtail: New Linux Backdoor Added to Toolkit. Retrieved January 17, 2025."
+  },
+  {
+    "source_name": "SentinelLabs AridViper 2023",
+    "url": "https://www.sentinelone.com/labs/arid-viper-apts-nest-of-spyc23-malware-continues-to-target-android-devices/",
+    "description": "Delamotte, A. (2023, November 6). Arid Viper | APT’s Nest of SpyC23 Malware Continues to Target Android Devices. Retrieved December 2, 2024."
+  },
+  {
+    "source_name": "SahinSRLabs_FluBot_Dec2021",
+    "url": "https://www.srlabs.de/blog-post/flubot-abuses-accessibility-features-to-steal-data",
+    "description": "Şahin, Erdoğan Yağız. (2021, December 21). When your phone gets sick: FluBot abuses Accessibility features to steal data. Retrieved April 16, 2025."
+  },
+  {
+    "source_name": "Symantec APT28 Oct 2018",
+    "url": "https://www.symantec.com/blogs/election-security/apt28-espionage-military-government",
+    "description": "Symantec Security Response. (2018, October 04). APT28: New Espionage Operations Target Military and Government Organizations. Retrieved November 14, 2018."
+  },
+  {
+    "source_name": "Symantec MuddyWater Dec 2018",
+    "url": "https://www.symantec.com/blogs/threat-intelligence/seedworm-espionage-group",
+    "description": "Symantec DeepSight Adversary Intelligence Team. (2018, December 10). Seedworm: Group Compromises Government Agencies, Oil & Gas, NGOs, Telecoms, and IT Firms. Retrieved December 14, 2018."
+  },
+  {
+    "source_name": "Symantec-iOSProfile2",
+    "url": "https://www.symantec.com/connect/blogs/apple-ios-103-finally-battles-malicious-profiles",
+    "description": "Brian Duckering. (2017, March 27). Apple iOS 10.3 Finally Battles Malicious Profiles. Retrieved September 24, 2018."
+  },
+  {
+    "source_name": "Computerworld-iPhoneCracking",
+    "url": "https://www.techcentral.ie/two-vendors-now-sell-iphone-cracking-technology-police-buying/",
+    "description": "Lucas Mearian. (2018, May 9). Two vendors now sell iPhone cracking technology – and police are buying. Retrieved November 17, 2024."
+  },
+  {
+    "source_name": "TheSun-FaceID",
+    "url": "https://www.thesun.co.uk/tech/5584082/iphone-x-face-unlock-tricked-broken/",
+    "description": "Sean Keach. (2018, February 15). Brit mates BREAK Apple’s face unlock and vow to never buy iPhone again. Retrieved September 18, 2018."
+  },
+  {
+    "source_name": "ThreatFabric_Chameleon_Dec2023",
+    "url": "https://www.threatfabric.com/blogs/android-banking-trojan-chameleon-is-back-in-action",
+    "description": "ThreatFabric. (2023, December 21). Android Banking Trojan Chameleon can now bypass any Biometric Authentication. Retrieved July 7, 2025."
+  },
+  {
+    "source_name": "Threat Fabric Cerberus",
+    "url": "https://www.threatfabric.com/blogs/cerberus-a-new-banking-trojan-from-the-underworld.html",
+    "description": "Threat Fabric. (2019, August). Cerberus - A new banking Trojan from the underworld. Retrieved June 26, 2020."
+  },
+  {
+    "source_name": "ThreatFabric_Crocodilus_June2025",
+    "url": "https://www.threatfabric.com/blogs/crocodilus-mobile-malware-evolving-fast-going-global",
+    "description": "ThreatFabric. (2025, June 3). Crocodilus Mobile Malware: Evolving Fast, Going Global. Retrieved November 24, 2025."
+  },
+  {
+    "source_name": "Threat Fabric Exobot",
+    "url": "https://www.threatfabric.com/blogs/exobot_android_banking_trojan_on_the_rise.html",
+    "description": "Threat Fabric. (2017, February). Exobot - Android banking Trojan on the rise. Retrieved October 29, 2020."
+  },
+  {
+    "source_name": "ThreatFabric_Crocodilus_March2025",
+    "url": "https://www.threatfabric.com/blogs/exposing-crocodilus-new-device-takeover-malware-targeting-android-devices",
+    "description": "ThreatFabric. (2025, March 28). Exposing Crocodilus: New Device Takeover Malware Targeting Android Devices. Retrieved November 24, 2025."
+  },
+  {
+    "source_name": "ThreatFabric Ginp",
+    "url": "https://www.threatfabric.com/blogs/ginp_a_malware_patchwork_borrowing_from_anubis.html",
+    "description": "ThreatFabric. (2019, November). Ginp - A malware patchwork borrowing from Anubis. Retrieved April 8, 2020."
+  },
+  {
+    "source_name": "Threatfabric LightSpy 2024",
+    "url": "https://www.threatfabric.com/blogs/lightspy-implant-for-ios",
+    "description": "ThreatFabric. (2024, October 29). LightSpy: Implant for iOS. Retrieved January 30, 2025."
+  },
+  {
+    "source_name": "Threatfabric LightSpy 2023",
+    "url": "https://www.threatfabric.com/blogs/lightspy-mapt-mobile-payment-system-attack",
+    "description": "ThreatFabric. (2023, October 2). LightSpy mAPT Mobile Payment System Attack. Retrieved January 17, 2025."
+  },
+  {
+    "source_name": "threatfabric_sova_0921",
+    "url": "https://www.threatfabric.com/blogs/sova-new-trojan-with-fowl-intentions.html",
+    "description": "ThreatFabric. (2021, September 9). S.O.V.A. - A new Android Banking trojan with fowl intentions. Retrieved February 6, 2023."
+  },
+  {
+    "source_name": "TrendMicro EarthLusca 2022",
+    "url": "https://www.trendmicro.com/content/dam/trendmicro/global/en/research/22/a/earth-lusca-employs-sophisticated-infrastructure-varied-tools-and-techniques/technical-brief-delving-deep-an-analysis-of-earth-lusca-operations.pdf",
+    "description": "Chen, J., et al. (2022). Delving Deep: An Analysis of Earth Lusca’s Operations. Retrieved July 1, 2022."
+  },
+  {
+    "source_name": "Trendmicro GnatSpy 2017",
+    "url": "https://www.trendmicro.com/en_us/research/17/l/new-gnatspy-mobile-malware-family-discovered.html",
+    "description": "Guo, G., Xu, E. (2017, December 18). New GnatSpy Mobile Malware Family Discovered. Retrieved March 4, 2024."
+  },
+  {
+    "source_name": "TrendMicro Confucius APT Feb 2018",
+    "url": "https://www.trendmicro.com/en_us/research/18/b/deciphering-confucius-cyberespionage-operations.html",
+    "description": "Lunghi, D and Horejsi, J. (2018, February 13). Deciphering Confucius: A Look at the Group's Cyberespionage Operations. Retrieved December 26, 2021."
+  },
+  {
+    "source_name": "Trend Micro Anubis",
+    "url": "https://www.trendmicro.com/en_us/research/19/a/google-play-apps-drop-anubis-banking-malware-use-motion-based-evasion-tactics.html",
+    "description": "K. Sun. (2019, January 17). Google Play Apps Drop Anubis, Use Motion-based Evasion. Retrieved January 20, 2021."
+  },
+  {
+    "source_name": "TrendMicro Pawn Storm Dec 2020",
+    "url": "https://www.trendmicro.com/en_us/research/20/l/pawn-storm-lack-of-sophistication-as-a-strategy.html",
+    "description": "Hacquebord, F., Remorin, L. (2020, December 17). Pawn Storm’s Lack of Sophistication as a Strategy. Retrieved January 13, 2021."
+  },
+  {
+    "source_name": "Trend Micro Muddy Water March 2021",
+    "url": "https://www.trendmicro.com/en_us/research/21/c/earth-vetala---muddywater-continues-to-target-organizations-in-t.html",
+    "description": "Peretz, A. and Theck, E. (2021, March 5). Earth Vetala – MuddyWater Continues to Target Organizations in the Middle East. Retrieved March 18, 2021."
+  },
+  {
+    "source_name": "TrendMicro Confucius APT Aug 2021",
+    "url": "https://www.trendmicro.com/en_us/research/21/h/confucius-uses-pegasus-spyware-related-lures-to-target-pakistani.html",
+    "description": "Lunghi, D. (2021, August 17). Confucius Uses Pegasus Spyware-related Lures to Target Pakistani Military. Retrieved December 26, 2021."
+  },
+  {
+    "source_name": "trendmicro_tianyspy_0122",
+    "url": "https://www.trendmicro.com/en_us/research/22/a/tianyspy-malware-uses-smishing-disguised-as-message-from-telco.html",
+    "description": "Trend Micro. (2022, January 25). TianySpy Malware Uses Smishing Disguised as Message From Telco. Retrieved January 11, 2023."
+  },
+  {
+    "source_name": "TrendMicro_CherryBlos_July2023",
+    "url": "https://www.trendmicro.com/en_us/research/23/g/cherryblos-and-faketrade-android-malware-involved-in-scam-campai.html",
+    "description": "Trend Micro Research. (2023, July 28). Related CherryBlos and FakeTrade Android Malware Involved in Scam Campaigns. Retrieved March 28, 2025."
+  },
+  {
+    "source_name": "trendmicro_strongpity",
+    "url": "https://www.trendmicro.com/en_za/research/21/g/strongpity-apt-group-deploys-android-malware-for-the-first-time.html",
+    "description": "Dong, Z. et al. (2021, July 21). StrongPity APT Group Deploys Android Malware for the First Time. Retrieved March 19, 2023."
+  },
+  {
+    "source_name": "abuse_native_linux_tools",
+    "url": "https://www.trendmicro.com/en_za/research/22/i/how-malicious-actors-abuse-native-linux-tools-in-their-attacks.html",
+    "description": "Surana, N., et al. (2022, September 8). How Malicious Actors Abuse Native Linux Tools in Attacks. Retrieved September 26, 2023."
+  },
+  {
+    "source_name": "TrendMicro-Anserver2",
+    "url": "https://www.trendmicro.com/vinfo/us/threat-encyclopedia/malware/ANDROIDOS_ANSERVER.A",
+    "description": "Karl Dominguez. (2011, September 27). ANDROIDOS_ANSERVER.A. Retrieved November 30, 2018."
+  },
+  {
+    "source_name": "Tripwire-MazarBOT",
+    "url": "https://www.tripwire.com/state-of-security/security-data-protection/android-malware-sms/",
+    "description": "Graham Cluley. (2016, February 16). Android users warned of malware attack spreading via SMS. Retrieved December 23, 2016."
+  },
+  {
+    "source_name": "Uptycs Confucius APT Jan 2021",
+    "url": "https://www.uptycs.com/blog/confucius-apt-deploys-warzone-rat",
+    "description": "Uptycs Threat Research Team. (2021, January 12). Confucius APT deploys Warzone RAT. Retrieved December 17, 2021."
+  },
+  {
+    "source_name": "GRIZZLY STEPPE JAR",
+    "url": "https://www.us-cert.gov/sites/default/files/publications/JAR_16-20296A_GRIZZLY%20STEPPE-2016-1229.pdf",
+    "description": "Department of Homeland Security and Federal Bureau of Investigation. (2016, December 29). GRIZZLY STEPPE – Russian Malicious Cyber Activity. Retrieved January 11, 2017."
+  },
+  {
+    "source_name": "Verizon SIM Swapping",
+    "url": "https://www.verizon.com/about/account-security/sim-swapping",
+    "description": "Verizon. (n.d.). SIM Swapping. Retrieved January 27, 2025."
+  },
+  {
+    "source_name": "Volexity Patchwork June 2018",
+    "url": "https://www.volexity.com/blog/2018/06/07/patchwork-apt-group-targets-us-think-tanks/",
+    "description": "Meltzer, M, et al. (2018, June 07). Patchwork APT Group Targets US Think Tanks. Retrieved July 16, 2018."
+  },
+  {
+    "source_name": "Volexity Insomnia",
+    "url": "https://www.volexity.com/blog/2020/04/21/evil-eye-threat-actor-resurfaces-with-ios-exploit-and-updated-implant/",
+    "description": "A. Case, D. Lassalle, M. Meltzer, S. Koessel, et al.. (2020, April 21). Evil Eye Threat Actor Resurfaces with iOS Exploit and Updated Implant. Retrieved June 2, 2020."
+  },
+  {
+    "source_name": "Nearest Neighbor Volexity",
+    "url": "https://www.volexity.com/blog/2024/11/22/the-nearest-neighbor-attack-how-a-russian-apt-weaponized-nearby-wi-fi-networks-for-covert-access/",
+    "description": "Koessel, Sean. Adair, Steven. Lancaster, Tom. (2024, November 22). The Nearest Neighbor Attack: How A Russian APT Weaponized Nearby Wi-Fi Networks for Covert Access. Retrieved February 25, 2025."
+  },
+  {
+    "source_name": "sunny-stolen-credentials",
+    "url": "https://www.welivesecurity.com/2017/02/22/sunny-chance-stolen-credentials-malicious-weather-app-found-google-play/",
+    "description": "Lukáš Štefanko. (2017, February 22). Sunny with a chance of stolen credentials: Malicious weather app found on Google Play. Retrieved July 11, 2019."
+  },
+  {
+    "source_name": "eset-finance",
+    "url": "https://www.welivesecurity.com/2018/09/19/fake-finance-apps-google-play-target-around-world/",
+    "description": "Lukáš Štefanko. (2016, July 7). Fake finance apps on Google Play target users from around the world. Retrieved September 24, 2018."
+  },
+  {
+    "source_name": "android-trojan-steals-paypal-2fa",
+    "url": "https://www.welivesecurity.com/2018/12/11/android-trojan-steals-money-paypal-accounts-2fa/",
+    "description": "Lukáš Štefanko. (2018, December 11). Android Trojan steals money from PayPal accounts even with 2FA on. Retrieved July 11, 2019."
+  },
+  {
+    "source_name": "ESET Zebrocy May 2019",
+    "url": "https://www.welivesecurity.com/2019/05/22/journey-zebrocy-land/",
+    "description": "ESET Research. (2019, May 22). A journey to Zebrocy land. Retrieved June 20, 2019."
+  },
+  {
+    "source_name": "ESET 2FA Bypass",
+    "url": "https://www.welivesecurity.com/2019/06/17/malware-google-permissions-2fa-bypass/",
+    "description": "Lukáš Štefanko. (2019, June 17). Malware sidesteps Google permissions policy with new 2FA bypass technique. Retrieved September 15, 2019."
+  },
+  {
+    "source_name": "WeLiveSecurity AdDisplayAshas",
+    "url": "https://www.welivesecurity.com/2019/10/24/tracking-down-developer-android-adware/",
+    "description": "L. Stefanko. (2019, October 24). Tracking down the developer of Android adware affecting millions of users. Retrieved October 29, 2020."
+  },
+  {
+    "source_name": "ESET DEFENSOR ID",
+    "url": "https://www.welivesecurity.com/2020/05/22/insidious-android-malware-gives-up-all-malicious-features-but-one-gain-stealth/",
+    "description": "L. Stefanko. (2020, May 22). Insidious Android malware gives up all malicious features but one to gain stealth. Retrieved June 26, 2020."
+  },
+  {
+    "source_name": "welivesec_strongpity",
+    "url": "https://www.welivesecurity.com/2023/01/10/strongpity-espionage-campaign-targeting-android-users/",
+    "description": "Stefanko, L. (2023, January 10). StrongPity espionage campaign targeting Android users. Retrieved January 31, 2023."
+  },
+  {
+    "source_name": "welivesecurity_ahrat_0523",
+    "url": "https://www.welivesecurity.com/2023/05/23/android-app-breaking-bad-legitimate-screen-recording-file-exfiltration/",
+    "description": "Lukas Stefanko. (2023, May 23). Android app breaking bad: From legitimate screen recording to file exfiltration within a year. Retrieved December 18, 2023."
+  },
+  {
+    "source_name": "MoustachedBouncer ESET August 2023",
+    "url": "https://www.welivesecurity.com/en/eset-research/moustachedbouncer-espionage-against-foreign-diplomats-in-belarus/",
+    "description": "Faou, M. (2023, August 10). MoustachedBouncer: Espionage against foreign diplomats in Belarus. Retrieved September 25, 2023."
+  },
+  {
+    "source_name": "ESET_MuddyWater_Dec2025",
+    "url": "https://www.welivesecurity.com/en/eset-research/muddywater-snakes-riverbank/",
+    "description": "ESET Research. (2025, December 2). MuddyWater: Snakes by the riverbank. Retrieved February 17, 2026."
+  },
+  {
+    "source_name": "ESET_VajraSpy_Feb2024",
+    "url": "https://www.welivesecurity.com/en/eset-research/vajraspy-patchwork-espionage-apps/",
+    "description": "Stefanko, L. (2024, February 1). VajraSpy: A Patchwork of espionage apps. Retrieved October 27, 2025."
+  },
+  {
+    "source_name": "WhiteOps TERRACOTTA",
+    "url": "https://www.whiteops.com/blog/terracotta-android-malware-a-technical-study",
+    "description": "Satori Threat Intelligence and Research Team. (2020, August). TERRACOTTA Android Malware: A Technical Study. Retrieved December 18, 2020."
+  },
+  {
+    "source_name": "Wired-AndroidBypass",
+    "url": "https://www.wired.com/2015/09/hack-brief-new-emergency-number-hack-easily-bypasses-android-lock-screens/",
+    "description": "Andy Greenberg. (2015, September 15). Hack Brief: Emergency Number Hack Bypasses Android Lock Screens. Retrieved December 23, 2016."
+  },
+  {
+    "source_name": "XDA Bubbles",
+    "url": "https://www.xda-developers.com/android-q-system-alert-window-deprecate-bubbles/",
+    "description": "Rahman, M.. (2019, May 8). Bubbles in Android Q will fully replace the overlay API in a future Android version. Retrieved September 18, 2019."
+  },
+  {
+    "source_name": "GoogleIO2016",
+    "url": "https://www.youtube.com/watch?v=XZzLjllizYs",
+    "description": "Adrian Ludwig. (2016, May 19). What's new in Android security (M and N Version). Retrieved December 9, 2016."
+  },
+  {
+    "source_name": "Engel-SS7-2008",
+    "url": "https://www.youtube.com/watch?v=q0n5ySqbfdI",
+    "description": "Tobias Engel. (2008, December). Locating Mobile Phones using SS7. Retrieved December 19, 2016."
+  },
+  {
+    "source_name": "CYBERWARCON CHEMISTGAMES",
+    "url": "https://www.youtube.com/watch?v=xoNSbm1aX_w",
+    "description": "B. Leonard, N. Mehta. (2019, November 21). The Secret Life of Sandworms. Retrieved December 31, 2020."
+  },
+  {
+    "source_name": "Zdnet Kimsuky Dec 2018",
+    "url": "https://www.zdnet.com/article/cyber-espionage-group-uses-chrome-extension-to-infect-victims/",
+    "description": "Cimpanu, C.. (2018, December 5). Cyber-espionage group uses Chrome extension to infect victims. Retrieved August 26, 2019."
+  },
+  {
+    "source_name": "Zimperium FlyTrap",
+    "url": "https://www.zimperium.com/blog/flytrap-android-malware-compromises-thousands-of-facebook-accounts/",
+    "description": "A. Yaswant. (2021, August 9). FlyTrap Android Malware Compromises Thousands of Facebook Accounts. Retrieved September 28, 2023."
+  },
+  {
+    "source_name": "Zscaler-SpyNote",
+    "url": "https://www.zscaler.com/blogs/research/spynote-rat-posing-netflix-app",
+    "description": "Shivang Desai. (2017, January 23). SpyNote RAT posing as Netflix app. Retrieved January 26, 2017."
+  },
+  {
+    "source_name": "Zscaler-SuperMarioRun",
+    "url": "https://www.zscaler.com/blogs/security-research/super-mario-run-malware-2-droidjack-rat",
+    "description": "Viral Gandhi. (2017, January 12). Super Mario Run Malware #2 – DroidJack RAT. Retrieved January 20, 2017."
+  },
+  {
+    "source_name": "Zscaler TikTok Spyware",
+    "url": "https://www.zscaler.com/blogs/security-research/tiktok-spyware",
+    "description": "S. Desai. (2020, September 8). TikTok Spyware. Retrieved January 5, 2021."
+  },
+  {
+    "source_name": "Nightwatch screencap April 2016",
+    "url": "https://wwws.nightwatchcybersecurity.com/2016/04/13/research-securing-android-applications-from-screen-capture/",
+    "description": "Nightwatch Cybersecurity. (2016, April 13). Research: Securing Android Applications from Screen Capture (FLAG_SECURE). Retrieved November 5, 2019."
+  },
+  {
+    "source_name": "Zeltser-Keyboard",
+    "url": "https://zeltser.com/third-party-keyboards-security/",
+    "description": "Lenny Zeltser. (2016, July 30). Security of Third-Party Keyboard Apps on Mobile Devices. Retrieved December 21, 2016."
+  },
+  {
+    "source_name": "ZimperiumGupta_RatMilad_Oct2022",
+    "url": "https://zimperium.com/blog/we-smell-a-ratmilad-mobile-spyware",
+    "description": "Gupta, N. (2022, October 5). We Smell A RatMilad Android Spyware. Retrieved August 27, 2025."
+  },
+  {
+    "source_name": "ZimperiumOrtegaPratapagiri_GodFather_Jun2025",
+    "url": "https://zimperium.com/blog/your-mobile-app-their-playground-the-dark-side-of-the-virtualization",
+    "description": "Ortega, F. Pratapagiri, V. (2025, June 18). Your Mobile App, Their Playground: The Dark Side of Virtualization. Retrieved July 16, 2025."
+  }
+]
