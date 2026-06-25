@@ -1,0 +1,23 @@
+document_id: CWE
+document_title: Common Weakness Enumeration
+publisher: MITRE
+url: https://cwe.mitre.org/
+version: '4.14'
+publication_date: null
+license: CWE Terms of Use
+license_url: https://cwe.mitre.org/about/termsofuse.html
+retrieval_url: https://cwe.mitre.org/data/downloads.html
+retrieval_timestamp_utc: '2026-06-25T17:07:50.589106+00:00'
+retrieval_sha256: 828d4c1a2ad2c28e5c2e107f7385793f280722bfb335bae4b44beb866cd09de1
+retrieval_size_bytes: 14668203
+source_format: cwe-xml
+source_provenance: Official MITRE CWE XML (cwec_v4.14.xml) redistributed by the cwe2 PyPI package.
+counts:
+  weaknesses_active: 938
+  categories: 289
+  views: 54
+  top25_members: 25
+  references: 926
+  weaknesses_with_capec: 336
+  weaknesses_with_cve_examples: 548
+extraction_notes: 'CWE from official MITRE CWE XML, version 4.14. Deprecated/Obsolete excluded. VERSION NOTE: bundled XML is v4.14; latest published is 4.20 — re-pin to the official cwec_v4.20 zip from cwe.mitre.org/data/downloads.html when available.'

@@ -1,0 +1,23 @@
+{
+  "document_id": "CAPEC",
+  "document_title": "Common Attack Pattern Enumeration and Classification",
+  "publisher": "MITRE",
+  "url": "https://capec.mitre.org/",
+  "version": "3.9",
+  "publication_date": null,
+  "license": "CAPEC Terms of Use",
+  "license_url": "https://capec.mitre.org/about/termsofuse.html",
+  "canonical_repository": "https://github.com/mitre/cti",
+  "retrieval_url": "https://github.com/mitre/cti/blob/master/capec/2.1/stix-capec.json",
+  "retrieval_timestamp_utc": "2026-06-25T17:07:50.589106+00:00",
+  "retrieval_sha256": "ee6244f48259c1963d0507535e1843d67ba08fe58b4dfe351c1b74f9e376fa69",
+  "retrieval_size_bytes": 4480297,
+  "source_format": "stix-2.1-json",
+  "counts": {
+    "attack_patterns_active": 558,
+    "attack_patterns_total_in_stix": 615,
+    "with_cwe_mapping": 449,
+    "with_attack_mapping": 177
+  },
+  "extraction_notes": "CAPEC from the official MITRE CTI STIX 2.1 bundle (capec/2.1/stix-capec.json). Deprecated/Obsolete patterns excluded. CWE and ATT&CK mappings taken from external_references (source_name 'cwe' and 'ATTACK'). CAPEC Views/Categories are not present in the STIX bundle (they ship in the CAPEC XML distribution)."
+}

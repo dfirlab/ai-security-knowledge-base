@@ -1,0 +1,155 @@
+{
+  "top25": [
+    {
+      "cwe_id": "CWE-787",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-79",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-89",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-416",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-78",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-20",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-125",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-22",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-352",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-434",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-862",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-476",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-287",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-190",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-502",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-77",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-119",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-798",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-918",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-306",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-362",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-269",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-94",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-863",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    },
+    {
+      "cwe_id": "CWE-276",
+      "top25_year": 2023,
+      "view_id": "CWE-1425",
+      "rank": null
+    }
+  ],
+  "note": "Members of the 2023 CWE Top 25 (view CWE-1425) as embedded in CWE 4.14. Ordinal rank/score is published separately on cwe.mitre.org/top25 and is not in the core XML; rank left null (requires_human_review for ranked ordering). Newer Top 25 (e.g., 2024) requires a newer CWE release."
+}

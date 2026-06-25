@@ -1,0 +1,2455 @@
+[
+  {
+    "id": "CWE-1000",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1000.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1000"
+    },
+    "cwe": {
+      "view_id": "CWE-1000",
+      "name": "Research Concepts",
+      "type": "Graph",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view is intended to facilitate research into weaknesses, including their inter-dependencies, and can be leveraged to systematically identify theoretical gaps within CWE. It is mainly organized according to abstractions of behaviors instead of how they can be detected, where they appear in code, or when they are introduced in the development life cycle. By design, this view is expected to include every weakness within CWE.",
+      "members": [
+        "CWE-284",
+        "CWE-435",
+        "CWE-664",
+        "CWE-682",
+        "CWE-691",
+        "CWE-693",
+        "CWE-697",
+        "CWE-703",
+        "CWE-707",
+        "CWE-710"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1003",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1003.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1003"
+    },
+    "cwe": {
+      "view_id": "CWE-1003",
+      "name": "Weaknesses for Simplified Mapping of Published Vulnerabilities",
+      "type": "Graph",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) may be used to categorize potential weaknesses within sources that handle public, third-party vulnerability information, such as the National Vulnerability Database (NVD). By design, this view is incomplete. It is limited to a small number of the most commonly-seen weaknesses, so that it is easier for humans to use. This view uses a shallow hierarchy of two levels in order to simplify the complex navigation of the entire CWE corpus.",
+      "members": [
+        "CWE-20",
+        "CWE-74",
+        "CWE-116",
+        "CWE-119",
+        "CWE-200",
+        "CWE-269",
+        "CWE-287",
+        "CWE-311",
+        "CWE-326",
+        "CWE-327",
+        "CWE-330",
+        "CWE-345",
+        "CWE-362",
+        "CWE-400",
+        "CWE-404",
+        "CWE-407",
+        "CWE-436",
+        "CWE-610",
+        "CWE-662",
+        "CWE-665",
+        "CWE-668",
+        "CWE-669",
+        "CWE-670",
+        "CWE-672",
+        "CWE-674",
+        "CWE-682",
+        "CWE-697",
+        "CWE-704",
+        "CWE-706",
+        "CWE-732",
+        "CWE-754",
+        "CWE-755",
+        "CWE-834",
+        "CWE-862",
+        "CWE-863",
+        "CWE-913",
+        "CWE-922"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1008",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1008.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1008"
+    },
+    "cwe": {
+      "view_id": "CWE-1008",
+      "name": "Architectural Concepts",
+      "type": "Graph",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view organizes weaknesses according to common architectural security tactics. It is intended to assist architects in identifying potential mistakes that can be made when designing software.",
+      "members": [
+        "CWE-1009",
+        "CWE-1010",
+        "CWE-1011",
+        "CWE-1012",
+        "CWE-1013",
+        "CWE-1014",
+        "CWE-1015",
+        "CWE-1016",
+        "CWE-1017",
+        "CWE-1018",
+        "CWE-1019",
+        "CWE-1020"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1026",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1026.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1026"
+    },
+    "cwe": {
+      "view_id": "CWE-1026",
+      "name": "Weaknesses in OWASP Top Ten (2017)",
+      "type": "Graph",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE nodes in this view (graph) are associated with the OWASP Top Ten, as released in 2017.",
+      "members": [
+        "CWE-1027",
+        "CWE-1028",
+        "CWE-1029",
+        "CWE-1030",
+        "CWE-1031",
+        "CWE-1032",
+        "CWE-1033",
+        "CWE-1034",
+        "CWE-1035",
+        "CWE-1036"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1040",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1040.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1040"
+    },
+    "cwe": {
+      "view_id": "CWE-1040",
+      "name": "Quality Weaknesses with Indirect Security Impacts",
+      "type": "Implicit",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE identifiers in this view (slice) are quality issues that only indirectly make it easier to introduce a vulnerability and/or make the vulnerability more difficult to detect or mitigate.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1081",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1081.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1081"
+    },
+    "cwe": {
+      "view_id": "CWE-1081",
+      "name": "Entries with Maintenance Notes",
+      "type": "Implicit",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view have maintenance notes. Maintenance notes are an indicator that an entry might change significantly in future versions. This view was created due to feedback from the CWE Board and participants in the CWE Compatibility Summit in March 2021.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1128",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1128.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1128"
+    },
+    "cwe": {
+      "view_id": "CWE-1128",
+      "name": "CISQ Quality Measures (2016)",
+      "type": "Graph",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view outlines the most important software quality issues as identified by the Consortium for Information & Software Quality (CISQ) Automated Quality Characteristic Measures, released in 2016. These measures are derived from Object Management Group (OMG) standards.",
+      "members": [
+        "CWE-1129",
+        "CWE-1130",
+        "CWE-1131",
+        "CWE-1132"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1133",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1133.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1133"
+    },
+    "cwe": {
+      "view_id": "CWE-1133",
+      "name": "Weaknesses Addressed by the SEI CERT Oracle Coding Standard for Java",
+      "type": "Graph",
+      "status": "Stable",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are fully or partially eliminated by following the guidance presented in the online wiki that reflects that current rules and recommendations of the SEI CERT Oracle Coding Standard for Java.",
+      "members": [
+        "CWE-1134",
+        "CWE-1135",
+        "CWE-1136",
+        "CWE-1137",
+        "CWE-1138",
+        "CWE-1139",
+        "CWE-1140",
+        "CWE-1141",
+        "CWE-1142",
+        "CWE-1143",
+        "CWE-1144",
+        "CWE-1145",
+        "CWE-1146",
+        "CWE-1147",
+        "CWE-1148",
+        "CWE-1149",
+        "CWE-1150",
+        "CWE-1151",
+        "CWE-1152",
+        "CWE-1153",
+        "CWE-1175"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1154",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1154.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1154"
+    },
+    "cwe": {
+      "view_id": "CWE-1154",
+      "name": "Weaknesses Addressed by the SEI CERT C Coding Standard",
+      "type": "Graph",
+      "status": "Stable",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are fully or partially eliminated by following the guidance presented in the online wiki that reflects that current rules and recommendations of the SEI CERT C Coding Standard.",
+      "members": [
+        "CWE-1155",
+        "CWE-1156",
+        "CWE-1157",
+        "CWE-1158",
+        "CWE-1159",
+        "CWE-1160",
+        "CWE-1161",
+        "CWE-1162",
+        "CWE-1163",
+        "CWE-1165",
+        "CWE-1166",
+        "CWE-1167",
+        "CWE-1168",
+        "CWE-1169",
+        "CWE-1170",
+        "CWE-1171",
+        "CWE-1172"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1178",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1178.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1178"
+    },
+    "cwe": {
+      "view_id": "CWE-1178",
+      "name": "Weaknesses Addressed by the SEI CERT Perl Coding Standard",
+      "type": "Graph",
+      "status": "Stable",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are fully or partially eliminated by following the guidance presented in the online wiki that reflects that current rules and recommendations of the SEI CERT Perl Coding Standard.",
+      "members": [
+        "CWE-1179",
+        "CWE-1180",
+        "CWE-1181",
+        "CWE-1182",
+        "CWE-1183",
+        "CWE-1184",
+        "CWE-1185",
+        "CWE-1186"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1194",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1194.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1194"
+    },
+    "cwe": {
+      "view_id": "CWE-1194",
+      "name": "Hardware Design",
+      "type": "Graph",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view organizes weaknesses around concepts that are frequently used or encountered in hardware design. Accordingly, this view can align closely with the perspectives of designers, manufacturers, educators, and assessment vendors. It provides a variety of categories that are intended to simplify navigation, browsing, and mapping.",
+      "members": [
+        "CWE-1195",
+        "CWE-1196",
+        "CWE-1197",
+        "CWE-1198",
+        "CWE-1199",
+        "CWE-1201",
+        "CWE-1202",
+        "CWE-1203",
+        "CWE-1205",
+        "CWE-1206",
+        "CWE-1207",
+        "CWE-1208",
+        "CWE-1388"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1200",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1200.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1200"
+    },
+    "cwe": {
+      "view_id": "CWE-1200",
+      "name": "Weaknesses in the 2019 CWE Top 25 Most Dangerous Software Errors",
+      "type": "Graph",
+      "status": "Stable",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view are listed in the 2019 CWE Top 25 Most Dangerous Software Errors.",
+      "members": [
+        "CWE-119",
+        "CWE-79",
+        "CWE-20",
+        "CWE-200",
+        "CWE-125",
+        "CWE-89",
+        "CWE-416",
+        "CWE-190",
+        "CWE-352",
+        "CWE-22",
+        "CWE-78",
+        "CWE-787",
+        "CWE-287",
+        "CWE-476",
+        "CWE-732",
+        "CWE-434",
+        "CWE-611",
+        "CWE-94",
+        "CWE-798",
+        "CWE-400",
+        "CWE-772",
+        "CWE-426",
+        "CWE-502",
+        "CWE-269",
+        "CWE-295"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1305",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1305.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1305"
+    },
+    "cwe": {
+      "view_id": "CWE-1305",
+      "name": "CISQ Quality Measures (2020)",
+      "type": "Graph",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view outlines the most important software quality issues as identified by the Consortium for Information & Software Quality (CISQ) Automated Quality Characteristic Measures, released in 2020. These measures are derived from Object Management Group (OMG) standards.",
+      "members": [
+        "CWE-1306",
+        "CWE-1307",
+        "CWE-1308",
+        "CWE-1309"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1337",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1337.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1337"
+    },
+    "cwe": {
+      "view_id": "CWE-1337",
+      "name": "Weaknesses in the 2021 CWE Top 25 Most Dangerous Software Weaknesses",
+      "type": "Graph",
+      "status": "Stable",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view are listed in the 2021 CWE Top 25 Most Dangerous Software Weaknesses.",
+      "members": [
+        "CWE-787",
+        "CWE-79",
+        "CWE-125",
+        "CWE-20",
+        "CWE-78",
+        "CWE-89",
+        "CWE-416",
+        "CWE-22",
+        "CWE-352",
+        "CWE-434",
+        "CWE-306",
+        "CWE-190",
+        "CWE-502",
+        "CWE-287",
+        "CWE-476",
+        "CWE-798",
+        "CWE-119",
+        "CWE-862",
+        "CWE-276",
+        "CWE-200",
+        "CWE-522",
+        "CWE-732",
+        "CWE-611",
+        "CWE-918",
+        "CWE-77"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1340",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1340.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1340"
+    },
+    "cwe": {
+      "view_id": "CWE-1340",
+      "name": "CISQ Data Protection Measures",
+      "type": "Graph",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view outlines the SMM representation of the Automated Source Code Data Protection Measurement specifications, as identified by the Consortium for Information & Software Quality (CISQ) Working Group.",
+      "members": [
+        "CWE-119",
+        "CWE-672",
+        "CWE-665",
+        "CWE-404",
+        "CWE-611",
+        "CWE-99",
+        "CWE-652",
+        "CWE-643",
+        "CWE-90",
+        "CWE-89",
+        "CWE-77",
+        "CWE-79",
+        "CWE-91",
+        "CWE-1051",
+        "CWE-424",
+        "CWE-798",
+        "CWE-681",
+        "CWE-662",
+        "CWE-704",
+        "CWE-562",
+        "CWE-170",
+        "CWE-129",
+        "CWE-134",
+        "CWE-606",
+        "CWE-22",
+        "CWE-434",
+        "CWE-703",
+        "CWE-908",
+        "CWE-682",
+        "CWE-732",
+        "CWE-502",
+        "CWE-213",
+        "CWE-915",
+        "CWE-311",
+        "CWE-359",
+        "CWE-284"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1343",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1343.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1343"
+    },
+    "cwe": {
+      "view_id": "CWE-1343",
+      "name": "Weaknesses in the 2021 CWE Most Important Hardware Weaknesses List",
+      "type": "Explicit",
+      "status": "Stable",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view are listed in the 2021 CWE Most Important Hardware Weaknesses List, as determined by the Hardware CWE Special Interest Group (HW CWE SIG).",
+      "members": [
+        "CWE-1189",
+        "CWE-1191",
+        "CWE-1231",
+        "CWE-1233",
+        "CWE-1240",
+        "CWE-1244",
+        "CWE-1256",
+        "CWE-1260",
+        "CWE-1272",
+        "CWE-1274",
+        "CWE-1277",
+        "CWE-1300"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1344",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1344.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1344"
+    },
+    "cwe": {
+      "view_id": "CWE-1344",
+      "name": "Weaknesses in OWASP Top Ten (2021)",
+      "type": "Graph",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are associated with the OWASP Top Ten, as released in 2021.",
+      "members": [
+        "CWE-1345",
+        "CWE-1346",
+        "CWE-1347",
+        "CWE-1348",
+        "CWE-1349",
+        "CWE-1352",
+        "CWE-1353",
+        "CWE-1354",
+        "CWE-1355",
+        "CWE-1356"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1350",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1350.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1350"
+    },
+    "cwe": {
+      "view_id": "CWE-1350",
+      "name": "Weaknesses in the 2020 CWE Top 25 Most Dangerous Software Weaknesses",
+      "type": "Graph",
+      "status": "Stable",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view are listed in the 2020 CWE Top 25 Most Dangerous Software Weaknesses.",
+      "members": [
+        "CWE-79",
+        "CWE-787",
+        "CWE-20",
+        "CWE-125",
+        "CWE-119",
+        "CWE-89",
+        "CWE-200",
+        "CWE-416",
+        "CWE-352",
+        "CWE-78",
+        "CWE-190",
+        "CWE-22",
+        "CWE-476",
+        "CWE-287",
+        "CWE-434",
+        "CWE-732",
+        "CWE-94",
+        "CWE-522",
+        "CWE-611",
+        "CWE-798",
+        "CWE-502",
+        "CWE-269",
+        "CWE-400",
+        "CWE-306",
+        "CWE-862"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1358",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1358.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1358"
+    },
+    "cwe": {
+      "view_id": "CWE-1358",
+      "name": "Weaknesses in SEI ETF Categories of Security Vulnerabilities in ICS",
+      "type": "Graph",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are associated with the Categories of Security Vulnerabilities in ICS, as published by the Securing Energy Infrastructure Executive Task Force (SEI ETF) in March 2022. Weaknesses and categories in this view are focused on issues that affect ICS (Industrial Control Systems) but have not been traditionally covered by CWE in the past due to its earlier emphasis on enterprise IT software. Note: weaknesses in this view are based on \"Nearest IT Neighbor\" recommendations and other suggestions by the CWE team. These relationships are likely to change in future CWE versions.",
+      "members": [
+        "CWE-1359",
+        "CWE-1360",
+        "CWE-1361",
+        "CWE-1362",
+        "CWE-1363"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1387",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1387.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1387"
+    },
+    "cwe": {
+      "view_id": "CWE-1387",
+      "name": "Weaknesses in the 2022 CWE Top 25 Most Dangerous Software Weaknesses",
+      "type": "Graph",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view are listed in the 2022 CWE Top 25 Most Dangerous Software Weaknesses.",
+      "members": [
+        "CWE-787",
+        "CWE-79",
+        "CWE-89",
+        "CWE-20",
+        "CWE-125",
+        "CWE-78",
+        "CWE-416",
+        "CWE-22",
+        "CWE-352",
+        "CWE-434",
+        "CWE-476",
+        "CWE-502",
+        "CWE-190",
+        "CWE-287",
+        "CWE-798",
+        "CWE-862",
+        "CWE-77",
+        "CWE-306",
+        "CWE-119",
+        "CWE-276",
+        "CWE-918",
+        "CWE-362",
+        "CWE-400",
+        "CWE-611",
+        "CWE-94"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1400",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1400.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1400"
+    },
+    "cwe": {
+      "view_id": "CWE-1400",
+      "name": "Comprehensive Categorization for Software Assurance Trends",
+      "type": "Graph",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view organizes weaknesses around categories that are of interest to large-scale software assurance research to support the elimination of weaknesses using tactics such as secure language development. It is also intended to help tracking weakness trends in publicly disclosed vulnerability data. This view is comprehensive in that every weakness must be contained in it, unlike most other views that only use a subset of weaknesses. This view is structured with categories at the top level, with a second level of only weaknesses. Relationships among the weaknesses presented under the research view (CWE-1000) are not shown. Each weakness is added to only one category. All categories are mutually exclusive; that is, no weakness can be a member of more than one category. While weaknesses defy strict categorization along only one characteristic, the forced bucketing into a single category can simplify certain kinds of analysis. Note that the size of each category can vary widely because (1) CWE is not as well fleshed-out in some areas compared to others; (2) abstraction of the CWEs in the grouping might go down to Variant level for some buckets, versus others.",
+      "members": [
+        "CWE-1396",
+        "CWE-1397",
+        "CWE-1398",
+        "CWE-1401",
+        "CWE-1402",
+        "CWE-1403",
+        "CWE-1404",
+        "CWE-1405",
+        "CWE-1406",
+        "CWE-1407",
+        "CWE-1408",
+        "CWE-1409",
+        "CWE-1410",
+        "CWE-1411",
+        "CWE-1399",
+        "CWE-1412",
+        "CWE-1413",
+        "CWE-1414",
+        "CWE-1415",
+        "CWE-1416",
+        "CWE-1417",
+        "CWE-1418"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1424",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1424.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1424"
+    },
+    "cwe": {
+      "view_id": "CWE-1424",
+      "name": "Weaknesses Addressed by ISA/IEC 62443 Requirements",
+      "type": "Implicit",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view (slice) covers weaknesses that are addressed by following requirements in the ISA/IEC 62443 series of standards for industrial automation and control systems (IACS). Members of the CWE ICS/OT SIG analyzed a set of CWEs and mapped them to specific requirements covered by ISA/IEC 62443. These mappings are recorded in Taxonomy_Mapping elements.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-1425",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/1425.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-1425"
+    },
+    "cwe": {
+      "view_id": "CWE-1425",
+      "name": "Weaknesses in the 2023 CWE Top 25 Most Dangerous Software Weaknesses",
+      "type": "Graph",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view are listed in the 2023 CWE Top 25 Most Dangerous Software Weaknesses.",
+      "members": [
+        "CWE-787",
+        "CWE-79",
+        "CWE-89",
+        "CWE-416",
+        "CWE-78",
+        "CWE-20",
+        "CWE-125",
+        "CWE-22",
+        "CWE-352",
+        "CWE-434",
+        "CWE-862",
+        "CWE-476",
+        "CWE-287",
+        "CWE-190",
+        "CWE-502",
+        "CWE-77",
+        "CWE-119",
+        "CWE-798",
+        "CWE-918",
+        "CWE-306",
+        "CWE-362",
+        "CWE-269",
+        "CWE-94",
+        "CWE-863",
+        "CWE-276"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-2000",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/2000.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-2000"
+    },
+    "cwe": {
+      "view_id": "CWE-2000",
+      "name": "Comprehensive CWE Dictionary",
+      "type": "Implicit",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view (slice) covers all the elements in CWE.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-604",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/604.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-604"
+    },
+    "cwe": {
+      "view_id": "CWE-604",
+      "name": "Deprecated Entries",
+      "type": "Implicit",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE nodes in this view (slice) have been deprecated. There should be a reference pointing to the replacement in each deprecated weakness.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-629",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/629.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-629"
+    },
+    "cwe": {
+      "view_id": "CWE-629",
+      "name": "Weaknesses in OWASP Top Ten (2007)",
+      "type": "Graph",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE nodes in this view (graph) are associated with the OWASP Top Ten, as released in 2007. This view is considered obsolete as a newer version of the OWASP Top Ten is available.",
+      "members": [
+        "CWE-712",
+        "CWE-713",
+        "CWE-714",
+        "CWE-715",
+        "CWE-716",
+        "CWE-717",
+        "CWE-718",
+        "CWE-719",
+        "CWE-720",
+        "CWE-721"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-630",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/630.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-630"
+    },
+    "cwe": {
+      "view_id": "CWE-630",
+      "name": "DEPRECATED: Weaknesses Examined by SAMATE",
+      "type": "Explicit",
+      "status": "Deprecated",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view has been deprecated. It was only used for an early year of the NIST SAMATE project, and it did not represent any official or commonly-utilized list.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-631",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/631.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-631"
+    },
+    "cwe": {
+      "view_id": "CWE-631",
+      "name": "DEPRECATED: Resource-specific Weaknesses",
+      "type": "Graph",
+      "status": "Deprecated",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view has been deprecated because it is not actively maintained and does not provide utility to stakeholders. It was originally created before CWE 1.0 as a simple example of how views could be structured within CWE.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-635",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/635.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-635"
+    },
+    "cwe": {
+      "view_id": "CWE-635",
+      "name": "Weaknesses Originally Used by NVD from 2008 to 2016",
+      "type": "Explicit",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE nodes in this view (slice) were used by NIST to categorize vulnerabilities within NVD, from 2008 to 2016. This original version has been used by many other projects.",
+      "members": [
+        "CWE-16",
+        "CWE-189",
+        "CWE-255",
+        "CWE-264",
+        "CWE-310",
+        "CWE-399",
+        "CWE-119",
+        "CWE-134",
+        "CWE-20",
+        "CWE-200",
+        "CWE-22",
+        "CWE-287",
+        "CWE-362",
+        "CWE-59",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-94",
+        "CWE-352"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-658",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/658.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-658"
+    },
+    "cwe": {
+      "view_id": "CWE-658",
+      "name": "Weaknesses in Software Written in C",
+      "type": "Implicit",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view (slice) covers issues that are found in C programs that are not common to all languages.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-659",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/659.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-659"
+    },
+    "cwe": {
+      "view_id": "CWE-659",
+      "name": "Weaknesses in Software Written in C++",
+      "type": "Implicit",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view (slice) covers issues that are found in C++ programs that are not common to all languages.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-660",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/660.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-660"
+    },
+    "cwe": {
+      "view_id": "CWE-660",
+      "name": "Weaknesses in Software Written in Java",
+      "type": "Implicit",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view (slice) covers issues that are found in Java programs that are not common to all languages.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-661",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/661.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-661"
+    },
+    "cwe": {
+      "view_id": "CWE-661",
+      "name": "Weaknesses in Software Written in PHP",
+      "type": "Implicit",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view (slice) covers issues that are found in PHP programs that are not common to all languages.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-677",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/677.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-677"
+    },
+    "cwe": {
+      "view_id": "CWE-677",
+      "name": "Weakness Base Elements",
+      "type": "Implicit",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view (slice) displays only weakness base elements.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-678",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/678.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-678"
+    },
+    "cwe": {
+      "view_id": "CWE-678",
+      "name": "Composites",
+      "type": "Implicit",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view displays only composite weaknesses.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-679",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/679.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-679"
+    },
+    "cwe": {
+      "view_id": "CWE-679",
+      "name": "DEPRECATED: Chain Elements",
+      "type": "Implicit",
+      "status": "Deprecated",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view has been deprecated. It has limited utility for stakeholders, since all weaknesses can be links in a chain.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-699",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/699.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-699"
+    },
+    "cwe": {
+      "view_id": "CWE-699",
+      "name": "Software Development",
+      "type": "Graph",
+      "status": "Draft",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view organizes weaknesses around concepts that are frequently used or encountered in software development. This includes all aspects of the software development lifecycle including both architecture and implementation. Accordingly, this view can align closely with the perspectives of architects, developers, educators, and assessment vendors. It provides a variety of categories that are intended to simplify navigation, browsing, and mapping.",
+      "members": [
+        "CWE-1228",
+        "CWE-1210",
+        "CWE-1211",
+        "CWE-1212",
+        "CWE-1006",
+        "CWE-438",
+        "CWE-840",
+        "CWE-417",
+        "CWE-1226",
+        "CWE-557",
+        "CWE-255",
+        "CWE-310",
+        "CWE-320",
+        "CWE-1214",
+        "CWE-19",
+        "CWE-137",
+        "CWE-1225",
+        "CWE-1219",
+        "CWE-1227",
+        "CWE-389",
+        "CWE-569",
+        "CWE-429",
+        "CWE-199",
+        "CWE-452",
+        "CWE-1215",
+        "CWE-1216",
+        "CWE-1218",
+        "CWE-189",
+        "CWE-275",
+        "CWE-465",
+        "CWE-265",
+        "CWE-1213",
+        "CWE-411",
+        "CWE-399",
+        "CWE-387",
+        "CWE-371",
+        "CWE-133",
+        "CWE-136",
+        "CWE-355",
+        "CWE-1217"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-700",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/700.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-700"
+    },
+    "cwe": {
+      "view_id": "CWE-700",
+      "name": "Seven Pernicious Kingdoms",
+      "type": "Graph",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view (graph) organizes weaknesses using a hierarchical structure that is similar to that used by Seven Pernicious Kingdoms.",
+      "members": [
+        "CWE-254",
+        "CWE-361",
+        "CWE-388",
+        "CWE-1005",
+        "CWE-227",
+        "CWE-398",
+        "CWE-485",
+        "CWE-2"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-701",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/701.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-701"
+    },
+    "cwe": {
+      "view_id": "CWE-701",
+      "name": "Weaknesses Introduced During Design",
+      "type": "Implicit",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view (slice) lists weaknesses that can be introduced during design.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-702",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/702.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-702"
+    },
+    "cwe": {
+      "view_id": "CWE-702",
+      "name": "Weaknesses Introduced During Implementation",
+      "type": "Implicit",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view (slice) lists weaknesses that can be introduced during implementation.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-709",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/709.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-709"
+    },
+    "cwe": {
+      "view_id": "CWE-709",
+      "name": "Named Chains",
+      "type": "Implicit",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view displays Named Chains and their components.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-711",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/711.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-711"
+    },
+    "cwe": {
+      "view_id": "CWE-711",
+      "name": "Weaknesses in OWASP Top Ten (2004)",
+      "type": "Graph",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are associated with the OWASP Top Ten, as released in 2004, and as required for compliance with PCI DSS version 1.1. This view is considered obsolete as a newer version of the OWASP Top Ten is available.",
+      "members": [
+        "CWE-722",
+        "CWE-723",
+        "CWE-724",
+        "CWE-725",
+        "CWE-726",
+        "CWE-727",
+        "CWE-728",
+        "CWE-729",
+        "CWE-730",
+        "CWE-731"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-734",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/734.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-734"
+    },
+    "cwe": {
+      "view_id": "CWE-734",
+      "name": "Weaknesses Addressed by the CERT C Secure Coding Standard (2008)",
+      "type": "Graph",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are fully or partially eliminated by following the guidance presented in the book \"The CERT C Secure Coding Standard\" published in 2008. This view is considered obsolete, as a newer version of the coding standard is available. This view statically represents the coding rules as they were in 2008.",
+      "members": [
+        "CWE-735",
+        "CWE-736",
+        "CWE-737",
+        "CWE-738",
+        "CWE-739",
+        "CWE-740",
+        "CWE-741",
+        "CWE-742",
+        "CWE-743",
+        "CWE-744",
+        "CWE-745",
+        "CWE-746",
+        "CWE-747",
+        "CWE-748"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-750",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/750.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-750"
+    },
+    "cwe": {
+      "view_id": "CWE-750",
+      "name": "Weaknesses in the 2009 CWE/SANS Top 25 Most Dangerous Programming Errors",
+      "type": "Graph",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are listed in the 2009 CWE/SANS Top 25 Programming Errors. This view is considered obsolete as a newer version of the Top 25 is available.",
+      "members": [
+        "CWE-751",
+        "CWE-752",
+        "CWE-753"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-800",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/800.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-800"
+    },
+    "cwe": {
+      "view_id": "CWE-800",
+      "name": "Weaknesses in the 2010 CWE/SANS Top 25 Most Dangerous Programming Errors",
+      "type": "Graph",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are listed in the 2010 CWE/SANS Top 25 Programming Errors. This view is considered obsolete as a newer version of the Top 25 is available.",
+      "members": [
+        "CWE-808",
+        "CWE-803",
+        "CWE-802",
+        "CWE-801"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-809",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/809.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-809"
+    },
+    "cwe": {
+      "view_id": "CWE-809",
+      "name": "Weaknesses in OWASP Top Ten (2010)",
+      "type": "Graph",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE nodes in this view (graph) are associated with the OWASP Top Ten, as released in 2010. This view is considered obsolete as a newer version of the OWASP Top Ten is available.",
+      "members": [
+        "CWE-810",
+        "CWE-811",
+        "CWE-812",
+        "CWE-813",
+        "CWE-814",
+        "CWE-815",
+        "CWE-816",
+        "CWE-817",
+        "CWE-818",
+        "CWE-819"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-844",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/844.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-844"
+    },
+    "cwe": {
+      "view_id": "CWE-844",
+      "name": "Weaknesses Addressed by The CERT Oracle Secure Coding Standard for Java (2011)",
+      "type": "Graph",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are fully or partially eliminated by following the guidance presented in the book \"The CERT Oracle Secure Coding Standard for Java\" published in 2011. This view is considered obsolete as a newer version of the coding standard is available.",
+      "members": [
+        "CWE-845",
+        "CWE-846",
+        "CWE-847",
+        "CWE-848",
+        "CWE-849",
+        "CWE-850",
+        "CWE-851",
+        "CWE-852",
+        "CWE-853",
+        "CWE-854",
+        "CWE-855",
+        "CWE-856",
+        "CWE-857",
+        "CWE-858",
+        "CWE-859",
+        "CWE-860",
+        "CWE-861"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-868",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/868.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-868"
+    },
+    "cwe": {
+      "view_id": "CWE-868",
+      "name": "Weaknesses Addressed by the SEI CERT C++ Coding Standard (2016 Version)",
+      "type": "Graph",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are fully or partially eliminated by following the SEI CERT C++ Coding Standard, as published in 2016. This view is no longer being actively maintained, since it statically represents the coding rules as they were in 2016.",
+      "members": [
+        "CWE-869",
+        "CWE-870",
+        "CWE-871",
+        "CWE-872",
+        "CWE-873",
+        "CWE-874",
+        "CWE-875",
+        "CWE-876",
+        "CWE-877",
+        "CWE-878",
+        "CWE-879",
+        "CWE-880",
+        "CWE-881",
+        "CWE-882",
+        "CWE-883"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-884",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/884.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-884"
+    },
+    "cwe": {
+      "view_id": "CWE-884",
+      "name": "CWE Cross-section",
+      "type": "Explicit",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view contains a selection of weaknesses that represent the variety of weaknesses that are captured in CWE, at a level of abstraction that is likely to be useful to most audiences. It can be used by researchers to determine how broad their theories, models, or tools are. It will also be used by the CWE content team in 2012 to focus quality improvement efforts for individual CWE entries.",
+      "members": [
+        "CWE-14",
+        "CWE-22",
+        "CWE-23",
+        "CWE-36",
+        "CWE-41",
+        "CWE-59",
+        "CWE-78",
+        "CWE-79",
+        "CWE-88",
+        "CWE-89",
+        "CWE-90",
+        "CWE-94",
+        "CWE-95",
+        "CWE-96",
+        "CWE-99",
+        "CWE-113",
+        "CWE-117",
+        "CWE-120",
+        "CWE-129",
+        "CWE-131",
+        "CWE-134",
+        "CWE-135",
+        "CWE-170",
+        "CWE-173",
+        "CWE-174",
+        "CWE-175",
+        "CWE-179",
+        "CWE-185",
+        "CWE-190",
+        "CWE-191",
+        "CWE-193",
+        "CWE-203",
+        "CWE-209",
+        "CWE-212",
+        "CWE-222",
+        "CWE-223",
+        "CWE-228",
+        "CWE-244",
+        "CWE-248",
+        "CWE-250",
+        "CWE-252",
+        "CWE-253",
+        "CWE-262",
+        "CWE-263",
+        "CWE-266",
+        "CWE-267",
+        "CWE-268",
+        "CWE-270",
+        "CWE-271",
+        "CWE-273",
+        "CWE-283",
+        "CWE-290",
+        "CWE-294",
+        "CWE-296",
+        "CWE-299",
+        "CWE-300",
+        "CWE-301",
+        "CWE-304",
+        "CWE-306",
+        "CWE-307",
+        "CWE-308",
+        "CWE-312",
+        "CWE-319",
+        "CWE-322",
+        "CWE-323",
+        "CWE-325",
+        "CWE-327",
+        "CWE-331",
+        "CWE-334",
+        "CWE-335",
+        "CWE-338",
+        "CWE-341",
+        "CWE-347",
+        "CWE-348",
+        "CWE-349",
+        "CWE-352",
+        "CWE-353",
+        "CWE-354",
+        "CWE-364",
+        "CWE-367",
+        "CWE-369",
+        "CWE-390",
+        "CWE-392",
+        "CWE-393",
+        "CWE-400",
+        "CWE-406",
+        "CWE-407",
+        "CWE-408",
+        "CWE-409",
+        "CWE-434",
+        "CWE-444",
+        "CWE-451",
+        "CWE-453",
+        "CWE-454",
+        "CWE-455",
+        "CWE-456",
+        "CWE-467",
+        "CWE-468",
+        "CWE-469",
+        "CWE-470",
+        "CWE-476",
+        "CWE-478",
+        "CWE-480",
+        "CWE-483",
+        "CWE-484",
+        "CWE-486",
+        "CWE-494",
+        "CWE-495",
+        "CWE-496",
+        "CWE-498",
+        "CWE-499",
+        "CWE-502",
+        "CWE-521",
+        "CWE-522",
+        "CWE-546",
+        "CWE-547",
+        "CWE-561",
+        "CWE-563",
+        "CWE-567",
+        "CWE-587",
+        "CWE-595",
+        "CWE-601",
+        "CWE-602",
+        "CWE-605",
+        "CWE-617",
+        "CWE-621",
+        "CWE-627",
+        "CWE-628",
+        "CWE-642",
+        "CWE-648",
+        "CWE-667",
+        "CWE-672",
+        "CWE-674",
+        "CWE-676",
+        "CWE-681",
+        "CWE-698",
+        "CWE-708",
+        "CWE-732",
+        "CWE-756",
+        "CWE-763",
+        "CWE-770",
+        "CWE-772",
+        "CWE-783",
+        "CWE-786",
+        "CWE-788",
+        "CWE-798",
+        "CWE-805",
+        "CWE-807",
+        "CWE-822",
+        "CWE-825",
+        "CWE-829",
+        "CWE-835",
+        "CWE-838",
+        "CWE-839",
+        "CWE-841",
+        "CWE-862",
+        "CWE-863"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-888",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/888.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-888"
+    },
+    "cwe": {
+      "view_id": "CWE-888",
+      "name": "Software Fault Pattern (SFP) Clusters",
+      "type": "Graph",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE identifiers in this view are associated with clusters of Software Fault Patterns (SFPs).",
+      "members": [
+        "CWE-885",
+        "CWE-886",
+        "CWE-887",
+        "CWE-889",
+        "CWE-890",
+        "CWE-891",
+        "CWE-892",
+        "CWE-893",
+        "CWE-894",
+        "CWE-895",
+        "CWE-896",
+        "CWE-897",
+        "CWE-898",
+        "CWE-899",
+        "CWE-901",
+        "CWE-902",
+        "CWE-903",
+        "CWE-904",
+        "CWE-905",
+        "CWE-906",
+        "CWE-907",
+        "CWE-1237",
+        "CWE-1238"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-900",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/900.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-900"
+    },
+    "cwe": {
+      "view_id": "CWE-900",
+      "name": "Weaknesses in the 2011 CWE/SANS Top 25 Most Dangerous Software Errors",
+      "type": "Graph",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (graph) are listed in the 2011 CWE/SANS Top 25 Most Dangerous Software Errors.",
+      "members": [
+        "CWE-867",
+        "CWE-866",
+        "CWE-865",
+        "CWE-864"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-919",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/919.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-919"
+    },
+    "cwe": {
+      "view_id": "CWE-919",
+      "name": "Weaknesses in Mobile Applications",
+      "type": "Implicit",
+      "status": "Incomplete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE entries in this view (slice) are often seen in mobile applications.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-928",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/928.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-928"
+    },
+    "cwe": {
+      "view_id": "CWE-928",
+      "name": "Weaknesses in OWASP Top Ten (2013)",
+      "type": "Graph",
+      "status": "Obsolete",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "CWE nodes in this view (graph) are associated with the OWASP Top Ten, as released in 2013. This view is considered obsolete as a newer version of the OWASP Top Ten is available.",
+      "members": [
+        "CWE-929",
+        "CWE-930",
+        "CWE-931",
+        "CWE-932",
+        "CWE-933",
+        "CWE-934",
+        "CWE-935",
+        "CWE-936",
+        "CWE-937",
+        "CWE-938"
+      ]
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  },
+  {
+    "id": "CWE-999",
+    "source": {
+      "document_id": "CWE",
+      "document_title": "Common Weakness Enumeration",
+      "publisher": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/999.html",
+      "version": "4.14",
+      "publication_date": null,
+      "license": "CWE Terms of Use",
+      "license_url": "https://cwe.mitre.org/about/termsofuse.html",
+      "page_start": null,
+      "page_end": null,
+      "section": "CWE-999"
+    },
+    "cwe": {
+      "view_id": "CWE-999",
+      "name": "DEPRECATED: Weaknesses without Software Fault Patterns",
+      "type": "Implicit",
+      "status": "Deprecated",
+      "object_type": "view"
+    },
+    "source_derived": {
+      "objective": "This view has been deprecated. It was based on gaps in another view (CWE-888) related to research that is no longer updated, but was complete with respect to CWE at the time it was conducted.",
+      "members": []
+    },
+    "quality": {
+      "extraction_confidence": "high",
+      "requires_human_review": false,
+      "review_notes": ""
+    }
+  }
+]

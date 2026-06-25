@@ -1,0 +1,4979 @@
+- reference_id: REF-1
+  author:
+  - NIST
+  title: CWE - Common Weakness Enumeration
+  url: http://nvd.nist.gov/cwe.cfm
+- reference_id: REF-2
+  author:
+  - OWASP
+  title: HttpOnly
+  url: https://owasp.org/www-community/HttpOnly
+- reference_id: REF-3
+  author:
+  - Michael Howard
+  title: Some Bad News and Some Good News
+  url: https://learn.microsoft.com/en-us/previous-versions/ms972826(v=msdn.10)?redirectedfrom=MSDN
+- reference_id: REF-4
+  author:
+  - Troy Hunt
+  title: C is for cookie, H is for hacker - understanding HTTP only and Secure cookies
+  url: https://www.troyhunt.com/c-is-for-cookie-h-is-for-hacker/
+- reference_id: REF-5
+  author:
+  - Microsoft
+  title: Mitigating Cross-site Scripting With HTTP-only Cookies
+  url: https://learn.microsoft.com/en-us/previous-versions//ms533046(v=vs.85)?redirectedfrom=MSDN
+- reference_id: REF-6
+  author:
+  - Katrina Tsipenyuk
+  - Brian Chess
+  - Gary McGraw
+  title: 'Seven Pernicious Kingdoms: A Taxonomy of Software Security Errors'
+  url: https://samate.nist.gov/SSATTM_Content/papers/Seven%20Pernicious%20Kingdoms%20-%20Taxonomy%20of%20Sw%20Security%20Errors%20-%20Tsipenyuk%20-%20Chess%20-%20McGraw.pdf
+- reference_id: REF-7
+  author:
+  - Michael Howard
+  - David LeBlanc
+  title: Writing Secure Code
+  url: https://www.microsoftpressstore.com/store/writing-secure-code-9780735617223
+- reference_id: REF-8
+  author:
+  - Gregory Baatard
+  - Peter Hannay
+  title: The 2011 IDN Homograph Attack Mitigation Survey
+  url: http://ro.ecu.edu.au/cgi/viewcontent.cgi?article=1174&context=ecuworks2012
+- reference_id: REF-9
+  author:
+  - Santos, J. C. S.
+  - Tarrit, K.
+  - Mirakhorli, M.
+  title: A Catalog of Security Architecture Weaknesses.
+  url: https://design.se.rit.edu/papers/cawe-paper.pdf
+- reference_id: REF-10
+  author:
+  - Santos, J. C. S.
+  - Peruma, A.
+  - Mirakhorli, M.
+  - Galster, M.
+  - Sejfia, A.
+  title: 'Understanding Software Vulnerabilities Related to Architectural Security Tactics: An Empirical Investigation of Chromium, PHP and Thunderbird.'
+  url: https://design.se.rit.edu/papers/TacticalVulnerabilities.pdf
+- reference_id: REF-11
+  author:
+  - Paul Kocher
+  - Daniel Genkin
+  - Daniel Gruss
+  - Werner Haas
+  - Mike Hamburg
+  - Moritz Lipp
+  - Stefan Mangard
+  - Thomas Prescher
+  - Michael Schwarz
+  - Yuval Yarom
+  title: 'Spectre Attacks: Exploiting Speculative Execution'
+  url: https://arxiv.org/abs/1801.01203
+- reference_id: REF-12
+  author:
+  - Moritz Lipp
+  - Michael Schwarz
+  - Daniel Gruss
+  - Thomas Prescher
+  - Werner Haas
+  - Stefan Mangard
+  - Paul Kocher
+  - Daniel Genkin
+  - Yuval Yarom
+  - Mike Hamburg
+  title: Meltdown
+  url: https://arxiv.org/abs/1801.01207
+- reference_id: REF-13
+  author:
+  - Xuejing Yuan
+  - Yuxuan Chen
+  - Yue Zhao
+  - Yunhui Long
+  - Xiaokang Liu
+  - Kai Chen
+  - Shengzhi Zhang
+  - Heqing Huang
+  - Xiaofeng Wang
+  - Carl A. Gunter
+  title: 'CommanderSong: A Systematic Approach for Practical Adversarial Voice Recognition'
+  url: https://arxiv.org/pdf/1801.08535.pdf
+- reference_id: REF-14
+  author:
+  - Nicholas Carlini
+  - David Wagner
+  title: 'Audio Adversarial Examples: Targeted Attacks on Speech-to-Text'
+  url: https://arxiv.org/abs/1801.01944
+- reference_id: REF-15
+  author:
+  - James Vincent
+  title: 'Magic AI: These are the Optical Illusions that Trick, Fool, and Flummox Computers'
+  url: https://www.theverge.com/2017/4/12/15271874/ai-adversarial-images-fooling-attacks-artificial-intelligence
+- reference_id: REF-16
+  author:
+  - Christian Szegedy
+  - Wojciech Zaremba
+  - Ilya Sutskever
+  - Joan Bruna
+  - Dumitru Erhan
+  - Ian Goodfellow
+  - Rob Fergus
+  title: Intriguing properties of neural networks
+  url: https://arxiv.org/abs/1312.6199
+- reference_id: REF-17
+  author:
+  - OpenAI
+  title: Attacking Machine Learning with Adversarial Examples
+  url: https://openai.com/research/attacking-machine-learning-with-adversarial-examples
+- reference_id: REF-18
+  author:
+  - Secure Software, Inc.
+  title: The CLASP Application Security Process
+  url: https://cwe.mitre.org/documents/sources/TheCLASPApplicationSecurityProcess.pdf
+- reference_id: REF-19
+  author:
+  - Nikolai Mansourov
+  - Djenana Campara
+  title: System Assurance
+  url: https://www.elsevier.com/books/system-assurance/mansourov/978-0-12-381414-2
+- reference_id: REF-20
+  author:
+  - Ben Calloni
+  - Nikolai Mansourov
+  - Djenana Campara
+  title: 'Task Order 0006: Vulnerability Path Analysis and Demonstration (VPAD). Volume 2 - White Box Definitions of Software Fault Patterns'
+  url: https://apps.dtic.mil/docs/citations/ADB381215
+- reference_id: REF-21
+  author:
+  - OWASP
+  title: CSV Injection
+  url: https://owasp.org/www-community/attacks/CSV_Injection
+- reference_id: REF-22
+  author:
+  - Jamie Rougvie
+  title: Data Extraction to Command Execution CSV Injection
+  url: https://www.veracode.com/blog/secure-development/data-extraction-command-execution-csv-injection
+- reference_id: REF-23
+  author:
+  - George Mauer
+  title: The Absurdly Underestimated Dangers of CSV Injection
+  url: http://georgemauer.net/2017/10/07/csv-injection.html
+- reference_id: REF-24
+  author:
+  - James Kettle
+  title: Comma Separated Vulnerabilities
+  url: https://rstforums.com/forum/topic/82690-comma-separated-vulnerabilities/
+- reference_id: REF-35
+  author:
+  - Andrew Horton
+  title: Clickjacking For Shells
+  url: https://www.exploit-db.com/docs/17881.pdf
+- reference_id: REF-36
+  author:
+  - OWASP
+  title: Clickjacking - OWASP
+  url: https://owasp.org/www-community/attacks/Clickjacking
+- reference_id: REF-37
+  author:
+  - Internet Security
+  title: SecTheory
+  url: https://www.sectheory.com/clickjacking.htm
+- reference_id: REF-38
+  author:
+  - W3C
+  title: Content Security Policy Level 3
+  url: https://w3c.github.io/webappsec-csp/
+- reference_id: REF-39
+  author:
+  - Alex Yumashev
+  title: Target="_blank" - the most underestimated vulnerability ever
+  url: https://medium.com/@jitbit/target-blank-the-most-underestimated-vulnerability-ever-96e328301f4c
+- reference_id: REF-40
+  author:
+  - Ben Halpern
+  title: The target="_blank" vulnerability by example
+  url: https://dev.to/ben/the-targetblank-vulnerability-by-example
+- reference_id: REF-41
+  author:
+  - Fortify Software
+  title: Fortify Descriptions
+  url: http://vulncat.fortifysoftware.com
+- reference_id: REF-42
+  author:
+  - Beth Stearns
+  title: 'The Java(TM) Tutorial: The Java Native Interface'
+  url: http://www.eg.bucknell.edu/~mead/Java-tutorial/native1.1/index.html
+- reference_id: REF-43
+  author:
+  - OWASP
+  title: OWASP TOP 10
+  url: https://github.com/owasp-top/owasp-top-2007
+- reference_id: REF-44
+  author:
+  - Michael Howard
+  - David LeBlanc
+  - John Viega
+  title: 24 Deadly Sins of Software Security
+  url: ''
+- reference_id: REF-45
+  author:
+  - OWASP
+  title: OWASP Enterprise Security API (ESAPI) Project
+  url: http://www.owasp.org/index.php/ESAPI
+- reference_id: REF-46
+  author:
+  - Joshbw
+  title: Output Sanitization
+  url: https://web.archive.org/web/20081208054333/http://analyticalengine.net/archives/58
+- reference_id: REF-47
+  author:
+  - Niyaz PK
+  title: 'Sanitizing user data: How and where to do it'
+  url: https://web.archive.org/web/20090105222005/http://www.diovo.com/2008/09/sanitizing-user-data-how-and-where-to-do-it/
+- reference_id: REF-48
+  author:
+  - Jeremiah Grossman
+  title: Input validation or output filtering, which is better?
+  url: https://blog.jeremiahgrossman.com/2007/01/input-validation-or-output-filtering.html
+- reference_id: REF-49
+  author:
+  - Jim Manico
+  title: Input Validation - Not That Important
+  url: https://manicode.blogspot.com/2008/08/input-validation-not-that-important.html
+- reference_id: REF-50
+  author:
+  - Michael Eddington
+  title: Preventing XSS with Correct Output Encoding
+  url: http://phed.org/2008/05/19/preventing-xss-with-correct-output-encoding/
+- reference_id: REF-52
+  author:
+  - Greg Hoglund
+  - Gary McGraw
+  title: 'Exploiting Software: How to Break Code'
+  url: http://www.exploitingsoftware.com/
+- reference_id: REF-53
+  author:
+  - Alec Muffet
+  title: The night the log was forged
+  url: http://doc.novsu.ac.ru/oreilly/tcpip/puis/ch10_05.htm
+- reference_id: REF-56
+  author:
+  - Microsoft
+  title: Using the Strsafe.h Functions
+  url: https://learn.microsoft.com/en-us/windows/win32/menurc/strsafe-ovw?redirectedfrom=MSDN
+- reference_id: REF-57
+  author:
+  - Matt Messier
+  - John Viega
+  title: Safe C String Library v1.0.3
+  url: http://www.gnu-darwin.org/www001/ports-1.5a-CURRENT/devel/safestr/work/safestr-1.0.3/doc/safestr.html
+- reference_id: REF-58
+  author:
+  - Michael Howard
+  title: Address Space Layout Randomization in Windows Vista
+  url: https://learn.microsoft.com/en-us/archive/blogs/michael_howard/address-space-layout-randomization-in-windows-vista
+- reference_id: REF-59
+  author:
+  - Arjan van de Ven
+  title: Limiting buffer overflows with ExecShield
+  url: https://archive.is/saAFo
+- reference_id: REF-60
+  author: []
+  title: PaX
+  url: https://en.wikipedia.org/wiki/Executable_space_protection#PaX
+- reference_id: REF-61
+  author:
+  - Microsoft
+  title: Understanding DEP as a mitigation technology part 1
+  url: https://msrc.microsoft.com/blog/2009/06/understanding-dep-as-a-mitigation-technology-part-1/
+- reference_id: REF-62
+  author:
+  - Mark Dowd
+  - John McDonald
+  - Justin Schuh
+  title: The Art of Software Security Assessment
+  url: ''
+- reference_id: REF-64
+  author:
+  - Grant Murphy
+  title: Position Independent Executables (PIE)
+  url: https://www.redhat.com/en/blog/position-independent-executables-pie
+- reference_id: REF-65
+  author:
+  - M. Howard
+  - D. LeBlanc
+  - J. Viega
+  title: 19 Deadly Sins of Software Security
+  url: ''
+- reference_id: REF-66
+  author:
+  - OWASP, Fortify Software
+  title: 'ASP.NET Misconfiguration: Missing Custom Error Handling'
+  url: http://www.owasp.org/index.php/ASP.NET_Misconfiguration:_Missing_Custom_Error_Handling
+- reference_id: REF-74
+  author:
+  - Jason Lam
+  title: Top 25 Series - Rank 3 - Classic Buffer Overflow
+  url: http://software-security.sans.org/blog/2010/03/02/top-25-series-rank-3-classic-buffer-overflow/
+- reference_id: REF-76
+  author:
+  - Sean Barnum
+  - Michael Gegick
+  title: Least Privilege
+  url: https://web.archive.org/web/20211209014121/https://www.cisa.gov/uscert/bsi/articles/knowledge/principles/least-privilege
+- reference_id: REF-90
+  author: []
+  title: 'Buffer UNDERFLOWS: What do you know about it?'
+  url: https://seclists.org/vuln-dev/2004/Jan/22
+- reference_id: REF-96
+  author:
+  - Jason Lam
+  title: Top 25 Series - Rank 14 - Improper Validation of Array Index
+  url: https://web.archive.org/web/20100316064026/http://blogs.sans.org/appsecstreetfighter/2010/03/12/top-25-series-rank-14-improper-validation-of-array-index/
+- reference_id: REF-103
+  author:
+  - Microsoft Corporation
+  title: 'How To: Encrypt Configuration Sections in ASP.NET 2.0 Using DPAPI'
+  url: https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff647398(v=pandp.10)?redirectedfrom=MSDN
+- reference_id: REF-104
+  author:
+  - Microsoft Corporation
+  title: 'How To: Encrypt Configuration Sections in ASP.NET 2.0 Using RSA'
+  url: https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff650304(v=pandp.10)?redirectedfrom=MSDN
+- reference_id: REF-105
+  author:
+  - Microsoft Corporation
+  title: .NET Framework Developer's Guide - Securing Connection Strings
+  url: http://msdn.microsoft.com/en-us/library/89211k9b(VS.80).aspx
+- reference_id: REF-106
+  author:
+  - David LeBlanc
+  - Niels Dekker
+  title: SafeInt
+  url: http://safeint.codeplex.com/
+- reference_id: REF-107
+  author:
+  - Jason Lam
+  title: Top 25 Series - Rank 18 - Incorrect Calculation of Buffer Size
+  url: http://software-security.sans.org/blog/2010/03/19/top-25-series-rank-18-incorrect-calculation-of-buffer-size
+- reference_id: REF-116
+  author:
+  - Steve Christey
+  title: Format String Vulnerabilities in Perl Programs
+  url: https://seclists.org/fulldisclosure/2005/Dec/91
+- reference_id: REF-117
+  author:
+  - Hal Burch
+  - Robert C. Seacord
+  title: Programming Language Format String Vulnerabilities
+  url: https://drdobbs.com/security/programming-language-format-string-vulne/197002914
+- reference_id: REF-118
+  author:
+  - Tim Newsham
+  title: Format String Attacks
+  url: http://www.thenewsh.com/~newsham/format-string-attacks.pdf
+- reference_id: REF-124
+  author:
+  - Michael Howard
+  title: When scrubbing secrets in memory doesn't work
+  url: http://cert.uni-stuttgart.de/archive/bugtraq/2002/11/msg00046.html
+- reference_id: REF-125
+  author:
+  - Michael Howard
+  title: Some Bad News and Some Good News
+  url: https://learn.microsoft.com/en-us/previous-versions/ms972826(v=msdn.10)
+- reference_id: REF-126
+  author:
+  - Joseph Wagner
+  title: 'GNU GCC: Optimizer Removes Code Necessary for Security'
+  url: https://seclists.org/bugtraq/2002/Nov/266
+- reference_id: REF-140
+  author:
+  - Greg Hoglund
+  - Gary McGraw
+  title: 'Exploiting Software: How to Break Code'
+  url: https://www.amazon.com/Exploiting-Software-How-Break-Code/dp/0201786958
+- reference_id: REF-141
+  author:
+  - Steve Christey
+  title: Blacklist defenses as a breeding ground for vulnerability variants
+  url: https://seclists.org/fulldisclosure/2006/Feb/40
+- reference_id: REF-145
+  author:
+  - Yves Younan
+  title: An overview of common programming security vulnerabilities and possible solutions
+  url: http://fort-knox.org/thesis.pdf
+- reference_id: REF-146
+  author:
+  - blexim
+  title: Basic Integer Overflows
+  url: http://www.phrack.org/issues.html?issue=60&id=10#article
+- reference_id: REF-150
+  author:
+  - Johannes Ullrich
+  title: Top 25 Series - Rank 17 - Integer Overflow Or Wraparound
+  url: http://software-security.sans.org/blog/2010/03/18/top-25-series-rank-17-integer-overflow-or-wraparound
+- reference_id: REF-155
+  author:
+  - Halvar Flake
+  title: Third Generation Exploits
+  url: https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fwww.blackhat.com%2Fpresentations%2Fbh-europe-01%2Fhalvar-flake%2Fbh-europe-01-halvarflake.ppt&wdOrigin=BROWSELINK
+- reference_id: REF-156
+  author:
+  - Steve Christey
+  title: 'Off-by-one errors: a brief explanation'
+  url: http://marc.info/?l=secprog&m=108379742110553&w=2
+- reference_id: REF-157
+  author:
+  - klog
+  title: The Frame Pointer Overwrite
+  url: https://kaizo.org/mirrors/phrack/phrack55/P55-08
+- reference_id: REF-161
+  author:
+  - John McDonald
+  - Mark Dowd
+  - Justin Schuh
+  title: C Language Issues for Application Security
+  url: http://www.informit.com/articles/article.aspx?p=686170&seqNum=6
+- reference_id: REF-162
+  author:
+  - Robert Seacord
+  title: Integral Security
+  url: https://drdobbs.com/cpp/integral-security/193501774
+- reference_id: REF-166
+  author:
+  - Jim Manico
+  title: Input Validation with ESAPI - Very Important
+  url: https://manicode.blogspot.com/2008/08/input-validation-with-esapi.html
+- reference_id: REF-168
+  author:
+  - Joel Scambray
+  - Mike Shema
+  - Caleb Sima
+  title: Hacking Exposed Web Applications, Second Edition
+  url: ''
+- reference_id: REF-170
+  author:
+  - Kevin Beaver
+  title: The importance of input validation
+  url: http://searchsoftwarequality.techtarget.com/tip/0,289483,sid92_gci1214373,00.html
+- reference_id: REF-172
+  author:
+  - Chris Wysopal
+  title: Mobile App Top 10 List
+  url: https://www.veracode.com/blog/2010/12/mobile-app-top-10-list
+- reference_id: REF-174
+  author:
+  - Web Application Security Consortium
+  title: Information Leakage
+  url: http://projects.webappsec.org/w/page/13246936/Information%20Leakage
+- reference_id: REF-175
+  author:
+  - Brian Chess
+  - Jacob West
+  title: Secure Programming with Static Analysis
+  url: ''
+- reference_id: REF-176
+  author:
+  - Michael Howard
+  - David LeBlanc
+  title: Writing Secure Code
+  url: ''
+- reference_id: REF-179
+  author:
+  - Johannes Ullrich
+  title: Top 25 Series - Rank 16 - Information Exposure Through an Error Message
+  url: http://software-security.sans.org/blog/2010/03/17/top-25-series-rank-16-information-exposure-through-an-error-message
+- reference_id: REF-185
+  author:
+  - OWASP
+  title: Testing for Path Traversal (OWASP-AZ-001)
+  url: http://www.owasp.org/index.php/Testing_for_Path_Traversal_(OWASP-AZ-001)
+- reference_id: REF-186
+  author:
+  - Johannes Ullrich
+  title: Top 25 Series - Rank 7 - Path Traversal
+  url: https://www.sans.org/blog/top-25-series-rank-7-path-traversal/
+- reference_id: REF-192
+  author:
+  - OWASP
+  title: OWASP Attack listing
+  url: http://www.owasp.org/index.php/Relative_Path_Traversal
+- reference_id: REF-194
+  author:
+  - Herbert Schildt
+  title: Herb Schildt's C++ Programming Cookbook
+  url: ''
+- reference_id: REF-196
+  author:
+  - Jerome H. Saltzer
+  - Michael D. Schroeder
+  title: The Protection of Information in Computer Systems
+  url: http://web.mit.edu/Saltzer/www/publications/protection/
+- reference_id: REF-199
+  author:
+  - NIST
+  title: United States Government Configuration Baseline (USGCB)
+  url: https://csrc.nist.gov/Projects/United-States-Government-Configuration-Baseline
+- reference_id: REF-207
+  author:
+  - John Viega
+  - Gary McGraw
+  title: 'Building Secure Software: How to Avoid Security Problems the Right Way'
+  url: ''
+- reference_id: REF-229
+  author:
+  - NIST
+  title: Role Based Access Control and Role Based Security
+  url: https://csrc.nist.gov/projects/role-based-access-control
+- reference_id: REF-231
+  author:
+  - Frank Kim
+  title: Top 25 Series - Rank 5 - Improper Access Control (Authorization)
+  url: https://www.sans.org/blog/top-25-series-rank-5-improper-access-control-authorization/
+- reference_id: REF-233
+  author:
+  - Rahul Bhattacharjee
+  title: Authentication using JAAS
+  url: https://javaranch.com/journal/2008/04/authentication-using-JAAS.html
+- reference_id: REF-236
+  author:
+  - Kim Zetter
+  title: Weak Password Brings 'Happiness' to Twitter Hacker
+  url: https://www.wired.com/2009/01/professed-twitt/
+- reference_id: REF-237
+  author:
+  - OWASP
+  title: Top 10 2007-Broken Authentication and Session Management
+  url: http://www.owasp.org/index.php/Top_10_2007-A7
+- reference_id: REF-238
+  author:
+  - OWASP
+  title: Guide to Authentication
+  url: http://www.owasp.org/index.php/Guide_to_Authentication
+- reference_id: REF-239
+  author:
+  - Microsoft
+  title: Authentication
+  url: http://msdn.microsoft.com/en-us/library/aa374735(VS.85).aspx
+- reference_id: REF-243
+  author:
+  - Sascha Fahl, Marian Harbach, Thomas Muders, Matthew Smith
+  - Lars Baumgärtner, Bernd Freisleben
+  title: 'Why Eve and Mallory Love Android: An Analysis of Android SSL (In)Security'
+  url: http://www2.dcsec.uni-hannover.de/files/android/p50-fahl.pdf
+- reference_id: REF-244
+  author:
+  - M. Bishop
+  title: 'Computer Security: Art and Science'
+  url: ''
+- reference_id: REF-245
+  author:
+  - Martin Georgiev
+  - Subodh Iyengar
+  - Suman Jana
+  - Rishita Anubhai
+  - Dan Boneh
+  - Vitaly Shmatikov
+  title: 'The Most Dangerous Code in the World: Validating SSL Certificates in Non-Browser Software'
+  url: http://www.cs.utexas.edu/~shmat/shmat_ccs12.pdf
+- reference_id: REF-249
+  author:
+  - Kenneth Ballard
+  title: 'Secure programming with the OpenSSL API, Part 2: Secure handshake'
+  url: https://developer.ibm.com/tutorials/l-openssl/?mhsrc=ibmsearch_a&mhq=secure%20programming%20with%20the%20openssl%20API
+- reference_id: REF-250
+  author:
+  - Eric Rescorla
+  title: An Introduction to OpenSSL Programming (Part I)
+  url: https://www.linuxjournal.com/article/4822
+- reference_id: REF-257
+  author:
+  - Frank Kim
+  title: Top 25 Series - Rank 19 - Missing Authentication for Critical Function
+  url: https://www.sans.org/blog/top-25-series-rank-19-missing-authentication-for-critical-function/
+- reference_id: REF-265
+  author:
+  - Frank Kim
+  title: Top 25 Series - Rank 10 - Missing Encryption of Sensitive Data
+  url: https://www.sans.org/blog/top-25-series-rank-10-missing-encryption-of-sensitive-data/
+- reference_id: REF-267
+  author:
+  - Information Technology Laboratory, National Institute of Standards and Technology
+  title: SECURITY REQUIREMENTS FOR CRYPTOGRAPHIC MODULES
+  url: https://csrc.nist.gov/csrc/media/publications/fips/140/2/final/documents/fips1402.pdf
+- reference_id: REF-271
+  author:
+  - OWASP
+  title: Top 10 2007-Insecure Communications
+  url: http://www.owasp.org/index.php/Top_10_2007-A9
+- reference_id: REF-280
+  author:
+  - Bruce Schneier
+  title: Applied Cryptography
+  url: https://www.schneier.com/books/applied-cryptography
+- reference_id: REF-281
+  author:
+  - Alfred J. Menezes
+  - Paul C. van Oorschot
+  - Scott A. Vanstone
+  title: Handbook of Applied Cryptography
+  url: https://cacr.uwaterloo.ca/hac/
+- reference_id: REF-282
+  author:
+  - C Matthew Curtin
+  title: 'Avoiding bogus encryption products: Snake Oil FAQ'
+  url: http://www.faqs.org/faqs/cryptography-faq/snake-oil/
+- reference_id: REF-284
+  author:
+  - Paul F. Roberts
+  title: Microsoft Scraps Old Encryption in New Code
+  url: https://www.eweek.com/security/microsoft-scraps-old-encryption-in-new-code/
+- reference_id: REF-287
+  author:
+  - Johannes Ullrich
+  title: Top 25 Series - Rank 24 - Use of a Broken or Risky Cryptographic Algorithm
+  url: https://www.sans.org/blog/top-25-series-use-of-a-broken-or-risky-cryptographic-algorithm/
+- reference_id: REF-289
+  author:
+  - Alexander Sotirov et al.
+  title: MD5 considered harmful today
+  url: http://www.phreedom.org/research/rogue-ca/
+- reference_id: REF-291
+  author:
+  - Johnny Shelley
+  title: bcrypt
+  url: http://bcrypt.sourceforge.net/
+- reference_id: REF-292
+  author:
+  - Colin Percival
+  title: Tarsnap - The scrypt key derivation function and encryption utility
+  url: http://www.tarsnap.com/scrypt.html
+- reference_id: REF-293
+  author:
+  - B. Kaliski
+  title: 'RFC2898 - PKCS #5: Password-Based Cryptography Specification Version 2.0'
+  url: https://www.rfc-editor.org/rfc/rfc2898
+- reference_id: REF-294
+  author:
+  - Coda Hale
+  title: How To Safely Store A Password
+  url: https://codahale.com/how-to-safely-store-a-password/
+- reference_id: REF-295
+  author:
+  - Brian Krebs
+  title: How Companies Can Beef Up Password Security (interview with Thomas H. Ptacek)
+  url: https://krebsonsecurity.com/2012/06/how-companies-can-beef-up-password-security/
+- reference_id: REF-296
+  author:
+  - Solar Designer
+  title: 'Password security: past, present, future'
+  url: https://www.openwall.com/presentations/PHDays2012-Password-Security/
+- reference_id: REF-297
+  author:
+  - Troy Hunt
+  title: Our password hashing has no clothes
+  url: https://www.troyhunt.com/our-password-hashing-has-no-clothes/
+- reference_id: REF-298
+  author:
+  - Joshbw
+  title: Should we really use bcrypt/scrypt?
+  url: https://web.archive.org/web/20120629144851/http://www.analyticalengine.net/2012/06/should-we-really-use-bcryptscrypt/
+- reference_id: REF-320
+  author:
+  - Michal Zalewski
+  title: Strange Attractors and TCP/IP Sequence Number Analysis
+  url: https://lcamtuf.coredump.cx/oldtcp/tcpseq.html
+- reference_id: REF-324
+  author:
+  - Taimur Aslam
+  title: A Taxonomy of Security Faults in the UNIX Operating System
+  url: http://cwe.mitre.org/documents/sources/ATaxonomyofSecurityFaultsintheUNIXOperatingSystem%5BAslam95%5D.pdf
+- reference_id: REF-329
+  author:
+  - Peter W
+  title: 'Cross-Site Request Forgeries (Re: The Dangers of Allowing Users to Post Images)'
+  url: http://marc.info/?l=bugtraq&m=99263135911884&w=2
+- reference_id: REF-330
+  author:
+  - OWASP
+  title: Cross-Site Request Forgery (CSRF) Prevention Cheat Sheet
+  url: http://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)_Prevention_Cheat_Sheet
+- reference_id: REF-331
+  author:
+  - Edward W. Felten
+  - William Zeller
+  title: 'Cross-Site Request Forgeries: Exploitation and Prevention'
+  url: https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.147.1445
+- reference_id: REF-332
+  author:
+  - Robert Auger
+  title: CSRF - The Cross-Site Request Forgery (CSRF/XSRF) FAQ
+  url: https://www.cgisecurity.com/csrf-faq.html
+- reference_id: REF-333
+  author: []
+  title: Cross-site request forgery
+  url: https://en.wikipedia.org/wiki/Cross-site_request_forgery
+- reference_id: REF-334
+  author:
+  - Jason Lam
+  title: Top 25 Series - Rank 4 - Cross Site Request Forgery
+  url: http://software-security.sans.org/blog/2010/03/03/top-25-series-rank-4-cross-site-request-forgery
+- reference_id: REF-335
+  author:
+  - Jeff Atwood
+  title: Preventing CSRF and XSRF Attacks
+  url: https://blog.codinghorror.com/preventing-csrf-and-xsrf-attacks/
+- reference_id: REF-338
+  author:
+  - J. Oates
+  title: AOL man pleads guilty to selling 92m email addies
+  url: https://www.theregister.com/2005/02/07/aol_email_theft/
+- reference_id: REF-339
+  author:
+  - NIST
+  title: Guide to Protecting the Confidentiality of Personally Identifiable Information (SP 800-122)
+  url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-122.pdf
+- reference_id: REF-340
+  author:
+  - U.S. Department of Commerce
+  title: Safe Harbor Privacy Framework
+  url: https://web.archive.org/web/20010223203241/http://www.export.gov/safeharbor/
+- reference_id: REF-341
+  author:
+  - Federal Trade Commission
+  title: 'Financial Privacy: The Gramm-Leach Bliley Act (GLBA)'
+  url: https://www.ftc.gov/business-guidance/privacy-security/gramm-leach-bliley-act
+- reference_id: REF-342
+  author:
+  - U.S. Department of Human Services
+  title: Health Insurance Portability and Accountability Act (HIPAA)
+  url: https://www.hhs.gov/hipaa/index.html
+- reference_id: REF-343
+  author:
+  - Government of the State of California
+  title: California SB-1386
+  url: http://info.sen.ca.gov/pub/01-02/bill/sen/sb_1351-1400/sb_1386_bill_20020926_chaptered.html
+- reference_id: REF-349
+  author:
+  - Andrei Alexandrescu
+  title: volatile - Multithreaded Programmer's Best Friend
+  url: https://drdobbs.com/cpp/volatile-the-multithreaded-programmers-b/184403766
+- reference_id: REF-350
+  author:
+  - Steven Devijver
+  title: Thread-safe webapps using Spring
+  url: https://web.archive.org/web/20170609174845/http://www.javalobby.org/articles/thread-safe/index.jsp
+- reference_id: REF-351
+  author:
+  - David Wheeler
+  title: Prevent race conditions
+  url: https://www.ida.liu.se/~TDDC90/literature/papers/SP-race-conditions.pdf
+- reference_id: REF-352
+  author:
+  - Matt Bishop
+  title: Race Conditions, Files, and Security Flaws; or the Tortoise and the Hare Redux
+  url: https://seclab.cs.ucdavis.edu/projects/vulnerabilities/scriv/ucd-ecs-95-08.pdf
+- reference_id: REF-353
+  author:
+  - David Wheeler
+  title: Secure Programming for Linux and Unix HOWTO
+  url: https://dwheeler.com/secure-programs/Secure-Programs-HOWTO/avoid-race.html
+- reference_id: REF-354
+  author:
+  - Blake Watts
+  title: Discovering and Exploiting Named Pipe Security Flaws for Fun and Profit
+  url: https://www.blakewatts.com/blog/discovering-and-exploiting-named-pipe-security-flaws-for-fun-and-profit
+- reference_id: REF-355
+  author:
+  - Roberto Paleari
+  - Davide Marrone
+  - Danilo Bruschi
+  - Mattia Monga
+  title: On Race Vulnerabilities in Web Applications
+  url: http://security.dico.unimi.it/~roberto/pubs/dimva08-web.pdf
+- reference_id: REF-356
+  author: []
+  title: Avoiding Race Conditions and Insecure File Operations
+  url: https://web.archive.org/web/20081010155022/http://developer.apple.com/documentation/Security/Conceptual/SecureCodingGuide/Articles/RaceConditions.html
+- reference_id: REF-357
+  author:
+  - Johannes Ullrich
+  title: Top 25 Series - Rank 25 - Race Conditions
+  url: https://web.archive.org/web/20100530231203/http://blogs.sans.org:80/appsecstreetfighter/2010/03/26/top-25-series-rank-25-race-conditions/
+- reference_id: REF-360
+  author:
+  - Michal Zalewski
+  title: Delivering Signals for Fun and Profit
+  url: https://lcamtuf.coredump.cx/signals.txt
+- reference_id: REF-361
+  author: []
+  title: 'Race Condition: Signal Handling'
+  url: https://vulncat.fortify.com/en/detail?id=desc.structural.cpp.race_condition_signal_handling#:~:text=Signal%20handling%20race%20conditions%20can,installed%20to%20handle%20multiple%20signals.s
+- reference_id: REF-367
+  author:
+  - Dan Tsafrir
+  - Tomer Hertz
+  - David Wagner
+  - Dilma Da Silva
+  title: Portably Solving File TOCTTOU Races with Hardness Amplification
+  url: https://www.usenix.org/legacy/events/fast08/tech/tsafrir.html
+- reference_id: REF-371
+  author:
+  - Alex Allain
+  title: Handling Errors Exceptionally Well in C++
+  url: https://www.cprogramming.com/tutorial/exceptions.html
+- reference_id: REF-372
+  author:
+  - Microsoft
+  title: Exceptions and Exception Handling (C# Programming Guide)
+  url: https://msdn.microsoft.com/pl-pl/library/ms173160(v=vs.100).aspx
+- reference_id: REF-374
+  author:
+  - Tony Sintes
+  title: Does Java pass by reference or pass by value?
+  url: https://web.archive.org/web/20000619025001/https://www.javaworld.com/javaworld/javaqa/2000-05/03-qa-0526-pass.html
+- reference_id: REF-375
+  author:
+  - Herbert Schildt
+  title: 'Java: The Complete Reference, J2SE 5th Edition'
+  url: ''
+- reference_id: REF-386
+  author:
+  - Joao Antunes
+  - Nuno Ferreira Neves
+  - Paulo Verissimo
+  title: Detection and Prediction of Resource-Exhaustion Vulnerabilities
+  url: http://homepages.di.fc.ul.pt/~nuno/PAPERS/ISSRE08.pdf
+- reference_id: REF-387
+  author:
+  - D.J. Bernstein
+  title: Resource exhaustion
+  url: http://cr.yp.to/docs/resources.html
+- reference_id: REF-388
+  author:
+  - Pascal Meunier
+  title: Resource exhaustion
+  url: http://homes.cerias.purdue.edu/~pmeunier/secprog/sanitized/class1/6.resource%20exhaustion.ppt
+- reference_id: REF-390
+  author:
+  - J. Whittaker
+  - H. Thompson
+  title: How to Break Software Security
+  url: ''
+- reference_id: REF-391
+  author:
+  - iOS Developer Library
+  title: Transitioning to ARC Release Notes
+  url: https://developer.apple.com/library/archive/releasenotes/ObjectiveC/RN-TransitioningToARC/Introduction/Introduction.html
+- reference_id: REF-392
+  author:
+  - Paul Roberts
+  title: File descriptors and setuid applications
+  url: https://blogs.oracle.com/paulr/entry/file_descriptors_and_setuid_applications
+- reference_id: REF-393
+  author:
+  - Apple
+  title: Introduction to Secure Coding Guide
+  url: https://developer.apple.com/library/archive/documentation/Security/Conceptual/SecureCodingGuide/Articles/AccessControl.html
+- reference_id: REF-395
+  author:
+  - Scott A. Crosby
+  - Dan S. Wallach
+  title: Algorithmic Complexity Attacks
+  url: https://www.usenix.org/legacy/events/sec03/tech/full_papers/crosby/crosby.pdf
+- reference_id: REF-402
+  author:
+  - Paget
+  title: Exploiting design flaws in the Win32 API for privilege escalation. Or... Shatter Attacks - How to break Windows
+  url: http://web.archive.org/web/20060115174629/http://security.tombom.co.uk/shatter.html
+- reference_id: REF-409
+  author:
+  - Georgi Guninski
+  title: Double clicking on MS Office documents from Windows Explorer may execute arbitrary programs in some cases
+  url: https://seclists.org/bugtraq/2000/Sep/331
+- reference_id: REF-410
+  author:
+  - Mitja Kolsek
+  title: 'ACROS Security: Remote Binary Planting in Apple iTunes for Windows (ASPR #2010-08-18-1)'
+  url: https://lists.openwall.net/bugtraq/2010/08/18/4
+- reference_id: REF-411
+  author:
+  - Taeho Kwon
+  - Zhendong Su
+  title: Automatic Detection of Vulnerable Dynamic Component Loadings
+  url: https://dl.acm.org/doi/10.1145/1831708.1831722
+- reference_id: REF-412
+  author: []
+  title: Dynamic-Link Library Search Order
+  url: https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-search-order?redirectedfrom=MSDN
+- reference_id: REF-413
+  author: []
+  title: Dynamic-Link Library Security
+  url: https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-security
+- reference_id: REF-414
+  author: []
+  title: An update on the DLL-preloading remote attack vector
+  url: https://msrc.microsoft.com/blog/2010/08/an-update-on-the-dll-preloading-remote-attack-vector/
+- reference_id: REF-415
+  author: []
+  title: Insecure Library Loading Could Allow Remote Code Execution
+  url: https://learn.microsoft.com/en-us/security-updates/securityadvisories/2010/2269637#insecure-library-loading-could-allow-remote-code-execution
+- reference_id: REF-416
+  author:
+  - HD Moore
+  title: Application DLL Load Hijacking
+  url: https://www.rapid7.com/blog/?p=5325
+- reference_id: REF-417
+  author:
+  - Oliver Lavery
+  title: 'DLL Hijacking: Facts and Fiction'
+  url: https://threatpost.com/dll-hijacking-facts-and-fiction-082610/74384/
+- reference_id: REF-422
+  author:
+  - Richard Stanway (r1CH)
+  title: Dynamic File Uploads, Security and You
+  url: https://web.archive.org/web/20090208005456/http://shsc.info/FileUploadSecurity
+- reference_id: REF-423
+  author:
+  - Johannes Ullrich
+  title: 8 Basic Rules to Implement Secure File Uploads
+  url: https://www.sans.org/blog/8-basic-rules-to-implement-secure-file-uploads/
+- reference_id: REF-424
+  author:
+  - Johannes Ullrich
+  title: Top 25 Series - Rank 8 - Unrestricted Upload of Dangerous File Type
+  url: https://www.sans.org/blog/top-25-series-rank-8-unrestricted-upload-of-dangerous-file-type/
+- reference_id: REF-427
+  author:
+  - Steve Christey
+  title: On Interpretation Conflict Vulnerabilities
+  url: https://seclists.org/bugtraq/2005/Nov/30
+- reference_id: REF-428
+  author:
+  - Thomas H. Ptacek
+  - Timothy N. Newsham
+  title: 'Insertion, Evasion, and Denial of Service: Eluding Network Intrusion Detection'
+  url: https://insecure.org/stf/secnet_ids/secnet_ids.pdf
+- reference_id: REF-429
+  author:
+  - Brett Moore
+  title: 0x00 vs ASP file upload scripts
+  url: http://www.security-assessment.com/Whitepapers/0x00_vs_ASP_File_Uploads.pdf
+- reference_id: REF-430
+  author:
+  - Rain Forest Puppy
+  title: Poison NULL byte
+  url: ''
+- reference_id: REF-431
+  author:
+  - David F. Skoll
+  title: 'Re: Corsaire Security Advisory - Multiple vendor MIME RFC2047 encoding'
+  url: http://marc.info/?l=bugtraq&m=109525864717484&w=2
+- reference_id: REF-432
+  author:
+  - Norm Hardy
+  title: The Confused Deputy (or why capabilities might have been invented)
+  url: http://www.cap-lore.com/CapTheory/ConfusedDeputy.html
+- reference_id: REF-433
+  author:
+  - Chaim Linhart
+  - Amit Klein
+  - Ronen Heled
+  - Steve Orrin
+  title: HTTP Request Smuggling
+  url: https://www.cgisecurity.com/lib/HTTP-Request-Smuggling.pdf
+- reference_id: REF-434
+  author:
+  - David Wheeler
+  title: Secure Programming for Linux and Unix HOWTO
+  url: http://www.dwheeler.com/secure-programs/Secure-Programs-HOWTO/semantic-attacks.html
+- reference_id: REF-436
+  author:
+  - mercy
+  title: Exploiting Uninitialized Data
+  url: http://www.felinemenace.org/~mercy/papers/UBehavior/UBehavior.zip
+- reference_id: REF-437
+  author:
+  - Microsoft Security Vulnerability Research & Defense
+  title: 'MS08-014 : The Case of the Uninitialized Stack Variable Vulnerability'
+  url: https://msrc.microsoft.com/blog/2008/03/ms08-014-the-case-of-the-uninitialized-stack-variable-vulnerability/
+- reference_id: REF-442
+  author:
+  - Robert Seacord
+  title: EXP01-A. Do not take the sizeof a pointer to determine the size of a type
+  url: https://www.securecoding.cert.org/confluence/display/seccode/EXP01-A.+Do+not+take+the+sizeof+a+pointer+to+determine+the+size+of+a+type
+- reference_id: REF-453
+  author:
+  - OWASP
+  title: 'OWASP , Attack Category : Mobile code: object hijack'
+  url: http://www.owasp.org/index.php/Mobile_code:_object_hijack
+- reference_id: REF-454
+  author:
+  - Microsoft
+  title: Introduction to Code Signing
+  url: http://msdn.microsoft.com/en-us/library/ms537361(VS.85).aspx
+- reference_id: REF-455
+  author:
+  - Microsoft
+  title: Authenticode
+  url: http://msdn.microsoft.com/en-us/library/ms537359(v=VS.85).aspx
+- reference_id: REF-456
+  author:
+  - Apple
+  title: Code Signing Guide
+  url: https://web.archive.org/web/20080724215143/http://developer.apple.com/documentation/Security/Conceptual/CodeSigningGuide/Introduction/chapter_1_section_1.html
+- reference_id: REF-457
+  author:
+  - Anthony Bellissimo
+  - John Burgess
+  - Kevin Fu
+  title: 'Secure Software Updates: Disappointments and New Challenges'
+  url: http://prisms.cs.umass.edu/~kevinfu/papers/secureupdates-hotsec06.pdf
+- reference_id: REF-459
+  author:
+  - Johannes Ullrich
+  title: Top 25 Series - Rank 20 - Download of Code Without Integrity Check
+  url: https://www.sans.org/blog/top-25-series-rank-20-download-of-code-without-integrity-check/
+- reference_id: REF-461
+  author:
+  - Matthias Kaiser
+  title: Exploiting Deserialization Vulnerabilities in Java
+  url: https://www.slideshare.net/codewhitesec/exploiting-deserialization-vulnerabilities-in-java-54707478
+- reference_id: REF-462
+  author:
+  - Sam Thomas
+  title: 'PHP unserialization vulnerabilities: What are we missing?'
+  url: https://www.slideshare.net/_s_n_t/php-unserialization-vulnerabilities-what-are-we-missing
+- reference_id: REF-463
+  author:
+  - Gabriel Lawrence
+  - Chris Frohoff
+  title: 'Marshalling Pickles: How deserializing objects can ruin your day'
+  url: https://www.slideshare.net/frohoff1/appseccali-2015-marshalling-pickles
+- reference_id: REF-464
+  author:
+  - Heine Deelstra
+  title: Unserializing user-supplied data, a bad idea
+  url: https://drupalsun.com/heine/2010/08/25/unserializing-user-supplied-data-bad-idea
+- reference_id: REF-465
+  author:
+  - Manish S. Saindane
+  title: Black Hat EU 2010 - Attacking Java Serialized Communication
+  url: https://www.slideshare.net/msaindane/black-hat-eu-2010-attacking-java-serialized-communication
+- reference_id: REF-466
+  author:
+  - Nadia Alramli
+  title: Why Python Pickle is Insecure
+  url: http://michael-rushanan.blogspot.com/2012/10/why-python-pickle-is-insecure.html
+- reference_id: REF-467
+  author:
+  - Nelson Elhage
+  title: Exploiting misuse of Python's "pickle"
+  url: https://blog.nelhage.com/2011/03/exploiting-pickle/
+- reference_id: REF-468
+  author:
+  - Chris Frohoff
+  title: 'Deserialize My Shorts: Or How I Learned to Start Worrying and Hate Java Object Deserialization'
+  url: https://speakerdeck.com/frohoff/owasp-sd-deserialize-my-shorts-or-how-i-learned-to-start-worrying-and-hate-java-object-deserialization
+- reference_id: REF-474
+  author:
+  - Douglas C. Schmidt
+  - Timothy H. Harrison
+  - Nat Pryce
+  title: Thread-Specifc Storage for C/C++
+  url: http://www.cs.wustl.edu/~schmidt/PDF/TSS-pattern.pdf
+- reference_id: REF-478
+  author: []
+  title: Intrinsic Locks and Synchronization (in Java)
+  url: https://docs.oracle.com/javase/tutorial/essential/concurrency/locksync.html
+- reference_id: REF-480
+  author: []
+  title: Valgrind
+  url: http://valgrind.org/
+- reference_id: REF-482
+  author:
+  - Zvi Gutterman
+  title: 'Hold Your Sessions: An Attack on Java Session-id Generation'
+  url: https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/gm05.pdf
+- reference_id: REF-483
+  author:
+  - Craig A. Shue
+  - Andrew J. Kalafut
+  - Minaxi Gupta
+  title: 'Exploitable Redirects on the Web: Identification, Prevalence, and Defense'
+  url: https://www.cprogramming.com/tutorial/exceptions.html
+- reference_id: REF-484
+  author:
+  - Russ McRee
+  title: 'Open redirect vulnerabilities: definition and prevention'
+  url: http://www.net-security.org/dl/insecure/INSECURE-Mag-17.pdf
+- reference_id: REF-485
+  author:
+  - Jason Lam
+  title: Top 25 Series - Rank 23 - Open Redirect
+  url: http://software-security.sans.org/blog/2010/03/25/top-25-series-rank-23-open-redirect
+- reference_id: REF-490
+  author:
+  - David Bacon et al
+  title: The "Double-Checked Locking is Broken" Declaration
+  url: http://www.cs.umd.edu/~pugh/java/memoryModel/DoubleCheckedLocking.html
+- reference_id: REF-491
+  author:
+  - Jeremy Manson and Brian Goetz
+  title: JSR 133 (Java Memory Model) FAQ
+  url: http://www.cs.umd.edu/~pugh/java/memoryModel/jsr-133-faq.html#dcl
+- reference_id: REF-493
+  author:
+  - Steve Christey
+  title: Second-Order Symlink Vulnerabilities
+  url: https://seclists.org/bugtraq/2005/Jun/44
+- reference_id: REF-494
+  author:
+  - Shaun Colley
+  title: Crafting Symlinks for Fun and Profit
+  url: http://www.infosecwriters.com/texts.php?op=display&id=159
+- reference_id: REF-496
+  author:
+  - OWASP
+  title: XML External Entity (XXE) Processing
+  url: https://www.owasp.org/index.php/XML_External_Entity_(XXE)_Processing
+- reference_id: REF-497
+  author:
+  - Sascha Herzog
+  title: XML External Entity Attacks (XXE)
+  url: https://owasp.org/www-pdf-archive/XML_Exteral_Entity_Attack.pdf
+- reference_id: REF-498
+  author:
+  - Gregory Steuck
+  title: XXE (Xml eXternal Entity) Attack
+  url: https://www.beyondsecurity.com/
+- reference_id: REF-499
+  author:
+  - WASC
+  title: XML External Entities (XXE) Attack
+  url: http://projects.webappsec.org/w/page/13247003/XML%20External%20Entities
+- reference_id: REF-500
+  author:
+  - Bryan Sullivan
+  title: XML Denial of Service Attacks and Defenses
+  url: https://learn.microsoft.com/en-us/archive/msdn-magazine/2009/november/xml-denial-of-service-attacks-and-defenses
+- reference_id: REF-501
+  author:
+  - Chris Cornutt
+  title: Preventing XXE in PHP
+  url: https://websec.io/2012/08/27/Preventing-XXE-in-PHP.html
+- reference_id: REF-502
+  author:
+  - Shaun Clowes
+  title: A Study in Scarlet - section 5, "File Upload"
+  url: ''
+- reference_id: REF-503
+  author:
+  - Microsoft
+  title: Developing Secure ActiveX Controls
+  url: https://learn.microsoft.com/en-us/previous-versions//ms533046(v=vs.85)?redirectedfrom=MSDN
+- reference_id: REF-505
+  author:
+  - David Litchfield
+  title: The Oracle Hacker's Handbook
+  url: ''
+- reference_id: REF-506
+  author:
+  - David Litchfield
+  title: Cursor Injection
+  url: http://www.davidlitchfield.com/cursor-injection.pdf
+- reference_id: REF-510
+  author:
+  - Microsoft
+  title: How to stop an ActiveX control from running in Internet Explorer
+  url: https://support.microsoft.com/en-us/help/240797/how-to-stop-an-activex-control-from-running-in-internet-explorer
+- reference_id: REF-514
+  author:
+  - Rain Forest Puppy
+  title: Poison NULL byte
+  url: https://insecure.org/news/P55-07.txt
+- reference_id: REF-515
+  author:
+  - Brett Moore
+  title: 0x00 vs ASP file upload scripts
+  url: http://www.security-assessment.com/Whitepapers/0x00_vs_ASP_File_Uploads.pdf
+- reference_id: REF-516
+  author:
+  - ShAnKaR
+  title: 'ShAnKaR: multiple PHP application poison NULL byte vulnerability'
+  url: https://seclists.org/fulldisclosure/2006/Sep/185
+- reference_id: REF-517
+  author:
+  - Steve Christey
+  title: Dynamic Evaluation Vulnerabilities in PHP applications
+  url: https://seclists.org/fulldisclosure/2006/May/35
+- reference_id: REF-518
+  author:
+  - Shaun Clowes
+  title: 'A Study In Scarlet: Exploiting Common Vulnerabilities in PHP Applications'
+  url: https://securereality.com.au/study-in-scarlett/
+- reference_id: REF-522
+  author:
+  - Sean Barnum
+  - Michael Gegick
+  title: Failing Securely
+  url: https://web.archive.org/web/20221017053210/https://www.cisa.gov/uscert/bsi/articles/knowledge/principles/failing-securely
+- reference_id: REF-524
+  author:
+  - Sean Barnum
+  - Michael Gegick
+  title: Economy of Mechanism
+  url: https://web.archive.org/web/20220126060058/https://www.cisa.gov/uscert/bsi/articles/knowledge/principles/economy-of-mechanism
+- reference_id: REF-526
+  author:
+  - Sean Barnum
+  - Michael Gegick
+  title: Complete Mediation
+  url: https://web.archive.org/web/20221006191503/https://www.cisa.gov/uscert/bsi/articles/knowledge/principles/complete-mediation
+- reference_id: REF-528
+  author:
+  - OWASP
+  title: Top 10 2007-Insecure Direct Object Reference
+  url: http://www.owasp.org/index.php/Top_10_2007-A4
+- reference_id: REF-529
+  author: []
+  title: HMAC
+  url: https://en.wikipedia.org/wiki/HMAC
+- reference_id: REF-531
+  author:
+  - Web Application Security Consortium
+  title: XPath Injection
+  url: http://projects.webappsec.org/w/page/13247005/XPath%20Injection
+- reference_id: REF-535
+  author:
+  - Sean Barnum
+  - Michael Gegick
+  title: Separation of Privilege
+  url: https://web.archive.org/web/20220126060047/https://www.cisa.gov/uscert/bsi/articles/knowledge/principles/separation-of-privilege
+- reference_id: REF-539
+  author:
+  - Sean Barnum
+  - Michael Gegick
+  title: Psychological Acceptability
+  url: https://web.archive.org/web/20221104163022/https://www.cisa.gov/uscert/bsi/articles/knowledge/principles/psychological-acceptability
+- reference_id: REF-540
+  author:
+  - J. D. Tygar
+  - Alma Whitten
+  title: 'Usability of Security: A Case Study'
+  url: http://reports-archive.adm.cs.cmu.edu/anon/1998/CMU-CS-98-155.pdf
+- reference_id: REF-542
+  author:
+  - Jon Postel, Editor
+  title: 'RFC: 793, TRANSMISSION CONTROL PROTOCOL'
+  url: https://www.ietf.org/rfc/rfc0793.txt
+- reference_id: REF-544
+  author:
+  - Sean Barnum
+  - Michael Gegick
+  title: Never Assuming that Your Secrets Are Safe
+  url: https://web.archive.org/web/20220126060054/https://www.cisa.gov/uscert/bsi/articles/knowledge/principles/never-assuming-that-your-secrets-are-safe
+- reference_id: REF-546
+  author:
+  - Sean Barnum
+  - Michael Gegick
+  title: Design Principles
+  url: https://web.archive.org/web/20220126060046/https://www.cisa.gov/uscert/bsi/articles/knowledge/principles/design-principles
+- reference_id: REF-547
+  author:
+  - SUN
+  title: Java Concurrency API
+  url: https://docs.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/locks/ReentrantLock.html
+- reference_id: REF-548
+  author:
+  - Dipak Jha, Software Engineer, IBM
+  title: Use reentrant functions for safer signal handling
+  url: https://archive.ph/rl1XR
+- reference_id: REF-554
+  author:
+  - Michael Howard
+  title: Security Development Lifecycle (SDL) Banned Function Calls
+  url: https://learn.microsoft.com/en-us/previous-versions/bb288454(v=msdn.10)?redirectedfrom=MSDN
+- reference_id: REF-562
+  author:
+  - Don Parker
+  title: Windows NTFS Alternate Data Streams
+  url: https://seclists.org/basics/2005/Feb/312
+- reference_id: REF-565
+  author:
+  - Adam Doupé
+  - Bryce Boe
+  - Christopher Kruegel
+  - Giovanni Vigna
+  title: 'Fear the EAR: Discovering and Mitigating Execution After Redirect Vulnerabilities'
+  url: http://cs.ucsb.edu/~bboe/public/pubs/fear-the-ear-ccs2011.pdf
+- reference_id: REF-567
+  author:
+  - Taimur Aslam
+  title: A Taxonomy of Security Faults in the UNIX Operating System
+  url: http://ftp.cerias.purdue.edu/pub/papers/taimur-aslam/aslam-taxonomy-msthesis.pdf
+- reference_id: REF-568
+  author:
+  - Taimur Aslam
+  - Ivan Krsul
+  - Eugene H. Spafford
+  title: Use of A Taxonomy of Security Faults
+  url: https://csrc.nist.gov/csrc/media/publications/conference-paper/1996/10/22/proceedings-of-the-19th-nissc-1996/documents/paper057/paper.pdf
+- reference_id: REF-570
+  author: []
+  title: Top 10 2004
+  url: http://www.owasp.org/index.php/Top_10_2004
+- reference_id: REF-571
+  author:
+  - PCI Security Standards Council
+  title: About the PCI Data Security Standard (PCI DSS)
+  url: https://listings.pcisecuritystandards.org/pci_security/
+- reference_id: REF-572
+  author:
+  - OWASP
+  title: Top 10 2007-Cross Site Scripting
+  url: http://www.owasp.org/index.php/Top_10_2007-A1
+- reference_id: REF-574
+  author:
+  - OWASP
+  title: Top 10 2007-Cross Site Request Forgery
+  url: http://www.owasp.org/index.php/Top_10_2007-A5
+- reference_id: REF-575
+  author:
+  - OWASP
+  title: Top 10 2007-Information Leakage and Improper Error Handling
+  url: http://www.owasp.org/index.php/Top_10_2007-A6
+- reference_id: REF-577
+  author:
+  - OWASP
+  title: Top 10 2007-Insecure Cryptographic Storage
+  url: http://www.owasp.org/index.php/Top_10_2007-A8
+- reference_id: REF-578
+  author:
+  - NetSec
+  title: 'NetSec Security Advisory: Multiple Vulnerabilities Resulting From Use Of Apple OSX HFS+'
+  url: https://seclists.org/bugtraq/2005/Feb/309
+- reference_id: REF-580
+  author:
+  - OWASP
+  title: Top 10 2007-Failure to Restrict URL Access
+  url: http://www.owasp.org/index.php/Top_10_2007-A10
+- reference_id: REF-581
+  author:
+  - OWASP
+  title: A1 Unvalidated Input
+  url: http://sourceforge.net/project/showfiles.php?group_id=64424&package_id=70827
+- reference_id: REF-582
+  author:
+  - OWASP
+  title: A2 Broken Access Control
+  url: http://sourceforge.net/project/showfiles.php?group_id=64424&package_id=70827
+- reference_id: REF-583
+  author:
+  - OWASP
+  title: A3 Broken Authentication and Session Management
+  url: http://sourceforge.net/project/showfiles.php?group_id=64424&package_id=70827
+- reference_id: REF-584
+  author:
+  - OWASP
+  title: A4 Cross-Site Scripting (XSS) Flaws
+  url: http://sourceforge.net/project/showfiles.php?group_id=64424&package_id=70827
+- reference_id: REF-585
+  author:
+  - OWASP
+  title: A5 Buffer Overflows
+  url: http://sourceforge.net/project/showfiles.php?group_id=64424&package_id=70827
+- reference_id: REF-586
+  author:
+  - OWASP
+  title: A6 Injection Flaws
+  url: http://sourceforge.net/project/showfiles.php?group_id=64424&package_id=70827
+- reference_id: REF-587
+  author:
+  - OWASP
+  title: A7 Improper Error Handling
+  url: http://sourceforge.net/project/showfiles.php?group_id=64424&package_id=70827
+- reference_id: REF-588
+  author:
+  - OWASP
+  title: A8 Insecure Storage
+  url: http://sourceforge.net/project/showfiles.php?group_id=64424&package_id=70827
+- reference_id: REF-590
+  author:
+  - OWASP
+  title: A9 Denial of Service
+  url: http://sourceforge.net/project/showfiles.php?group_id=64424&package_id=70827
+- reference_id: REF-591
+  author:
+  - OWASP
+  title: A10 Insecure Configuration Management
+  url: http://sourceforge.net/project/showfiles.php?group_id=64424&package_id=70827
+- reference_id: REF-594
+  author:
+  - Jason Lam
+  title: Top 25 Series - Rank 21 - Incorrect Permission Assignment for Critical Response
+  url: http://software-security.sans.org/blog/2010/03/24/top-25-series-rank-21-incorrect-permission-assignment-for-critical-response
+- reference_id: REF-597
+  author:
+  - Robert C. Seacord
+  title: The CERT C Secure Coding Standard
+  url: ''
+- reference_id: REF-598
+  author:
+  - The Software Engineering Institute
+  title: SEI CERT C Coding Standard
+  url: https://wiki.sei.cmu.edu/confluence/display/c/SEI+CERT+C+Coding+Standard
+- reference_id: REF-599
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 01. Preprocessor (PRE)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152276
+- reference_id: REF-600
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 02. Declarations and Initialization (DCL)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152215
+- reference_id: REF-601
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 03. Expressions (EXP)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152200
+- reference_id: REF-602
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 04. Integers (INT)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152052
+- reference_id: REF-603
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 05. Floating Point (FLP)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152181
+- reference_id: REF-604
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 06. Arrays (ARR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152051
+- reference_id: REF-605
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 07. Characters and Strings (STR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152038
+- reference_id: REF-606
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 08. Memory Management (MEM)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152142
+- reference_id: REF-607
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 09. Input Output (FIO)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152270
+- reference_id: REF-608
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 10. Environment (ENV)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152421
+- reference_id: REF-609
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 11. Signals (SIG)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152469
+- reference_id: REF-610
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 12. Error Handling (ERR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152345
+- reference_id: REF-611
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 13. Application Programming Interfaces (API)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152242
+- reference_id: REF-612
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 14. Concurrency (CON)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152257
+- reference_id: REF-613
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 48. Miscellaneous (MSC)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152201
+- reference_id: REF-614
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 50. POSIX (POS)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87152405
+- reference_id: REF-615
+  author: []
+  title: 2009 CWE/SANS Top 25 Most Dangerous Programming Errors
+  url: http://cwe.mitre.org/top25/archive/2009/2009_cwe_sans_top25.html
+- reference_id: REF-617
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rule 51. Microsoft Windows (WIN)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151925
+- reference_id: REF-622
+  author:
+  - Frank Kim
+  title: Top 25 Series - Rank 15 - Improper Check for Unusual or Exceptional Conditions
+  url: https://www.sans.org/blog/top-25-series-rank-15-improper-check-for-unusual-or-exceptional-conditions/
+- reference_id: REF-631
+  author:
+  - OWASP
+  title: Password Storage Cheat Sheet
+  url: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+- reference_id: REF-632
+  author:
+  - Thomas Ptacek
+  title: 'Enough With The Rainbow Tables: What You Need To Know About Secure Password Schemes'
+  url: http://hashphp.org/hashing.html
+- reference_id: REF-633
+  author:
+  - Robert Graham
+  title: The Importance of Being Canonical
+  url: https://blog.erratasec.com/2009/02/importance-of-being-canonical.html#.ZCbyY7LMJPY
+- reference_id: REF-634
+  author:
+  - James McGlinn
+  title: Password Hashing
+  url: https://privacyaustralia.net/phpsec/articles/password-hashing/
+- reference_id: REF-635
+  author:
+  - Jeff Atwood
+  title: Rainbow Hash Cracking
+  url: https://blog.codinghorror.com/rainbow-hash-cracking/
+- reference_id: REF-636
+  author:
+  - Jeff Atwood
+  title: Speed Hashing
+  url: https://blog.codinghorror.com/speed-hashing/
+- reference_id: REF-637
+  author: []
+  title: Rainbow table
+  url: https://en.wikipedia.org/wiki/Rainbow_table
+- reference_id: REF-657
+  author: []
+  title: boost C++ Library Smart Pointers
+  url: https://www.boost.org/doc/libs/1_38_0/libs/smart_ptr/smart_ptr.htm
+- reference_id: REF-664
+  author: []
+  title: getrlimit(2) - Linux manual page
+  url: https://man7.org/linux/man-pages/man2/setrlimit.2.html
+- reference_id: REF-667
+  author:
+  - Rafal Los
+  title: Real-Life Example of a 'Business Logic Defect' (Screen Shots!)
+  url: http://h30501.www3.hp.com/t5/Following-the-White-Rabbit-A/Real-Life-Example-of-a-Business-Logic-Defect-Screen-Shots/ba-p/22581
+- reference_id: REF-672
+  author:
+  - Frank Kim
+  title: Top 25 Series - Rank 22 - Allocation of Resources Without Limits or Throttling
+  url: https://web.archive.org/web/20170113055136/https://software-security.sans.org/blog/2010/03/23/top-25-series-rank-22-allocation-of-resources-without-limits-or-throttling/
+- reference_id: REF-676
+  author:
+  - Amit Klein
+  title: Multiple vendors XML parser (and SOAP/WebServices server) Denial of Service attack using DTD
+  url: https://seclists.org/fulldisclosure/2002/Dec/229
+- reference_id: REF-677
+  author:
+  - Rami Jaamour
+  title: 'XML security: Preventing XML bombs'
+  url: http://searchsoftwarequality.techtarget.com/expert/KnowledgebaseAnswer/0,289625,sid92_gci1168442,00.html?asrc=SS_CLA_302%20%20558&psrc=CLT_92#
+- reference_id: REF-678
+  author:
+  - Didier Stevens
+  title: Dismantling an XML-Bomb
+  url: https://blog.didierstevens.com/2008/09/23/dismantling-an-xml-bomb/
+- reference_id: REF-679
+  author:
+  - Robert Auger
+  title: XML Entity Expansion
+  url: http://projects.webappsec.org/w/page/13247002/XML%20Entity%20Expansion
+- reference_id: REF-680
+  author:
+  - Elliotte Rusty Harold
+  title: 'Tip: Configure SAX parsers for secure processing'
+  url: https://web.archive.org/web/20101005080451/http://www.ibm.com/developerworks/xml/library/x-tipcfsx.html
+- reference_id: REF-682
+  author:
+  - Blaise Doughan
+  title: Preventing Entity Expansion Attacks in JAXB
+  url: http://blog.bdoughan.com/2011/03/preventing-entity-expansion-attacks-in.html
+- reference_id: REF-685
+  author:
+  - Pascal Meunier
+  title: Meta-Character Vulnerabilities
+  url: https://web.archive.org/web/20100714032622/https://www.cs.purdue.edu/homes/cs390s/slides/week09.pdf
+- reference_id: REF-686
+  author:
+  - Robert Auger
+  title: OS Commanding
+  url: http://projects.webappsec.org/w/page/13246950/OS%20Commanding
+- reference_id: REF-687
+  author:
+  - Lincoln Stein
+  - John Stewart
+  title: The World Wide Web Security FAQ
+  url: https://www.w3.org/Security/Faq/wwwsf4.html
+- reference_id: REF-688
+  author:
+  - Jordan Dimov, Cigital
+  title: Security Issues in Perl Scripts
+  url: https://www.cgisecurity.com/lib/sips.html
+- reference_id: REF-690
+  author:
+  - Frank Kim
+  title: Top 25 Series - Rank 9 - OS Command Injection
+  url: https://www.sans.org/blog/top-25-series-rank-9-os-command-injection/
+- reference_id: REF-694
+  author:
+  - Ronald L. Rivest
+  - Burt Kaliski
+  title: RSA Problem
+  url: http://people.csail.mit.edu/rivest/RivestKaliski-RSAProblem.pdf
+- reference_id: REF-695
+  author: []
+  title: Optimal Asymmetric Encryption Padding
+  url: https://en.wikipedia.org/wiki/Optimal_asymmetric_encryption_padding
+- reference_id: REF-696
+  author:
+  - Ruben Santamarta
+  title: Exploiting Common Flaws in Drivers
+  url: http://reversemode.com/index.php?option=com_content&task=view&id=38&Itemid=1
+- reference_id: REF-697
+  author:
+  - Yuriy Bulygin
+  title: Remote and Local Exploitation of Network Drivers
+  url: https://www.blackhat.com/presentations/bh-usa-07/Bulygin/Presentation/bh-usa-07-bulygin.pdf
+- reference_id: REF-698
+  author:
+  - Anibal Sacco
+  title: 'Windows driver vulnerabilities: the METHOD_NEITHER odyssey'
+  url: http://www.net-security.org/dl/insecure/INSECURE-Mag-18.pdf
+- reference_id: REF-699
+  author:
+  - Microsoft
+  title: Buffer Descriptions for I/O Control Codes
+  url: https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/buffer-descriptions-for-i-o-control-codes
+- reference_id: REF-700
+  author:
+  - Microsoft
+  title: Using Neither Buffered Nor Direct I/O
+  url: https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/using-neither-buffered-nor-direct-i-o
+- reference_id: REF-701
+  author:
+  - Microsoft
+  title: Securing Device Objects
+  url: https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/controlling-device-access
+- reference_id: REF-702
+  author:
+  - Piotr Bania
+  title: Exploiting Windows Device Drivers
+  url: https://www.piotrbania.com/all/articles/ewdd.pdf
+- reference_id: REF-704
+  author:
+  - CERT
+  title: EXP00-C. Use parentheses for precedence of operation
+  url: https://www.securecoding.cert.org/confluence/display/seccode/EXP00-C.+Use+parentheses+for+precedence+of+operation
+- reference_id: REF-706
+  author:
+  - Steve Christey
+  title: Unforgivable Vulnerabilities
+  url: http://cve.mitre.org/docs/docs-2007/unforgivable.pdf
+- reference_id: REF-709
+  author:
+  - Jeremiah Grossman
+  - Robert "RSnake" Hansen
+  - Petko "pdp" D. Petkov
+  - Anton Rager
+  - Seth Fogie
+  title: XSS Attacks
+  url: ''
+- reference_id: REF-712
+  author: []
+  title: Cross-site scripting
+  url: https://en.wikipedia.org/wiki/Cross-site_scripting
+- reference_id: REF-714
+  author:
+  - RSnake
+  title: XSS (Cross Site Scripting) Cheat Sheet
+  url: http://ha.ckers.org/xss.html
+- reference_id: REF-715
+  author:
+  - Microsoft
+  title: Mitigating Cross-site Scripting With HTTP-only Cookies
+  url: https://learn.microsoft.com/en-us/previous-versions//ms533046(v=vs.85)?redirectedfrom=MSDN
+- reference_id: REF-716
+  author:
+  - Mark Curphey, Microsoft
+  title: Anti-XSS 3.0 Beta and CAT.NET Community Technology Preview now Live!
+  url: https://learn.microsoft.com/en-us/archive/blogs/cisg/anti-xss-3-0-beta-and-cat-net-community-technology-preview-now-live
+- reference_id: REF-718
+  author:
+  - Ivan Ristic
+  title: XSS Defense HOWTO
+  url: https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/xss-defense-howto/
+- reference_id: REF-719
+  author:
+  - OWASP
+  title: Web Application Firewall
+  url: http://www.owasp.org/index.php/Web_Application_Firewall
+- reference_id: REF-720
+  author:
+  - Web Application Security Consortium
+  title: Web Application Firewall Evaluation Criteria
+  url: http://projects.webappsec.org/w/page/13246985/Web%20Application%20Firewall%20Evaluation%20Criteria
+- reference_id: REF-721
+  author:
+  - RSnake
+  title: Firefox Implements httpOnly And is Vulnerable to XMLHTTPRequest
+  url: ''
+- reference_id: REF-722
+  author: []
+  title: XMLHttpRequest allows reading HTTPOnly cookies
+  url: https://bugzilla.mozilla.org/show_bug.cgi?id=380418
+- reference_id: REF-723
+  author: []
+  title: Apache Wicket
+  url: http://wicket.apache.org/
+- reference_id: REF-724
+  author:
+  - OWASP
+  title: XSS (Cross Site Scripting) Prevention Cheat Sheet
+  url: http://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)_Prevention_Cheat_Sheet
+- reference_id: REF-725
+  author:
+  - OWASP
+  title: DOM based XSS Prevention Cheat Sheet
+  url: http://www.owasp.org/index.php/DOM_based_XSS_Prevention_Cheat_Sheet
+- reference_id: REF-726
+  author:
+  - Jason Lam
+  title: Top 25 series - Rank 1 - Cross Site Scripting
+  url: https://www.sans.org/blog/top-25-series-rank-1-cross-site-scripting/
+- reference_id: REF-729
+  author:
+  - Johannes Ullrich
+  title: Top 25 Series - Rank 11 - Hardcoded Credentials
+  url: https://www.sans.org/blog/top-25-series-rank-11-hardcoded-credentials/
+- reference_id: REF-731
+  author:
+  - Web Application Security Consortium
+  title: Insufficient Anti-automation
+  url: http://projects.webappsec.org/Insufficient+Anti-automation
+- reference_id: REF-732
+  author: []
+  title: 2010 CWE/SANS Top 25 Most Dangerous Software Errors
+  url: http://cwe.mitre.org/top25/archive/2010/2010_cwe_sans_top25.html
+- reference_id: REF-741
+  author:
+  - Jason Lam
+  title: Top 25 Series - Rank 12 - Buffer Access with Incorrect Length Value
+  url: https://web.archive.org/web/20100316043717/http://blogs.sans.org:80/appsecstreetfighter/2010/03/11/top-25-series-rank-12-buffer-access-with-incorrect-length-value/
+- reference_id: REF-754
+  author:
+  - Frank Kim
+  title: Top 25 Series - Rank 6 - Reliance on Untrusted Inputs in a Security Decision
+  url: https://www.sans.org/blog/top-25-series-rank-6-reliance-on-untrusted-inputs-in-a-security-decision/
+- reference_id: REF-756
+  author:
+  - Scott Mitchell
+  title: Understanding ASP.NET View State
+  url: https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/ms972976(v=msdn.10)?redirectedfrom=MSDN
+- reference_id: REF-759
+  author: []
+  title: Top 10 2010
+  url: https://www.owasp.org/index.php/Category:OWASP_Top_Ten_Project#tab=OWASP_Top_10_for_2010
+- reference_id: REF-761
+  author:
+  - OWASP
+  title: Top 10 2010-A1-Injection
+  url: http://www.owasp.org/index.php/Top_10_2010-A1-Injection
+- reference_id: REF-762
+  author:
+  - OWASP
+  title: Top 10 2010-A2-Cross-Site Scripting (XSS)
+  url: http://www.owasp.org/index.php/Top_10_2010-A2-Cross-Site_Scripting_%28XSS%29
+- reference_id: REF-763
+  author:
+  - OWASP
+  title: Top 10 2010-A3-Broken Authentication and Session Management
+  url: http://www.owasp.org/index.php/Top_10_2010-A3-Broken_Authentication_and_Session_Management
+- reference_id: REF-764
+  author:
+  - OWASP
+  title: Top 10 2010-A4-Insecure Direct Object References
+  url: http://www.owasp.org/index.php/Top_10_2010-A4-Insecure_Direct_Object_References
+- reference_id: REF-765
+  author:
+  - OWASP
+  title: Top 10 2010-A5-Cross-Site Request Forgery (CSRF)
+  url: http://www.owasp.org/index.php/Top_10_2010-A5-Cross-Site_Request_Forgery_%28CSRF%29
+- reference_id: REF-766
+  author:
+  - OWASP
+  title: Top 10 2010-A6-Security Misconfiguration
+  url: http://www.owasp.org/index.php/Top_10_2010-A6-Security_Misconfiguration
+- reference_id: REF-767
+  author:
+  - OWASP
+  title: Top 10 2010-A7-Insecure Cryptographic Storage
+  url: http://www.owasp.org/index.php/Top_10_2010-A7-Insecure_Cryptographic_Storage
+- reference_id: REF-768
+  author:
+  - OWASP
+  title: Top 10 2010-A8-Failure to Restrict URL Access
+  url: http://www.owasp.org/index.php/Top_10_2010-A8-Failure_to_Restrict_URL_Access
+- reference_id: REF-769
+  author:
+  - OWASP
+  title: Top 10 2010-A9-Insufficient Transport Layer Protection
+  url: http://www.owasp.org/index.php/Top_10_2010-A9-Insufficient_Transport_Layer_Protection
+- reference_id: REF-770
+  author:
+  - OWASP
+  title: Top 10 2010-A10-Unvalidated Redirects and Forwards
+  url: http://www.owasp.org/index.php/Top_10_2010-A10-Unvalidated_Redirects_and_Forwards
+- reference_id: REF-773
+  author:
+  - Daniel Kulp
+  title: Apache CXF Security Advisory (CVE-2010-2076)
+  url: http://svn.apache.org/repos/asf/cxf/trunk/security/CVE-2010-2076.pdf
+- reference_id: REF-778
+  author:
+  - Jeremiah Grossman
+  title: Third-Party Web Widget Security FAQ
+  url: https://blog.jeremiahgrossman.com/2010/07/third-party-web-widget-security-faq.html
+- reference_id: REF-783
+  author:
+  - Robert C. Seacord
+  title: Secure Coding in C and C++
+  url: ''
+- reference_id: REF-786
+  author:
+  - Jim Manico
+  title: Injection-safe templating languages
+  url: https://manicode.blogspot.com/2010/06/injection-safe-templating-languages_30.html
+- reference_id: REF-787
+  author:
+  - Dinis Cruz
+  title: Can we please stop saying that XSS is boring and easy to fix!
+  url: http://diniscruz.blogspot.com/2010/09/can-we-please-stop-saying-that-xss-is.html
+- reference_id: REF-788
+  author:
+  - Ivan Ristic
+  title: 'Canoe: XSS prevention via context-aware output encoding'
+  url: https://blog.ivanristic.com/2010/09/introducing-canoe-context-aware-output-encoding-for-xss-prevention.html
+- reference_id: REF-789
+  author:
+  - Jim Manico
+  title: What is the Future of Automated XSS Defense Tools?
+  url: http://software-security.sans.org/downloads/appsec-2011-files/manico-appsec-future-tools.pdf
+- reference_id: REF-795
+  author:
+  - Jeremiah Grossman
+  title: Business Logic Flaws and Yahoo Games
+  url: https://blog.jeremiahgrossman.com/2006/12/business-logic-flaws.html
+- reference_id: REF-796
+  author:
+  - Jeremiah Grossman
+  title: Seven Business Logic Flaws That Put Your Website At Risk
+  url: https://docplayer.net/10021793-Seven-business-logic-flaws-that-put-your-website-at-risk.html
+- reference_id: REF-797
+  author:
+  - WhiteHat Security
+  title: Business Logic Flaws
+  url: https://web.archive.org/web/20080720171327/http://www.whitehatsec.com/home/solutions/BL_auction.html
+- reference_id: REF-798
+  author:
+  - WASC
+  title: Abuse of Functionality
+  url: http://projects.webappsec.org/w/page/13246913/Abuse-of-Functionality
+- reference_id: REF-799
+  author:
+  - Rafal Los
+  - Prajakta Jagdale
+  title: 'Defying Logic: Theory, Design, and Implementation of Complex Systems for Testing Application Logic'
+  url: https://www.slideshare.net/RafalLos/defying-logic-business-logic-testing-with-automation
+- reference_id: REF-801
+  author:
+  - Viktoria Felmetsger
+  - Ludovico Cavedon
+  - Christopher Kruegel
+  - Giovanni Vigna
+  title: Toward Automated Detection of Logic Vulnerabilities in Web Applications
+  url: https://www.usenix.org/legacy/events/sec10/tech/full_papers/Felmetsger.pdf
+- reference_id: REF-802
+  author:
+  - Faisal Nabi
+  title: Designing a Framework Method for Secure Business Application Logic Integrity in e-Commerce Systems
+  url: http://ijns.femto.com.tw/contents/ijns-v12-n1/ijns-2011-v12-n1-p29-41.pdf
+- reference_id: REF-806
+  author:
+  - WASC
+  title: Insufficient Process Validation
+  url: http://projects.webappsec.org/w/page/13246943/Insufficient-Process-Validation
+- reference_id: REF-811
+  author:
+  - Mark Dowd
+  - Ryan Smith
+  - David Dewey
+  title: Attacking Interoperability
+  url: http://hustlelabs.com/stuff/bh2009_dowd_smith_dewey.pdf
+- reference_id: REF-813
+  author:
+  - Fred Long
+  - Dhruv Mohindra
+  - Robert C. Seacord
+  - Dean F. Sutherland
+  - David Svoboda
+  title: The CERT Oracle Coding Standard for Java
+  url: ''
+- reference_id: REF-814
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 00. Input Validation and Data Sanitization (IDS)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487865
+- reference_id: REF-815
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 01. Declarations and Initialization (DCL)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487858
+- reference_id: REF-816
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 02. Expressions (EXP)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487704
+- reference_id: REF-817
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 03. Numeric Types and Operations (NUM)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487628
+- reference_id: REF-818
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 05. Object Orientation (OBJ)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487715
+- reference_id: REF-819
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 06. Methods (MET)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487441
+- reference_id: REF-820
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 07. Exceptional Behavior (ERR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487665
+- reference_id: REF-821
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 08. Visibility and Atomicity (VNA)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487824
+- reference_id: REF-822
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 09. Locking (LCK)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487666
+- reference_id: REF-823
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 10. Thread APIs (THI)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487735
+- reference_id: REF-824
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 11. Thread Pools (TPS)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487728
+- reference_id: REF-825
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 12. Thread-Safety Miscellaneous (TSM)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487731
+- reference_id: REF-826
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 13. Input Output (FIO)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487725
+- reference_id: REF-827
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 14. Serialization (SER)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487787
+- reference_id: REF-828
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 15. Platform Security (SEC)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487683
+- reference_id: REF-829
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 16. Runtime Environment (ENV)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487764
+- reference_id: REF-830
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 49. Miscellaneous (MSC)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487686
+- reference_id: REF-843
+  author: []
+  title: 2011 CWE/SANS Top 25 Most Dangerous Software Errors
+  url: http://cwe.mitre.org/top25/archive/2011/2011_cwe_sans_top25.html
+- reference_id: REF-847
+  author:
+  - The Software Engineering Institute
+  title: SEI CERT C++ Coding Standard
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88046682
+- reference_id: REF-848
+  author:
+  - The Software Engineering Institute
+  title: 01. Preprocessor (PRE)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/01.+Preprocessor+%28PRE%29
+- reference_id: REF-849
+  author:
+  - CERT
+  title: 02. Declarations and Initialization (DCL)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/02.+Declarations+and+Initialization+%28DCL%29
+- reference_id: REF-850
+  author:
+  - CERT
+  title: 03. Expressions (EXP)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/03.+Expressions+%28EXP%29
+- reference_id: REF-851
+  author:
+  - CERT
+  title: 04. Integers (INT)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/04.+Integers+%28INT%29
+- reference_id: REF-852
+  author:
+  - CERT
+  title: 05. Floating Point Arithmetic (FLP)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/05.+Floating+Point+Arithmetic+%28FLP%29
+- reference_id: REF-853
+  author:
+  - CERT
+  title: 06. Arrays and the STL (ARR)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/06.+Arrays+and+the+STL+%28ARR%29
+- reference_id: REF-854
+  author:
+  - CERT
+  title: 07. Characters and Strings (STR)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/07.+Characters+and+Strings+%28STR%29
+- reference_id: REF-855
+  author:
+  - CERT
+  title: 08. Memory Management (MEM)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/08.+Memory+Management+%28MEM%29
+- reference_id: REF-856
+  author:
+  - CERT
+  title: 09. Input Output (FIO)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/09.+Input+Output+%28FIO%29
+- reference_id: REF-857
+  author:
+  - CERT
+  title: 10. Environment (ENV)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/10.+Environment+%28ENV%29
+- reference_id: REF-858
+  author:
+  - CERT
+  title: 11. Signals (SIG)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/11.+Signals+%28SIG%29
+- reference_id: REF-859
+  author:
+  - Steven Christey
+  title: Argument injection issues
+  url: https://seclists.org/bugtraq/2007/Feb/234ed
+- reference_id: REF-861
+  author:
+  - CERT
+  title: 12. Exceptions and Error Handling (ERR)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/12.+Exceptions+and+Error+Handling+%28ERR%29
+- reference_id: REF-862
+  author:
+  - CERT
+  title: 13. Object Oriented Programming (OOP)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/13.+Object+Oriented+Programming+%28OOP%29
+- reference_id: REF-863
+  author:
+  - CERT
+  title: 14. Concurrency (CON)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/14.+Concurrency+%28CON%29
+- reference_id: REF-864
+  author:
+  - CERT
+  title: 49. Miscellaneous (MSC)
+  url: https://www.securecoding.cert.org/confluence/display/cplusplus/49.+Miscellaneous+%28MSC%29
+- reference_id: REF-867
+  author:
+  - OWASP
+  title: SQL Injection Prevention Cheat Sheet
+  url: http://www.owasp.org/index.php/SQL_Injection_Prevention_Cheat_Sheet
+- reference_id: REF-868
+  author:
+  - Steven Friedl
+  title: SQL Injection Attacks by Example
+  url: http://www.unixwiz.net/techtips/sql-injection.html
+- reference_id: REF-869
+  author:
+  - Ferruh Mavituna
+  title: SQL Injection Cheat Sheet
+  url: https://web.archive.org/web/20080126180244/http://ferruh.mavituna.com/sql-injection-cheatsheet-oku/
+- reference_id: REF-870
+  author:
+  - David Litchfield
+  - Chris Anley
+  - John Heasman
+  - Bill Grindlay
+  title: 'The Database Hacker''s Handbook: Defending Database Servers'
+  url: ''
+- reference_id: REF-871
+  author:
+  - David Litchfield
+  title: 'The Oracle Hacker''s Handbook: Hacking and Defending Oracle'
+  url: ''
+- reference_id: REF-872
+  author:
+  - Microsoft
+  title: SQL Injection
+  url: https://learn.microsoft.com/en-us/previous-versions/sql/sql-server-2008-r2/ms161953(v=sql.105)?redirectedfrom=MSDN
+- reference_id: REF-873
+  author:
+  - Microsoft Security Vulnerability Research & Defense
+  title: SQL Injection Attack
+  url: https://msrc.microsoft.com/blog/2008/05/sql-injection-attack/
+- reference_id: REF-874
+  author:
+  - Michael Howard
+  title: Giving SQL Injection the Respect it Deserves
+  url: https://learn.microsoft.com/en-us/archive/blogs/michael_howard/giving-sql-injection-the-respect-it-deserves
+- reference_id: REF-875
+  author:
+  - Frank Kim
+  title: Top 25 Series - Rank 2 - SQL Injection
+  url: https://www.sans.org/blog/top-25-series-rank-2-sql-injection/
+- reference_id: REF-879
+  author:
+  - SPI Dynamics
+  title: Web Applications and LDAP Injection
+  url: ''
+- reference_id: REF-882
+  author:
+  - Amit Klein
+  title: Blind XPath Injection
+  url: https://dl.packetstormsecurity.net/papers/bypass/Blind_XPath_Injection_20040518.pdf
+- reference_id: REF-884
+  author:
+  - Mateusz "j00ru" Jurczyk
+  title: Windows Kernel Reference Count Vulnerabilities - Case Study
+  url: https://j00ru.vexillium.org/slides/2012/zeronights.pdf
+- reference_id: REF-885
+  author:
+  - Stefan Esser
+  title: Shocking News in PHP Exploitation
+  url: https://owasp.org/www-pdf-archive/POC2009-ShockingNewsInPHPExploitation.pdf
+- reference_id: REF-886
+  author:
+  - Dinis Cruz
+  title: '"Two Security Vulnerabilities in the Spring Framework''s MVC" pdf (from 2008)'
+  url: http://diniscruz.blogspot.com/2011/07/two-security-vulnerabilities-in-spring.html
+- reference_id: REF-887
+  author:
+  - Ryan Berg
+  - Dinis Cruz
+  title: Two Security Vulnerabilities in the Spring Framework's MVC
+  url: https://o2platform.files.wordpress.com/2011/07/ounce_springframework_vulnerabilities.pdf
+- reference_id: REF-888
+  author:
+  - ASPNETUE
+  title: Best Practices for ASP.NET MVC
+  url: https://web.archive.org/web/20100921074010/http://blogs.msdn.com/b/aspnetue/archive/2010/09/17/second_2d00_post.aspx
+- reference_id: REF-889
+  author:
+  - Michael Hartl
+  title: Mass assignment in Rails applications
+  url: https://web.archive.org/web/20090808163156/http://blog.mhartl.com/2008/09/21/mass-assignment-in-rails-applications/
+- reference_id: REF-890
+  author:
+  - Tobi
+  title: Secure your Rails apps!
+  url: https://pragtob.wordpress.com/2012/03/06/secure-your-rails-apps/
+- reference_id: REF-891
+  author:
+  - Heiko Webers
+  title: Ruby On Rails Security Guide
+  url: https://guides.rubyonrails.org/security.html#mass-assignment
+- reference_id: REF-892
+  author:
+  - Josh Bush
+  title: Mass Assignment Vulnerability in ASP.NET MVC
+  url: https://web.archive.org/web/20120309022539/http://freshbrewedcode.com/joshbush/2012/03/05/mass-assignment-aspnet-mvc
+- reference_id: REF-893
+  author:
+  - K. Scott Allen
+  title: 6 Ways To Avoid Mass Assignment in ASP.NET MVC
+  url: https://odetocode.com/blogs/scott/archive/2012/03/11/complete-guide-to-mass-assignment-in-asp-net-mvc.aspx
+- reference_id: REF-894
+  author:
+  - Egidio Romano
+  title: PHP Object Injection
+  url: https://owasp.org/www-community/vulnerabilities/PHP_Object_Injection
+- reference_id: REF-908
+  author:
+  - Solar Designer
+  title: Password hashing at scale
+  url: https://www.openwall.com/presentations/YaC2012-Password-Hashing-At-Scale/
+- reference_id: REF-909
+  author:
+  - Solar Designer
+  title: 'New developments in password hashing: ROM-port-hard functions'
+  url: https://www.openwall.com/presentations/ZeroNights2012-New-In-Password-Hashing/
+- reference_id: REF-911
+  author:
+  - Stefano Di Paola
+  - Arshan Dabirsiaghi
+  title: Expression Language Injection
+  url: https://mindedsecurity.com/wp-content/uploads/2020/10/ExpressionLanguageInjection.pdf
+- reference_id: REF-912
+  author:
+  - Dan Amodio
+  title: Remote Code with Expression Language Injection
+  url: http://danamodio.com/appsec/research/spring-remote-code-with-expression-language-injection/
+- reference_id: REF-913
+  author:
+  - Alexander Polyakov
+  - Dmitry Chastukhin
+  title: 'SSRF vs. Business-critical applications: XXE tunneling in SAP'
+  url: https://media.blackhat.com/bh-us-12/Briefings/Polyakov/BH_US_12_Polyakov_SSRF_Business_Slides.pdf
+- reference_id: REF-914
+  author:
+  - Alexander Polyakov
+  - Dmitry Chastukhin
+  - Alexey Tyurin
+  title: 'SSRF vs. Business-critical Applications. Part 1: XXE Tunnelling in SAP NetWeaver'
+  url: http://erpscan.com/wp-content/uploads/2012/08/SSRF-vs-Businness-critical-applications-whitepaper.pdf
+- reference_id: REF-915
+  author:
+  - Riyaz Ahemed Walikar
+  title: Cross Site Port Attacks - XSPA - Part 1
+  url: https://ibreak.software/2012/11/cross-site-port-attacks-xspa-part-1/
+- reference_id: REF-916
+  author:
+  - Riyaz Ahemed Walikar
+  title: Cross Site Port Attacks - XSPA - Part 2
+  url: https://ibreak.software/2012/11/cross-site-port-attacks-xspa-part-2/
+- reference_id: REF-917
+  author:
+  - Riyaz Ahemed Walikar
+  title: Cross Site Port Attacks - XSPA - Part 3
+  url: https://ibreak.software/2012/11/cross-site-port-attacks-xspa-part-3/
+- reference_id: REF-918
+  author:
+  - Vladimir Vorontsov
+  - Alexander Golovko
+  title: 'SSRF attacks and sockets: smorgasbord of vulnerabilities'
+  url: https://www.slideshare.net/DefconRussia/vorontsov-golovko-ssrf-attacks-and-sockets-smorgasbord-of-vulnerabilities
+- reference_id: REF-919
+  author:
+  - ONsec Lab
+  title: SSRF bible. Cheatsheet
+  url: https://docs.google.com/document/d/1v1TkWZtrhzRLy0bYXBcdLUedXGb9njTNIJXa3u9akHM/edit?pli=1#
+- reference_id: REF-920
+  author:
+  - Deral Heiland
+  title: 'Web Portals: Gateway To Information, Or A Hole In Our Perimeter Defenses'
+  url: http://www.shmoocon.org/2008/presentations/Web%20portals,%20gateway%20to%20information.ppt
+- reference_id: REF-921
+  author:
+  - Android Open Source Project
+  title: Security Tips
+  url: https://developer.android.com/training/articles/security-tips.html#StoringData
+- reference_id: REF-922
+  author:
+  - Erika Chin
+  - Adrienne Porter Felt
+  - Kate Greenwood
+  - David Wagner
+  title: Analyzing Inter-Application Communication in Android
+  url: http://www.eecs.berkeley.edu/~daw/papers/intents-mobisys11.pdf
+- reference_id: REF-923
+  author:
+  - Android Open Source Project
+  title: Security Tips
+  url: https://developer.android.com/training/articles/security-tips#ContentProviders
+- reference_id: REF-926
+  author: []
+  title: Top 10 2013
+  url: https://www.owasp.org/index.php/Top_10_2013
+- reference_id: REF-927
+  author:
+  - OWASP
+  title: Top 10 2013-A1-Injection
+  url: https://www.owasp.org/index.php/Top_10_2013-A1-Injection
+- reference_id: REF-928
+  author:
+  - Ulf Harnhammar
+  title: CRLF Injection
+  url: http://marc.info/?l=bugtraq&m=102088154213630&w=2
+- reference_id: REF-929
+  author:
+  - OWASP
+  title: Top 10 2013-A2-Broken Authentication and Session Management
+  url: https://www.owasp.org/index.php/Top_10_2013-A2-Broken_Authentication_and_Session_Management
+- reference_id: REF-930
+  author:
+  - OWASP
+  title: Top 10 2013-A3-Cross-Site Scripting (XSS)
+  url: https://www.owasp.org/index.php/Top_10_2013-A3-Cross-Site_Scripting_%28XSS%29
+- reference_id: REF-931
+  author:
+  - OWASP
+  title: Top 10 2013-A4-Insecure Direct Object References
+  url: https://www.owasp.org/index.php/Top_10_2013-A4-Insecure_Direct_Object_References
+- reference_id: REF-932
+  author:
+  - OWASP
+  title: Top 10 2013-A5-Security Misconfiguration
+  url: https://www.owasp.org/index.php/Top_10_2013-A5-Security_Misconfiguration
+- reference_id: REF-933
+  author:
+  - OWASP
+  title: Top 10 2013-A6-Sensitive Data Exposure
+  url: https://www.owasp.org/index.php/Top_10_2013-A6-Sensitive_Data_Exposure
+- reference_id: REF-934
+  author:
+  - OWASP
+  title: Top 10 2013-A7-Missing Function Level Access Control
+  url: https://www.owasp.org/index.php/Top_10_2013-A7-Missing_Function_Level_Access_Control
+- reference_id: REF-935
+  author:
+  - OWASP
+  title: Top 10 2013-A8-Cross-Site Request Forgery (CSRF)
+  url: https://www.owasp.org/index.php/Top_10_2013-A8-Cross-Site_Request_Forgery_%28CSRF%29
+- reference_id: REF-936
+  author:
+  - OWASP
+  title: Top 10 2013-A9-Using Components with Known Vulnerabilities
+  url: https://www.owasp.org/index.php/Top_10_2013-A9-Using_Components_with_Known_Vulnerabilities
+- reference_id: REF-937
+  author:
+  - OWASP
+  title: Top 10 2013-A10-Unvalidated Redirects and Forwards
+  url: https://www.owasp.org/index.php/Top_10_2013-A10-Unvalidated_Redirects_and_Forwards
+- reference_id: REF-938
+  author:
+  - Guillaume Ross
+  title: Scheming for Privacy and Security
+  url: https://brooksreview.net/2013/11/guest-post_scheming-for-privacy-and-security/
+- reference_id: REF-941
+  author:
+  - US-CERT
+  title: UDP-based Amplification Attacks
+  url: https://www.us-cert.gov/ncas/alerts/TA14-017A
+- reference_id: REF-942
+  author:
+  - Fortify
+  title: 'Android Bad Practices: Sticky Broadcast'
+  url: https://www.hpe.com/us/en/solutions/infrastructure-security.html?jumpid=va_wnmstr1ug6_aid-510326901
+- reference_id: REF-943
+  author:
+  - Apurva Udaykumar
+  title: Setting a crossdomain.xml file for HTTP streaming
+  url: https://web.archive.org/web/20121124184922/http://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html
+- reference_id: REF-944
+  author:
+  - Adobe
+  title: Cross-domain policy for Flash movies
+  url: http://kb2.adobe.com/cps/142/tn_14213.html
+- reference_id: REF-945
+  author:
+  - Microsoft Corporation
+  title: HTTP Communication and Security with Silverlight
+  url: https://learn.microsoft.com/en-us/previous-versions/windows/silverlight/dotnet-windows-silverlight/cc838250(v=vs.95)?redirectedfrom=MSDN
+- reference_id: REF-946
+  author:
+  - Microsoft Corporation
+  title: Network Security Access Restrictions in Silverlight
+  url: https://learn.microsoft.com/en-us/previous-versions/windows/silverlight/dotnet-windows-silverlight/cc645032(v=vs.95)
+- reference_id: REF-947
+  author:
+  - Dongseok Jang
+  - Aishwarya Venkataraman
+  - G. Michael Sawka
+  - Hovav Shacham
+  title: Analyzing the Crossdomain Policies of Flash Applications
+  url: http://cseweb.ucsd.edu/~hovav/dist/crossdomain.pdf
+- reference_id: REF-951
+  author:
+  - Shaun Clowes
+  title: A Study in Scarlet
+  url: https://www.cgisecurity.com/lib/studyinscarlet.txt
+- reference_id: REF-952
+  author:
+  - Stefan Esser
+  title: Suhosin
+  url: http://www.hardened-php.net/suhosin/
+- reference_id: REF-953
+  author:
+  - Johannes Ullrich
+  title: Top 25 Series - Rank 13 - PHP File Inclusion
+  url: https://www.sans.org/blog/top-25-series-rank-13-php-file-inclusion/
+- reference_id: REF-954
+  author:
+  - Mozilla MDN
+  title: Equality comparisons and sameness
+  url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness
+- reference_id: REF-955
+  author:
+  - Chris McMahon Stone
+  - Tom Chothia
+  - Flavio D. Garcia
+  title: 'Spinner: Semi-Automatic Detection of Pinning without Hostname Verification'
+  url: http://www.cs.bham.ac.uk/~garciaf/publications/spinner.pdf
+- reference_id: REF-956
+  author:
+  - Wikipedia
+  title: Samy (computer worm)
+  url: https://en.wikipedia.org/wiki/Samy_(computer_worm)
+- reference_id: REF-957
+  author: []
+  title: Top 10 2017
+  url: https://owasp.org/www-pdf-archive/OWASP_Top_10-2017_%28en%29.pdf.pdf
+- reference_id: REF-958
+  author:
+  - Mathias Bynens
+  title: About rel=noopener
+  url: https://mathiasbynens.github.io/rel-noopener/
+- reference_id: REF-959
+  author:
+  - Object Management Group (OMG)
+  title: Automated Source Code Performance Efficiency Measure (ASCPEM)
+  url: https://www.omg.org/spec/ASCPEM/
+- reference_id: REF-960
+  author:
+  - Object Management Group (OMG)
+  title: Automated Source Code Maintainability Measure (ASCMM)
+  url: https://www.omg.org/spec/ASCMM/
+- reference_id: REF-961
+  author:
+  - Object Management Group (OMG)
+  title: Automated Source Code Reliability Measure (ASCRM)
+  url: http://www.omg.org/spec/ASCRM/1.0/
+- reference_id: REF-962
+  author:
+  - Object Management Group (OMG)
+  title: Automated Source Code Security Measure (ASCSM)
+  url: http://www.omg.org/spec/ASCSM/1.0/
+- reference_id: REF-963
+  author:
+  - Robert A. Martin
+  - Lawrence H. Shafer
+  title: Providing a Framework for Effective Software Quality Assessment
+  url: https://www.researchgate.net/publication/285403022_PROVIDING_A_FRAMEWORK_FOR_EFFECTIVE_SOFTWARE_QUALITY_MEASUREMENT_MAKING_A_SCIENCE_OF_RISK_ASSESSMENT
+- reference_id: REF-964
+  author:
+  - Wikipedia
+  title: Cyclomatic Complexity
+  url: https://en.wikipedia.org/wiki/Cyclomatic_complexity
+- reference_id: REF-965
+  author:
+  - Wikipedia
+  title: Halstead complexity measures
+  url: https://en.wikipedia.org/wiki/Halstead_complexity_measures
+- reference_id: REF-966
+  author:
+  - Pratyusa Manadhata
+  title: An Attack Surface Metric
+  url: http://reports-archive.adm.cs.cmu.edu/anon/2008/CMU-CS-08-152.pdf
+- reference_id: REF-967
+  author:
+  - Pratyusa Manadhata
+  - Jeannette M. Wing
+  title: Measuring a System's Attack Surface
+  url: http://www.cs.cmu.edu/afs/cs/usr/wing/www/publications/ManadhataWing04.pdf
+- reference_id: REF-968
+  author:
+  - Consortium for Information & Software Quality (CISQ)
+  title: Automated Quality Characteristic Measures
+  url: http://it-cisq.org/standards/automated-quality-characteristic-measures/
+- reference_id: REF-969
+  author:
+  - Wikipedia
+  title: Encapsulation (computer programming)
+  url: https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)
+- reference_id: REF-970
+  author:
+  - The Software Engineering Institute
+  title: SEI CERT Oracle Coding Standard for Java
+  url: https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java
+- reference_id: REF-971
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 04. Characters and Strings (STR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487607
+- reference_id: REF-972
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 17. Java Native Interface (JNI)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487346
+- reference_id: REF-973
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 50. Android (DRD)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487375
+- reference_id: REF-974
+  author:
+  - Wikipedia
+  title: Connection pool
+  url: https://en.wikipedia.org/wiki/Connection_pool
+- reference_id: REF-975
+  author:
+  - Bruce Dawson
+  title: Comparing Floating Point Numbers, 2012 Edition
+  url: https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/
+- reference_id: REF-976
+  author:
+  - Standard C++ Foundation
+  title: Memory Management
+  url: https://isocpp.org/wiki/faq/freestore-mgmt#delete-this
+- reference_id: REF-977
+  author:
+  - QuantStart
+  title: 'C++ Virtual Destructors: How to Avoid Memory Leaks'
+  url: https://www.quantstart.com/articles/C-Virtual-Destructors-How-to-Avoid-Memory-Leaks/
+- reference_id: REF-978
+  author:
+  - GeeksforGeeks
+  title: Virtual Destructor
+  url: https://www.geeksforgeeks.org/virtual-destructor/
+- reference_id: REF-979
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 01. Preprocessor (PRE)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151965
+- reference_id: REF-980
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 02. Declarations and Initialization (DCL)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151966
+- reference_id: REF-981
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 03. Expressions (EXP)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151976
+- reference_id: REF-982
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec. 04. Integers (INT)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151979
+- reference_id: REF-983
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 05. Floating Point (FLP)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151969
+- reference_id: REF-984
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 06. Arrays (ARR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151972
+- reference_id: REF-985
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 07. Characters and Strings (STR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151974
+- reference_id: REF-986
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec. 08. Memory Management (MEM)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151930
+- reference_id: REF-987
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 09. Input Output (FIO)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151932
+- reference_id: REF-988
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec. 10. Environment (ENV)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151968
+- reference_id: REF-989
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 11. Signals (SIG)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151975
+- reference_id: REF-990
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 12. Error Handling (ERR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151977
+- reference_id: REF-991
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 13. Application Programming Interfaces (API)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151980
+- reference_id: REF-992
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 14. Concurrency (CON)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151970
+- reference_id: REF-993
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 48. Miscellaneous (MSC)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151973
+- reference_id: REF-994
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 50. POSIX (POS)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151931
+- reference_id: REF-995
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT C Coding Standard : Rec 51. Microsoft Windows (WIN)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=87151933
+- reference_id: REF-996
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 00. Input Validation and Data Sanitization (IDS)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487337
+- reference_id: REF-997
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 01. Declarations and Initialization (DCL)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487329
+- reference_id: REF-998
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 02. Expressions (EXP)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487331
+- reference_id: REF-999
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 03. Numeric Types and Operations (NUM)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487335
+- reference_id: REF-1000
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 04. Characters and Strings (STR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487333
+- reference_id: REF-1001
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 05. Object Orientation (OBJ)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487353
+- reference_id: REF-1002
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 06. Methods (MET)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487336
+- reference_id: REF-1003
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 07. Exceptional Behavior (ERR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487338
+- reference_id: REF-1004
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 13. Input Output (FIO)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487330
+- reference_id: REF-1005
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 15. Platform Security (SEC)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487332
+- reference_id: REF-1006
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 49. Miscellaneous (MSC)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487351
+- reference_id: REF-1007
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rec 18. Concurrency (CON)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88487352
+- reference_id: REF-1008
+  author:
+  - Wikipedia
+  title: Computational complexity theory)
+  url: https://en.wikipedia.org/wiki/Computational_complexity_theory
+- reference_id: REF-1009
+  author:
+  - Tim Rains
+  title: Microsoft's Free Security Tools - banned.h
+  url: https://www.microsoft.com/en-us/security/blog/2012/08/30/microsofts-free-security-tools-banned-h/
+- reference_id: REF-1010
+  author:
+  - Michael Howard
+  title: Microsoft's Free Security Tools - banned.h
+  url: https://www.microsoft.com/en-us/security/blog/2012/08/30/microsofts-free-security-tools-banned-h/
+- reference_id: REF-1011
+  author:
+  - The Software Engineering Institute
+  title: SEI CERT Perl Coding Standard
+  url: https://wiki.sei.cmu.edu/confluence/display/perl/SEI+CERT+Perl+Coding+Standard
+- reference_id: REF-1012
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rule 01. Input Validation and Data Sanitization (IDS)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890533
+- reference_id: REF-1013
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rule 02. Declarations and Initialization (DCL)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890509
+- reference_id: REF-1014
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rule 03. Expressions (EXP)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890504
+- reference_id: REF-1015
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rule 04. Integers (INT)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890508
+- reference_id: REF-1016
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rule 05. Strings (STR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890507
+- reference_id: REF-1017
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rule 06. Object-Oriented Programming (OOP)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890501
+- reference_id: REF-1018
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rule 07. File Input and Output (FIO)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890499
+- reference_id: REF-1019
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rule 50. Miscellaneous (MSC)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890497
+- reference_id: REF-1020
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rec. 01. Input Validation and Data Sanitization (IDS)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890568
+- reference_id: REF-1021
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rec. 02. Declarations and Initialization (DCL)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890569
+- reference_id: REF-1022
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rec. 03. Expressions (EXP)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890559
+- reference_id: REF-1023
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rec. 04. Integers (INT)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890560
+- reference_id: REF-1024
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rec. 05. Strings (STR)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890563
+- reference_id: REF-1025
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rec. 06. Object-Oriented Programming (OOP)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890561
+- reference_id: REF-1026
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rec. 07. File Input and Output (FIO)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890496
+- reference_id: REF-1027
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Perl Coding Standard : Rule 50. Miscellaneous (MSC)'
+  url: https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88890502
+- reference_id: REF-1028
+  author: []
+  title: 2019 CWE Top 25 Most Dangerous Software Errors
+  url: http://cwe.mitre.org/top25/archive/2019/2019_cwe_top25.html
+- reference_id: REF-1029
+  author:
+  - Aleph One
+  title: Smashing The Stack For Fun And Profit
+  url: http://phrack.org/issues/49/14.html
+- reference_id: REF-1030
+  author:
+  - Eldar Marcussen
+  title: Security issues with using PHP's escapeshellarg
+  url: https://baesystemsai.blogspot.com/2013/11/security-issues-with-using-phps.html
+- reference_id: REF-1031
+  author: []
+  title: Null pointer / Null dereferencing
+  url: https://en.wikipedia.org/wiki/Null_pointer#Null_dereferencing
+- reference_id: REF-1032
+  author: []
+  title: Null Reference Creation and Null Pointer Dereference
+  url: https://developer.apple.com/documentation/xcode/null-reference-creation-and-null-pointer-dereference
+- reference_id: REF-1033
+  author: []
+  title: NULL Pointer Dereference [CWE-476]
+  url: https://www.immuniweb.com/vulnerability/null-pointer-dereference.html
+- reference_id: REF-1034
+  author:
+  - Raoul Strackx
+  - Yves Younan
+  - Pieter Philippaerts
+  - Frank Piessens
+  - Sven Lachmund
+  - Thomas Walter
+  title: Breaking the memory secrecy assumption
+  url: https://dl.acm.org/doi/10.1145/1519144.1519145
+- reference_id: REF-1035
+  author:
+  - Fermin J. Serna
+  title: The info leak era on software exploitation
+  url: https://media.blackhat.com/bh-us-12/Briefings/Serna/BH_US_12_Serna_Leak_Era_Slides.pdf
+- reference_id: REF-1036
+  author:
+  - Ali Abbasi and Majid Hashemi
+  title: Ghost in the PLC Designing an Undetectable Programmable Logic Controller Rootkit via Pin Control Attack
+  url: https://www.blackhat.com/docs/eu-16/materials/eu-16-Abbasi-Ghost-In-The-PLC-Designing-An-Undetectable-Programmable-Logic-Controller-Rootkit-wp.pdf
+- reference_id: REF-1037
+  author:
+  - Kurt Rosenfeld
+  - Ramesh Karri
+  title: Attacks and Defenses for JTAG
+  url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5406671
+- reference_id: REF-1038
+  author: []
+  title: DMA attack
+  url: https://en.wikipedia.org/wiki/DMA_attack
+- reference_id: REF-1039
+  author:
+  - A. Theodore Markettos
+  - Colin Rothwell
+  - Brett F. Gutstein
+  - Allison Pearce
+  - Peter G. Neumann
+  - Simon W. Moore
+  - Robert N. M. Watson
+  title: 'Thunderclap: Exploring Vulnerabilities in Operating System IOMMU Protection via DMA from Untrustworthy Peripherals'
+  url: https://www.ndss-symposium.org/wp-content/uploads/2019/02/ndss2019_05A-1_Markettos_paper.pdf
+- reference_id: REF-1040
+  author:
+  - Maximillian Dornseif
+  - Michael Becher
+  - Christian N. Klein
+  title: FireWire all your memory are belong to us
+  url: http://www.orkspace.net/secdocs/Conferences/CanSecWest/2005/0wn3d%20by%20an%20iPod%20-%20Firewire1394%20Issues.pdf
+- reference_id: REF-1041
+  author:
+  - Rory Breuk
+  - Albert Spruyt
+  - Adam Boileau
+  title: Integrating DMA attacks in exploitation frameworks
+  url: https://www.os3.nl/_media/2011-2012/courses/rp1/p14_report.pdf
+- reference_id: REF-1042
+  author:
+  - Maximillian Dornseif
+  title: Owned by an iPod
+  url: https://web.archive.org/web/20060505224959/https://pacsec.jp/psj04/psj04-dornseif-e.ppt
+- reference_id: REF-1043
+  author:
+  - Gopal Vishwakarma
+  - Wonjun Lee
+  title: 'Exploiting JTAG and Its Mitigation in IOT: A Survey'
+  url: https://www.mdpi.com/1999-5903/10/12/121/pdf
+- reference_id: REF-1044
+  author:
+  - Dmytro Oleksiuk
+  title: My aimful life
+  url: http://blog.cr4.sh/2015/09/breaking-uefi-security-with-software.html
+- reference_id: REF-1045
+  author: []
+  title: PCILeech
+  url: https://github.com/ufrisk/pcileech
+- reference_id: REF-1046
+  author:
+  - A. Theodore Markettos
+  - Adam Boileau
+  title: Hit by a Bus:Physical Access Attacks with Firewire
+  url: https://security-assessment.com/files/presentations/ab_firewire_rux2k6-final.pdf
+- reference_id: REF-1047
+  author:
+  - Wikipedia
+  title: General Data Protection Regulation
+  url: https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
+- reference_id: REF-1048
+  author:
+  - State of California Department of Justice, Office of the Attorney General
+  title: California Consumer Privacy Act (CCPA)
+  url: https://oag.ca.gov/privacy/ccpa
+- reference_id: REF-1049
+  author:
+  - Wikipedia
+  title: Parasitic computing
+  url: https://en.wikipedia.org/wiki/Parasitic_computing
+- reference_id: REF-1050
+  author:
+  - WASC
+  title: Insecure Indexing
+  url: http://projects.webappsec.org/w/page/13246937/Insecure%20Indexing
+- reference_id: REF-1051
+  author: []
+  title: Oracle Java Documentation
+  url: https://docs.oracle.com/javase/1.5.0/docs/guide/language/autoboxing.html
+- reference_id: REF-1052
+  author:
+  - The Software Engineering Institute
+  title: 'SEI CERT Oracle Coding Standard for Java : Rule 02. Expressions (EXP)'
+  url: https://wiki.sei.cmu.edu/confluence/display/java/EXP04-J.+Do+not+pass+arguments+to+certain+Java+Collections+Framework+methods+that+are+a+different+type+than+the+collection+parameter+type
+- reference_id: REF-1053
+  author:
+  - NIST
+  title: Digital Identity Guidelines (SP 800-63B)
+  url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf
+- reference_id: REF-1055
+  author:
+  - Peter Gutmann
+  title: Data Remanence in Semiconductor Devices
+  url: https://www.usenix.org/legacy/events/sec01/full_papers/gutmann/gutmann.pdf
+- reference_id: REF-1056
+  author:
+  - F-Secure Labs
+  title: 'Multiple Vulnerabilities in Barco Clickshare: JTAG access is not permanently disabled'
+  url: https://labs.f-secure.com/advisories/multiple-vulnerabilities-in-barco-clickshare/
+- reference_id: REF-1057
+  author:
+  - Kurt Rosenfeld
+  - Ramesh Karri
+  title: Attacks and Defenses for JTAG
+  url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5406671
+- reference_id: REF-1058
+  author:
+  - Moinuddin Qureshi
+  - Michele Franchescini
+  - Vijayalakshmi Srinivasan
+  - Luis Lastras
+  - Bulent Abali
+  - John Karidis
+  title: Enhancing Lifetime and Security of PCM-Based Main Memory with Start-Gap Wear Leveling
+  url: https://researcher.watson.ibm.com/researcher/files/us-moinqureshi/papers-sgap.pdf
+- reference_id: REF-1059
+  author:
+  - Micron
+  title: Bad Block Management in NAND Flash Memory
+  url: https://www.micron.com/-/media/client/global/documents/products/technical-note/nand-flash/tn2959_bbm_in_nand_flash.pdf
+- reference_id: REF-1060
+  author:
+  - Farimah Farahmandi
+  - Prabhat Mishra
+  title: FSM Anomaly Detection using Formal Analysis
+  url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8119228&tag=1
+- reference_id: REF-1061
+  author:
+  - Keith Bowman
+  - James Tschanz
+  - Chris Wilkerson
+  - Shih-Lien Lu
+  - Tanay Karnik
+  - Vivek De
+  - Shekhar Borkar
+  title: Circuit Techniques for Dynamic Variation Tolerance
+  url: https://dl.acm.org/doi/10.1145/1629911.1629915
+- reference_id: REF-1062
+  author:
+  - Dan Ernst
+  - Nam Sung Kim
+  - Shidhartha Das
+  - Sanjay Pant
+  - Rajeev Rao
+  - Toan Pham
+  - Conrad Ziesler
+  - David Blaauw
+  - Todd Austin
+  - Krisztian Flautner
+  - Trevor Mudge
+  title: 'Razor: A Low-Power Pipeline Based on Circuit-Level Timing Speculation'
+  url: https://web.eecs.umich.edu/~taustin/papers/MICRO36-Razor.pdf
+- reference_id: REF-1063
+  author:
+  - James Tschanz
+  - Keith Bowman
+  - Steve Walstra
+  - Marty Agostinelli
+  - Tanay Karnik
+  - Vivek De
+  title: Tunable Replica Circuits and Adaptive Voltage-Frequency Techniques for Dynamic Voltage, Temperature, and Aging Variation Tolerance
+  url: https://ieeexplore.ieee.org/document/5205410
+- reference_id: REF-1064
+  author:
+  - Bilgiday Yuce
+  - Nahid F. Ghalaty
+  - Chinmay Deshpande
+  - Conor Patrick
+  - Leyla Nazhandali
+  - Patrick Schaumont
+  title: 'FAME: Fault-attack Aware Microprocessor Extensions for Hardware Fault Detection and Software Fault Response'
+  url: https://dl.acm.org/doi/10.1145/2948618.2948626
+- reference_id: REF-1065
+  author:
+  - Keith A. Bowman
+  - James W. Tschanz
+  - Shih-Lien L. Lu
+  - Paolo A. Aseron
+  - Muhammad M. Khellah
+  - Arijit Raychowdhury
+  - Bibiche M. Geuskens
+  - Carlos Tokunaga
+  - Chris B. Wilkerson
+  - Tanay Karnik
+  - Vivek De
+  title: A 45 nm Resilient Microprocessor Core for Dynamic Variation Tolerance
+  url: https://ieeexplore.ieee.org/document/5654663
+- reference_id: REF-1066
+  author:
+  - Niek Timmers
+  - Albert Spruyt
+  title: Bypassing Secure Boot Using Fault Injection
+  url: https://www.blackhat.com/docs/eu-16/materials/eu-16-Timmers-Bypassing-Secure-Boot-Using-Fault-Injection.pdf
+- reference_id: REF-1067
+  author:
+  - Brian Bailey
+  title: Why Chips Die
+  url: https://semiengineering.com/why-chips-die/
+- reference_id: REF-1068
+  author:
+  - V. Lakshminarayan
+  title: What causes semiconductor devices to fail
+  url: Original
+- reference_id: REF-1069
+  author:
+  - Tanakorn Leesatapornwongsa
+  - Jeffrey F. Lukman
+  - Shan Lu
+  - Haryadi S. Gunawi
+  title: 'TaxDC: A Taxonomy of Non-Deterministic Concurrency Bugs in Datacenter Distributed Systems'
+  url: https://ucare.cs.uchicago.edu/pdf/asplos16-TaxDC.pdf
+- reference_id: REF-1070
+  author:
+  - Tony Martin
+  title: Ghost in the Shell Weakness
+  url: https://friendsglobal.com/ghost-in-the-shell/ghost-in-the-shell-weakness/
+- reference_id: REF-1071
+  author:
+  - Ali Abbasi
+  - Tobias Scharnowski
+  - Thorsten Holz
+  title: 'Doors of Durin: The Veiled Gate to Siemens S7 Silicon'
+  url: https://i.blackhat.com/eu-19/Wednesday/eu-19-Abbasi-Doors-Of-Durin-The-Veiled-Gate-To-Siemens-S7-Silicon.pdf
+- reference_id: REF-1072
+  author:
+  - Sergei Skorobogatov
+  - Christopher Woods
+  title: Breakthrough Silicon Scanning Discovers Backdoor in Military Chip
+  url: https://www.cl.cam.ac.uk/~sps32/Silicon_scan_draft.pdf
+- reference_id: REF-1073
+  author:
+  - Chris Domas
+  title: 'God Mode Unlocked: Hardware Backdoors in x86 CPUs'
+  url: https://i.blackhat.com/us-18/Thu-August-9/us-18-Domas-God-Mode-Unlocked-Hardware-Backdoors-In-x86-CPUs.pdf
+- reference_id: REF-1074
+  author:
+  - Jonathan Brossard
+  title: Hardware Backdooring is Practical
+  url: https://media.blackhat.com/bh-us-12/Briefings/Brossard/BH_US_12_Brossard_Backdoor_Hacking_Slides.pdf
+- reference_id: REF-1075
+  author:
+  - Sergei Skorabogatov
+  title: Security, Reliability, and Backdoors
+  url: https://www.cl.cam.ac.uk/~sps32/SG_talk_SRB.pdf
+- reference_id: REF-1076
+  author:
+  - ARM
+  title: Cortex-R4 Manual
+  url: https://developer.arm.com/Processors/Cortex-M4
+- reference_id: REF-1077
+  author:
+  - Intel
+  title: MCS 51 Microcontroller Family User's Manual
+  url: http://web.mit.edu/6.115/www/document/8051.pdf
+- reference_id: REF-1078
+  author:
+  - ARM
+  title: Memory Protection Unit (MPU)
+  url: https://web.archive.org/web/20200630034848/https://static.docs.arm.com/100699/0100/armv8m_architecture_memory_protection_unit_100699_0100_00_en.pdf
+- reference_id: REF-1079
+  author:
+  - Joe Fitzpatrick
+  title: SCA4n00bz - Timing-based Sidechannel Attacks for Hardware N00bz workshop
+  url: https://github.com/securelyfitz/SCA4n00bz
+- reference_id: REF-1080
+  author:
+  - Christopher Tarnovsky
+  title: Security Failures in Secure Devices
+  url: https://www.blackhat.com/presentations/bh-europe-08/Tarnovsky/Presentation/bh-eu-08-tarnovsky.pdf
+- reference_id: REF-1081
+  author:
+  - Kit Murdock
+  - David Oswald
+  - Flavio D Garcia
+  - Jo Van Bulck
+  - Frank Piessens
+  - Daniel Gruss
+  title: Plundervolt
+  url: https://plundervolt.com/
+- reference_id: REF-1082
+  author:
+  - Adrian Tang
+  - Simha Sethumadhavan
+  - Salvatore Stolfo
+  title: 'CLKSCREW: Exposing the Perils of Security-Oblivious Energy Management'
+  url: https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-tang.pdf
+- reference_id: REF-1083
+  author:
+  - Yoongu Kim
+  - Ross Daly
+  - Jeremie Kim
+  - Ji Hye Lee
+  - Donghyuk Lee
+  - Chris Wilkerson
+  - Konrad Lai
+  - Onur Mutlu
+  title: 'Flipping Bits in Memory Without Accessing Them: An Experimental Study of DRAM Disturbance Errors'
+  url: https://users.ece.cmu.edu/~yoonguk/papers/kim-isca14.pdf
+- reference_id: REF-1084
+  author:
+  - Gopal Vishwakarma
+  - Wonjun Lee
+  title: 'JTAG Explained (finally!): Why "IoT", Software Security Engineers, and Manufacturers Should Care'
+  url: https://www.mdpi.com/1999-5903/10/12/121/pdf
+- reference_id: REF-1085
+  author:
+  - Bob Molyneaux
+  - Mark McDermott
+  - Anil Sabbavarapu
+  title: Design for Testability & Design for Debug
+  url: http://users.ece.utexas.edu/~mcdermot/vlsi-2/Lecture_17.pdf
+- reference_id: REF-1086
+  author:
+  - Fan Wang
+  - Vishwani D. Agrawal
+  title: 'Single Event Upset: An Embedded Tutorial'
+  url: https://www.eng.auburn.edu/~agrawvd/TALKS/tutorial_6pg.pdf
+- reference_id: REF-1087
+  author:
+  - P. D. Bradley
+  - E. Normand
+  title: Single Event Upsets in Implantable Cardioverter Defibrillators
+  url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=736549&tag=1
+- reference_id: REF-1088
+  author:
+  - Melanie Berg
+  - Kenneth LaBel
+  - Jonathan Pellish
+  title: Single Event Effects in FPGA Devices 2015-2016
+  url: https://ntrs.nasa.gov/search.jsp?R=20160007754
+- reference_id: REF-1089
+  author:
+  - Cisco
+  title: Cisco 12000 Single Event Upset Failures Overview and Work Around Summary
+  url: https://www.cisco.com/c/en/us/support/docs/field-notices/200/fn25994.html
+- reference_id: REF-1090
+  author:
+  - Cypress
+  title: Different Ways to Mitigate Soft Errors in Asynchronous SRAMs - KBA90939
+  url: https://community.infineon.com/t5/Knowledge-Base-Articles/Different-Ways-to-Mitigate-Soft-Errors-in-Asynchronous-SRAMs-KBA90939/ta-p/257944
+- reference_id: REF-1091
+  author:
+  - Ian Johnston
+  title: Cosmic particles can change elections and cause plans to fall through the sky, scientists warn
+  url: https://www.independent.co.uk/news/science/subatomic-particles-cosmic-rays-computers-change-elections-planes-autopilot-a7584616.html
+- reference_id: REF-1092
+  author:
+  - Shahed E. Quadir
+  - Junlin Chen
+  - Domenic Forte
+  - Navid Asadizanjani
+  - Sina Shahbazmohamadi
+  - Lei Wang
+  - John Chandy
+  - Mark Tehranipoor
+  title: A Survey on Chip to System Reverse Engineering
+  url: https://dl.acm.org/doi/pdf/10.1145/2755563
+- reference_id: REF-1093
+  author:
+  - Brandon Hill
+  title: Huge Intel CPU Bug Allegedly Causes Kernel Memory Vulnerability With Up To 30% Performance Hit In Windows And Linux
+  url: https://hothardware.com/news/intel-cpu-bug-kernel-memory-isolation-linux-windows-macos
+- reference_id: REF-1094
+  author:
+  - Christopher Domas
+  title: Breaking the x86 ISA
+  url: https://github.com/xoreaxeaxeax/sandsifter/blob/master/references/domas_breaking_the_x86_isa_wp.pdf
+- reference_id: REF-1095
+  author:
+  - Matthew Hughes
+  title: 'Bad news: KeyWe Smart Lock is easily bypassed and can''t be fixed'
+  url: https://www.theregister.com/2019/12/11/f_secure_keywe/
+- reference_id: REF-1096
+  author:
+  - Alex Scroxton
+  title: Alarm bells ring, the IoT is listening
+  url: https://www.computerweekly.com/news/252475324/Alarm-bells-ring-the-IoT-is-listening
+- reference_id: REF-1097
+  author:
+  - Brian Krebs
+  title: Zyxel Flaw Powers New Mirai IoT Botnet Strain
+  url: https://krebsonsecurity.com/2020/03/zxyel-flaw-powers-new-mirai-iot-botnet-strain/
+- reference_id: REF-1098
+  author:
+  - Jack Tang
+  title: Root Cause Analysis of CVE-2014-1772 - An Internet Explorer Use After Free Vulnerability
+  url: https://www.trendmicro.com/en_us/research.html
+- reference_id: REF-1099
+  author:
+  - Simon Zuckerbraun
+  title: It's Time To Terminate The Terminator
+  url: https://www.zerodayinitiative.com/blog/2018/5/15/its-time-to-terminate-the-terminator
+- reference_id: REF-1100
+  author:
+  - Christopher Domas
+  title: The Memory Sinkhole
+  url: https://github.com/xoreaxeaxeax/sinkhole/blob/master/us-15-Domas-TheMemorySinkhole-wp.pdf
+- reference_id: REF-1101
+  author:
+  - Anders B. Wilhelmsen
+  - Eivind S. Kristiansen
+  - Marie Moe
+  title: The Hard-coded Key to my Heart - Hacking a Pacemaker Programmer
+  url: https://anderbw.github.io/2019-08-10-DC27-Biohacking-pacemaker-programmer.pdf
+- reference_id: REF-1102
+  author:
+  - Chetan Conikee
+  title: Case Files from 20 Years of Business Logic Flaws
+  url: https://published-prd.lanyonevents.com/published/rsaus20/sessionsFiles/18217/2020_USA20_DSO-R02_01_Case%20Files%20from%2020%20Years%20of%20Business%20Logic%20Flaws.pdf
+- reference_id: REF-1103
+  author:
+  - Lucian Armasu
+  title: Intel ME's Undocumented Manufacturing Mode Suggests CPU Hacking Risks
+  url: https://www.tomshardware.com/news/intel-me-cpu-undocumented-manufacturing-mode,37883.html
+- reference_id: REF-1104
+  author:
+  - M. West
+  - M. Goodwin
+  title: SameSite attribute specification draft
+  url: https://datatracker.ietf.org/doc/html/draft-west-first-party-cookies-07
+- reference_id: REF-1105
+  author:
+  - Mozilla
+  title: SameSite attribute description on MDN Web Docs
+  url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite
+- reference_id: REF-1106
+  author:
+  - The Chromium Projects
+  title: Chromium support for SameSite attribute
+  url: https://www.chromium.org/updates/same-site/
+- reference_id: REF-1107
+  author:
+  - Intel Corporation
+  title: PCIe Device Measurement Requirements
+  url: https://www.intel.com/content/dam/www/public/us/en/documents/reference-guides/pcie-device-security-enhancements.pdf
+- reference_id: REF-1108
+  author:
+  - Intel Corporation
+  title: 'Deep Dive: Retpoline: A Branch Target Injection Mitigation'
+  url: https://www.intel.com/content/www/us/en/developer/topic-technology/software-security-guidance/overview.html
+- reference_id: REF-1109
+  author: []
+  title: 'LANGSEC: Language-theoretic Security'
+  url: http://langsec.org/
+- reference_id: REF-1110
+  author: []
+  title: 'LangSec: Recognition, Validation, and Compositional Correctness for Real World Security'
+  url: http://langsec.org/bof-handout.pdf
+- reference_id: REF-1111
+  author:
+  - Sergey Bratus
+  - Lars Hermerschmidt
+  - Sven M. Hallberg
+  - Michael E. Locasto
+  - Falcon D. Momot
+  - Meredith L. Patterson
+  - Anna Shubina
+  title: 'Curing the Vulnerable Parser: Design Patterns for Secure Input Handling'
+  url: https://www.usenix.org/system/files/login/articles/login_spring17_08_bratus.pdf
+- reference_id: REF-1112
+  author: []
+  title: Android Security Bulletin - December 2018
+  url: https://source.android.com/security/bulletin/2018-12-01.html
+- reference_id: REF-1113
+  author:
+  - Muhammad Yasin
+  - Abhrajit Sengupta
+  - Mohammed Thari Nabeel
+  - Mohammed Ashraf
+  - Jeyavijayan (JV) Rajendran
+  - Ozgur Sinanoglu
+  title: 'Provably-Secure Logic Locking: From Theory To Practice'
+  url: https://dl.acm.org/doi/10.1145/3133956.3133985
+- reference_id: REF-1114
+  author:
+  - Muhammad Yasin
+  - Jeyavijayan (JV) Rajendran
+  - Ozgur Sinanoglu
+  title: 'Trustworthy Hardware Design: Combinational Logic Locking Techniques'
+  url: https://link.springer.com/book/10.1007/978-3-030-15334-2
+- reference_id: REF-1115
+  author:
+  - Meher Krishna Patel
+  title: FPGA designs with Verilog (section 7.4 Glitches)
+  url: https://verilogguide.readthedocs.io/en/latest/verilog/fsm.html
+- reference_id: REF-1116
+  author:
+  - Clifford E. Cummings
+  title: Non-Blocking Assignments in Verilog Synthesis, Coding Styles that Kill!
+  url: http://www.sunburst-design.com/papers/CummingsSNUG2000SJ_NBA.pdf
+- reference_id: REF-1117
+  author:
+  - Paul Kocher
+  - Joshua Jaffe
+  - Benjamin Jun
+  title: Introduction to differential power analysis and related attacks
+  url: https://www.rambus.com/wp-content/uploads/2015/08/DPATechInfo.pdf
+- reference_id: REF-1118
+  author:
+  - Dakshi Agrawal
+  - Bruce Archambeault
+  - Josyula R. Rao
+  - Pankaj Rohatgi
+  title: The EM Side-Channel(s)
+  url: https://link.springer.com/content/pdf/10.1007/3-540-36400-5_4.pdf
+- reference_id: REF-1119
+  author:
+  - Daniel Genkin
+  - Adi Shamir
+  - Eran Tromer
+  title: RSA key extraction via low-bandwidth acoustic cryptanalysis
+  url: https://www.iacr.org/archive/crypto2014/86160149/86160149.pdf
+- reference_id: REF-1120
+  author:
+  - Colin O'Flynn
+  title: Power Analysis for Cheapskates
+  url: https://media.blackhat.com/eu-13/briefings/OFlynn/bh-eu-13-for-cheapstakes-oflynn-wp.pdf
+- reference_id: REF-1121
+  author:
+  - Moritz Lipp
+  - Michael Schwarz
+  - Daniel Gruss
+  - Thomas Prescher
+  - Werner Haas
+  - Anders Fogh
+  - Jann Horn
+  - Stegfan Mangard
+  - Paul Kocher
+  - Daniel Genkin
+  - Yuval Yarom
+  - Mike Hamberg
+  title: 'Meltdown: Reading Kernel Memory from User Space'
+  url: https://meltdownattack.com/meltdown.pdf
+- reference_id: REF-1122
+  author:
+  - Moritz Lipp
+  - Michael Schwarz
+  - Daniel Gruss
+  - Thomas Prescher
+  - Werner Haas
+  - Anders Fogh
+  - Jann Horn
+  - Stegfan Mangard
+  - Paul Kocher
+  - Daniel Genkin
+  - Yuval Yarom
+  - Mike Hamberg
+  title: 'Spectre Attacks: Exploiting Speculative Execution'
+  url: https://spectreattack.com/spectre.pdf
+- reference_id: REF-1123
+  author:
+  - Dmitry Evtyushkin
+  - Dmitry Ponomarev
+  - Nael Abu-Ghazaleh
+  title: 'Jump Over ASLR: Attacking Branch Predictors to Bypass ASLR'
+  url: https://ieeexplore.ieee.org/abstract/document/7783743/
+- reference_id: REF-1124
+  author:
+  - Qian Ge
+  - Yuval Yarom
+  - David Cock
+  - Gernot Heiser
+  title: A Survey of Microarchitectural Timing Attacks and Countermeasures on Contemporary Hardware
+  url: https://eprint.iacr.org/2016/613.pdf
+- reference_id: REF-1125
+  author:
+  - moparisthebest
+  title: Validation Vulnerabilities
+  url: https://mailarchive.ietf.org/arch/msg/acme/s6Q5PdJP48LEUwgzrVuw_XPKCsM/
+- reference_id: REF-1126
+  author:
+  - Josh Aas
+  - Daniel McCarney
+  - Roland Shoemaker
+  title: Multi-Perspective Validation Improves Domain Validation Security
+  url: https://letsencrypt.org/2020/02/19/multi-perspective-validation.html
+- reference_id: REF-1127
+  author:
+  - Miguel Castro
+  - Barbara Liskov
+  title: Practical Byzantine Fault Tolerance and Proactive Recovery
+  url: https://dl.acm.org/doi/pdf/10.1145/571637.571640
+- reference_id: REF-1128
+  author:
+  - Stephan van Schaik
+  - Cristiano Giuffrida
+  - Herbert Bos
+  - Kaveh Razavi
+  title: 'Malicious Management Unit: Why Stopping Cache Attacks in Software is Harder Than You Think'
+  url: https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-van_schaik.pdf
+- reference_id: REF-1129
+  author:
+  - Christopher Tarnovsky
+  title: Security Failures In Secure Devices
+  url: https://www.blackhat.com/presentations/bh-dc-08/Tarnovsky/Presentation/bh-dc-08-tarnovsky.pdf
+- reference_id: REF-1130
+  author:
+  - Mark Ermolov, Positive Technologies
+  title: 'Intel x86 Root of Trust: loss of trust'
+  url: https://blog.ptsecurity.com/2020/03/intelx86-root-of-trust-loss-of-trust.html
+- reference_id: REF-1131
+  author:
+  - John Butterworth
+  - Cory Kallenberg
+  - Xeno Kovah
+  title: 'BIOS Chronomancy: Fixing the Core Root of Trust for Measurement'
+  url: https://media.blackhat.com/us-13/US-13-Butterworth-BIOS-Security-Slides.pdf
+- reference_id: REF-1132
+  author: []
+  title: 2020 CWE Top 25 Most Dangerous Software Weaknesses
+  url: http://cwe.mitre.org/top25/archive/2020/2020_cwe_top25.html
+- reference_id: REF-1133
+  author:
+  - Consortium for Information & Software Quality (CISQ)
+  title: Automated Source Code Quality Measures
+  url: https://www.omg.org/spec/ASCQM/
+- reference_id: REF-1134
+  author:
+  - Taku Izumi, Fujitsu Limited
+  title: Address Range Memory Mirroring
+  url: https://www.fujitsu.com/jp/documents/products/software/os/linux/catalog/LinuxConJapan2016-Izumi.pdf
+- reference_id: REF-1135
+  author:
+  - Benoit Morgan, Eric Alata, Vincent Nicomette, Mohamed Kaaniche
+  title: Bypassing IOMMU Protection against I/O Attacks
+  url: https://hal.archives-ouvertes.fr/hal-01419962/document
+- reference_id: REF-1136
+  author:
+  - Colin L. Rothwell
+  title: Exploitation from malicious PCI Express peripherals
+  url: https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-934.pdf
+- reference_id: REF-1137
+  author:
+  - Yuriy Bulygin, Oleksandr Bazhaniuk, Andrew Furtak, John Loucaides, Mikhail Gorobets
+  title: BARing the System - New vulnerabilities in Coreboot & UEFI-based Systems
+  url: https://www.c7zero.info/stuff/REConBrussels2017_BARing_the_system.pdf
+- reference_id: REF-1138
+  author:
+  - Stewart Smith
+  title: 'CVE-2019-6260: Gaining control of BMC from the host processor'
+  url: https://www.flamingspork.com/blog/2019/01/23/cve-2019-6260:-gaining-control-of-bmc-from-the-host-processor/
+- reference_id: REF-1139
+  author:
+  - ARM
+  title: AMBA APB Protocol Specification, Version 2.0
+  url: https://www.eecs.umich.edu/courses/eecs373/readings/IHI0024C_amba_apb_protocol_spec.pdf
+- reference_id: REF-1140
+  author:
+  - OCP-IP
+  title: Open Core Protocol Specification, Release 2.2
+  url: http://read.pudn.com/downloads95/doc/388103/OCPSpecification%202.2.pdf
+- reference_id: REF-1141
+  author:
+  - Marc Witteman
+  title: Secure Application Programming in the presence of Side Channel Attacks
+  url: https://riscureprodstorage.blob.core.windows.net/production/2017/08/Riscure_Whitepaper_Side_Channel_Patterns.pdf
+- reference_id: REF-1142
+  author:
+  - A. Dehbaoui, J. M. Dutertre, B. Robisson, P. Orsatelli, P. Maurine, A. Tria
+  title: Injection of transient faults using electromagnetic pulses. Practical results on a cryptographic system
+  url: https://eprint.iacr.org/2012/123.pdf
+- reference_id: REF-1143
+  author:
+  - A. Menu, S. Bhasin, J. M. Dutertre, J. B. Rigaud, J. Danger
+  title: Precise Spatio-Temporal Electromagnetic Fault Injections on Data Transfers
+  url: https://hal.telecom-paris.fr/hal-02338456/document
+- reference_id: REF-1144
+  author:
+  - Colin O'Flynn
+  title: BAM BAM!! On Reliability of EMFI for in-situ Automotive ECU Attacks
+  url: https://eprint.iacr.org/2020/937.pdf
+- reference_id: REF-1145
+  author:
+  - J. Balasch, D. Arumí, S. Manich
+  title: Design and Validation of a Platform for Electromagnetic Fault Injection
+  url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8311630
+- reference_id: REF-1146
+  author:
+  - M. Gay, B. Karp, O. Keren, I. Polian
+  title: Error control scheme for malicious and natural faults in cryptographic modules
+  url: https://link.springer.com/content/pdf/10.1007/s13389-020-00234-7.pdf
+- reference_id: REF-1147
+  author:
+  - M. L. Akkar, L. Goubin, O. Ly
+  title: Automatic Integration of Counter-Measures Against Fault Injection Attacks
+  url: https://www.labri.fr/perso/ly/publications/cfed.pdf
+- reference_id: REF-1148
+  author:
+  - Olivier Arteau
+  title: Prototype pollution attack in NodeJS application
+  url: https://github.com/HoLyVieR/prototype-pollution-nsec18/blob/master/paper/JavaScript_prototype_pollution_attack_in_NodeJS.pdf
+- reference_id: REF-1149
+  author:
+  - Changhui Xu
+  title: What is Prototype Pollution?
+  url: https://codeburst.io/what-is-prototype-pollution-49482fc4b638
+- reference_id: REF-1150
+  author:
+  - Jerry Backer
+  - David Hely
+  - Ramesh Karri
+  title: Secure design-for-debug for Systems-on-Chip
+  url: https://ieeexplore.ieee.org/document/7342418
+- reference_id: REF-1151
+  author:
+  - Jerry Backer
+  - David Hely
+  - Ramesh Karri
+  title: Secure and Flexible Trace-Based Debugging of Systems-on-Chip
+  url: https://dl.acm.org/doi/pdf/10.1145/2994601
+- reference_id: REF-1152
+  author:
+  - Trusted Computing Group
+  title: TCG Roots of Trust Specification
+  url: https://trustedcomputinggroup.org/wp-content/uploads/TCG_Roots_of_Trust_Specification_v0p20_PUBLIC_REVIEW.pdf
+- reference_id: REF-1153
+  author:
+  - GlobalPlatform Security Task Force
+  title: Root of Trust Definitions and Requirements
+  url: https://globalplatform.org/wp-content/uploads/2018/06/GP_RoT_Definitions_and_Requirements_v1.0.1_PublicRelease_CC.pdf
+- reference_id: REF-1154
+  author:
+  - National Institute of Standards and Technology
+  title: 'NIST Special Publication 800-88 Revision 1: Guidelines for Media Sanitization'
+  url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r1.pdf
+- reference_id: REF-1155
+  author:
+  - Hassan M. G. Wassel, Ying Gao, Jason K. Oberg, Tedd Huffmire, Ryan Kastner, Frederic T. Chong, Timothy Sherwood
+  title: 'SurfNoC: A Low Latency and Provably Non-Interfering Approach to Secure Networks-On-Chip'
+  url: http://cseweb.ucsd.edu/~kastner/papers/isca13-surfNOC.pdf
+- reference_id: REF-1156
+  author:
+  - Leonid Grustniy
+  title: Loapi--This Trojan is hot!
+  url: https://www.kaspersky.com/blog/loapi-trojan/20510/
+- reference_id: REF-1157
+  author:
+  - Consortium for Information & Software Quality (CISQ)
+  title: AUTOMATED SOURCE CODE MEASURE FOR DATA PROTECTION
+  url: https://www.it-cisq.org/automated-source-code-measure-data-protection/index.htm
+- reference_id: REF-1158
+  author:
+  - Akond Rahman
+  - Md Rayhanur Rahman
+  - Chris Parnin
+  - Laurie Williams
+  title: 'Security Smells in Ansible and Chef Scripts: A Replication Study'
+  url: https://arxiv.org/pdf/1907.07159.pdf
+- reference_id: REF-1159
+  author:
+  - Akond Rahman
+  - Chris Parnin
+  - Laurie Williams
+  title: 'The Seven Sins: Security Smells in Infrastructure as Code Scripts'
+  url: https://dl.acm.org/doi/10.1109/ICSE.2019.00033
+- reference_id: REF-1161
+  author:
+  - Josep Balasch
+  - Benedikt Gierlichs
+  - Ingrid Verbauwhede
+  title: An In-depth and Black-box Characterization of the Effects of Clock Glitches on 8-bit MCUs
+  url: https://ieeexplore.ieee.org/document/6076473
+- reference_id: REF-1162
+  author:
+  - Jan Goyvaerts
+  title: 'Runaway Regular Expressions: Catastrophic Backtracking'
+  url: https://www.regular-expressions.info/catastrophic.html
+- reference_id: REF-1163
+  author:
+  - Adar Weidman
+  title: Regular expression Denial of Service - ReDoS
+  url: https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS
+- reference_id: REF-1164
+  author:
+  - Ilya Kantor
+  title: Catastrophic backtracking
+  url: https://javascript.info/regexp-catastrophic-backtracking
+- reference_id: REF-1165
+  author:
+  - Cristian-Alexandru Staicu
+  - Michael Pradel
+  title: 'Freezing the Web: A Study of ReDoS Vulnerabilities in JavaScript-based Web Servers'
+  url: https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-staicu.pdf
+- reference_id: REF-1166
+  author:
+  - James C. Davis
+  - Christy A. Coghlan
+  - Francisco Servant
+  - Dongyoon Lee
+  title: 'The Impact of Regular Expression Denial of Service (ReDoS) in Practice: An Empirical Study at the Ecosystem Scale'
+  url: https://fservant.github.io/papers/Davis_Coghlan_Servant_Lee_ESECFSE18.pdf
+- reference_id: REF-1167
+  author:
+  - James Davis
+  title: The Regular Expression Denial of Service (ReDoS) cheat-sheet
+  url: https://levelup.gitconnected.com/the-regular-expression-denial-of-service-redos-cheat-sheet-a78d0ed7d865
+- reference_id: REF-1168
+  author:
+  - Catalin Cimpanu
+  title: Microsoft warns enterprises of new 'dependency confusion' attack technique
+  url: https://www.zdnet.com/article/microsoft-warns-enterprises-of-new-dependency-confusion-attack-technique/
+- reference_id: REF-1169
+  author:
+  - Alex Birsan
+  title: 'Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies'
+  url: https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610
+- reference_id: REF-1170
+  author:
+  - Microsoft
+  title: 3 Ways to Mitigate Risk When Using Private Package Feeds
+  url: https://azure.microsoft.com/mediahandler/files/resourcefiles/3-ways-to-mitigate-risk-using-private-package-feeds/3%20Ways%20to%20Mitigate%20Risk%20When%20Using%20Private%20Package%20Feeds%20-%20v1.0.pdf
+- reference_id: REF-1171
+  author:
+  - Matthew Green
+  title: Why IND-CPA implies randomized encryption
+  url: https://blog.cryptographyengineering.com/why-ind-cpa-implies-randomized-encryption/
+- reference_id: REF-1172
+  author:
+  - NIST
+  title: Recommendation for Block Cipher Modes of Operation
+  url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-38a.pdf
+- reference_id: REF-1173
+  author:
+  - Wikipedia
+  title: Block cipher mode of operation
+  url: https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation
+- reference_id: REF-1174
+  author:
+  - Wikipedia
+  title: File:Tux ecb.jpg
+  url: https://commons.wikimedia.org/wiki/File:Tux_ecb.jpg
+- reference_id: REF-1175
+  author:
+  - Nikita Borisov
+  - Ian Goldberg
+  - David Wagner
+  title: 'Intercepting Mobile Communications: The Insecurity of 802.11'
+  url: http://www.isaac.cs.berkeley.edu/isaac/mobicom.pdf
+- reference_id: REF-1176
+  author:
+  - Wikipedia
+  title: Birthday problem
+  url: https://en.wikipedia.org/wiki/Birthday_problem
+- reference_id: REF-1177
+  author:
+  - Wikipedia
+  title: Initialization Vector
+  url: https://en.wikipedia.org/wiki/Initialization_vector
+- reference_id: REF-1178
+  author:
+  - NIST
+  title: 'Recommendation for Block Cipher Modes of Operation: Galois/Counter Mode (GCM) and GMAC'
+  url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-38d.pdf
+- reference_id: REF-1179
+  author:
+  - Arxum Path Security
+  title: CBC Mode is Malleable. Don't trust it for Authentication
+  url: https://arxumpathsecurity.com/blog/2019/10/16/cbc-mode-is-malleable-dont-trust-it-for-authentication
+- reference_id: REF-1180
+  author:
+  - Scott A. Crosby
+  title: Regular Expression Denial of Service
+  url: https://web.archive.org/web/20031120114522/http://www.cs.rice.edu/~scrosby/hash/slides/USENIX-RegexpWIP.2.ppt
+- reference_id: REF-1181
+  author:
+  - Nikolaos Athanasios Anagnostopoulos
+  - Tolga Arul
+  - Markus Rosenstihl
+  - André Schaller
+  - Sebastian Gabmeyer
+  - Stefan Katzenbeisser
+  title: Low-Temperature Data Remnanence Attacks Against Intrinsic SRAM PUFs
+  url: https://ieeexplore.ieee.org/abstract/document/8491873/
+- reference_id: REF-1182
+  author:
+  - Yuan Cao
+  - Yunyi Guo
+  - Benyu Liu
+  - Wei Ge
+  - Min Zhu
+  - Chip-Hong Chang
+  title: A Fully Digital Physical Unclonable Function Based Temperature Sensor for Secure Remote Sensing
+  url: https://ieeexplore.ieee.org/abstract/document/8487347/
+- reference_id: REF-1183
+  author:
+  - Urbi Chatterjee
+  - Soumi Chatterjee
+  - Debdeep Mukhopadhyay
+  - Rajat Subhra Chakraborty
+  title: Machine Learning Assisted PUF Calibration for Trustworthy Proof of Sensor Data in IoT
+  url: https://dl.acm.org/doi/abs/10.1145/3393628
+- reference_id: REF-1184
+  author:
+  - Wikipedia
+  title: Power Analysis
+  url: https://en.wikipedia.org/wiki/Power_analysis
+- reference_id: REF-1185
+  author: []
+  title: 2021 CWE Top 25 Most Dangerous Software Weaknesses
+  url: http://cwe.mitre.org/top25/archive/2021/2021_cwe_top25.html
+- reference_id: REF-1186
+  author: []
+  title: Is COBOL holding you hostage with Math?
+  url: https://medium.com/the-technical-archaeologist/is-cobol-holding-you-hostage-with-math-5498c0eb428b
+- reference_id: REF-1187
+  author: []
+  title: Intermediate results and arithmetic precision
+  url: https://www.ibm.com/docs/en/cobol-zos/6.2?topic=appendixes-intermediate-results-arithmetic-precision
+- reference_id: REF-1188
+  author: []
+  title: 8.1.2. Arbitrary Precision Numbers
+  url: https://www.postgresql.org/docs/8.3/datatype-numeric.html#DATATYPE-NUMERIC-DECIMAL
+- reference_id: REF-1189
+  author: []
+  title: Muller's Recurrence
+  url: https://scipython.com/blog/mullers-recurrence/
+- reference_id: REF-1190
+  author: []
+  title: An Improvement To Floating Point Numbers
+  url: https://hackaday.com/2015/10/22/an-improvement-to-floating-point-numbers/
+- reference_id: REF-1191
+  author: []
+  title: 'HIGH PERFORMANCE COMPUTING: ARE WE JUST GETTING WRONG ANSWERS FASTER?'
+  url: https://www3.nd.edu/~markst/cast-award-speech.pdf
+- reference_id: REF-1192
+  author:
+  - Information Technology Laboratory, National Institute of Standards and Technology
+  title: 'FIPS PUB 140-3: SECURITY REQUIREMENTS FOR CRYPTOGRAPHIC MODULES'
+  url: https://csrc.nist.gov/publications/detail/fips/140/3/final
+- reference_id: REF-1193
+  author:
+  - James Kettle
+  title: Server-Side Template Injection
+  url: https://portswigger.net/research/server-side-template-injection
+- reference_id: REF-1194
+  author:
+  - James Kettle
+  title: 'Server-Side Template Injection: RCE For The Modern Web App'
+  url: https://www.youtube.com/watch?v=3cT0uE7Y87s
+- reference_id: REF-1195
+  author:
+  - Philippe Arteau
+  title: Template Injection in Action!
+  url: https://gosecure.github.io/template-injection-workshop/#0
+- reference_id: REF-1196
+  author:
+  - Pravinrp
+  title: Server Side Template Injection
+  url: https://medium.com/server-side-template-injection/server-side-template-injection-faf88d0c7f34
+- reference_id: REF-1197
+  author:
+  - Health Care Industry Cybersecurity Task Force
+  title: Report on Improving Cybersecurity in the Health Care Industry
+  url: https://www.phe.gov/Preparedness/planning/CyberTF/Documents/report2017.pdf
+- reference_id: REF-1198
+  author: []
+  title: close - Perldoc Browser
+  url: https://perldoc.perl.org/functions/close
+- reference_id: REF-1199
+  author: []
+  title: io - Core tools for working with streams — Python 3.9.7 documentation
+  url: https://docs.python.org/3.9/library/io.html#io.IOBase.close
+- reference_id: REF-1200
+  author: []
+  title: FileOutputStream (Java Platform SE 7 )
+  url: https://docs.oracle.com/javase/7/docs/api/java/io/FileOutputStream.html
+- reference_id: REF-1201
+  author: []
+  title: FileOutputStream (Java SE 11 & JDK 11 )
+  url: https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/FileOutputStream.html
+- reference_id: REF-1202
+  author:
+  - Jo Van Bulck, Daniel Moghimi, Michael Schwarz, Moritz Lipp, Marina Minkin, Daniel Genkin, Yuval Yarom, Berk Sunar, Daniel Gruss, and Frank Piessens
+  title: LVI - Hijacking Transient Execution with Load Value Injection
+  url: https://lviattack.eu/
+- reference_id: REF-1203
+  author:
+  - Jo Van Bulck, Daniel Moghimi, Michael Schwarz, Moritz Lipp, Marina Minkin, Daniel Genkin, Yuval Yarom, Berk Sunar, Daniel Gruss, and Frank Piessens
+  title: 'LVI: Hijacking Transient Execution through Microarchitectural Load Value Injection'
+  url: https://lviattack.eu/lvi.pdf
+- reference_id: REF-1204
+  author: []
+  title: Hijacking Transient Execution through Microarchitectural Load Value Injection
+  url: https://www.youtube.com/watch?v=99kVz-YGi6Y
+- reference_id: REF-1205
+  author:
+  - Stephan van Schaik, Marina Minkin, Andrew Kwong, Daniel Genkin, Yuval Yarom
+  title: 'CacheOut: Leaking Data on Intel CPUs via Cache Evictions'
+  url: https://cacheoutattack.com/files/CacheOut.pdf
+- reference_id: REF-1206
+  author: []
+  title: OWASP Top 10:2021
+  url: https://owasp.org/Top10/
+- reference_id: REF-1207
+  author: []
+  title: A01:2021 - Broken Access Control
+  url: https://owasp.org/Top10/A01_2021-Broken_Access_Control/
+- reference_id: REF-1208
+  author: []
+  title: A02:2021 - Cryptographic Failures
+  url: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/
+- reference_id: REF-1209
+  author: []
+  title: A03:2021 - Injection
+  url: https://owasp.org/Top10/A03_2021-Injection/
+- reference_id: REF-1210
+  author: []
+  title: A04:2021 - Insecure Design
+  url: https://owasp.org/Top10/A04_2021-Insecure_Design/
+- reference_id: REF-1211
+  author: []
+  title: A05:2021 - Security Misconfiguration
+  url: https://owasp.org/Top10/A05_2021-Security_Misconfiguration/
+- reference_id: REF-1212
+  author: []
+  title: A06:2021 - Vulnerable and Outdated Components
+  url: https://owasp.org/Top10/A06_2021-Vulnerable_and_Outdated_Components/
+- reference_id: REF-1213
+  author: []
+  title: A07:2021 - Identification and Authentication Failures
+  url: https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/
+- reference_id: REF-1214
+  author: []
+  title: A08:2021 - Software and Data Integrity Failures
+  url: https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures/
+- reference_id: REF-1215
+  author: []
+  title: A09:2021 - Security Logging and Monitoring Failures
+  url: https://owasp.org/Top10/A09_2021-Security_Logging_and_Monitoring_Failures/
+- reference_id: REF-1216
+  author: []
+  title: A10:2021 - Server-Side Request Forgery (SSRF)
+  url: https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/
+- reference_id: REF-1217
+  author:
+  - Ross Anderson
+  title: Security Engineering
+  url: https://www.cl.cam.ac.uk/~rja14/musicfiles/manuscripts/SEv1.pdf
+- reference_id: REF-1218
+  author:
+  - Graham Cluley
+  title: This Black Box Can Brute Force Crack iPhone PIN Passcodes
+  url: https://www.intego.com/mac-security-blog/iphone-pin-pass-code/
+- reference_id: REF-1219
+  author:
+  - Monodeep Kar
+  - Arvind Singh
+  - Santosh Ghosh
+  - Sanu Mathew
+  - Anand Rajan
+  - Vivek De
+  - Raheem Beyah
+  - Saibal Mukhopadhyay
+  title: 'Blindsight: Blinding EM Side-Channel Leakage using Built-In Fully Integrated Inductive Voltage Regulator'
+  url: https://arxiv.org/pdf/1802.09096.pdf
+- reference_id: REF-1220
+  author:
+  - Zhenyu Ning
+  - Fengwei Zhang
+  title: Understanding the Security of ARM Debugging Features
+  url: https://www.computer.org/csdl/proceedings-article/sp/2019/666000b156/19skgcwSgsE
+- reference_id: REF-1221
+  author:
+  - Victor Lomne
+  - Thomas Roche
+  title: A Side Journey to Titan
+  url: https://web.archive.org/web/20210107182441/https://ninjalab.io/wp-content/uploads/2021/01/a_side_journey_to_titan.pdf
+- reference_id: REF-1222
+  author:
+  - Alexandre Menu
+  - Jean-Max Dutertre
+  - Olivier Potin
+  - Jean-Baptiste Rigaud
+  title: Experimental Analysis of the Electromagnetic Instruction Skip Fault Model
+  url: https://ieeexplore.ieee.org/document/9081261
+- reference_id: REF-1223
+  author:
+  - Niek Timmers
+  - Albert Spruyt
+  - Marc Witteman
+  title: Controlling PC on ARM using Fault Injection
+  url: https://fdtc.deib.polimi.it/FDTC16/shared/FDTC-2016-session_2_1.pdf
+- reference_id: REF-1224
+  author:
+  - Colin O'Flynn
+  title: Attacking USB Gear with EMFI
+  url: https://www.totalphase.com/media/pdf/whitepapers/Circuit_Cellar_TP.pdf
+- reference_id: REF-1225
+  author:
+  - Project Zero
+  title: Exploiting the DRAM rowhammer bug to gain kernel privileges
+  url: https://googleprojectzero.blogspot.com/2015/03/exploiting-dram-rowhammer-bug-to-gain.html
+- reference_id: REF-1226
+  author:
+  - Information Technology Laboratory, National Institute of Standards and Technology
+  title: 'FIPS PUB 140-2: SECURITY REQUIREMENTS FOR CRYPTOGRAPHIC MODULES'
+  url: https://csrc.nist.gov/publications/detail/fips/140/2/final
+- reference_id: REF-1227
+  author:
+  - Wikipedia
+  title: Cryptographic primitive
+  url: https://en.wikipedia.org/wiki/Cryptographic_primitive
+- reference_id: REF-1228
+  author:
+  - Gilbert Goodwill
+  - Benjamin Jun
+  - Josh Jaffe
+  - Pankaj Rohatgi
+  title: A testing methodology for side-channel resistance validation
+  url: https://csrc.nist.gov/csrc/media/events/non-invasive-attack-testing-workshop/documents/08_goodwill.pdf
+- reference_id: REF-1229
+  author:
+  - ISO/IEC
+  title: 'ISO/IEC 17825:2016: Testing methods for the mitigation of non-invasive attack classes against cryptographic modules'
+  url: https://www.iso.org/standard/60612.html
+- reference_id: REF-1230
+  author:
+  - Cryptography Research Inc.
+  title: Test Vector Leakage Assessment (TVLA) Derived Test Requirements (DTR) with AES
+  url: https://www.rambus.com/wp-content/uploads/2015/08/TVLA-DTR-with-AES.pdf
+- reference_id: REF-1231
+  author:
+  - Danilo Šijaˇci´
+  - Josep Balasch
+  - Bohan Yang
+  - Santosh Ghosh
+  - Ingrid Verbauwhede
+  title: Towards efficient and automated side-channel evaluations at design time
+  url: https://www.esat.kuleuven.be/cosic/publications/article-3204.pdf
+- reference_id: REF-1232
+  author:
+  - Amit Kumar
+  - Cody Scarborough
+  - Ali Yilmaz
+  - Michael Orshansky
+  title: Efficient simulation of EM side-channel attack resilience
+  url: https://dl.acm.org/doi/pdf/10.5555/3199700.3199717
+- reference_id: REF-1233
+  author:
+  - Yuan Yao
+  - Tuna Tufan
+  - Tarun Kathuria
+  - Baris Ege
+  - Ulkuhan Guler
+  - Patrick Schaumont
+  title: 'Pre-silicon Architecture Correlation Analysis (PACA): Identifying and Mitigating the Source of Side-channel Leakage at Gate-level'
+  url: https://eprint.iacr.org/2021/530.pdf
+- reference_id: REF-1234
+  author:
+  - Elisabeth Oswald
+  - Thomas Popp
+  - Stefan Mangard
+  title: Power Analysis Attacks - Revealing the Secrets of Smart Cards
+  url: https://link.springer.com/book/10.1007/978-0-387-38162-6
+- reference_id: REF-1235
+  author:
+  - David Oswald
+  - Bastian Richter
+  - Christof Paar
+  title: Side-Channel Attacks on the Yubikey 2 One-Time Password Generator
+  url: https://www.emsec.ruhr-uni-bochum.de/media/crypto/veroeffentlichungen/2014/02/04/paper_yubikey_sca.pdf
+- reference_id: REF-1236
+  author:
+  - NIST
+  title: 'CAVP Testing: Individual Component Testing'
+  url: https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/component-testing
+- reference_id: REF-1237
+  author:
+  - CERT Coordination Center
+  title: Intel BIOS locking mechanism contains race condition that enables write protection bypass
+  url: https://www.kb.cert.org/vuls/id/766164/
+- reference_id: REF-1238
+  author:
+  - MITRE
+  title: 2021 CWE Most Important Hardware Weaknesses
+  url: https://cwe.mitre.org/scoring/lists/2021_CWE_MiHW.html
+- reference_id: REF-1239
+  author:
+  - François-Xavier Standaert
+  title: How (not) to Use Welch's T-test in Side-Channel Security Evaluations
+  url: https://eprint.iacr.org/2017/138.pdf
+- reference_id: REF-1240
+  author:
+  - Carolyn Whitnall
+  - Elisabeth Oswald
+  title: A Critical Analysis of ISO 17825 ('Testing methods for the mitigation of non-invasive attack classes against cryptographic modules')
+  url: https://eprint.iacr.org/2019/1013.pdf
+- reference_id: REF-1241
+  author:
+  - Wikipedia
+  title: Network on a chip
+  url: https://en.wikipedia.org/wiki/Network_on_a_chip
+- reference_id: REF-1242
+  author:
+  - Subodha Charles
+  - Prabhat Mishra
+  title: A Survey of Network-on-Chip Security Attacks and Countermeasures
+  url: https://dl.acm.org/doi/fullHtml/10.1145/3450964
+- reference_id: REF-1243
+  author:
+  - Bruce Schneier
+  title: Cryptanalysis of SHA-1
+  url: https://www.schneier.com/blog/archives/2005/02/cryptanalysis_o.html
+- reference_id: REF-1244
+  author:
+  - Dan Goodin
+  title: At death's door for years, widely used SHA1 function is now dead
+  url: https://arstechnica.com/information-technology/2017/02/at-deaths-door-for-years-widely-used-sha1-function-is-now-dead/
+- reference_id: REF-1245
+  author:
+  - Subodha Charles
+  title: Design of Secure and Trustworthy Network-on-chip Architectures
+  url: https://www.cise.ufl.edu/research/cad/Publications/charlesThesis.pdf
+- reference_id: REF-1246
+  author:
+  - National Telecommunications and Information Administration
+  title: SOFTWARE BILL OF MATERIALS
+  url: https://ntia.gov/page/software-bill-materials
+- reference_id: REF-1247
+  author:
+  - NTIA Multistakeholder Process on Software Component Transparency Framing Working Group
+  title: 'Framing Software Component Transparency: Establishing a Common Software Bill of Materials (SBOM)'
+  url: https://www.ntia.gov/files/ntia/publications/ntia_sbom_framing_2nd_edition_20211021.pdf
+- reference_id: REF-1248
+  author:
+  - Securing Energy Infrastructure Executive Task Force (SEI ETF)
+  title: Categories of Security Vulnerabilities in ICS
+  url: https://inl.gov/wp-content/uploads/2022/03/SEI-ETF-NCSV-TPT-Categories-of-Security-Vulnerabilities-ICS-v1_03-09-22.pdf
+- reference_id: REF-1249
+  author:
+  - Dawid Golunski
+  title: PHPMailer < 5.2.18 Remote Code Execution [CVE-2016-10033]
+  url: https://legalhackers.com/advisories/PHPMailer-Exploit-Remote-Code-Exec-CVE-2016-10033-Vuln.html
+- reference_id: REF-1250
+  author:
+  - Dawid Golunski
+  title: Pwning PHP mail() function For Fun And RCE
+  url: https://exploitbox.io/paper/Pwning-PHP-Mail-Function-For-Fun-And-RCE.html
+- reference_id: REF-1251
+  author:
+  - Drew Branch
+  title: WebSockets not Bound by SOP and CORS? Does this mean...
+  url: https://blog.securityevaluators.com/websockets-not-bound-by-cors-does-this-mean-2e7819374acc
+- reference_id: REF-1252
+  author:
+  - Mehul Mohan
+  title: How to secure your WebSocket connections
+  url: https://www.freecodecamp.org/news/how-to-secure-your-websocket-connections-d0be0996c556/
+- reference_id: REF-1253
+  author:
+  - PortSwigger
+  title: Testing for WebSockets security vulnerabilities
+  url: https://portswigger.net/web-security/websockets
+- reference_id: REF-1254
+  author:
+  - FDA
+  title: 'Cybersecurity in Medical Devices: Quality System Considerations and Content of Premarket Submissions Draft Guidance for Industry and Food and Drug Administration Staff (DRAFT GUIDANCE)'
+  url: https://www.fda.gov/media/119933/download
+- reference_id: REF-1255
+  author:
+  - Sergei P. Skorobogatov
+  title: Semi-invasive attacks - A new approach to hardware security analysis
+  url: https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-630.pdf
+- reference_id: REF-1256
+  author:
+  - Vickie Li
+  title: Cross-Site WebSocket Hijacking (CSWSH)
+  url: https://medium.com/swlh/hacking-websocket-25d3cba6a4b9
+- reference_id: REF-1257
+  author:
+  - Christian Schneider
+  title: Cross-Site WebSocket Hijacking (CSWSH)
+  url: https://christian-schneider.net/CrossSiteWebSocketHijacking.html
+- reference_id: REF-1258
+  author:
+  - Wikipedia
+  title: Random early detection
+  url: https://en.wikipedia.org/wiki/Random_early_detection
+- reference_id: REF-1259
+  author:
+  - Wikipedia
+  title: Transport Layer Security
+  url: https://en.wikipedia.org/wiki/Transport_Layer_Security
+- reference_id: REF-1260
+  author:
+  - Thu T. Pham
+  title: The Great DNS Vulnerability of 2008 by Dan Kaminsky
+  url: https://duo.com/blog/the-great-dns-vulnerability-of-2008-by-dan-kaminsky
+- reference_id: REF-1261
+  author:
+  - Sam Weber
+  - Paul A. Karger
+  - Amit Paradkar
+  title: 'A Software Flaw Taxonomy: Aiming Tools At Security'
+  url: https://cwe.mitre.org/documents/sources/ASoftwareFlawTaxonomy-AimingToolsatSecurity%5BWeber,Karger,Paradkar%5D.pdf
+- reference_id: REF-1262
+  author:
+  - Eran Shimony
+  title: 'Follow the Link: Exploiting Symbolic Links with Ease'
+  url: https://www.cyberark.com/resources/threat-research-blog/follow-the-link-exploiting-symbolic-links-with-ease
+- reference_id: REF-1263
+  author:
+  - James Forshaw
+  title: A Link to the Past - Abusing Symbolic Links on Windows
+  url: https://www.youtube.com/watch?v=0KO3oGXtMNo
+- reference_id: REF-1264
+  author:
+  - James Forshaw
+  title: Windows 10^H^H Symbolic Link Mitigations
+  url: https://googleprojectzero.blogspot.com/2015/08/windows-10hh-symbolic-link-mitigations.html
+- reference_id: REF-1265
+  author: []
+  title: Symbolic testing tools
+  url: https://github.com/googleprojectzero/symboliclink-testing-tools
+- reference_id: REF-1266
+  author:
+  - Shubham Dubey
+  title: Understanding and Exploiting Symbolic links in Windows - Symlink Attack EOP
+  url: https://nixhacker.com/understanding-and-exploiting-symbolic-link-in-windows/
+- reference_id: REF-1267
+  author:
+  - Simon Zuckerbraun
+  title: Abusing Arbitrary File Deletes to Escalate Privilege and Other Great Tricks
+  url: https://www.zerodayinitiative.com/blog/2022/3/16/abusing-arbitrary-file-deletes-to-escalate-privilege-and-other-great-tricks
+- reference_id: REF-1268
+  author: []
+  title: 2022 CWE Top 25 Most Dangerous Software Weaknesses
+  url: http://cwe.mitre.org/top25/archive/2022/2022_cwe_top25.html
+- reference_id: REF-1271
+  author:
+  - Clément Lavoillotte
+  title: Abusing privileged file operations
+  url: https://troopers.de/troopers19/agenda/7af9hw/
+- reference_id: REF-1272
+  author:
+  - Robert Auger
+  title: HTTP Request Splitting
+  url: http://projects.webappsec.org/w/page/13246929/HTTP%20Request%20Splitting
+- reference_id: REF-1273
+  author:
+  - Robert Auger
+  title: HTTP Response Smuggling
+  url: http://projects.webappsec.org/w/page/13246930/HTTP%20Response%20Smuggling
+- reference_id: REF-1274
+  author:
+  - Dzevad Alibegovic
+  title: 'HTTP Request Smuggling: Complete Guide to Attack Types and Prevention'
+  url: https://brightsec.com/blog/http-request-smuggling-hrs/
+- reference_id: REF-1275
+  author:
+  - Busra Demir
+  title: A Pentester's Guide to HTTP Request Smuggling
+  url: https://www.cobalt.io/blog/a-pentesters-guide-to-http-request-smuggling
+- reference_id: REF-1276
+  author:
+  - Edi Kogan
+  - Daniel Kerman
+  title: HTTP Desync Attacks in the Wild and How to Defend Against Them
+  url: https://www.imperva.com/blog/http-desync-attacks-and-defence-methods/
+- reference_id: REF-1277
+  author:
+  - James Kettle
+  title: 'HTTP Desync Attacks: Request Smuggling Reborn'
+  url: https://portswigger.net/research/http-desync-attacks-request-smuggling-reborn
+- reference_id: REF-1278
+  author:
+  - PortSwigger
+  title: HTTP request smuggling
+  url: https://portswigger.net/web-security/request-smuggling
+- reference_id: REF-1279
+  author:
+  - CWE/CAPEC
+  title: 'Neutralizing Your Inputs: A Log4Shell Weakness Story'
+  url: https://medium.com/@CWE_CAPEC/neutralizing-your-inputs-a-log4shell-weakness-story-89954c8b25c9
+- reference_id: REF-1280
+  author:
+  - OWASP
+  title: Expression Language Injection
+  url: https://owasp.org/www-community/vulnerabilities/Expression_Language_Injection
+- reference_id: REF-1281
+  author:
+  - Douglas N. Arnold
+  title: The sinking of the Sleipner A offshore platform
+  url: https://www-users.cse.umn.edu/~arnold/disasters/sleipner.html
+- reference_id: REF-1282
+  author:
+  - Snyk
+  title: Zip Slip Vulnerability
+  url: https://security.snyk.io/research/zip-slip-vulnerability
+- reference_id: REF-1283
+  author:
+  - Forescout Vedere Labs
+  title: 'OT:ICEFALL: The legacy of "insecure by design" and its implications for certifications and risk management'
+  url: https://www.forescout.com/resources/ot-icefall-report/
+- reference_id: REF-1284
+  author:
+  - Sick Codes
+  title: Universal "netmask" npm package, used by 270,000+ projects, vulnerable to octal input data
+  url: https://sick.codes/universal-netmask-npm-package-used-by-270000-projects-vulnerable-to-octal-input-data-server-side-request-forgery-remote-file-inclusion-local-file-inclusion-and-more-cve-2021-28918/
+- reference_id: REF-1285
+  author:
+  - Texas Instruments
+  title: Physical Security Attacks Against Silicon Devices
+  url: https://www.ti.com/lit/an/swra739/swra739.pdf?ts=1644234570420
+- reference_id: REF-1286
+  author:
+  - Lennert Wouters
+  - Benedikt Gierlichs
+  - Bart Preneel
+  title: On The Susceptibility of Texas Instruments SimpleLink Platform Microcontrollers to Non-Invasive Physical Attacks
+  url: https://eprint.iacr.org/2022/328.pdf
+- reference_id: REF-1287
+  author:
+  - MITRE
+  title: Supplemental Details - 2022 CWE Top 25
+  url: https://cwe.mitre.org/top25/archive/2022/2022_cwe_top25_supplemental.html#problematicMappingDetails
+- reference_id: REF-1288
+  author:
+  - Julia Lokrantz
+  title: Ethical hacking of a Smart Automatic Feed Dispenser
+  url: http://kth.diva-portal.org/smash/get/diva2:1561552/FULLTEXT01.pdf
+- reference_id: REF-1289
+  author:
+  - Lance Spitzner
+  title: Time for Password Expiration to Die
+  url: https://www.sans.org/blog/time-for-password-expiration-to-die/
+- reference_id: REF-1290
+  author:
+  - Lorrie Cranor
+  title: Time to rethink mandatory password changes
+  url: https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2016/03/time-rethink-mandatory-password-changes
+- reference_id: REF-1291
+  author:
+  - Eugene Spafford
+  title: Security Myths and Passwords
+  url: https://www.cerias.purdue.edu/site/blog/post/password-change-myths/
+- reference_id: REF-1292
+  author:
+  - National Cyber Security Centre
+  title: Password administration for system owners
+  url: https://www.ncsc.gov.uk/collection/passwords
+- reference_id: REF-1293
+  author:
+  - NIST
+  title: 'Digital Identity Guidelines: Authentication and Lifecycle Management(SP 800-63B)'
+  url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf
+- reference_id: REF-1294
+  author:
+  - National Cyber Security Centre
+  title: Let them paste passwords
+  url: https://www.ncsc.gov.uk/blog-post/let-them-paste-passwords
+- reference_id: REF-1295
+  author:
+  - WizCase
+  title: Over 80 US Municipalities' Sensitive Information, Including Resident's Personal Data, Left Vulnerable in Massive Data Breach
+  url: https://www.wizcase.com/blog/us-municipality-breach-report/
+- reference_id: REF-1296
+  author:
+  - Jonathan Greig
+  title: 1,000 GB of local government data exposed by Massachusetts software company
+  url: https://www.zdnet.com/article/1000-gb-of-local-government-data-exposed-by-massachusetts-software-company/
+- reference_id: REF-1297
+  author:
+  - Amazon
+  title: AWS Foundational Security Best Practices controls
+  url: https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-controls-reference.html
+- reference_id: REF-1298
+  author:
+  - Microsoft
+  title: Authentication and authorization in Azure App Service and Azure Functions
+  url: https://learn.microsoft.com/en-us/azure/app-service/overview-authentication-authorization
+- reference_id: REF-1299
+  author:
+  - Microsoft
+  title: Azure encryption overview
+  url: https://learn.microsoft.com/en-us/azure/security/fundamentals/encryption-overview
+- reference_id: '1300'
+  author:
+  - Microsoft
+  title: The Developer's Guide to Azure
+  url: https://azure.microsoft.com/en-us/resources/whitepapers/developer-guide-to-azure/
+- reference_id: REF-1301
+  author:
+  - Google Cloud
+  title: Default encryption at rest
+  url: https://cloud.google.com/docs/security/encryption/default-encryption
+- reference_id: REF-1302
+  author:
+  - Google Cloud
+  title: Authentication and authorization use cases
+  url: https://cloud.google.com/docs/authentication/use-cases
+- reference_id: REF-1303
+  author:
+  - Kelly Jackson Higgins
+  title: Researchers Out Default Passwords Packaged With ICS/SCADA Wares
+  url: https://www.darkreading.com/endpoint/researchers-out-default-passwords-packaged-with-ics-scada-wares
+- reference_id: REF-1304
+  author:
+  - ICS-CERT
+  title: 'ICS Alert (ICS-ALERT-13-164-01): Medical Devices Hard-Coded Passwords'
+  url: https://www.cisa.gov/news-events/ics-alerts/ics-alert-13-164-01
+- reference_id: REF-1305
+  author:
+  - Kurt Seifried and other members of the CWE-Research mailing list
+  title: 'Discussion Thread: Time to retire CWE-262 and CWE-263'
+  url: https://www.mail-archive.com/cwe-research-list@mitre.org/msg00018.html
+- reference_id: REF-1306
+  author:
+  - Microsoft
+  title: Remediate anonymous public read access to blob data (Azure Resource Manager deployments)
+  url: https://learn.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent
+- reference_id: REF-1307
+  author:
+  - Center for Internet Security
+  title: CIS Microsoft Azure Foundations Benchmark version 1.5.0
+  url: https://www.cisecurity.org/benchmark/azure
+- reference_id: REF-1308
+  author:
+  - Microsoft
+  title: Enable and manage Azure Storage Analytics logs (classic)
+  url: https://learn.microsoft.com/en-us/azure/storage/common/manage-storage-analytics-logs
+- reference_id: REF-1309
+  author:
+  - Microsoft
+  title: Require secure transfer to ensure secure connections
+  url: https://learn.microsoft.com/en-us/azure/storage/common/storage-require-secure-transfer
+- reference_id: REF-1310
+  author:
+  - Microsoft
+  title: Enable infrastructure encryption for double encryption of data
+  url: https://learn.microsoft.com/en-us/azure/storage/common/infrastructure-encryption-enable
+- reference_id: REF-1311
+  author:
+  - Amélie Koran, Wendy Nather, Stewart Scott, Sara Ann Brackett
+  title: The Cases for Using the SBOMs We Build
+  url: https://www.atlanticcouncil.org/wp-content/uploads/2022/11/AC_SBOM_IB_v2-002.pdf
+- reference_id: REF-1312
+  author:
+  - OWASP
+  title: OWASP Dependency-Check
+  url: https://owasp.org/www-project-dependency-check/
+- reference_id: REF-1313
+  author:
+  - Jeff Williams, Arshan Dabirsiaghi
+  title: The Unfortunate Reality of Insecure Libraries
+  url: https://owasp.org/www-project-dependency-check/
+- reference_id: REF-1314
+  author:
+  - ICS-CERT
+  title: 'ICS Alert (ICS-ALERT-20-063-01): SweynTooth Vulnerabilities'
+  url: https://www.cisa.gov/news-events/ics-alerts/ics-alert-20-063-01
+- reference_id: REF-1315
+  author:
+  - Matheus E. Garbelini, Sudipta Chattopadhyay, Chundong Wang, Singapore University of Technology and Design
+  title: Unleashing Mayhem over Bluetooth Low Energy
+  url: https://asset-group.github.io/disclosures/sweyntooth/
+- reference_id: REF-1316
+  author:
+  - CISA
+  title: 'Alert (AA21-356A): Mitigating Log4Shell and Other Log4j-Related Vulnerabilities'
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-356a
+- reference_id: REF-1317
+  author:
+  - SC Media
+  title: What Log4Shell taught us about application security, and how to respond now
+  url: https://www.scmagazine.com/resource/application-security/what-log4shell-taught-us-about-appsec-and-how-to-respond
+- reference_id: REF-1318
+  author:
+  - David Fiser, Alfredo Oliveira
+  title: Analyzing the Hidden Danger of Environment Variables for Keeping Secrets
+  url: https://www.trendmicro.com/en_us/research/22/h/analyzing-hidden-danger-of-environment-variables-for-keeping-secrets.html
+- reference_id: REF-1319
+  author:
+  - Nicolas Harraudeau
+  title: Using environment variables is security-sensitive
+  url: https://sonarsource.atlassian.net/browse/RSPEC-5304
+- reference_id: REF-1320
+  author:
+  - Ali Youssef
+  title: A Framework for a Medical Device Security Program at a Healthcare Delivery Organization
+  url: https://array.aami.org/content/news/framework-medical-device-security-program-healthcare-delivery-organization
+- reference_id: REF-1321
+  author:
+  - Cloud Security Alliance
+  title: Shared Responsibility Model Explained
+  url: https://cloudsecurityalliance.org/blog/2020/08/26/shared-responsibility-model-explained/
+- reference_id: REF-1322
+  author:
+  - Melissa Chase, Steven Christey Coley, Julie Connolly, Ronnie Daldos, Margie Zuk
+  title: Medical Device Cybersecurity Regional Incident Preparedness and Response Playbook
+  url: https://www.mitre.org/news-insights/publication/medical-device-cybersecurity-regional-incident-preparedness-and-response
+- reference_id: REF-1323
+  author: []
+  title: Cyrix coma bug
+  url: https://en.wikipedia.org/wiki/Cyrix_coma_bug
+- reference_id: REF-1324
+  author:
+  - Gary Wheeler
+  title: Undocumented M6800 Instructions
+  url: https://spivey.oriel.ox.ac.uk/wiki/images-corner/1/1a/Undoc6800.pdf
+- reference_id: REF-1325
+  author: []
+  title: exec package - os/exec - Go Packages
+  url: https://pkg.go.dev/os/exec
+- reference_id: REF-1326
+  author:
+  - Brian M. Carlson
+  title: Git LFS Changelog
+  url: https://github.com/git-lfs/git-lfs/commit/032dca8ee69c193208cd050024c27e82e11aef81
+- reference_id: REF-1327
+  author:
+  - Center for Internet Security
+  title: CIS Google Cloud Computing Platform Benchmark version 1.3.0
+  url: https://www.cisecurity.org/benchmark/google_cloud_computing_platform
+- reference_id: REF-1328
+  author:
+  - National Security Agency
+  title: Software Memory Safety
+  url: https://media.defense.gov/2022/Nov/10/2003112742/-1/-1/0/CSI_SOFTWARE_MEMORY_SAFETY.PDF
+- reference_id: REF-1329
+  author:
+  - Prossimo
+  title: What is memory safety and why does it matter?
+  url: https://www.memorysafety.org/docs/memory-safety/
+- reference_id: REF-1330
+  author:
+  - MITRE
+  title: CVE --> CWE Mapping Guidance - Quick Tips
+  url: https://cwe.mitre.org/documents/cwe_usage/quick_tips.html
+- reference_id: REF-1331
+  author:
+  - Robert R. Collins
+  title: The Pentium F00F Bug
+  url: https://www.drdobbs.com/embedded-systems/the-pentium-f00f-bug/184410555
+- reference_id: REF-1332
+  author:
+  - John Richard Moser
+  title: Prelink and address space randomization
+  url: https://lwn.net/Articles/190139/
+- reference_id: REF-1333
+  author:
+  - Dmitry Evtyushkin, Dmitry Ponomarev, Nael Abu-Ghazaleh
+  title: 'Jump Over ASLR: Attacking Branch Predictors to Bypass ASLR'
+  url: http://www.cs.ucr.edu/~nael/pubs/micro16.pdf
+- reference_id: REF-1334
+  author:
+  - D3FEND
+  title: Stack Frame Canary Validation (D3-SFCV)
+  url: https://d3fend.mitre.org/technique/d3f:StackFrameCanaryValidation/
+- reference_id: REF-1335
+  author:
+  - D3FEND
+  title: Segment Address Offset Randomization (D3-SAOR)
+  url: https://d3fend.mitre.org/technique/d3f:SegmentAddressOffsetRandomization/
+- reference_id: REF-1336
+  author:
+  - D3FEND
+  title: Process Segment Execution Prevention (D3-PSEP)
+  url: https://d3fend.mitre.org/technique/d3f:ProcessSegmentExecutionPrevention/
+- reference_id: REF-1337
+  author:
+  - Alexander Sotirov and Mark Dowd
+  title: 'Bypassing Browser Memory Protections: Setting back browser security by 10 years'
+  url: https://www.blackhat.com/presentations/bh-usa-08/Sotirov_Dowd/bh08-sotirov-dowd.pdf
+- reference_id: REF-1338
+  author: []
+  title: Hackatdac19 ariane_soc_pkg.sv
+  url: https://github.com/HACK-EVENT/hackatdac19/blob/619e9fb0ef32ee1e01ad76b8732a156572c65700/tb/ariane_soc_pkg.sv#L44:L62
+- reference_id: REF-1339
+  author:
+  - Florian Zaruba
+  - Michael Schaffner
+  - Andreas Traber
+  title: csr_regfile.sv
+  url: https://github.com/openhwgroup/cva6/blob/7951802a0147aedb21e8f2f6dc1e1e9c4ee857a2/src/csr_regfile.sv#L45
+- reference_id: REF-1340
+  author: []
+  title: Hackatdac19 csr_regfile.sv
+  url: https://github.com/HACK-EVENT/hackatdac19/blob/619e9fb0ef32ee1e01ad76b8732a156572c65700/src/csr_regfile.sv#L854:L857
+- reference_id: REF-1341
+  author:
+  - Andrew Waterman
+  - Yunsup Lee
+  - Rimas Avižienis
+  - David Patterson
+  - Krste Asanović
+  title: The RISC-V Instruction Set Manual
+  url: https://people.eecs.berkeley.edu/~krste/papers/riscv-privileged-v1.9.1.pdf
+- reference_id: REF-1342
+  author: []
+  title: Hackatdac19 commit_stage.sv
+  url: https://github.com/HACK-EVENT/hackatdac19/blob/619e9fb0ef32ee1e01ad76b8732a156572c65700/src/commit_stage.sv#L287:L290
+- reference_id: REF-1343
+  author:
+  - Florian Zaruba
+  - Michael Schaffner
+  - Stefan Mach
+  - Andreas Traber
+  title: commit_stage.sv
+  url: https://github.com/openhwgroup/cva6/blob/7951802a0147aedb21e8f2f6dc1e1e9c4ee857a2/src/commit_stage.sv#L296:L301
+- reference_id: REF-1344
+  author: []
+  title: 2023 CWE Top 25 Most Dangerous Software Weaknesses
+  url: http://cwe.mitre.org/top25/archive/2023/2023_cwe_top25.html
+- reference_id: REF-1345
+  author:
+  - Florian Zaruba
+  - Michael Schaffner
+  - Andreas Traber
+  title: csr_regfile.sv
+  url: https://github.com/openhwgroup/cva6/blob/7951802a0147aedb21e8f2f6dc1e1e9c4ee857a2/src/csr_regfile.sv#L868:L871
+- reference_id: REF-1346
+  author: []
+  title: axi_node_intf_wrap.sv
+  url: https://github.com/HACK-EVENT/hackatdac19/blob/619e9fb0ef32ee1e01ad76b8732a156572c65700/src/axi_node/src/axi_node_intf_wrap.sv#L430
+- reference_id: REF-1347
+  author: []
+  title: axi_node_intf_wrap.sv
+  url: https://github.com/HACK-EVENT/hackatdac19/blob/2078f2552194eda37ba87e54cbfef10f1aa41fa5/src/axi_node/src/axi_node_intf_wrap.sv#L430
+- reference_id: REF-1348
+  author: []
+  title: bootrom.sv
+  url: https://github.com/HACK-EVENT/hackatdac19/blob/619e9fb0ef32ee1e01ad76b8732a156572c65700/bootrom/bootrom.sv#L263C19-L263C19
+- reference_id: REF-1349
+  author: []
+  title: bootrom.sv
+  url: https://github.com/HACK-EVENT/hackatdac19/blob/ba6abf58586b2bf4401e9f4d46e3f084c664ff88/bootrom/bootrom.sv#L259C9-L259C9
+- reference_id: REF-1350
+  author: []
+  title: reglk_wrapper.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/b9ecdf6068445d76d6bee692d163fededf7a9d9b/piton/design/chip/tile/ariane/src/reglk/reglk_wrapper.sv#L80C1-L80C48
+- reference_id: REF-1351
+  author: []
+  title: fix cwe 1199 in reglk
+  url: https://github.com/HACK-EVENT/hackatdac21/commit/5928add42895b57341ae8fc1f9b8351c35aed865#diff-1c2b09dd092a56e5fb2be431a3849e72ff489d2ae4f4a6bb9c0ea6b7d450135aR80
+- reference_id: REF-1352
+  author:
+  - Florian Zaruba
+  title: dmi_jtag.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/71103971e8204de6a61afc17d3653292517d32bf/piton/design/chip/tile/ariane/src/riscv-dbg/src/dmi_jtag.sv#L118:L204
+- reference_id: REF-1353
+  author:
+  - Florian Zaruba
+  title: Fix CWE-1191 in dmi_jtag.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/58f984d492fdb0369c82ef10fcbbaa4b9850f9fb/piton/design/chip/tile/ariane/src/riscv-dbg/src/dmi_jtag.sv#L131
+- reference_id: REF-1354
+  author:
+  - Florian Zaruba
+  title: Fix CWE-1191 in dmi_jtag.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/58f984d492fdb0369c82ef10fcbbaa4b9850f9fb/piton/design/chip/tile/ariane/src/riscv-dbg/src/dmi_jtag.sv#L200
+- reference_id: REF-1355
+  author:
+  - Florian Zaruba
+  title: dmi_jtag.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/71103971e8204de6a61afc17d3653292517d32bf/piton/design/chip/tile/ariane/src/riscv-dbg/src/dmi_jtag.sv#L192:L204
+- reference_id: REF-1356
+  author: []
+  title: fuse_mem.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/main/piton/design/chip/tile/ariane/src/fuse_mem/fuse_mem.sv#L14-L15
+- reference_id: REF-1357
+  author: []
+  title: fix CWE 1221 in fuse_mem.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/compare/main...cwe_1221_in_fuse_mem#diff-d7275edeac22f76691a31c83f005d0177359ad710ad6549ece3d069ed043ef21
+- reference_id: REF-1358
+  author: []
+  title: hmac_wrapper.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/main/piton/design/chip/tile/ariane/src/hmac/hmac_wrapper.sv#L41
+- reference_id: REF-1359
+  author: []
+  title: HMAC HWIP Technical Specification
+  url: https://opentitan.org/book/hw/ip/hmac/
+- reference_id: REF-1360
+  author: []
+  title: dmi_jtag.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/71103971e8204de6a61afc17d3653292517d32bf/piton/design/chip/tile/ariane/src/riscv-dbg/src/dmi_jtag.sv#L82
+- reference_id: REF-1361
+  author: []
+  title: fix cwe_1205 in dmi_jtag.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/c4f4b832218b50c406dbf9f425d3b654117c1355/piton/design/chip/tile/ariane/src/riscv-dbg/src/dmi_jtag.sv#L82
+- reference_id: REF-1362
+  author: []
+  title: ariane.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/b9ecdf6068445d76d6bee692d163fededf7a9d9b/piton/design/chip/tile/ariane/src/ariane.sv#L539:L540
+- reference_id: REF-1363
+  author: []
+  title: Fix CWE-1276
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/9a796ee83e21f59476d4b0a68ec3d8e8d5148214/piton/design/chip/tile/ariane/src/ariane.sv#L539:L540
+- reference_id: REF-1364
+  author: []
+  title: dmi_jtag.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/71103971e8204de6a61afc17d3653292517d32bf/piton/design/chip/tile/ariane/src/riscv-dbg/src/dmi_jtag.sv#L82
+- reference_id: REF-1365
+  author: []
+  title: fix cwe_1205 in dmi_jtag.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/c4f4b832218b50c406dbf9f425d3b654117c1355/piton/design/chip/tile/ariane/src/riscv-dbg/src/dmi_jtag.sv#L158
+- reference_id: REF-1366
+  author: []
+  title: aes0_wrapper.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/71103971e8204de6a61afc17d3653292517d32bf/piton/design/chip/tile/ariane/src/aes0/aes0_wrapper.sv#L56C1-L57C1
+- reference_id: REF-1367
+  author: []
+  title: fix cwe_1243 in aes0_wrapper.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/cde1d9d6888bffab21d4b405ccef61b19c58dd3c/piton/design/chip/tile/ariane/src/aes0/aes0_wrapper.sv#L56
+- reference_id: REF-1368
+  author: []
+  title: mod_exp.v
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/b9ecdf6068445d76d6bee692d163fededf7a9d9b/piton/design/chip/tile/ariane/src/rsa/mod_exp.v#L46:L47
+- reference_id: REF-1369
+  author: []
+  title: Fix CWE-1300
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/37e42f724c14b8e4cc8f6e13462c12a492778219/piton/design/chip/tile/ariane/src/rsa/mod_exp.v#L47:L51
+- reference_id: REF-1370
+  author: []
+  title: rng_16.v
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/main/piton/design/chip/tile/ariane/src/rand_num/rng_16.v#L12-L22
+- reference_id: REF-1371
+  author: []
+  title: IP address spoofing
+  url: https://en.wikipedia.org/wiki/IP_address_spoofing
+- reference_id: REF-1372
+  author: []
+  title: How ast.literal_eval can cause memory exhaustion
+  url: https://www.reddit.com/r/learnpython/comments/zmbhcf/how_astliteral_eval_can_cause_memory_exhaustion/
+- reference_id: REF-1373
+  author: []
+  title: ast - Abstract Syntax Trees
+  url: https://docs.python.org/3/library/ast.html#ast.literal_eval
+- reference_id: REF-1374
+  author:
+  - Unciphered
+  title: 'Randstorm: You Can''t Patch a House of Cards'
+  url: https://www.unciphered.com/blog/randstorm-you-cant-patch-a-house-of-cards
+- reference_id: REF-1375
+  author: []
+  title: reglk_wrapper.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/cde1d9d6888bffab21d4b405ccef61b19c58dd3c/piton/design/chip/tile/ariane/src/reglk/reglk_wrapper.sv#L80C1-L80C48
+- reference_id: REF-1376
+  author: []
+  title: Fix for reglk_wrapper.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/20238068b385d7ab704cabfb95ff95dd6e56e1c2/piton/design/chip/tile/ariane/src/reglk/reglk_wrapper.sv#L80
+- reference_id: REF-1377
+  author: []
+  title: csr_regile.sv line 938
+  url: https://github.com/HACK-EVENT/hackatdac19/blob/57e7b2109c1ea2451914878df2e6ca740c2dcf34/src/csr_regfile.sv#L938
+- reference_id: REF-1378
+  author: []
+  title: Fix for csr_regfile.sv line 938
+  url: https://github.com/HACK-EVENT/hackatdac19/blob/a7b61209e56c48eec585eeedea8413997ec71e4a/src/csr_regfile.sv#L938C31-L938C56
+- reference_id: REF-1379
+  author: []
+  title: sha256_wrapper.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/b9ecdf6068445d76d6bee692d163fededf7a9d9b/piton/design/chip/tile/ariane/src/sha256/sha256_wrapper.sv#L94-L116
+- reference_id: REF-1380
+  author: []
+  title: Fix for sha256_wrapper.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/e8ba396b5c7cec9031e0e0e18ac547f32cd0ed50/piton/design/chip/tile/ariane/src/sha256/sha256_wrapper.sv#L98C1-L139C18
+- reference_id: REF-1381
+  author: []
+  title: aes0_wrapper.sv lines 72 - 78
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/b9ecdf6068445d76d6bee692d163fededf7a9d9b/piton/design/chip/tile/ariane/src/aes0/aes0_wrapper.sv#L72-L78
+- reference_id: REF-1382
+  author: []
+  title: clint.sv line 71
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/b9ecdf6068445d76d6bee692d163fededf7a9d9b/piton/design/chip/tile/ariane/src/clint/clint.sv#L71C2-L71C36
+- reference_id: REF-1383
+  author: []
+  title: Fix for clint.sv line 78
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/45a004368b5a31857008834d9780536f0764f055/piton/design/chip/tile/ariane/src/clint/clint.sv#L78
+- reference_id: REF-1384
+  author: []
+  title: 'The RISC-V Instruction Set Manual Volume II: Privileged Architecture page 28'
+  url: https://riscv.org/wp-content/uploads/2017/05/riscv-privileged-v1.10.pdf
+- reference_id: REF-1385
+  author: []
+  title: csr_regfile.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/b9ecdf6068445d76d6bee692d163fededf7a9d9b/piton/design/chip/tile/ariane/src/csr_regfile.sv
+- reference_id: REF-1386
+  author: []
+  title: Fix for csr_regfile.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/2341c625a28d2fb87d370e32c45b68bd711cc43b/piton/design/chip/tile/ariane/src/csr_regfile.sv#L519C4-L522C20
+- reference_id: REF-1387
+  author: []
+  title: dmi_jtag.sv line 324
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/main/piton/design/chip/tile/ariane/src/riscv-dbg/src/dmi_jtag.sv#L324C9-L324C87
+- reference_id: REF-1388
+  author: []
+  title: Fix for dmi_jtag.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/commit/c94ce5f9487a41c77ede0bbc8daf4da66c39f42a
+- reference_id: REF-1389
+  author:
+  - Alyssa Milburn
+  - Ke Sun
+  - Henrique Kawakami
+  title: 'You Cannot Always Win the Race: Analyzing the LFENCE/JMP Mitigation for Branch Target Injection'
+  url: https://arxiv.org/abs/2203.04277
+- reference_id: REF-1390
+  author:
+  - The kernel development community
+  title: Speculation
+  url: https://docs.kernel.org/6.6/staging/speculation.html
+- reference_id: REF-1391
+  author:
+  - Jo Van Bulck
+  - Daniel Moghimi
+  - Michael Schwarz
+  - Moritz Lipp
+  - Marina Minkin
+  - Daniel Genkin
+  - Yuval Yarom
+  - Berk Sunar
+  - Daniel Gruss
+  - Frank Piessens
+  title: 'LVI : Hijacking Transient Execution through Microarchitectural Load Value Injection'
+  url: https://lviattack.eu/lvi.pdf
+- reference_id: REF-1392
+  author:
+  - Intel Corporation
+  title: Fast Store Forwarding Predictor
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/fast-store-forwarding-predictor.html
+- reference_id: REF-1393
+  author:
+  - AMD
+  title: Security Analysis Of AMD Predictive Store Forwarding
+  url: https://www.amd.com/system/files/documents/security-analysis-predictive-store-forwarding.pdf
+- reference_id: REF-1394
+  author: []
+  title: dma.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/main/piton/design/chip/tile/ariane/src/dma/dma.sv
+- reference_id: REF-1395
+  author: []
+  title: Fix for dma.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/cwe_1298_in_dma/piton/design/chip/tile/ariane/src/dma/dma.sv
+- reference_id: REF-1396
+  author: []
+  title: riscv_peripherals.sv line 534
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/75e5c0700b5a02e744f006fe8a09ff3c2ccdd32d/piton/design/chip/tile/ariane/openpiton/riscv_peripherals.sv#L534
+- reference_id: REF-1397
+  author: []
+  title: Fix for riscv_peripherals.sv line 534
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/cwe_1310_riscv_peripheral/piton/design/chip/tile/ariane/openpiton/riscv_peripherals.sv#L534
+- reference_id: REF-1398
+  author:
+  - The Clang Team
+  title: Control Flow Integrity
+  url: https://clang.llvm.org/docs/ControlFlowIntegrity.html
+- reference_id: REF-1400
+  author:
+  - Intel Corporation
+  title: Refined Speculative Execution Terminology
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/best-practices/refined-speculative-execution-terminology.html
+- reference_id: REF-1401
+  author:
+  - Neta Bar Kama
+  - Roope Kaivola
+  title: Hardware Security Leak Detection by Symbolic Simulation
+  url: https://ieeexplore.ieee.org/document/9617727
+- reference_id: REF-1402
+  author: []
+  title: aes0_wrapper.sv
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/65d0ffdab7426da4509c98d62e163bcce642f651/piton/design/chip/tile/ariane/src/aes0/aes0_wrapper.sv#L84C2-L90C29>
+- reference_id: REF-1403
+  author: []
+  title: Fix for aes0_wrapper
+  url: https://github.com/HACK-EVENT/hackatdac21/blob/0034dff6852365a8c4e36590a47ea8b088d725ae/piton/design/chip/tile/ariane/src/aes0/aes0_wrapper.sv#L96C1-L102C16
+- reference_id: REF-1404
+  author:
+  - The kernel development community
+  title: Page Table Isolation (PTI)
+  url: https://kernel.org/doc/html/next/x86/pti.html
+- reference_id: REF-1405
+  author:
+  - Stephan van Schaik
+  - Alyssa Milburn
+  - Sebastian Österlund
+  - Pietro Frigo
+  - Giorgi Maisuradze
+  - Kaveh Razavi
+  - Herbert Bos
+  - Cristiano Giuffrida
+  title: 'RIDL: Rogue In-Flight Data Load'
+  url: https://mdsattacks.com/files/ridl.pdf
+- reference_id: REF-1406
+  author:
+  - Daniel Moghimi
+  title: 'Downfall: Exploiting Speculative Data Gathering'
+  url: https://www.usenix.org/system/files/usenixsecurity23-moghimi.pdf
+- reference_id: REF-1408
+  author:
+  - Moritz Lipp
+  - Michael Schwarz
+  - Daniel Gruss
+  - Thomas Prescher
+  - Werner Haas
+  - Stefan Mangard
+  - Paul Kocher
+  - Daniel Genkin
+  - Yuval Yarom
+  - Mike Hamburg
+  title: 'Meltdown: Reading Kernel Memory from User Space'
+  url: https://meltdownattack.com/meltdown.pdf
+- reference_id: REF-1409
+  author:
+  - Intel Corporation
+  title: Microarchitectural Data Sampling
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/intel-analysis-microarchitectural-data-sampling.html
+- reference_id: REF-1410
+  author:
+  - ARM
+  title: Cache Speculation Side-channels
+  url: https://armkeil.blob.core.windows.net/developer/Files/pdf/Cache_Speculation_Side-channels.pdf
+- reference_id: REF-1411
+  author:
+  - Intel Corporation
+  title: Rogue System Register Read/CVE-2018-3640/INTEL-SA-00115
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/rogue-system-register-read.html
+- reference_id: REF-1414
+  author:
+  - Intel Corporation
+  title: 'Retpoline: A Branch Target Injection Mitigation'
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/retpoline-branch-target-injection-mitigation.html
+- reference_id: REF-1415
+  author:
+  - Paul Kocher
+  - Jann Horn
+  - Anders Fogh
+  - Daniel Genkin
+  - Daniel Gruss
+  - Werner Haas
+  - Mike Hamburg
+  - Moritz Lipp
+  - Stefan Mangard
+  - Thomas Prescher
+  - Michael Schwarz
+  - Yuval Yarom
+  title: 'Spectre Attacks: Exploiting Speculative Execution'
+  url: https://spectreattack.com/spectre.pdf
+- reference_id: REF-1416
+  author:
+  - Yuval Yarom
+  - Katrina Falkner
+  title: 'Flush+Reload: A High Resolution, Low Noise, L3 Cache Side-Channel Attack'
+  url: https://www.usenix.org/system/files/conference/usenixsecurity14/sec14-paper-yarom.pdf
+- reference_id: REF-1417
+  author:
+  - Mengjia Yan
+  - Jiho Choi
+  - Dimitrios Skarlatos
+  - Adam Morrison
+  - Christopher W. Fletcher
+  - Josep Torrella
+  title: 'InvisiSpec: making speculative execution invisible in the cache hierarchy.'
+  url: http://iacoma.cs.uiuc.edu/iacoma-papers/micro18.pdf
+- reference_id: REF-1418
+  author:
+  - Alejandro Cabrera Aldaya
+  - Billy Bob Brumley
+  - Sohaib ul Hassan
+  - Cesar Pereida García
+  - Nicola Tuveri
+  title: Port Contention for Fun and Profit
+  url: https://eprint.iacr.org/2018/1060.pdf
+- reference_id: REF-1419
+  author:
+  - Mohammad Behnia
+  - Prateek Sahu
+  - Riccardo Paccagnella
+  - Jiyong Yu
+  - Zirui Zhao
+  - Xiang Zou
+  - Thomas Unterluggauer
+  - Josep Torrellas
+  - Carlos Rozas
+  - Adam Morrison
+  - Frank Mckeen
+  - Fangfei Liu
+  - Ron Gabor
+  - Christopher W. Fletcher
+  - Abhishek Basak
+  - Alaa Alameldeen
+  title: 'Speculative Interference Attacks: Breaking Invisible Speculation Schemes'
+  url: https://arxiv.org/abs/2007.11818
+- reference_id: REF-1420
+  author:
+  - Ross Mcilroy
+  - Jaroslav Sevcik
+  - Tobias Tebbi
+  - Ben L. Titzer
+  - Toon Verwaest
+  title: 'Spectre is here to stay: An analysis of side-channels and speculative execution'
+  url: https://arxiv.org/pdf/1902.05178.pdf
+- reference_id: REF-1421
+  author:
+  - Intel Corporation
+  title: Managed Runtime Speculative Execution Side Channel Mitigations
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/runtime-speculative-side-channel-mitigations.html
+- reference_id: REF-1425
+  author:
+  - Chandler Carruth
+  title: Speculative Load Hardening
+  url: https://llvm.org/docs/SpeculativeLoadHardening.html
+- reference_id: REF-1427
+  author:
+  - Hany Ragab
+  - Enrico Barberis
+  - Herbert Bos
+  - Cristiano Giuffrida
+  title: 'Rage Against the Machine Clear: A Systematic Analysis of Machine Clears and Their Implications for Transient Execution Attacks'
+  url: https://www.usenix.org/system/files/sec21-ragab.pdf
+- reference_id: REF-1428
+  author:
+  - Oleksii Oleksenko
+  - Marco Guarnieri
+  - Boris Köpf
+  - Mark Silberstein
+  title: 'Hide and Seek with Spectres: Efficient discovery of speculative information leaks with random testing'
+  url: https://arxiv.org/pdf/2301.07642.pdf
+- reference_id: REF-1429
+  author:
+  - Oleksii Oleksenko
+  - Bohdan Trach
+  - Mark Silberstein
+  - Christof Fetzer
+  title: 'SpecFuzz: Bringing Spectre-type vulnerabilities to the surface'
+  url: https://www.usenix.org/system/files/sec20-oleksenko.pdf
+- reference_id: REF-1430
+  author:
+  - Daniel Moghimi
+  - Moritz Lipp
+  - Berk Sunar
+  - Michael Schwarz
+  title: 'Medusa: Microarchitectural: Data Leakage via Automated Attack Synthesis'
+  url: https://www.usenix.org/conference/usenixsecurity20/presentation/moghimi-medusa
