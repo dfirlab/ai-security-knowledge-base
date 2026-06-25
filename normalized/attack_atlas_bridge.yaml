@@ -1,0 +1,443 @@
+metadata:
+  built_at_utc: '2026-06-25T17:08:53.184959+00:00'
+  description: MITRE ATLAS technique/tactic to MITRE ATT&CK alignment from the ATLAS attck_reference field.
+  sources:
+  - MITRE ATLAS 5.6.0
+  - MITRE ATT&CK v19.1
+  counts:
+    mappings: 48
+    resolved_in_attack: 33
+    unresolved: 15
+mappings:
+- atlas_id: AML.T0000
+  atlas_name: Search Open Technical Databases
+  object_type: technique
+  attack_id: T1596
+  attack_name: Search Open Technical Databases
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0003
+  atlas_name: Search Victim-Owned Websites
+  object_type: technique
+  attack_id: T1594
+  attack_name: Search Victim-Owned Websites
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0006
+  atlas_name: Active Scanning
+  object_type: technique
+  attack_id: T1595
+  attack_name: Active Scanning
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0016
+  atlas_name: Obtain Capabilities
+  object_type: technique
+  attack_id: T1588
+  attack_name: Obtain Capabilities
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0016.001
+  atlas_name: Obtain Capabilities
+  object_type: technique
+  attack_id: T1588.002
+  attack_name: Tool
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0017
+  atlas_name: Develop Capabilities
+  object_type: technique
+  attack_id: T1587
+  attack_name: Develop Capabilities
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0021
+  atlas_name: Establish Accounts
+  object_type: technique
+  attack_id: T1585
+  attack_name: Establish Accounts
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0011
+  atlas_name: User Execution
+  object_type: technique
+  attack_id: T1204
+  attack_name: User Execution
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0012
+  atlas_name: Valid Accounts
+  object_type: technique
+  attack_id: T1078
+  attack_name: Valid Accounts
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0036
+  atlas_name: Data from Information Repositories
+  object_type: technique
+  attack_id: T1213
+  attack_name: Data from Information Repositories
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0037
+  atlas_name: Data from Local System
+  object_type: technique
+  attack_id: T1005
+  attack_name: Data from Local System
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0049
+  atlas_name: Exploit Public-Facing Application
+  object_type: technique
+  attack_id: T1190
+  attack_name: Exploit Public-Facing Application
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0050
+  atlas_name: Command and Scripting Interpreter
+  object_type: technique
+  attack_id: T1059
+  attack_name: Command and Scripting Interpreter
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0052
+  atlas_name: Phishing
+  object_type: technique
+  attack_id: T1566
+  attack_name: Phishing
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0055
+  atlas_name: Unsecured Credentials
+  object_type: technique
+  attack_id: T1552
+  attack_name: Unsecured Credentials
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0008.002
+  atlas_name: Acquire Infrastructure
+  object_type: technique
+  attack_id: T1583.001
+  attack_name: Domains
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0073
+  atlas_name: Impersonation
+  object_type: technique
+  attack_id: T1656
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.T0074
+  atlas_name: Masquerading
+  object_type: technique
+  attack_id: T1036
+  attack_name: Masquerading
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0075
+  atlas_name: Cloud Service Discovery
+  object_type: technique
+  attack_id: T1526
+  attack_name: Cloud Service Discovery
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0008.004
+  atlas_name: Acquire Infrastructure
+  object_type: technique
+  attack_id: T1583.007
+  attack_name: Serverless
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0078
+  atlas_name: Drive-by Compromise
+  object_type: technique
+  attack_id: T1189
+  attack_name: Drive-by Compromise
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0079
+  atlas_name: Stage Capabilities
+  object_type: technique
+  attack_id: T1608
+  attack_name: Stage Capabilities
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0087
+  atlas_name: Gather Victim Identity Information
+  object_type: technique
+  attack_id: T1589
+  attack_name: Gather Victim Identity Information
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0089
+  atlas_name: Process Discovery
+  object_type: technique
+  attack_id: T1057
+  attack_name: Process Discovery
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0090
+  atlas_name: OS Credential Dumping
+  object_type: technique
+  attack_id: T1003
+  attack_name: OS Credential Dumping
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0091
+  atlas_name: Use Alternate Authentication Material
+  object_type: technique
+  attack_id: T1550
+  attack_name: Use Alternate Authentication Material
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0091.000
+  atlas_name: Use Alternate Authentication Material
+  object_type: technique
+  attack_id: T1550.001
+  attack_name: Application Access Token
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0095
+  atlas_name: Search Open Websites/Domains
+  object_type: technique
+  attack_id: T1593
+  attack_name: Search Open Websites/Domains
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0097
+  atlas_name: Virtualization/Sandbox Evasion
+  object_type: technique
+  attack_id: T1497
+  attack_name: Virtualization/Sandbox Evasion
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0011.003
+  atlas_name: User Execution
+  object_type: technique
+  attack_id: T1204
+  attack_name: User Execution
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0105
+  atlas_name: Escape to Host
+  object_type: technique
+  attack_id: T1611
+  attack_name: Escape to Host
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0106
+  atlas_name: Exploitation for Credential Access
+  object_type: technique
+  attack_id: T1211
+  attack_name: Exploitation for Stealth
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0107
+  atlas_name: Exploitation for Defense Evasion
+  object_type: technique
+  attack_id: T1211
+  attack_name: Exploitation for Stealth
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.T0095.000
+  atlas_name: Search Open Websites/Domains
+  object_type: technique
+  attack_id: T1593.003
+  attack_name: Code Repositories
+  attack_domain: enterprise
+  relationship: attack-alignment
+  resolved_in_attack: true
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0002
+  atlas_name: Reconnaissance
+  object_type: tactic
+  attack_id: TA0043
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0003
+  atlas_name: Resource Development
+  object_type: tactic
+  attack_id: TA0042
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0004
+  atlas_name: Initial Access
+  object_type: tactic
+  attack_id: TA0001
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0005
+  atlas_name: Execution
+  object_type: tactic
+  attack_id: TA0002
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0006
+  atlas_name: Persistence
+  object_type: tactic
+  attack_id: TA0003
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0012
+  atlas_name: Privilege Escalation
+  object_type: tactic
+  attack_id: TA0004
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0007
+  atlas_name: Defense Evasion
+  object_type: tactic
+  attack_id: TA0005
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0013
+  atlas_name: Credential Access
+  object_type: tactic
+  attack_id: TA0006
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0008
+  atlas_name: Discovery
+  object_type: tactic
+  attack_id: TA0007
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0015
+  atlas_name: Lateral Movement
+  object_type: tactic
+  attack_id: TA0008
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0009
+  atlas_name: Collection
+  object_type: tactic
+  attack_id: TA0009
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0014
+  atlas_name: Command and Control
+  object_type: tactic
+  attack_id: TA0011
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0010
+  atlas_name: Exfiltration
+  object_type: tactic
+  attack_id: TA0010
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
+- atlas_id: AML.TA0011
+  atlas_name: Impact
+  object_type: tactic
+  attack_id: TA0040
+  attack_name: null
+  attack_domain: enterprise/unresolved
+  relationship: attack-alignment
+  resolved_in_attack: false
+  source: ATLAS attck_reference
