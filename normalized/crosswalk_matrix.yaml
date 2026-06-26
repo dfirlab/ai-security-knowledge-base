@@ -217,6 +217,26 @@ crosswalk:
       technique_id: AML.T0098
       technique_name: AI Agent Tool Credential Harvesting
       relationship: direct
+  mitre_attack:
+    related_items:
+    - technique_id: T1552
+      name: Unsecured Credentials
+    - technique_id: T1656
+      name: null
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items:
+    - D3-ANCI
+    - D3-CCSA
+    - D3-CH
+    - D3-CR
+    - D3-CRO
+    - D3-CTS
+    - D3-DUC
+    - D3-MFA
+    - D3-RIC
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: true
   cis_v8_1:
     related_items:
     - safeguard_id: '3.1'
@@ -245,7 +265,7 @@ crosswalk:
     - safeguard_id: '3.8'
       safeguard_title: Document Data Flows
       cis_control_id: '03'
-      implementation_group: &id017
+      implementation_group:
       - IG2
       - IG3
       relationship: related
@@ -282,7 +302,7 @@ crosswalk:
     - safeguard_id: '8.2'
       safeguard_title: Collect Audit Logs
       cis_control_id: 08
-      implementation_group: &id001
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -334,7 +354,7 @@ crosswalk:
     - safeguard_id: '9.6'
       safeguard_title: Block Unnecessary File Types
       cis_control_id: 09
-      implementation_group: &id006
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
@@ -347,7 +367,7 @@ crosswalk:
     - safeguard_id: '10.1'
       safeguard_title: Deploy and Maintain Anti-Malware Software
       cis_control_id: '10'
-      implementation_group: &id007
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -362,14 +382,14 @@ crosswalk:
     - safeguard_id: '13.6'
       safeguard_title: Collect Network Traffic Flow Logs
       cis_control_id: '13'
-      implementation_group: &id008
+      implementation_group:
       - IG2
       - IG3
       relationship: related
     - safeguard_id: '13.10'
       safeguard_title: Perform Application Layer Filtering
       cis_control_id: '13'
-      implementation_group: &id009
+      implementation_group:
       - IG3
       relationship: direct
     - safeguard_id: '13.11'
@@ -405,7 +425,7 @@ crosswalk:
     - safeguard_id: '15.5'
       safeguard_title: Assess Service Providers
       cis_control_id: '15'
-      implementation_group: &id002
+      implementation_group:
       - IG3
       relationship: direct
     - safeguard_id: '15.7'
@@ -437,7 +457,7 @@ crosswalk:
     - safeguard_id: '16.14'
       safeguard_title: Conduct Threat Modeling
       cis_control_id: '16'
-      implementation_group: &id011
+      implementation_group:
       - IG3
       relationship: direct
     - safeguard_id: '18.1'
@@ -574,6 +594,26 @@ crosswalk:
       technique_id: AML.T0098
       technique_name: AI Agent Tool Credential Harvesting
       relationship: direct
+  mitre_attack:
+    related_items:
+    - technique_id: T1552
+      name: Unsecured Credentials
+    - technique_id: T1656
+      name: null
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items:
+    - D3-ANCI
+    - D3-CCSA
+    - D3-CH
+    - D3-CR
+    - D3-CRO
+    - D3-CTS
+    - D3-DUC
+    - D3-MFA
+    - D3-RIC
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: true
   cis_v8_1:
     related_items:
     - safeguard_id: '3.1'
@@ -587,7 +627,7 @@ crosswalk:
     - safeguard_id: '3.2'
       safeguard_title: Establish and Maintain a Data Inventory
       cis_control_id: '03'
-      implementation_group: &id016
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -706,21 +746,21 @@ crosswalk:
     - safeguard_id: '5.5'
       safeguard_title: Establish and Maintain an Inventory of Service Accounts
       cis_control_id: '05'
-      implementation_group: &id012
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
     - safeguard_id: '5.6'
       safeguard_title: Centralize Account Management
       cis_control_id: '05'
-      implementation_group: &id013
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
     - safeguard_id: '6.1'
       safeguard_title: Establish an Access Granting Process
       cis_control_id: '06'
-      implementation_group: &id022
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -728,7 +768,7 @@ crosswalk:
     - safeguard_id: '6.2'
       safeguard_title: Establish an Access Revoking Process
       cis_control_id: '06'
-      implementation_group: &id023
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -736,7 +776,7 @@ crosswalk:
     - safeguard_id: '6.7'
       safeguard_title: Centralize Access Control
       cis_control_id: '06'
-      implementation_group: &id024
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
@@ -757,19 +797,22 @@ crosswalk:
     - safeguard_id: '8.2'
       safeguard_title: Collect Audit Logs
       cis_control_id: 08
-      implementation_group: *id001
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '8.10'
       safeguard_title: Retain Audit Logs
       cis_control_id: 08
-      implementation_group: &id025
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
     - safeguard_id: '11.1'
       safeguard_title: Establish and Maintain a Data Recovery Process
       cis_control_id: '11'
-      implementation_group: &id040
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -777,14 +820,14 @@ crosswalk:
     - safeguard_id: '13.5'
       safeguard_title: Manage Access Control for Remote Assets
       cis_control_id: '13'
-      implementation_group: &id014
+      implementation_group:
       - IG2
       - IG3
       relationship: related
     - safeguard_id: '14.3'
       safeguard_title: Train Workforce Members on Authentication Best Practices
       cis_control_id: '14'
-      implementation_group: &id031
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -792,7 +835,7 @@ crosswalk:
     - safeguard_id: '14.4'
       safeguard_title: Train Workforce on Data Handling Best Practices
       cis_control_id: '14'
-      implementation_group: &id032
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -800,7 +843,7 @@ crosswalk:
     - safeguard_id: '14.5'
       safeguard_title: Train Workforce Members on Causes of Unintentional Data Exposure
       cis_control_id: '14'
-      implementation_group: &id033
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -808,7 +851,7 @@ crosswalk:
     - safeguard_id: '14.8'
       safeguard_title: Train Workforce on the Dangers of Connecting to and Transmitting Enterprise Data Over Insecure Networks
       cis_control_id: '14'
-      implementation_group: &id034
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -831,7 +874,7 @@ crosswalk:
     - safeguard_id: '15.7'
       safeguard_title: Securely Decommission Service Providers
       cis_control_id: '15'
-      implementation_group: &id003
+      implementation_group:
       - IG3
       relationship: direct
     - safeguard_id: '16.10'
@@ -1004,6 +1047,17 @@ crosswalk:
       technique_id: AML.T0072
       technique_name: Reverse Shell
       relationship: direct
+  mitre_attack:
+    related_items:
+    - technique_id: T1059
+      name: Command and Scripting Interpreter
+    - technique_id: T1611
+      name: Escape to Host
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items: []
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: false
   cis_v8_1:
     related_items:
     - safeguard_id: '2.1'
@@ -1054,13 +1108,13 @@ crosswalk:
     - safeguard_id: '2.7'
       safeguard_title: Allowlist Authorized Scripts
       cis_control_id: '02'
-      implementation_group: &id004
+      implementation_group:
       - IG3
       relationship: direct
     - safeguard_id: '4.1'
       safeguard_title: Establish and Maintain a Secure Configuration Process
       cis_control_id: '04'
-      implementation_group: &id005
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -1114,14 +1168,14 @@ crosswalk:
     - safeguard_id: '7.7'
       safeguard_title: Remediate Detected Vulnerabilities
       cis_control_id: '07'
-      implementation_group: &id018
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
     - safeguard_id: '8.12'
       safeguard_title: Collect Service Provider Logs
       cis_control_id: 08
-      implementation_group: &id026
+      implementation_group:
       - IG3
       relationship: direct
     - safeguard_id: '15.1'
@@ -1156,7 +1210,8 @@ crosswalk:
     - safeguard_id: '15.5'
       safeguard_title: Assess Service Providers
       cis_control_id: '15'
-      implementation_group: *id002
+      implementation_group:
+      - IG3
       relationship: direct
     - safeguard_id: '15.6'
       safeguard_title: Monitor Service Providers
@@ -1167,12 +1222,13 @@ crosswalk:
     - safeguard_id: '15.7'
       safeguard_title: Securely Decommission Service Providers
       cis_control_id: '15'
-      implementation_group: *id003
+      implementation_group:
+      - IG3
       relationship: direct
     - safeguard_id: '16.3'
       safeguard_title: Perform Root Cause Analysis on Security Vulnerabilities
       cis_control_id: '16'
-      implementation_group: &id036
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
@@ -1193,14 +1249,14 @@ crosswalk:
     - safeguard_id: '16.11'
       safeguard_title: Leverage Vetted Modules or Services for Application Security Components
       cis_control_id: '16'
-      implementation_group: &id010
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
     - safeguard_id: '16.12'
       safeguard_title: Implement Code-Level Security Checks
       cis_control_id: '16'
-      implementation_group: &id038
+      implementation_group:
       - IG3
       relationship: direct
   notes: All four risk frameworks emphasise compromised dependencies; AML.T0010 / AML.T0019 are the direct ATLAS analogues; CIS Controls 2 and 16 dominate the defensive layer.
@@ -1368,6 +1424,17 @@ crosswalk:
       technique_id: AML.T0108
       technique_name: AI Agent
       relationship: direct
+  mitre_attack:
+    related_items:
+    - technique_id: T1059
+      name: Command and Scripting Interpreter
+    - technique_id: T1611
+      name: Escape to Host
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items: []
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: false
   cis_v8_1:
     related_items:
     - safeguard_id: '2.5'
@@ -1387,12 +1454,16 @@ crosswalk:
     - safeguard_id: '2.7'
       safeguard_title: Allowlist Authorized Scripts
       cis_control_id: '02'
-      implementation_group: *id004
+      implementation_group:
+      - IG3
       relationship: related
     - safeguard_id: '4.1'
       safeguard_title: Establish and Maintain a Secure Configuration Process
       cis_control_id: '04'
-      implementation_group: *id005
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '4.2'
       safeguard_title: Establish and Maintain a Secure Configuration Process for Network Infrastructure
@@ -1421,7 +1492,7 @@ crosswalk:
     - safeguard_id: '4.6'
       safeguard_title: Securely Manage Enterprise Assets and Software
       cis_control_id: '04'
-      implementation_group: &id021
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -1531,17 +1602,25 @@ crosswalk:
     - safeguard_id: '8.2'
       safeguard_title: Collect Audit Logs
       cis_control_id: 08
-      implementation_group: *id001
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '9.6'
       safeguard_title: Block Unnecessary File Types
       cis_control_id: 09
-      implementation_group: *id006
+      implementation_group:
+      - IG2
+      - IG3
       relationship: related
     - safeguard_id: '10.1'
       safeguard_title: Deploy and Maintain Anti-Malware Software
       cis_control_id: '10'
-      implementation_group: *id007
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '10.2'
       safeguard_title: Configure Automatic Anti-Malware Signature Updates
@@ -1582,12 +1661,15 @@ crosswalk:
     - safeguard_id: '13.6'
       safeguard_title: Collect Network Traffic Flow Logs
       cis_control_id: '13'
-      implementation_group: *id008
+      implementation_group:
+      - IG2
+      - IG3
       relationship: related
     - safeguard_id: '13.10'
       safeguard_title: Perform Application Layer Filtering
       cis_control_id: '13'
-      implementation_group: *id009
+      implementation_group:
+      - IG3
       relationship: direct
     - safeguard_id: '16.1'
       safeguard_title: Establish and Maintain a Secure Application Development Process
@@ -1599,14 +1681,14 @@ crosswalk:
     - safeguard_id: '16.2'
       safeguard_title: Establish and Maintain a Process to Accept and Address Software Vulnerabilities
       cis_control_id: '16'
-      implementation_group: &id035
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
     - safeguard_id: '16.4'
       safeguard_title: Establish and Manage an Inventory of Third-Party Software Components
       cis_control_id: '16'
-      implementation_group: &id037
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
@@ -1641,14 +1723,16 @@ crosswalk:
     - safeguard_id: '16.10'
       safeguard_title: Apply Secure Design Principles in Application Architectures
       cis_control_id: '16'
-      implementation_group: &id015
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
     - safeguard_id: '16.11'
       safeguard_title: Leverage Vetted Modules or Services for Application Security Components
       cis_control_id: '16'
-      implementation_group: *id010
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '16.12'
       safeguard_title: Implement Code-Level Security Checks
@@ -1665,7 +1749,8 @@ crosswalk:
     - safeguard_id: '16.14'
       safeguard_title: Conduct Threat Modeling
       cis_control_id: '16'
-      implementation_group: *id011
+      implementation_group:
+      - IG3
       relationship: direct
   notes: MCP05 Command Injection, ASI02 Tool Misuse, and ASI05 RCE all map here; ATLAS AML.T0110 (AI Agent Tool Poisoning) is the closest direct technique. CBRN (NIST RISK-01) is grouped here per the upstream taxonomy.
 - normalized_category: identity-and-access-risk
@@ -1899,6 +1984,44 @@ crosswalk:
       technique_id: AML.T0108
       technique_name: AI Agent
       relationship: direct
+  mitre_attack:
+    related_items:
+    - technique_id: T1059
+      name: Command and Scripting Interpreter
+    - technique_id: T1078
+      name: Valid Accounts
+    - technique_id: T1204
+      name: User Execution
+    - technique_id: T1552
+      name: Unsecured Credentials
+    - technique_id: T1656
+      name: null
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items:
+    - D3-AA
+    - D3-AL
+    - D3-AM
+    - D3-ANCI
+    - D3-ANET
+    - D3-AZET
+    - D3-CCSA
+    - D3-CDP
+    - D3-CH
+    - D3-CR
+    - D3-CRO
+    - D3-CTS
+    - D3-DUC
+    - D3-JFAPA
+    - D3-MFA
+    - D3-RAPA
+    - D3-RIC
+    - D3-RUAA
+    - D3-SDA
+    - D3-UAP
+    - D3-ULA
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: true
   cis_v8_1:
     related_items:
     - safeguard_id: '3.3'
@@ -1944,12 +2067,16 @@ crosswalk:
     - safeguard_id: '5.5'
       safeguard_title: Establish and Maintain an Inventory of Service Accounts
       cis_control_id: '05'
-      implementation_group: *id012
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '5.6'
       safeguard_title: Centralize Account Management
       cis_control_id: '05'
-      implementation_group: *id013
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '6.1'
       safeguard_title: Establish an Access Granting Process
@@ -2029,51 +2156,55 @@ crosswalk:
     - safeguard_id: '12.2'
       safeguard_title: Establish and Maintain a Secure Network Architecture
       cis_control_id: '12'
-      implementation_group: &id027
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
     - safeguard_id: '12.5'
       safeguard_title: Centralize Network Authentication, Authorization, and Auditing (AAA)
       cis_control_id: '12'
-      implementation_group: &id028
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
     - safeguard_id: '13.4'
       safeguard_title: Perform Traffic Filtering Between Network Segments
       cis_control_id: '13'
-      implementation_group: &id029
+      implementation_group:
       - IG2
       - IG3
       relationship: related
     - safeguard_id: '13.5'
       safeguard_title: Manage Access Control for Remote Assets
       cis_control_id: '13'
-      implementation_group: *id014
+      implementation_group:
+      - IG2
+      - IG3
       relationship: related
     - safeguard_id: '13.6'
       safeguard_title: Collect Network Traffic Flow Logs
       cis_control_id: '13'
-      implementation_group: &id030
+      implementation_group:
       - IG2
       - IG3
       relationship: related
     - safeguard_id: '13.10'
       safeguard_title: Perform Application Layer Filtering
       cis_control_id: '13'
-      implementation_group: &id019
+      implementation_group:
       - IG3
       relationship: related
     - safeguard_id: '16.10'
       safeguard_title: Apply Secure Design Principles in Application Architectures
       cis_control_id: '16'
-      implementation_group: *id015
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '18.5'
       safeguard_title: Perform Periodic Internal Penetration Tests
       cis_control_id: '18'
-      implementation_group: &id020
+      implementation_group:
       - IG3
       relationship: related
   notes: Excessive Agency (LLM06), Privilege Escalation via Scope Creep (MCP02), Insufficient Auth (MCP07), and Identity & Privilege Abuse (ASI03) all live here. CIS Controls 5, 6, 12 are the primary defensive families.
@@ -2238,6 +2369,13 @@ crosswalk:
       technique_id: AML.T0082
       technique_name: RAG Credential Harvesting
       relationship: related
+  mitre_attack:
+    related_items: []
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items: []
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: false
   cis_v8_1:
     related_items:
     - safeguard_id: '2.1'
@@ -2259,7 +2397,10 @@ crosswalk:
     - safeguard_id: '3.2'
       safeguard_title: Establish and Maintain a Data Inventory
       cis_control_id: '03'
-      implementation_group: *id016
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '3.3'
       safeguard_title: Configure Data Access Control Lists
@@ -2295,7 +2436,9 @@ crosswalk:
     - safeguard_id: '3.8'
       safeguard_title: Document Data Flows
       cis_control_id: '03'
-      implementation_group: *id017
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '3.10'
       safeguard_title: Encrypt Sensitive Data in Transit
@@ -2340,12 +2483,17 @@ crosswalk:
     - safeguard_id: '7.7'
       safeguard_title: Remediate Detected Vulnerabilities
       cis_control_id: '07'
-      implementation_group: *id018
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '10.1'
       safeguard_title: Deploy and Maintain Anti-Malware Software
       cis_control_id: '10'
-      implementation_group: *id007
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '11.2'
       safeguard_title: Perform Automated Backups
@@ -2358,7 +2506,7 @@ crosswalk:
     - safeguard_id: '11.4'
       safeguard_title: Establish and Maintain an Isolated Instance of Recovery Data
       cis_control_id: '11'
-      implementation_group: &id041
+      implementation_group:
       - IG1
       - IG2
       - IG3
@@ -2380,7 +2528,9 @@ crosswalk:
     - safeguard_id: '13.5'
       safeguard_title: Manage Access Control for Remote Assets
       cis_control_id: '13'
-      implementation_group: *id014
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '13.7'
       safeguard_title: Deploy a Host-Based Intrusion Prevention Solution
@@ -2391,7 +2541,8 @@ crosswalk:
     - safeguard_id: '13.10'
       safeguard_title: Perform Application Layer Filtering
       cis_control_id: '13'
-      implementation_group: *id019
+      implementation_group:
+      - IG3
       relationship: related
     - safeguard_id: '14.2'
       safeguard_title: Train Workforce Members to Recognize Social Engineering Attacks
@@ -2433,19 +2584,22 @@ crosswalk:
     - safeguard_id: '16.10'
       safeguard_title: Apply Secure Design Principles in Application Architectures
       cis_control_id: '16'
-      implementation_group: *id015
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '17.8'
       safeguard_title: Conduct Post-Incident Reviews
       cis_control_id: '17'
-      implementation_group: &id039
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
     - safeguard_id: '18.5'
       safeguard_title: Perform Periodic Internal Penetration Tests
       cis_control_id: '18'
-      implementation_group: *id020
+      implementation_group:
+      - IG3
       relationship: direct
   notes: Vector/embedding weaknesses (LLM08), context injection / over-sharing (MCP10), and memory & context poisoning (ASI06) all map here. ATLAS coverage includes AML.T0066, AML.T0071, AML.T0080.
 - normalized_category: governance-and-oversight
@@ -2542,6 +2696,15 @@ crosswalk:
       technique_id: AML.T0108
       technique_name: AI Agent
       relationship: direct
+  mitre_attack:
+    related_items:
+    - technique_id: T1656
+      name: null
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items: []
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: false
   cis_v8_1:
     related_items:
     - safeguard_id: '1.1'
@@ -2646,7 +2809,10 @@ crosswalk:
     - safeguard_id: '4.6'
       safeguard_title: Securely Manage Enterprise Assets and Software
       cis_control_id: '04'
-      implementation_group: *id021
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '4.7'
       safeguard_title: Manage Default Accounts on Enterprise Assets and Software
@@ -2666,12 +2832,18 @@ crosswalk:
     - safeguard_id: '6.1'
       safeguard_title: Establish an Access Granting Process
       cis_control_id: '06'
-      implementation_group: *id022
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '6.2'
       safeguard_title: Establish an Access Revoking Process
       cis_control_id: '06'
-      implementation_group: *id023
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '6.6'
       safeguard_title: Establish and Maintain an Inventory of Authentication and Authorization Systems
@@ -2683,7 +2855,9 @@ crosswalk:
     - safeguard_id: '6.7'
       safeguard_title: Centralize Access Control
       cis_control_id: '06'
-      implementation_group: *id024
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '7.1'
       safeguard_title: Establish and Maintain a Vulnerability Management Process
@@ -2762,7 +2936,9 @@ crosswalk:
     - safeguard_id: '8.10'
       safeguard_title: Retain Audit Logs
       cis_control_id: 08
-      implementation_group: *id025
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '8.11'
       safeguard_title: Conduct Audit Log Reviews
@@ -2774,7 +2950,8 @@ crosswalk:
     - safeguard_id: '8.12'
       safeguard_title: Collect Service Provider Logs
       cis_control_id: 08
-      implementation_group: *id026
+      implementation_group:
+      - IG3
       relationship: direct
     - safeguard_id: '9.1'
       safeguard_title: Ensure Use of Only Fully Supported Browsers and Email Clients
@@ -2826,7 +3003,9 @@ crosswalk:
     - safeguard_id: '12.2'
       safeguard_title: Establish and Maintain a Secure Network Architecture
       cis_control_id: '12'
-      implementation_group: *id027
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '12.3'
       safeguard_title: Securely Manage Network Infrastructure
@@ -2845,7 +3024,9 @@ crosswalk:
     - safeguard_id: '12.5'
       safeguard_title: Centralize Network Authentication, Authorization, and Auditing (AAA)
       cis_control_id: '12'
-      implementation_group: *id028
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '12.8'
       safeguard_title: Establish and Maintain Dedicated Computing Resources for All Administrative Work
@@ -2877,23 +3058,27 @@ crosswalk:
     - safeguard_id: '13.4'
       safeguard_title: Perform Traffic Filtering Between Network Segments
       cis_control_id: '13'
-      implementation_group: *id029
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '13.6'
       safeguard_title: Collect Network Traffic Flow Logs
       cis_control_id: '13'
-      implementation_group: *id030
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '13.7'
       safeguard_title: Deploy a Host-Based Intrusion Prevention Solution
       cis_control_id: '13'
-      implementation_group: &id042
+      implementation_group:
       - IG3
       relationship: direct
     - safeguard_id: '13.8'
       safeguard_title: Deploy a Network Intrusion Prevention Solution
       cis_control_id: '13'
-      implementation_group: &id043
+      implementation_group:
       - IG3
       relationship: related
     - safeguard_id: '13.9'
@@ -2905,12 +3090,13 @@ crosswalk:
     - safeguard_id: '13.10'
       safeguard_title: Perform Application Layer Filtering
       cis_control_id: '13'
-      implementation_group: *id009
+      implementation_group:
+      - IG3
       relationship: related
     - safeguard_id: '13.11'
       safeguard_title: Tune Security Event Alerting Thresholds
       cis_control_id: '13'
-      implementation_group: &id044
+      implementation_group:
       - IG3
       relationship: related
     - safeguard_id: '14.1'
@@ -2932,17 +3118,26 @@ crosswalk:
     - safeguard_id: '14.3'
       safeguard_title: Train Workforce Members on Authentication Best Practices
       cis_control_id: '14'
-      implementation_group: *id031
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '14.4'
       safeguard_title: Train Workforce on Data Handling Best Practices
       cis_control_id: '14'
-      implementation_group: *id032
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '14.5'
       safeguard_title: Train Workforce Members on Causes of Unintentional Data Exposure
       cis_control_id: '14'
-      implementation_group: *id033
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '14.6'
       safeguard_title: Train Workforce Members on Recognizing and Reporting Security Incidents
@@ -2963,7 +3158,10 @@ crosswalk:
     - safeguard_id: '14.8'
       safeguard_title: Train Workforce on the Dangers of Connecting to and Transmitting Enterprise Data Over Insecure Networks
       cis_control_id: '14'
-      implementation_group: *id034
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '14.9'
       safeguard_title: Conduct Role-Specific Security Awareness and Skills Training
@@ -3022,17 +3220,23 @@ crosswalk:
     - safeguard_id: '16.2'
       safeguard_title: Establish and Maintain a Process to Accept and Address Software Vulnerabilities
       cis_control_id: '16'
-      implementation_group: *id035
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '16.3'
       safeguard_title: Perform Root Cause Analysis on Security Vulnerabilities
       cis_control_id: '16'
-      implementation_group: *id036
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '16.4'
       safeguard_title: Establish and Manage an Inventory of Third-Party Software Components
       cis_control_id: '16'
-      implementation_group: *id037
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '16.6'
       safeguard_title: Establish and Maintain a Severity Rating System and Process for Application Vulnerabilities
@@ -3065,7 +3269,9 @@ crosswalk:
     - safeguard_id: '16.10'
       safeguard_title: Apply Secure Design Principles in Application Architectures
       cis_control_id: '16'
-      implementation_group: *id015
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '16.11'
       safeguard_title: Leverage Vetted Modules or Services for Application Security Components
@@ -3077,7 +3283,8 @@ crosswalk:
     - safeguard_id: '16.12'
       safeguard_title: Implement Code-Level Security Checks
       cis_control_id: '16'
-      implementation_group: *id038
+      implementation_group:
+      - IG3
       relationship: direct
     - safeguard_id: '16.13'
       safeguard_title: Conduct Application Penetration Testing
@@ -3118,7 +3325,7 @@ crosswalk:
     - safeguard_id: '17.4'
       safeguard_title: Establish and Maintain an Incident Response Process
       cis_control_id: '17'
-      implementation_group: &id045
+      implementation_group:
       - IG2
       - IG3
       relationship: direct
@@ -3132,12 +3339,14 @@ crosswalk:
     - safeguard_id: '17.8'
       safeguard_title: Conduct Post-Incident Reviews
       cis_control_id: '17'
-      implementation_group: *id039
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '17.9'
       safeguard_title: Establish and Maintain Security Incident Thresholds
       cis_control_id: '17'
-      implementation_group: &id046
+      implementation_group:
       - IG3
       relationship: direct
     - safeguard_id: '18.1'
@@ -3170,7 +3379,8 @@ crosswalk:
     - safeguard_id: '18.5'
       safeguard_title: Perform Periodic Internal Penetration Tests
       cis_control_id: '18'
-      implementation_group: *id020
+      implementation_group:
+      - IG3
       relationship: direct
   notes: Audit gaps (MCP08), shadow MCP servers (MCP09), rogue agents (ASI10), human-agent trust (ASI09), and human-AI configuration (NIST RISK-07). CIS Control 8 (audit logging) is critical.
 - normalized_category: output-integrity-risk
@@ -3325,6 +3535,19 @@ crosswalk:
       technique_id: AML.T0072
       technique_name: Reverse Shell
       relationship: related
+  mitre_attack:
+    related_items:
+    - technique_id: T1059
+      name: Command and Scripting Interpreter
+    - technique_id: T1204
+      name: User Execution
+    - technique_id: T1656
+      name: null
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items: []
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: false
   cis_v8_1:
     related_items:
     - safeguard_id: '4.1'
@@ -3445,6 +3668,13 @@ crosswalk:
       technique_id: AML.T0101
       technique_name: Data Destruction via AI Agent Tool Invocation
       relationship: related
+  mitre_attack:
+    related_items: []
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items: []
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: false
   cis_v8_1:
     related_items:
     - safeguard_id: '3.4'
@@ -3496,7 +3726,10 @@ crosswalk:
     - safeguard_id: '11.1'
       safeguard_title: Establish and Maintain a Data Recovery Process
       cis_control_id: '11'
-      implementation_group: *id040
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '11.2'
       safeguard_title: Perform Automated Backups
@@ -3517,7 +3750,10 @@ crosswalk:
     - safeguard_id: '11.4'
       safeguard_title: Establish and Maintain an Isolated Instance of Recovery Data
       cis_control_id: '11'
-      implementation_group: *id041
+      implementation_group:
+      - IG1
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '11.5'
       safeguard_title: Test Data Recovery
@@ -3536,17 +3772,20 @@ crosswalk:
     - safeguard_id: '13.7'
       safeguard_title: Deploy a Host-Based Intrusion Prevention Solution
       cis_control_id: '13'
-      implementation_group: *id042
+      implementation_group:
+      - IG3
       relationship: related
     - safeguard_id: '13.8'
       safeguard_title: Deploy a Network Intrusion Prevention Solution
       cis_control_id: '13'
-      implementation_group: *id043
+      implementation_group:
+      - IG3
       relationship: related
     - safeguard_id: '13.11'
       safeguard_title: Tune Security Event Alerting Thresholds
       cis_control_id: '13'
-      implementation_group: *id044
+      implementation_group:
+      - IG3
       relationship: related
     - safeguard_id: '15.4'
       safeguard_title: Ensure Service Provider Contracts Include Security Requirements
@@ -3558,7 +3797,9 @@ crosswalk:
     - safeguard_id: '16.10'
       safeguard_title: Apply Secure Design Principles in Application Architectures
       cis_control_id: '16'
-      implementation_group: *id015
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '17.1'
       safeguard_title: Designate Personnel to Manage Incident Handling
@@ -3571,12 +3812,15 @@ crosswalk:
     - safeguard_id: '17.4'
       safeguard_title: Establish and Maintain an Incident Response Process
       cis_control_id: '17'
-      implementation_group: *id045
+      implementation_group:
+      - IG2
+      - IG3
       relationship: direct
     - safeguard_id: '17.9'
       safeguard_title: Establish and Maintain Security Incident Thresholds
       cis_control_id: '17'
-      implementation_group: *id046
+      implementation_group:
+      - IG3
       relationship: direct
   notes: Unbounded consumption (LLM10), cascading failures (ASI08), and NIST RISK-05 environmental impacts. ATLAS AML.T0029 (Denial of AI Service) and AML.T0034 (Cost Harvesting) cover the inference layer.
 - normalized_category: data-poisoning
@@ -3781,6 +4025,26 @@ crosswalk:
       technique_id: AML.T0098
       technique_name: AI Agent Tool Credential Harvesting
       relationship: direct
+  mitre_attack:
+    related_items:
+    - technique_id: T1552
+      name: Unsecured Credentials
+    - technique_id: T1656
+      name: null
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items:
+    - D3-ANCI
+    - D3-CCSA
+    - D3-CH
+    - D3-CR
+    - D3-CRO
+    - D3-CTS
+    - D3-DUC
+    - D3-MFA
+    - D3-RIC
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: true
   cis_v8_1:
     related_items:
     - safeguard_id: '3.1'
@@ -4006,6 +4270,13 @@ crosswalk:
       technique_id: AML.T0112.001
       technique_name: 'Machine Compromise: AI Artifacts'
       relationship: direct
+  mitre_attack:
+    related_items: []
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items: []
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: false
   cis_v8_1:
     related_items: []
   notes: Direct manipulation of weights / artefacts. Mapped to LLM04 (Data and Model Poisoning) and ATLAS AML.T0018 / AML.T0010. Often also a supply-chain vector.
@@ -4143,6 +4414,15 @@ crosswalk:
       technique_id: AML.T0048.002
       technique_name: 'External Harms: Societal Harm'
       relationship: related
+  mitre_attack:
+    related_items:
+    - technique_id: T1585
+      name: Establish Accounts
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items: []
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: false
   cis_v8_1:
     related_items: []
   notes: Adversarial-example attacks at inference time. Not surfaced as a top-level OWASP risk but heavily represented in ATLAS (AML.T0015, AML.T0043) and the NIST Information-Integrity bucket.
@@ -4313,6 +4593,26 @@ crosswalk:
       technique_id: AML.T0098
       technique_name: AI Agent Tool Credential Harvesting
       relationship: direct
+  mitre_attack:
+    related_items:
+    - technique_id: T1552
+      name: Unsecured Credentials
+    - technique_id: T1656
+      name: null
+    derivation: via ATLAS attck_reference
+  d3fend:
+    related_items:
+    - D3-ANCI
+    - D3-CCSA
+    - D3-CH
+    - D3-CR
+    - D3-CRO
+    - D3-CTS
+    - D3-DUC
+    - D3-MFA
+    - D3-RIC
+    derivation: inferred via ATT&CK->D3FEND digital artifacts
+    requires_human_review: true
   cis_v8_1:
     related_items:
     - safeguard_id: '5.4'

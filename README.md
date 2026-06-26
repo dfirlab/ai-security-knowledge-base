@@ -92,3 +92,50 @@ zero malformed CIS Safeguard IDs.
 
 See each folder's `extraction_report.md` for full provenance, SHA256 hashes,
 retrieval timestamps, and per-source caveats.
+
+---
+
+## Cross-Domain Expansion (general security frameworks)
+
+The knowledge base has been extended beyond AI/LLM/MCP/agentic into the broader
+security-framework universe, all extracted from official machine-readable sources
+into the same YAML+JSON schema and threaded into `normalized/`. See
+[`EXPANSION-PLAN.md`](./EXPANSION-PLAN.md) and each folder's `extraction_report.md`.
+
+### New source folders
+
+| Folder | Source (version) | Headline counts |
+|---|---|---|
+| `mitre-attack-enterprise/` | MITRE ATT&CK Enterprise v19.1 (STIX 2.1) | 697 techniques (222 + 475 sub), 44 mitigations, 174 groups, 821 software, 56 campaigns |
+| `mitre-attack-mobile/` | MITRE ATT&CK Mobile v19.1 | 124 techniques, 13 mitigations |
+| `mitre-attack-ics/` | MITRE ATT&CK ICS v19.1 | 97 techniques, 52 mitigations |
+| `capec/` | CAPEC 3.9 (STIX) | 558 active attack patterns |
+| `cwe/` | CWE 4.14* (official XML) | 938 weaknesses, categories, views, Top 25 |
+| `nist-sp-800-53-r5/` | NIST SP 800-53 Rev 5 v5.2.0 (OSCAL) | 324 controls, 872 enhancements, 4 baselines |
+| `nist-csf-2-0/` | NIST CSF 2.0 (OSCAL) | 6 functions, 22 categories, 106 subcategories |
+| `cis-controls-v8-1/` | CIS Controls v8.1 (base) | 18 controls, 153 safeguards (IG1 56 / IG2 130 / IG3 153) |
+| `mitre-d3fend/` | MITRE D3FEND (ontology) | 271 defensive techniques (+194 D3A- analytics) |
+| `owasp-web-top-10-2021/` | OWASP Top 10:2021 | 10 risks, 197 mapped CWEs |
+| `owasp-api-top-10-2023/` | OWASP API Security Top 10 2023 | 10 risks, 22 mapped CWEs |
+| `veris/` | VERIS 1.4.1 | 14 enumeration axes, 1,255 VERIS→ATT&CK edges |
+| `intrusion-analysis-models/` | Diamond, Lockheed CKC, Unified Kill Chain | 3 models (4 / 7 / 18) |
+
+\* CWE is pinned at 4.14 (the version available to the in-sandbox official
+redistribution); re-pin to 4.20 noted in its metadata.
+
+### New / extended `normalized/` outputs
+
+| File | Contents |
+|---|---|
+| `cwe_capec_attack_chain` | CWE ↔ CAPEC ↔ ATT&CK (483 CAPEC chains; native cross-refs) |
+| `attack_atlas_bridge` | ATLAS ↔ ATT&CK (48 maps; from ATLAS attck_reference) |
+| `d3fend_attack_countermeasures` | ATT&CK → D3FEND (254 techniques; inferred via digital artifacts, flagged) |
+| `control_framework_crosswalk` | CSF 2.0 backbone scaffold (CIS/800-53 slots pending authoritative OLIR/CIS workbook) |
+| `owasp_cwe_mapping` | OWASP Web/API → CWE (20 rows, 201 CWEs) |
+| `veris_attack_mapping` | VERIS → ATT&CK v19.1 (1,255 edges, 100% resolved) |
+| `unified_attack_defense_chain` | **Flagship**: per ATT&CK technique → ATLAS, CAPEC+CWE, D3FEND, mitigations, detections, VERIS (639 techniques) |
+| `crosswalk_matrix` (extended) | each row gains `mitre_attack` + `d3fend` blocks |
+| `control_mapping` (extended) | each control gains `mapped_attack` + `mapped_d3fend` |
+| `purple_team_test_catalog` (extended) | each test gains `mapped_attack_techniques` + `d3fend_countermeasures` |
+
+Build/refresh scripts live in [`build/`](./build).

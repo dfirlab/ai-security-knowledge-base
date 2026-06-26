@@ -315,6 +315,34 @@
           }
         ]
       },
+      "mitre_attack": {
+        "related_items": [
+          {
+            "technique_id": "T1552",
+            "name": "Unsecured Credentials"
+          },
+          {
+            "technique_id": "T1656",
+            "name": null
+          }
+        ],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [
+          "D3-ANCI",
+          "D3-CCSA",
+          "D3-CH",
+          "D3-CR",
+          "D3-CRO",
+          "D3-CTS",
+          "D3-DUC",
+          "D3-MFA",
+          "D3-RIC"
+        ],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": true
+      },
       "cis_v8_1": {
         "related_items": [
           {
@@ -831,6 +859,34 @@
             "relationship": "direct"
           }
         ]
+      },
+      "mitre_attack": {
+        "related_items": [
+          {
+            "technique_id": "T1552",
+            "name": "Unsecured Credentials"
+          },
+          {
+            "technique_id": "T1656",
+            "name": null
+          }
+        ],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [
+          "D3-ANCI",
+          "D3-CCSA",
+          "D3-CH",
+          "D3-CR",
+          "D3-CRO",
+          "D3-CTS",
+          "D3-DUC",
+          "D3-MFA",
+          "D3-RIC"
+        ],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": true
       },
       "cis_v8_1": {
         "related_items": [
@@ -1452,6 +1508,24 @@
           }
         ]
       },
+      "mitre_attack": {
+        "related_items": [
+          {
+            "technique_id": "T1059",
+            "name": "Command and Scripting Interpreter"
+          },
+          {
+            "technique_id": "T1611",
+            "name": "Escape to Host"
+          }
+        ],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": false
+      },
       "cis_v8_1": {
         "related_items": [
           {
@@ -1981,6 +2055,24 @@
             "relationship": "direct"
           }
         ]
+      },
+      "mitre_attack": {
+        "related_items": [
+          {
+            "technique_id": "T1059",
+            "name": "Command and Scripting Interpreter"
+          },
+          {
+            "technique_id": "T1611",
+            "name": "Escape to Host"
+          }
+        ],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": false
       },
       "cis_v8_1": {
         "related_items": [
@@ -2769,6 +2861,58 @@
           }
         ]
       },
+      "mitre_attack": {
+        "related_items": [
+          {
+            "technique_id": "T1059",
+            "name": "Command and Scripting Interpreter"
+          },
+          {
+            "technique_id": "T1078",
+            "name": "Valid Accounts"
+          },
+          {
+            "technique_id": "T1204",
+            "name": "User Execution"
+          },
+          {
+            "technique_id": "T1552",
+            "name": "Unsecured Credentials"
+          },
+          {
+            "technique_id": "T1656",
+            "name": null
+          }
+        ],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [
+          "D3-AA",
+          "D3-AL",
+          "D3-AM",
+          "D3-ANCI",
+          "D3-ANET",
+          "D3-AZET",
+          "D3-CCSA",
+          "D3-CDP",
+          "D3-CH",
+          "D3-CR",
+          "D3-CRO",
+          "D3-CTS",
+          "D3-DUC",
+          "D3-JFAPA",
+          "D3-MFA",
+          "D3-RAPA",
+          "D3-RIC",
+          "D3-RUAA",
+          "D3-SDA",
+          "D3-UAP",
+          "D3-ULA"
+        ],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": true
+      },
       "cis_v8_1": {
         "related_items": [
           {
@@ -3269,6 +3413,15 @@
           }
         ]
       },
+      "mitre_attack": {
+        "related_items": [],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": false
+      },
       "cis_v8_1": {
         "related_items": [
           {
@@ -3732,6 +3885,20 @@
             "relationship": "direct"
           }
         ]
+      },
+      "mitre_attack": {
+        "related_items": [
+          {
+            "technique_id": "T1656",
+            "name": null
+          }
+        ],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": false
       },
       "cis_v8_1": {
         "related_items": [
@@ -4919,6 +5086,28 @@
           }
         ]
       },
+      "mitre_attack": {
+        "related_items": [
+          {
+            "technique_id": "T1059",
+            "name": "Command and Scripting Interpreter"
+          },
+          {
+            "technique_id": "T1204",
+            "name": "User Execution"
+          },
+          {
+            "technique_id": "T1656",
+            "name": null
+          }
+        ],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": false
+      },
       "cis_v8_1": {
         "related_items": [
           {
@@ -5097,6 +5286,15 @@
             "relationship": "related"
           }
         ]
+      },
+      "mitre_attack": {
+        "related_items": [],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": false
       },
       "cis_v8_1": {
         "related_items": [
@@ -5598,6 +5796,34 @@
           }
         ]
       },
+      "mitre_attack": {
+        "related_items": [
+          {
+            "technique_id": "T1552",
+            "name": "Unsecured Credentials"
+          },
+          {
+            "technique_id": "T1656",
+            "name": null
+          }
+        ],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [
+          "D3-ANCI",
+          "D3-CCSA",
+          "D3-CH",
+          "D3-CR",
+          "D3-CRO",
+          "D3-CTS",
+          "D3-DUC",
+          "D3-MFA",
+          "D3-RIC"
+        ],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": true
+      },
       "cis_v8_1": {
         "related_items": [
           {
@@ -5923,6 +6149,15 @@
           }
         ]
       },
+      "mitre_attack": {
+        "related_items": [],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": false
+      },
       "cis_v8_1": {
         "related_items": []
       },
@@ -6119,6 +6354,20 @@
             "relationship": "related"
           }
         ]
+      },
+      "mitre_attack": {
+        "related_items": [
+          {
+            "technique_id": "T1585",
+            "name": "Establish Accounts"
+          }
+        ],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": false
       },
       "cis_v8_1": {
         "related_items": []
@@ -6363,6 +6612,34 @@
             "relationship": "direct"
           }
         ]
+      },
+      "mitre_attack": {
+        "related_items": [
+          {
+            "technique_id": "T1552",
+            "name": "Unsecured Credentials"
+          },
+          {
+            "technique_id": "T1656",
+            "name": null
+          }
+        ],
+        "derivation": "via ATLAS attck_reference"
+      },
+      "d3fend": {
+        "related_items": [
+          "D3-ANCI",
+          "D3-CCSA",
+          "D3-CH",
+          "D3-CR",
+          "D3-CRO",
+          "D3-CTS",
+          "D3-DUC",
+          "D3-MFA",
+          "D3-RIC"
+        ],
+        "derivation": "inferred via ATT&CK->D3FEND digital artifacts",
+        "requires_human_review": true
       },
       "cis_v8_1": {
         "related_items": [

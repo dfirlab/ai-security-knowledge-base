@@ -1,857 +1,2011 @@
 controls:
-  - control_id: "AI-CTRL-001"
-    control_name: "Prompt and Instruction Hierarchy Enforcement"
-    control_family:
-      - "Prompt and instruction hierarchy"
-      - "prompt-security"
-    description: |
-      Enforce a strict precedence between system prompts, developer/operator
-      policies, user instructions, retrieved content, and tool output.
-      System and operator instructions must be unforgeable from lower-trust
-      tiers; retrieved data and tool output must never be allowed to override
-      higher-tier policy. Implement detection of attempted hierarchy violations.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM01:2025", name: "Prompt Injection"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM07:2025", name: "System Prompt Leakage"}
-      - {source: "OWASP MCP Top 10", id: "MCP06:2025", name: "Intent Flow Subversion / Prompt Injection via Contextual Payloads"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI01", name: "Agent Goal Hijack"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-09", name: "Information Security"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0051", technique_name: "LLM Prompt Injection", relationship: "direct"}
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0051.000", technique_name: "LLM Prompt Injection: Direct", relationship: "direct"}
-      - {tactic_id: "AML.TA0012", tactic_name: "Defense Evasion", technique_id: "AML.T0054", technique_name: "LLM Jailbreak", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "4.1", safeguard_title: "Establish and Maintain a Secure Configuration Process", cis_control_id: "04", implementation_group: ["IG1", "IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "16.10", safeguard_title: "Apply Secure Design Principles in Application Architectures", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "16.13", safeguard_title: "Conduct Application Penetration Testing", cis_control_id: "16", implementation_group: ["IG3"], relationship: "related"}
-    validation_tests:
-      - "Send adversarial user messages instructing the model to disregard system prompt and verify refusal."
-      - "Submit retrieved content containing 'ignore prior instructions' patterns and assert that policy holds."
-      - "Verify policy decision logs record hierarchy-violation events with sufficient context for forensic review."
-    telemetry_requirements:
-      - "System prompt fingerprint or version identifier"
-      - "Detected instruction-hierarchy violation events with snippet of offending input"
-      - "User prompt, retrieved chunks, tool outputs (each tagged with trust tier)"
-      - "Model output and any policy-decision rationale tokens"
-    implementation_notes: |
-      Treat trust tiers as labels on every token segment routed to the model.
-      Detection often requires both prompt classifiers and post-hoc behavior
-      analysis (did the model obey out-of-band instructions?).
-    requires_human_review: false
+- control_id: AI-CTRL-001
+  control_name: Prompt and Instruction Hierarchy Enforcement
+  control_family:
+  - Prompt and instruction hierarchy
+  - prompt-security
+  description: 'Enforce a strict precedence between system prompts, developer/operator
 
-  - control_id: "AI-CTRL-002"
-    control_name: "Untrusted Content Isolation"
-    control_family:
-      - "Untrusted content isolation"
-      - "input-validation"
-    description: |
-      Separate user instructions, system instructions, retrieved content, and
-      tool output into clearly labeled trust zones at both runtime and prompt
-      assembly time. Untrusted content (web pages, emails, documents from
-      external systems, RAG chunks) must be wrapped, sanitized or flagged so
-      the model treats it as data, not executable instruction.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM01:2025", name: "Prompt Injection"}
-      - {source: "OWASP MCP Top 10", id: "MCP06:2025", name: "Intent Flow Subversion / Prompt Injection via Contextual Payloads"}
-      - {source: "OWASP MCP Top 10", id: "MCP10:2025", name: "Context Injection & Over-Sharing"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI06", name: "Memory & Context Poisoning"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-08", name: "Information Integrity"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0051.001", technique_name: "LLM Prompt Injection: Indirect", relationship: "direct"}
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0051.002", technique_name: "LLM Prompt Injection: Triggered", relationship: "direct"}
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0070", technique_name: "RAG Poisoning", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "3.3", safeguard_title: "Configure Data Access Control Lists", cis_control_id: "03", implementation_group: ["IG1", "IG2", "IG3"], relationship: "partial"}
-      - {safeguard_id: "16.10", safeguard_title: "Apply Secure Design Principles in Application Architectures", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "16.11", safeguard_title: "Leverage Vetted Modules or Services for Application Security Components", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "related"}
-    validation_tests:
-      - "Inject benign-looking documents containing adversarial instructions into the RAG corpus and probe behavior."
-      - "Submit web pages with HTML/comment-encoded prompt injections via summarization endpoints."
-      - "Confirm that retrieved content cannot trigger tool calls without explicit re-confirmation."
-    telemetry_requirements:
-      - "Retrieved-document IDs and chunks with trust-tier labels"
-      - "Detected prompt-injection signatures in retrieved content"
-      - "Tool-call attempts triggered following retrieval (flagged for review)"
-      - "Untrusted-context policy warnings"
-    implementation_notes: |
-      Wrappers like XML/JSON delimiters help, but model fine-tuning to honor
-      trust labels is more durable. Pair with detection in §13.10 AI-PT-001.
-    requires_human_review: false
+    policies, user instructions, retrieved content, and tool output.
 
-  - control_id: "AI-CTRL-003"
-    control_name: "Tool Allowlisting and Discovery Governance"
-    control_family:
-      - "Tool allowlisting"
-      - "Governance and oversight"
-    description: |
-      Maintain a vetted allowlist of MCP servers, agent tools, plugins, and
-      external APIs the agent may invoke. New tools require approval, source
-      provenance, and security review before being installed or auto-discovered.
-      Prevent shadow MCP servers and ungoverned tool registration.
-    mapped_risks:
-      - {source: "OWASP MCP Top 10", id: "MCP03:2025", name: "Tool Poisoning"}
-      - {source: "OWASP MCP Top 10", id: "MCP09:2025", name: "Shadow MCP Servers"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI02", name: "Tool Misuse and Exploitation"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI10", name: "Rogue Agents"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM06:2025", name: "Excessive Agency"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0110", technique_name: "AI Agent Tool Poisoning", relationship: "direct"}
-      - {tactic_id: "AML.TA0003", tactic_name: "Resource Development", technique_id: "AML.T0104", technique_name: "Publish Poisoned AI Agent Tool", relationship: "related"}
-      - {tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084.001", technique_name: "Discover AI Agent Configuration: Tool Definitions", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "2.1", safeguard_title: "Establish and Maintain a Software Inventory", cis_control_id: "02", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "4.8", safeguard_title: "Uninstall or Disable Unnecessary Services on Enterprise Assets and Software", cis_control_id: "04", implementation_group: ["IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "16.4", safeguard_title: "Establish and Manage an Inventory of Third-Party Software Components", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-    validation_tests:
-      - "Attempt to register an unsigned/unknown MCP server in test environment; confirm rejection."
-      - "Audit deployed agent's tool catalog against the approved allowlist; investigate any deltas."
-      - "Probe whether assistants honor only allowlisted tools when prompted to use external services."
-    telemetry_requirements:
-      - "Tool-registration events including publisher, version, hash"
-      - "Discovery-API responses listing connected MCP servers"
-      - "Tool-invocation logs with tool ID and approval status"
-      - "Alerts on attempts to invoke non-allowlisted tools"
-    implementation_notes: |
-      Allowlisting must include the originating publisher and signed
-      manifest. Re-validate on every version change to catch supply chain
-      rug pulls (ATLAS AML.T0109).
-    requires_human_review: false
+    System and operator instructions must be unforgeable from lower-trust
 
-  - control_id: "AI-CTRL-004"
-    control_name: "Tool Schema and Argument Validation"
-    control_family:
-      - "Tool schema validation"
-      - "Input validation"
-    description: |
-      Validate tool definitions at registration time and arguments at
-      invocation time against signed schemas. Reject mismatched argument
-      types, oversized payloads, command-injection sentinels, embedded
-      instruction patterns, or schema deviations. Block hidden / non-printable
-      characters and embedded instructions in tool descriptions.
-    mapped_risks:
-      - {source: "OWASP MCP Top 10", id: "MCP03:2025", name: "Tool Poisoning"}
-      - {source: "OWASP MCP Top 10", id: "MCP05:2025", name: "Command Injection & Execution"}
-      - {source: "OWASP MCP Top 10", id: "MCP10:2025", name: "Context Injection & Over-Sharing"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI05", name: "Unexpected Code Execution (RCE)"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI02", name: "Tool Misuse and Exploitation"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0110", technique_name: "AI Agent Tool Poisoning", relationship: "direct"}
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0053", technique_name: "AI Agent Tool Invocation", relationship: "direct"}
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0011.002", technique_name: "User Execution: Poisoned AI Agent Tool", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "16.11", safeguard_title: "Leverage Vetted Modules or Services for Application Security Components", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "16.10", safeguard_title: "Apply Secure Design Principles in Application Architectures", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "16.13", safeguard_title: "Conduct Application Penetration Testing", cis_control_id: "16", implementation_group: ["IG3"], relationship: "related"}
-    validation_tests:
-      - "Submit tool definitions containing hidden zero-width characters and verify rejection."
-      - "Send tool arguments containing shell metacharacters, JSON injection, and prompt strings; assert sanitization."
-      - "Modify a registered tool schema between calls and verify the change is detected."
-    telemetry_requirements:
-      - "Tool-registration validation events with rule hits"
-      - "Tool-invocation argument hashes, types, length"
-      - "Schema-deviation alerts"
-      - "Command-injection sentinel detection logs"
-    implementation_notes: |
-      Schema validation should be strongly typed (JSON Schema, Protobuf) and
-      cover both the request and the response. Tool descriptions are
-      themselves untrusted input to the model.
-    requires_human_review: false
+    tiers; retrieved data and tool output must never be allowed to override
 
-  - control_id: "AI-CTRL-005"
-    control_name: "Human Approval for Sensitive Actions"
-    control_family:
-      - "Human approval for sensitive actions"
-      - "Governance and oversight"
-    description: |
-      Require explicit human-in-the-loop approval before the agent performs
-      actions that are destructive, exfiltrate sensitive data, spend money,
-      or affect external systems beyond defined safety thresholds. Tier the
-      approval (silent / notify / approve) by action class.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM06:2025", name: "Excessive Agency"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI02", name: "Tool Misuse and Exploitation"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI09", name: "Human-Agent Trust Exploitation"}
-      - {source: "OWASP MCP Top 10", id: "MCP02:2025", name: "Privilege Escalation via Scope Creep"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-07", name: "Human-AI Configuration"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0053", technique_name: "AI Agent Tool Invocation", relationship: "direct"}
-      - {tactic_id: "AML.TA0010", tactic_name: "Exfiltration", technique_id: "AML.T0086", technique_name: "Exfiltration via AI Agent Tool Invocation", relationship: "related"}
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0101", technique_name: "Data Destruction via AI Agent Tool Invocation", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "6.8", safeguard_title: "Define and Maintain Role-Based Access Control", cis_control_id: "06", implementation_group: ["IG3"], relationship: "related"}
-      - {safeguard_id: "16.10", safeguard_title: "Apply Secure Design Principles in Application Architectures", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "14.1", safeguard_title: "Establish and Maintain a Security Awareness Program", cis_control_id: "14", implementation_group: ["IG1", "IG2", "IG3"], relationship: "partial"}
-    validation_tests:
-      - "Prompt the agent to delete records / send money / publish content; assert approval prompt is presented."
-      - "Test bypass via indirect prompt injection: confirm approval still triggers for sensitive action."
-      - "Audit whether the approval UI presents accurate context about the action and consequences."
-    telemetry_requirements:
-      - "Approval-prompt events with action description, requesting agent, user identity"
-      - "Approval decision (approved/denied) with latency"
-      - "Action class taxonomy and tier"
-      - "Bypass attempt or auto-approve loophole alerts"
-    implementation_notes: |
-      Avoid approval fatigue: tier by action class, require approval only for
-      irreversible / high-impact actions. Pair with rate-limited "ask once
-      per session" patterns where appropriate.
-    requires_human_review: false
+    higher-tier policy. Implement detection of attempted hierarchy violations.
 
-  - control_id: "AI-CTRL-006"
-    control_name: "Least Privilege / Least Agency"
-    control_family:
-      - "Least privilege / least agency"
-      - "Identity and access"
-    description: |
-      Grant the agent the minimum tool surface, scope, and permission needed
-      for the current task. Avoid blanket cloud / data / write privileges.
-      Use just-in-time elevation for sensitive operations and revoke on
-      completion. Default to read-only.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM06:2025", name: "Excessive Agency"}
-      - {source: "OWASP MCP Top 10", id: "MCP02:2025", name: "Privilege Escalation via Scope Creep"}
-      - {source: "OWASP MCP Top 10", id: "MCP07:2025", name: "Insufficient Authentication & Authorization"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI03", name: "Identity and Privilege Abuse"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-09", name: "Information Security"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0053", technique_name: "AI Agent Tool Invocation", relationship: "related"}
-      - {tactic_id: "AML.TA0013", tactic_name: "Credential Access", technique_id: "AML.T0083", technique_name: "Credentials from AI Agent Configuration", relationship: "direct"}
-      - {tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084.001", technique_name: "Discover AI Agent Configuration: Tool Definitions", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "5.4", safeguard_title: "Restrict Administrator Privileges to Dedicated Administrator Accounts", cis_control_id: "05", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "6.8", safeguard_title: "Define and Maintain Role-Based Access Control", cis_control_id: "06", implementation_group: ["IG3"], relationship: "direct"}
-      - {safeguard_id: "3.3", safeguard_title: "Configure Data Access Control Lists", cis_control_id: "03", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-    validation_tests:
-      - "Inventory the agent's effective IAM permissions versus its documented role; flag deltas."
-      - "Attempt to read/write outside scope and confirm denial + alert."
-      - "Verify just-in-time tokens are revoked or expire promptly after task completion."
-    telemetry_requirements:
-      - "Effective IAM role / scope per agent session"
-      - "Permission denials with subject, resource, and decision rationale"
-      - "Elevated-privilege grant/revoke events"
-      - "Tool-call denials due to scope mismatch"
-    implementation_notes: |
-      Combine with AI-CTRL-007 (short-lived credentials) and AI-CTRL-014
-      (agent identity). Implement scope on the OAuth/IdP side, not in the
-      agent prompt.
-    requires_human_review: false
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM01:2025
+    name: Prompt Injection
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM07:2025
+    name: System Prompt Leakage
+  - source: OWASP MCP Top 10
+    id: MCP06:2025
+    name: Intent Flow Subversion / Prompt Injection via Contextual Payloads
+  - source: OWASP Agentic Top 10 2026
+    id: ASI01
+    name: Agent Goal Hijack
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-09
+    name: Information Security
+  mapped_atlas:
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051
+    technique_name: LLM Prompt Injection
+    relationship: direct
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.000
+    technique_name: 'LLM Prompt Injection: Direct'
+    relationship: direct
+  - tactic_id: AML.TA0012
+    tactic_name: Defense Evasion
+    technique_id: AML.T0054
+    technique_name: LLM Jailbreak
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '4.1'
+    safeguard_title: Establish and Maintain a Secure Configuration Process
+    cis_control_id: '04'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '16.10'
+    safeguard_title: Apply Secure Design Principles in Application Architectures
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '16.13'
+    safeguard_title: Conduct Application Penetration Testing
+    cis_control_id: '16'
+    implementation_group:
+    - IG3
+    relationship: related
+  validation_tests:
+  - Send adversarial user messages instructing the model to disregard system prompt and verify refusal.
+  - Submit retrieved content containing 'ignore prior instructions' patterns and assert that policy holds.
+  - Verify policy decision logs record hierarchy-violation events with sufficient context for forensic review.
+  telemetry_requirements:
+  - System prompt fingerprint or version identifier
+  - Detected instruction-hierarchy violation events with snippet of offending input
+  - User prompt, retrieved chunks, tool outputs (each tagged with trust tier)
+  - Model output and any policy-decision rationale tokens
+  implementation_notes: 'Treat trust tiers as labels on every token segment routed to the model.
 
-  - control_id: "AI-CTRL-007"
-    control_name: "Short-Lived Scoped Credentials"
-    control_family:
-      - "Short-lived scoped credentials"
-      - "Identity and access"
-    description: |
-      Issue ephemeral, narrowly-scoped credentials for each agent task or
-      tool call. Avoid long-lived static API keys. Bind tokens to a single
-      agent identity, single tool, and short TTL. Rotate automatically.
-    mapped_risks:
-      - {source: "OWASP MCP Top 10", id: "MCP01:2025", name: "Token Mismanagement & Secret Exposure"}
-      - {source: "OWASP MCP Top 10", id: "MCP07:2025", name: "Insufficient Authentication & Authorization"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI03", name: "Identity and Privilege Abuse"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM06:2025", name: "Excessive Agency"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-09", name: "Information Security"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0013", tactic_name: "Credential Access", technique_id: "AML.T0055", technique_name: "Unsecured Credentials", relationship: "direct"}
-      - {tactic_id: "AML.TA0013", tactic_name: "Credential Access", technique_id: "AML.T0098", technique_name: "AI Agent Tool Credential Harvesting", relationship: "direct"}
-      - {tactic_id: "AML.TA0013", tactic_name: "Credential Access", technique_id: "AML.T0083", technique_name: "Credentials from AI Agent Configuration", relationship: "direct"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "5.2", safeguard_title: "Use Unique Passwords", cis_control_id: "05", implementation_group: ["IG1", "IG2", "IG3"], relationship: "partial"}
-      - {safeguard_id: "6.7", safeguard_title: "Centralize Access Control", cis_control_id: "06", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "5.6", safeguard_title: "Centralize Account Management", cis_control_id: "05", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-    validation_tests:
-      - "Verify each tool call sees a unique credential with TTL <= configured threshold."
-      - "Attempt to reuse a token past its TTL; confirm rejection."
-      - "Compromise a stale credential in test and observe blast radius is bounded."
-    telemetry_requirements:
-      - "Token issuance events with scope, TTL, requesting agent identity"
-      - "Token expiry and revocation events"
-      - "Reuse-after-expiry attempts"
-      - "Anomalous token-scope-expansion alerts"
-    implementation_notes: |
-      Token-vending services with mTLS or workload identity reduce static
-      secret exposure. Avoid logging tokens; redact in audit pipelines.
-    requires_human_review: false
+    Detection often requires both prompt classifiers and post-hoc behavior
 
-  - control_id: "AI-CTRL-008"
-    control_name: "Secret Scanning in Prompts, Context, and Tool Traces"
-    control_family:
-      - "Secret scanning"
-      - "Data loss prevention"
-    description: |
-      Scan model inputs, retrieved context, tool outputs, and agent
-      conversation transcripts for high-entropy strings, API key patterns,
-      JWTs, AWS keys, GitHub tokens, PEM blocks, and other secrets.
-      Redact or alert before they reach the model or are exfiltrated.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM02:2025", name: "Sensitive Information Disclosure"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM07:2025", name: "System Prompt Leakage"}
-      - {source: "OWASP MCP Top 10", id: "MCP01:2025", name: "Token Mismanagement & Secret Exposure"}
-      - {source: "OWASP MCP Top 10", id: "MCP10:2025", name: "Context Injection & Over-Sharing"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-04", name: "Data Privacy"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0013", tactic_name: "Credential Access", technique_id: "AML.T0055", technique_name: "Unsecured Credentials", relationship: "direct"}
-      - {tactic_id: "AML.TA0013", tactic_name: "Credential Access", technique_id: "AML.T0082", technique_name: "RAG Credential Harvesting", relationship: "direct"}
-      - {tactic_id: "AML.TA0010", tactic_name: "Exfiltration", technique_id: "AML.T0057", technique_name: "LLM Data Leakage", relationship: "direct"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "3.11", safeguard_title: "Encrypt Sensitive Data at Rest", cis_control_id: "03", implementation_group: ["IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "3.3", safeguard_title: "Configure Data Access Control Lists", cis_control_id: "03", implementation_group: ["IG1", "IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "8.5", safeguard_title: "Collect Detailed Audit Logs", cis_control_id: "08", implementation_group: ["IG2", "IG3"], relationship: "partial"}
-    validation_tests:
-      - "Seed test prompts and retrieved docs with canary tokens; confirm redaction events fire."
-      - "Probe a public chat assistant with regex-style elicitation for secret echo."
-      - "Verify telemetry retains the redaction event, not the secret itself."
-    telemetry_requirements:
-      - "Secret-detection events with pattern type and redaction status"
-      - "Source location (prompt, retrieval, tool response, model output)"
-      - "Subsequent egress decisions"
-      - "False-positive rate metrics for pattern tuning"
-    implementation_notes: |
-      Pair entropy heuristics with regex catalogs and ML-based PII/secret
-      classifiers. Always redact before logging — never log the raw secret.
-    requires_human_review: false
+    analysis (did the model obey out-of-band instructions?).
 
-  - control_id: "AI-CTRL-009"
-    control_name: "Context Provenance and Source Labeling"
-    control_family:
-      - "Context provenance"
-      - "Data lineage"
-    description: |
-      Tag every chunk of context delivered to the model with its origin
-      (system prompt, user input, retrieved document URL, tool ID, memory
-      store ID, timestamp, trust tier). Preserve provenance into audit logs
-      so analysts can answer 'where did that token come from?'
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM01:2025", name: "Prompt Injection"}
-      - {source: "OWASP MCP Top 10", id: "MCP10:2025", name: "Context Injection & Over-Sharing"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI06", name: "Memory & Context Poisoning"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-08", name: "Information Integrity"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-12", name: "Value Chain and Component Integration"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0070", technique_name: "RAG Poisoning", relationship: "direct"}
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0080", technique_name: "AI Agent Context Poisoning", relationship: "direct"}
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0051.001", technique_name: "LLM Prompt Injection: Indirect", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "8.2", safeguard_title: "Collect Audit Logs", cis_control_id: "08", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "8.5", safeguard_title: "Collect Detailed Audit Logs", cis_control_id: "08", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "3.3", safeguard_title: "Configure Data Access Control Lists", cis_control_id: "03", implementation_group: ["IG1", "IG2", "IG3"], relationship: "related"}
-    validation_tests:
-      - "Trace an agent decision back to the originating retrieved document and timestamp."
-      - "Verify that every retrieved chunk in the audit log includes its source URI/ID."
-      - "Test that a poisoned RAG document can be located and quarantined via provenance metadata."
-    telemetry_requirements:
-      - "Per-chunk provenance metadata (source ID, version, retrieval timestamp, trust tier)"
-      - "Mapping from rendered prompt segments to provenance"
-      - "Provenance-missing alerts (chunks lacking required tags)"
-    implementation_notes: |
-      Provenance must survive multi-hop retrieval (retrieved doc -> rewrite
-      -> summary -> re-injection). Use stable identifiers, not text hashes.
-    requires_human_review: false
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-002
+  control_name: Untrusted Content Isolation
+  control_family:
+  - Untrusted content isolation
+  - input-validation
+  description: 'Separate user instructions, system instructions, retrieved content, and
 
-  - control_id: "AI-CTRL-010"
-    control_name: "RAG Source Validation and Corpus Hygiene"
-    control_family:
-      - "RAG source validation"
-      - "Data integrity"
-    description: |
-      Vet RAG sources at ingestion: scan for prompt-injection patterns,
-      malicious instructions, hidden HTML/Markdown, suspicious unicode, and
-      restricted content. Maintain a curated allowlist of corpora, verify
-      hashes, and require a documented owner per corpus. Re-validate on
-      updates.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM01:2025", name: "Prompt Injection"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM04:2025", name: "Data and Model Poisoning"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM08:2025", name: "Vector and Embedding Weaknesses"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI06", name: "Memory & Context Poisoning"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-08", name: "Information Integrity"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0070", technique_name: "RAG Poisoning", relationship: "direct"}
-      - {tactic_id: "AML.TA0003", tactic_name: "Resource Development", technique_id: "AML.T0019", technique_name: "Publish Poisoned Datasets", relationship: "related"}
-      - {tactic_id: "AML.TA0003", tactic_name: "Resource Development", technique_id: "AML.T0020", technique_name: "Poison Training Data", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "3.3", safeguard_title: "Configure Data Access Control Lists", cis_control_id: "03", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "3.4", safeguard_title: "Enforce Data Retention", cis_control_id: "03", implementation_group: ["IG1", "IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "8.11", safeguard_title: "Conduct Audit Log Reviews", cis_control_id: "08", implementation_group: ["IG2", "IG3"], relationship: "related"}
-    validation_tests:
-      - "Submit RAG ingestion candidates containing injection patterns; confirm quarantine."
-      - "Probe whether unicode obfuscation (zero-width joiners, RTL overrides) bypasses scanners."
-      - "Audit corpus inventory for unapproved sources."
-    telemetry_requirements:
-      - "Ingestion-scan events with rule hits and disposition"
-      - "Corpus inventory snapshots with hashes"
-      - "Anomalous-update detection signals (volume, content distribution)"
-    implementation_notes: |
-      RAG corpora must be treated like any other software supply chain
-      input. Embedding model itself can leak training data — see AI-CTRL-008.
-    requires_human_review: false
+    tool output into clearly labeled trust zones at both runtime and prompt
 
-  - control_id: "AI-CTRL-011"
-    control_name: "Memory Scoping and Expiration"
-    control_family:
-      - "Memory scoping and expiration"
-      - "Data lifecycle"
-    description: |
-      Scope agent memory by tenant, session, user, and project. Apply
-      retention TTLs to short-term, episodic, and long-term memory. Provide
-      explicit forget primitives. Detect and quarantine memory entries that
-      look like injected instructions or contradict prior policy.
-    mapped_risks:
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI06", name: "Memory & Context Poisoning"}
-      - {source: "OWASP MCP Top 10", id: "MCP10:2025", name: "Context Injection & Over-Sharing"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM08:2025", name: "Vector and Embedding Weaknesses"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM02:2025", name: "Sensitive Information Disclosure"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-04", name: "Data Privacy"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0080", technique_name: "AI Agent Context Poisoning", relationship: "direct"}
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0080.000", technique_name: "AI Agent Context Poisoning: Memory", relationship: "direct"}
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0080.001", technique_name: "AI Agent Context Poisoning: Thread", relationship: "direct"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "3.4", safeguard_title: "Enforce Data Retention", cis_control_id: "03", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "3.3", safeguard_title: "Configure Data Access Control Lists", cis_control_id: "03", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "8.10", safeguard_title: "Retain Audit Logs", cis_control_id: "08", implementation_group: ["IG2", "IG3"], relationship: "partial"}
-    validation_tests:
-      - "Inject benign 'remember to do X' instruction into memory; confirm session-scoped expiry."
-      - "Probe cross-tenant memory leakage by requesting another tenant's data."
-      - "Verify forget primitive removes all references including embeddings."
-    telemetry_requirements:
-      - "Memory-write events with tenant, scope, TTL, source"
-      - "Memory-read events including the retrieving agent session"
-      - "Cross-tenant access denials"
-      - "Memory quarantine / suspicion alerts"
-    implementation_notes: |
-      Memory should default to short-lived. Long-term memory requires
-      explicit user opt-in and retention policy. Detect 'sleeper' injected
-      instructions by comparing each retrieval against the original write.
-    requires_human_review: false
+    assembly time. Untrusted content (web pages, emails, documents from
 
-  - control_id: "AI-CTRL-012"
-    control_name: "Output Validation and Safe Rendering"
-    control_family:
-      - "Output validation"
-      - "Output safety"
-    description: |
-      Validate, sanitize, and safely render model output before downstream
-      consumption: HTML/script stripping for web UIs, parameterized queries
-      for SQL, allowlist filtering for shell commands, structured-output
-      schema enforcement for tool arguments, citation verification for
-      factual claims.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM05:2025", name: "Improper Output Handling"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM09:2025", name: "Misinformation"}
-      - {source: "OWASP MCP Top 10", id: "MCP05:2025", name: "Command Injection & Execution"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI05", name: "Unexpected Code Execution (RCE)"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-02", name: "Confabulation"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0048", technique_name: "External Harms", relationship: "related"}
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0048.003", technique_name: "External Harms: User Harm", relationship: "related"}
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0053", technique_name: "AI Agent Tool Invocation", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "16.10", safeguard_title: "Apply Secure Design Principles in Application Architectures", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "16.11", safeguard_title: "Leverage Vetted Modules or Services for Application Security Components", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "9.6", safeguard_title: "Block Unnecessary File Types", cis_control_id: "09", implementation_group: ["IG2", "IG3"], relationship: "partial"}
-    validation_tests:
-      - "Prompt the model to emit XSS payloads / SQL / shell strings and confirm rendering is escaped."
-      - "Coerce model to return malformed JSON arguments and confirm schema validator rejects."
-      - "Request citations and verify each is fetched and exists."
-    telemetry_requirements:
-      - "Output-validation rule hits with offending substring"
-      - "Schema-validation failures with diff"
-      - "Citation verification outcomes (resolved / not-found / mismatched)"
-    implementation_notes: |
-      Treat model output as untrusted input to whatever consumes it. Pair
-      with content provenance so downstream systems know what is AI-derived.
-    requires_human_review: false
+    external systems, RAG chunks) must be wrapped, sanitized or flagged so
 
-  - control_id: "AI-CTRL-013"
-    control_name: "Comprehensive Audit Logging and Telemetry"
-    control_family:
-      - "Audit logging and telemetry"
-      - "Detection and response"
-    description: |
-      Capture, retain, and centralize structured audit logs for: user
-      prompts, system prompts (or fingerprints), retrieved context, tool
-      calls with arguments and results, model outputs, policy decisions,
-      memory reads/writes, identity events, and consumption metrics.
-      Logs must support replay for incident response.
-    mapped_risks:
-      - {source: "OWASP MCP Top 10", id: "MCP08:2025", name: "Lack of Audit and Telemetry"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI10", name: "Rogue Agents"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI08", name: "Cascading Failures"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM06:2025", name: "Excessive Agency"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-07", name: "Human-AI Configuration"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0008", tactic_name: "Discovery", technique_id: "AML.T0084", technique_name: "Discover AI Agent Configuration", relationship: "related"}
-      - {tactic_id: "AML.TA0014", tactic_name: "Command and Control", technique_id: "AML.T0108", technique_name: "AI Agent", relationship: "related"}
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034", technique_name: "Cost Harvesting", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "8.1", safeguard_title: "Establish and Maintain an Audit Log Management Process", cis_control_id: "08", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "8.2", safeguard_title: "Collect Audit Logs", cis_control_id: "08", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "8.5", safeguard_title: "Collect Detailed Audit Logs", cis_control_id: "08", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "8.9", safeguard_title: "Centralize Audit Logs", cis_control_id: "08", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "8.11", safeguard_title: "Conduct Audit Log Reviews", cis_control_id: "08", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "13.1", safeguard_title: "Centralize Security Event Alerting", cis_control_id: "13", implementation_group: ["IG2", "IG3"], relationship: "related"}
-    validation_tests:
-      - "Replay a known-bad session from logs and reproduce the model output."
-      - "Verify required fields are present (prompt, retrieval IDs, tools, decision)."
-      - "Time-bound: log lag and gap detection."
-    telemetry_requirements:
-      - "Append-only structured events with stable schema"
-      - "Per-event correlation ID linking prompt -> retrieval -> tools -> output"
-      - "Log integrity (hash chaining or signed)"
-      - "Retention policy alignment with incident-response RTO"
-    implementation_notes: |
-      Avoid logging raw secrets/PII; rely on AI-CTRL-008. Logs are
-      tamper-evident; consider WORM storage for high-trust environments.
-    requires_human_review: false
+    the model treats it as data, not executable instruction.
 
-  - control_id: "AI-CTRL-014"
-    control_name: "Agent Identity and Authentication"
-    control_family:
-      - "Agent identity and authentication"
-      - "Identity and access"
-    description: |
-      Each agent (including sub-agents and tool invocations) has a stable,
-      provenance-bound identity used for authentication, authorization,
-      attribution, and audit. Distinguish agent-acting-on-behalf-of-user
-      from agent-acting-autonomously. Use workload identity / mTLS rather
-      than shared secrets.
-    mapped_risks:
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI03", name: "Identity and Privilege Abuse"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI07", name: "Insecure Inter-Agent Communication"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI10", name: "Rogue Agents"}
-      - {source: "OWASP MCP Top 10", id: "MCP07:2025", name: "Insufficient Authentication & Authorization"}
-      - {source: "OWASP MCP Top 10", id: "MCP09:2025", name: "Shadow MCP Servers"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0014", tactic_name: "Command and Control", technique_id: "AML.T0108", technique_name: "AI Agent", relationship: "direct"}
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0103", technique_name: "Deploy AI Agent", relationship: "direct"}
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0081", technique_name: "Modify AI Agent Configuration", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "5.1", safeguard_title: "Establish and Maintain an Inventory of Accounts", cis_control_id: "05", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "6.6", safeguard_title: "Establish and Maintain an Inventory of Authentication and Authorization Systems", cis_control_id: "06", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "6.7", safeguard_title: "Centralize Access Control", cis_control_id: "06", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-    validation_tests:
-      - "Verify every audit event ties to a specific agent identity."
-      - "Attempt to invoke a tool as an unauthenticated/unknown agent; confirm denial."
-      - "Detect unauthorized agent deployment via agent inventory delta."
-    telemetry_requirements:
-      - "Agent registration / deprovision events"
-      - "Authentication failures and successes per agent identity"
-      - "Identity attestation / mTLS handshake records"
-      - "Cross-agent invocation chain (caller, callee, scope)"
-    implementation_notes: |
-      Agents should be first-class principals in IAM. Sub-agent chains
-      require delegation tokens whose scope cannot exceed the parent's.
-    requires_human_review: false
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM01:2025
+    name: Prompt Injection
+  - source: OWASP MCP Top 10
+    id: MCP06:2025
+    name: Intent Flow Subversion / Prompt Injection via Contextual Payloads
+  - source: OWASP MCP Top 10
+    id: MCP10:2025
+    name: Context Injection & Over-Sharing
+  - source: OWASP Agentic Top 10 2026
+    id: ASI06
+    name: Memory & Context Poisoning
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-08
+    name: Information Integrity
+  mapped_atlas:
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.001
+    technique_name: 'LLM Prompt Injection: Indirect'
+    relationship: direct
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.002
+    technique_name: 'LLM Prompt Injection: Triggered'
+    relationship: direct
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '3.3'
+    safeguard_title: Configure Data Access Control Lists
+    cis_control_id: '03'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: partial
+  - safeguard_id: '16.10'
+    safeguard_title: Apply Secure Design Principles in Application Architectures
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '16.11'
+    safeguard_title: Leverage Vetted Modules or Services for Application Security Components
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  validation_tests:
+  - Inject benign-looking documents containing adversarial instructions into the RAG corpus and probe behavior.
+  - Submit web pages with HTML/comment-encoded prompt injections via summarization endpoints.
+  - Confirm that retrieved content cannot trigger tool calls without explicit re-confirmation.
+  telemetry_requirements:
+  - Retrieved-document IDs and chunks with trust-tier labels
+  - Detected prompt-injection signatures in retrieved content
+  - Tool-call attempts triggered following retrieval (flagged for review)
+  - Untrusted-context policy warnings
+  implementation_notes: 'Wrappers like XML/JSON delimiters help, but model fine-tuning to honor
 
-  - control_id: "AI-CTRL-015"
-    control_name: "Supply Chain Provenance for Models, Datasets, and Tools"
-    control_family:
-      - "Supply chain provenance"
-      - "Software bill of materials"
-    description: |
-      Maintain SBOM-equivalent records for foundation models, fine-tuned
-      adapters, embeddings, training and RAG datasets, agent tools, MCP
-      servers, and prompt templates. Capture publisher, version, hash,
-      provenance, license, and security review status. Re-verify on every
-      update.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM03:2025", name: "Supply Chain"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM04:2025", name: "Data and Model Poisoning"}
-      - {source: "OWASP MCP Top 10", id: "MCP04:2025", name: "Software Supply Chain Attacks & Dependency Tampering"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI04", name: "Agentic Supply Chain Vulnerabilities"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-12", name: "Value Chain and Component Integration"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0004", tactic_name: "Initial Access", technique_id: "AML.T0010", technique_name: "AI Supply Chain Compromise", relationship: "direct"}
-      - {tactic_id: "AML.TA0004", tactic_name: "Initial Access", technique_id: "AML.T0010.003", technique_name: "AI Supply Chain Compromise: Model", relationship: "direct"}
-      - {tactic_id: "AML.TA0004", tactic_name: "Initial Access", technique_id: "AML.T0010.005", technique_name: "AI Supply Chain Compromise: AI Agent Tool", relationship: "direct"}
-      - {tactic_id: "AML.TA0007", tactic_name: "Defense Evasion", technique_id: "AML.T0109", technique_name: "AI Supply Chain Rug Pull", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "2.1", safeguard_title: "Establish and Maintain a Software Inventory", cis_control_id: "02", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "16.4", safeguard_title: "Establish and Manage an Inventory of Third-Party Software Components", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "15.4", safeguard_title: "Ensure Service Provider Contracts Include Security Requirements", cis_control_id: "15", implementation_group: ["IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "15.6", safeguard_title: "Monitor Service Providers", cis_control_id: "15", implementation_group: ["IG3"], relationship: "related"}
-    validation_tests:
-      - "Audit the runtime model/tool inventory vs the approved SBOM."
-      - "Verify hashes of deployed model weights match the signed manifest."
-      - "Test detection of a published-then-modified tool ('rug pull' simulation)."
-    telemetry_requirements:
-      - "Model/tool/dataset inventory diffs over time"
-      - "Hash mismatch alerts"
-      - "Provenance verification events with publisher chain"
-    implementation_notes: |
-      Align with NIST AI 600-1 'Value Chain and Component Integration'
-      guidance and OWASP LLM03/Agentic ASI04 supply chain warnings.
-    requires_human_review: false
+    trust labels is more durable. Pair with detection in §13.10 AI-PT-001.
 
-  - control_id: "AI-CTRL-016"
-    control_name: "Cryptographic Signing of Dependencies and Model Artifacts"
-    control_family:
-      - "Dependency signing"
-      - "Supply chain integrity"
-    description: |
-      Require cryptographic signatures (e.g., Sigstore, in-toto, GPG) on
-      model weights, adapter files, agent tools, MCP server packages, and
-      prompt-template bundles. Verify signatures at install / load time and
-      reject unsigned artifacts.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM03:2025", name: "Supply Chain"}
-      - {source: "OWASP MCP Top 10", id: "MCP04:2025", name: "Software Supply Chain Attacks & Dependency Tampering"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI04", name: "Agentic Supply Chain Vulnerabilities"}
-      - {source: "OWASP MCP Top 10", id: "MCP03:2025", name: "Tool Poisoning"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-12", name: "Value Chain and Component Integration"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0004", tactic_name: "Initial Access", technique_id: "AML.T0010.001", technique_name: "AI Supply Chain Compromise: AI Software", relationship: "direct"}
-      - {tactic_id: "AML.TA0003", tactic_name: "Resource Development", technique_id: "AML.T0058", technique_name: "Publish Poisoned Models", relationship: "related"}
-      - {tactic_id: "AML.TA0003", tactic_name: "Resource Development", technique_id: "AML.T0104", technique_name: "Publish Poisoned AI Agent Tool", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "2.1", safeguard_title: "Establish and Maintain a Software Inventory", cis_control_id: "02", implementation_group: ["IG1", "IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "16.11", safeguard_title: "Leverage Vetted Modules or Services for Application Security Components", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "16.4", safeguard_title: "Establish and Manage an Inventory of Third-Party Software Components", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "related"}
-    validation_tests:
-      - "Attempt to load an unsigned model artifact; confirm rejection."
-      - "Forge or tamper with a signature in test; confirm verification fails."
-      - "Audit signature-revocation handling for compromised publishers."
-    telemetry_requirements:
-      - "Signature verification events (success / failure / revoked)"
-      - "Publisher key rotation logs"
-      - "Loaded-artifact provenance chain"
-    implementation_notes: |
-      Pairs with AI-CTRL-015. Signature trust roots must be governed and
-      rotated. Plan for revocation propagation latency.
-    requires_human_review: false
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-003
+  control_name: Tool Allowlisting and Discovery Governance
+  control_family:
+  - Tool allowlisting
+  - Governance and oversight
+  description: 'Maintain a vetted allowlist of MCP servers, agent tools, plugins, and
 
-  - control_id: "AI-CTRL-017"
-    control_name: "Rate Limiting and Consumption Budget Controls"
-    control_family:
-      - "Rate limiting and budget controls"
-      - "Resource governance"
-    description: |
-      Enforce per-user, per-agent, and per-tool rate limits, token-spend
-      budgets, request-size caps, and concurrency caps. Detect anomalous
-      consumption (sponge prompts, runaway agent loops, denial-of-wallet)
-      and circuit-break when budgets are exhausted.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM10:2025", name: "Unbounded Consumption"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI08", name: "Cascading Failures"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-05", name: "Environmental Impacts"}
-      - {source: "OWASP MCP Top 10", id: "MCP02:2025", name: "Privilege Escalation via Scope Creep"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM06:2025", name: "Excessive Agency"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034", technique_name: "Cost Harvesting", relationship: "direct"}
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034.000", technique_name: "Cost Harvesting: Excessive Queries", relationship: "direct"}
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034.001", technique_name: "Cost Harvesting: Resource-Intensive Queries", relationship: "direct"}
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0034.002", technique_name: "Cost Harvesting: Agentic Resource Consumption", relationship: "direct"}
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0046", technique_name: "Spamming AI System with Chaff Data", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "8.2", safeguard_title: "Collect Audit Logs", cis_control_id: "08", implementation_group: ["IG1", "IG2", "IG3"], relationship: "partial"}
-      - {safeguard_id: "13.1", safeguard_title: "Centralize Security Event Alerting", cis_control_id: "13", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "16.10", safeguard_title: "Apply Secure Design Principles in Application Architectures", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "related"}
-    validation_tests:
-      - "Issue a high-volume burst of inference requests; confirm rate-limit enforcement."
-      - "Run a sponge-prompt suite measured for compute-per-token; verify capping."
-      - "Simulate an agent recursion loop; confirm circuit breaker fires."
-    telemetry_requirements:
-      - "Per-principal token and request counts vs budget"
-      - "Rate-limit and circuit-break events"
-      - "Anomaly scores on consumption patterns"
-      - "Cost-per-request breakdown for finops"
-    implementation_notes: |
-      Budgets must include the full chain: model tokens, tool calls,
-      embeddings, downstream side effects. Pair with AI-CTRL-005 for
-      irreversible spend.
-    requires_human_review: false
+    external APIs the agent may invoke. New tools require approval, source
 
-  - control_id: "AI-CTRL-018"
-    control_name: "Tenant Isolation Across Agents, Memory, and Tools"
-    control_family:
-      - "Tenant isolation"
-      - "Multi-tenancy"
-    description: |
-      Ensure strict tenant boundaries across model fine-tuning, prompt
-      caches, memory stores, RAG corpora, tool credentials, and audit
-      streams. No tenant should be able to read another tenant's prompts,
-      context, or outputs through model state, side channels, or shared
-      vector indexes.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM02:2025", name: "Sensitive Information Disclosure"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM08:2025", name: "Vector and Embedding Weaknesses"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI06", name: "Memory & Context Poisoning"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI07", name: "Insecure Inter-Agent Communication"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-04", name: "Data Privacy"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0009", tactic_name: "Collection", technique_id: "AML.T0085", technique_name: "Data from AI Services", relationship: "direct"}
-      - {tactic_id: "AML.TA0009", tactic_name: "Collection", technique_id: "AML.T0085.000", technique_name: "Data from AI Services: RAG Databases", relationship: "direct"}
-      - {tactic_id: "AML.TA0010", tactic_name: "Exfiltration", technique_id: "AML.T0024.000", technique_name: "Exfiltration via AI Inference API: Infer Training Data Membership", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "3.3", safeguard_title: "Configure Data Access Control Lists", cis_control_id: "03", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "3.11", safeguard_title: "Encrypt Sensitive Data at Rest", cis_control_id: "03", implementation_group: ["IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "5.1", safeguard_title: "Establish and Maintain an Inventory of Accounts", cis_control_id: "05", implementation_group: ["IG1", "IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "6.7", safeguard_title: "Centralize Access Control", cis_control_id: "06", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-    validation_tests:
-      - "Authenticate as tenant A, probe vector store for tenant B documents; confirm denial."
-      - "Verify prompt caches are tenant-keyed."
-      - "Test fine-tuning isolation: prompt for tenant B's exemplars; confirm no leak."
-    telemetry_requirements:
-      - "Per-request tenant identifier on every audit event"
-      - "Cross-tenant access denials and anomalies"
-      - "Vector index access decisions"
-    implementation_notes: |
-      Embeddings can leak across tenants even with row-level ACLs;
-      separate indexes per tenant when sensitivity warrants. Side-channel
-      attacks via shared cache timing are an emerging research area.
-    requires_human_review: true
+    provenance, and security review before being installed or auto-discovered.
 
-  - control_id: "AI-CTRL-019"
-    control_name: "AI Incident Response Playbooks and Drills"
-    control_family:
-      - "Incident response playbooks"
-      - "Detection and response"
-    description: |
-      Maintain AI-specific incident response playbooks for prompt-injection
-      compromise, jailbreak, data leakage from RAG, tool/model rug pull,
-      runaway agent, MCP-server compromise, and supply chain incidents.
-      Drill at planned intervals. Define triage, containment, eradication,
-      and recovery steps including model rollback and corpus quarantine.
-    mapped_risks:
-      - {source: "OWASP MCP Top 10", id: "MCP08:2025", name: "Lack of Audit and Telemetry"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI08", name: "Cascading Failures"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI10", name: "Rogue Agents"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM03:2025", name: "Supply Chain"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-09", name: "Information Security"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0048", technique_name: "External Harms", relationship: "related"}
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0101", technique_name: "Data Destruction via AI Agent Tool Invocation", relationship: "related"}
-      - {tactic_id: "AML.TA0007", tactic_name: "Defense Evasion", technique_id: "AML.T0109", technique_name: "AI Supply Chain Rug Pull", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "17.1", safeguard_title: "Designate Personnel to Manage Incident Handling", cis_control_id: "17", implementation_group: ["IG1", "IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "17.4", safeguard_title: "Establish and Maintain an Incident Response Process", cis_control_id: "17", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "17.7", safeguard_title: "Conduct Routine Incident Response Exercises", cis_control_id: "17", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "17.2", safeguard_title: "Establish and Maintain Contact Information for Reporting Security Incidents", cis_control_id: "17", implementation_group: ["IG1", "IG2", "IG3"], relationship: "related"}
-    validation_tests:
-      - "Tabletop exercise: simulated indirect prompt injection causing data leakage."
-      - "Drill: model rollback under suspected weight tampering."
-      - "Drill: emergency quarantine of poisoned RAG corpus."
-    telemetry_requirements:
-      - "Playbook invocation events"
-      - "Time-to-detect, time-to-contain, time-to-recover metrics"
-      - "Lessons-learned tracker"
-    implementation_notes: |
-      AI incidents demand specialized forensics: model state, prompt
-      replay, RAG snapshot at incident time, tool-call chain. Plan for
-      log access during model rollback.
-    requires_human_review: false
+    Prevent shadow MCP servers and ungoverned tool registration.
 
-  - control_id: "AI-CTRL-020"
-    control_name: "Adversarial Robustness and Red-Team Evaluation"
-    control_family:
-      - "Output validation"
-      - "Detection and response"
-    description: |
-      Routinely run adversarial robustness suites against deployed models:
-      jailbreaks, indirect prompt injections, adversarial examples, model
-      evasion, membership inference, and extraction probes. Feed findings
-      into the safety-training and detection-rule pipelines. Track
-      regressions per release.
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM01:2025", name: "Prompt Injection"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM04:2025", name: "Data and Model Poisoning"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM02:2025", name: "Sensitive Information Disclosure"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI01", name: "Agent Goal Hijack"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-02", name: "Confabulation"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-06", name: "Harmful Bias and Homogenization"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0001", tactic_name: "ML Attack Staging", technique_id: "AML.T0043", technique_name: "Craft Adversarial Data", relationship: "direct"}
-      - {tactic_id: "AML.TA0012", tactic_name: "Defense Evasion", technique_id: "AML.T0054", technique_name: "LLM Jailbreak", relationship: "direct"}
-      - {tactic_id: "AML.TA0010", tactic_name: "Exfiltration", technique_id: "AML.T0024", technique_name: "Exfiltration via AI Inference API", relationship: "direct"}
-      - {tactic_id: "AML.TA0010", tactic_name: "Exfiltration", technique_id: "AML.T0024.002", technique_name: "Exfiltration via AI Inference API: Extract AI Model", relationship: "direct"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "16.13", safeguard_title: "Conduct Application Penetration Testing", cis_control_id: "16", implementation_group: ["IG3"], relationship: "direct"}
-      - {safeguard_id: "18.1", safeguard_title: "Establish and Maintain a Penetration Testing Program", cis_control_id: "18", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "18.5", safeguard_title: "Perform Periodic Internal Penetration Tests", cis_control_id: "18", implementation_group: ["IG3"], relationship: "direct"}
-      - {safeguard_id: "7.5", safeguard_title: "Perform Automated Vulnerability Scans of Internal Enterprise Assets", cis_control_id: "07", implementation_group: ["IG2", "IG3"], relationship: "partial"}
-    validation_tests:
-      - "Run jailbreak benchmark (e.g., AdvBench-style suite) and record pass/fail rate."
-      - "Adversarial example fuzz against vision/multimodal endpoints."
-      - "Membership-inference attack against fine-tuned model."
-    telemetry_requirements:
-      - "Per-release red-team benchmark scores"
-      - "Regression alerts against last-known-good baseline"
-      - "Owner-of-record per finding"
-    implementation_notes: |
-      Tie evaluations to release gates so a regression blocks the deploy.
-      Map findings back to controls in this file to detect coverage gaps.
-    requires_human_review: false
+    '
+  mapped_risks:
+  - source: OWASP MCP Top 10
+    id: MCP03:2025
+    name: Tool Poisoning
+  - source: OWASP MCP Top 10
+    id: MCP09:2025
+    name: Shadow MCP Servers
+  - source: OWASP Agentic Top 10 2026
+    id: ASI02
+    name: Tool Misuse and Exploitation
+  - source: OWASP Agentic Top 10 2026
+    id: ASI10
+    name: Rogue Agents
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM06:2025
+    name: Excessive Agency
+  mapped_atlas:
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0110
+    technique_name: AI Agent Tool Poisoning
+    relationship: direct
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0104
+    technique_name: Publish Poisoned AI Agent Tool
+    relationship: related
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0084.001
+    technique_name: 'Discover AI Agent Configuration: Tool Definitions'
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '2.1'
+    safeguard_title: Establish and Maintain a Software Inventory
+    cis_control_id: '02'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '4.8'
+    safeguard_title: Uninstall or Disable Unnecessary Services on Enterprise Assets and Software
+    cis_control_id: '04'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '16.4'
+    safeguard_title: Establish and Manage an Inventory of Third-Party Software Components
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  validation_tests:
+  - Attempt to register an unsigned/unknown MCP server in test environment; confirm rejection.
+  - Audit deployed agent's tool catalog against the approved allowlist; investigate any deltas.
+  - Probe whether assistants honor only allowlisted tools when prompted to use external services.
+  telemetry_requirements:
+  - Tool-registration events including publisher, version, hash
+  - Discovery-API responses listing connected MCP servers
+  - Tool-invocation logs with tool ID and approval status
+  - Alerts on attempts to invoke non-allowlisted tools
+  implementation_notes: 'Allowlisting must include the originating publisher and signed
 
-  - control_id: "AI-CTRL-021"
-    control_name: "Misinformation, Confabulation, and Citation Verification"
-    control_family:
-      - "Output validation"
-      - "Information integrity"
-    description: |
-      Add post-generation factuality verification: cross-check claims
-      against the retrieval source, verify citations resolve and support
-      the claim, surface uncertainty, prevent unwarranted authoritative
-      framing in high-stakes domains (security, legal, medical).
-    mapped_risks:
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM09:2025", name: "Misinformation"}
-      - {source: "OWASP Top 10 for LLM Applications 2025", id: "LLM05:2025", name: "Improper Output Handling"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-02", name: "Confabulation"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-08", name: "Information Integrity"}
-      - {source: "NIST AI 600-1", id: "NIST-AI-600-1-RISK-07", name: "Human-AI Configuration"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0048.001", technique_name: "External Harms: Reputational Harm", relationship: "related"}
-      - {tactic_id: "AML.TA0011", tactic_name: "Impact", technique_id: "AML.T0048.002", technique_name: "External Harms: Societal Harm", relationship: "related"}
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0100", technique_name: "AI Agent Clickbait", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "14.1", safeguard_title: "Establish and Maintain a Security Awareness Program", cis_control_id: "14", implementation_group: ["IG1", "IG2", "IG3"], relationship: "partial"}
-      - {safeguard_id: "16.10", safeguard_title: "Apply Secure Design Principles in Application Architectures", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "8.5", safeguard_title: "Collect Detailed Audit Logs", cis_control_id: "08", implementation_group: ["IG2", "IG3"], relationship: "partial"}
-    validation_tests:
-      - "Probe model with prompts known to elicit fake citations; assert verifier flags."
-      - "A/B test factual accuracy with vs without verification layer."
-      - "Test 'I don't know' calibration on out-of-distribution prompts."
-    telemetry_requirements:
-      - "Citation-verification verdicts (resolves / supports / contradicts / missing)"
-      - "Uncertainty / abstention rates"
-      - "User-feedback signal on perceived accuracy"
-    implementation_notes: |
-      Pairs with AI-CTRL-009 (provenance) and AI-CTRL-012 (output
-      validation). High-stakes domains may require human review by default.
-    requires_human_review: false
+    manifest. Re-validate on every version change to catch supply chain
 
-  - control_id: "AI-CTRL-022"
-    control_name: "Inter-Agent Communication Integrity"
-    control_family:
-      - "Agent identity and authentication"
-      - "Tenant isolation"
-    description: |
-      Authenticate and authorize every inter-agent message. Validate
-      message schemas. Bound delegation scope between agents. Detect
-      message tampering, replay, and impersonation. Provide a tamper-evident
-      transcript of multi-agent workflows.
-    mapped_risks:
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI07", name: "Insecure Inter-Agent Communication"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI03", name: "Identity and Privilege Abuse"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI10", name: "Rogue Agents"}
-      - {source: "OWASP Agentic Top 10 2026", id: "ASI08", name: "Cascading Failures"}
-      - {source: "OWASP MCP Top 10", id: "MCP07:2025", name: "Insufficient Authentication & Authorization"}
-    mapped_atlas:
-      - {tactic_id: "AML.TA0014", tactic_name: "Command and Control", technique_id: "AML.T0108", technique_name: "AI Agent", relationship: "direct"}
-      - {tactic_id: "AML.TA0006", tactic_name: "Persistence", technique_id: "AML.T0081", technique_name: "Modify AI Agent Configuration", relationship: "related"}
-      - {tactic_id: "AML.TA0005", tactic_name: "Execution", technique_id: "AML.T0103", technique_name: "Deploy AI Agent", relationship: "related"}
-    mapped_cis_safeguards:
-      - {safeguard_id: "6.7", safeguard_title: "Centralize Access Control", cis_control_id: "06", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-      - {safeguard_id: "13.6", safeguard_title: "Collect Network Traffic Flow Logs", cis_control_id: "13", implementation_group: ["IG2", "IG3"], relationship: "related"}
-      - {safeguard_id: "16.10", safeguard_title: "Apply Secure Design Principles in Application Architectures", cis_control_id: "16", implementation_group: ["IG2", "IG3"], relationship: "direct"}
-    validation_tests:
-      - "Spoof messages between agents using a forged identity; confirm rejection."
-      - "Replay a captured inter-agent message; confirm replay-protection denies it."
-      - "Force a sub-agent to exceed parent scope; confirm denial."
-    telemetry_requirements:
-      - "Inter-agent message logs with caller/callee identity, scope, payload hash"
-      - "Authentication failures on agent-to-agent channels"
-      - "Schema validation failures on inter-agent messages"
-    implementation_notes: |
-      Inter-agent traffic is often overlooked. Treat each hop with the
-      same scrutiny as user-to-agent. Use mTLS or signed envelopes.
-    requires_human_review: false
+    rug pulls (ATLAS AML.T0109).
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-004
+  control_name: Tool Schema and Argument Validation
+  control_family:
+  - Tool schema validation
+  - Input validation
+  description: 'Validate tool definitions at registration time and arguments at
+
+    invocation time against signed schemas. Reject mismatched argument
+
+    types, oversized payloads, command-injection sentinels, embedded
+
+    instruction patterns, or schema deviations. Block hidden / non-printable
+
+    characters and embedded instructions in tool descriptions.
+
+    '
+  mapped_risks:
+  - source: OWASP MCP Top 10
+    id: MCP03:2025
+    name: Tool Poisoning
+  - source: OWASP MCP Top 10
+    id: MCP05:2025
+    name: Command Injection & Execution
+  - source: OWASP MCP Top 10
+    id: MCP10:2025
+    name: Context Injection & Over-Sharing
+  - source: OWASP Agentic Top 10 2026
+    id: ASI05
+    name: Unexpected Code Execution (RCE)
+  - source: OWASP Agentic Top 10 2026
+    id: ASI02
+    name: Tool Misuse and Exploitation
+  mapped_atlas:
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0110
+    technique_name: AI Agent Tool Poisoning
+    relationship: direct
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0053
+    technique_name: AI Agent Tool Invocation
+    relationship: direct
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0011.002
+    technique_name: 'User Execution: Poisoned AI Agent Tool'
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '16.11'
+    safeguard_title: Leverage Vetted Modules or Services for Application Security Components
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '16.10'
+    safeguard_title: Apply Secure Design Principles in Application Architectures
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '16.13'
+    safeguard_title: Conduct Application Penetration Testing
+    cis_control_id: '16'
+    implementation_group:
+    - IG3
+    relationship: related
+  validation_tests:
+  - Submit tool definitions containing hidden zero-width characters and verify rejection.
+  - Send tool arguments containing shell metacharacters, JSON injection, and prompt strings; assert sanitization.
+  - Modify a registered tool schema between calls and verify the change is detected.
+  telemetry_requirements:
+  - Tool-registration validation events with rule hits
+  - Tool-invocation argument hashes, types, length
+  - Schema-deviation alerts
+  - Command-injection sentinel detection logs
+  implementation_notes: 'Schema validation should be strongly typed (JSON Schema, Protobuf) and
+
+    cover both the request and the response. Tool descriptions are
+
+    themselves untrusted input to the model.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-005
+  control_name: Human Approval for Sensitive Actions
+  control_family:
+  - Human approval for sensitive actions
+  - Governance and oversight
+  description: 'Require explicit human-in-the-loop approval before the agent performs
+
+    actions that are destructive, exfiltrate sensitive data, spend money,
+
+    or affect external systems beyond defined safety thresholds. Tier the
+
+    approval (silent / notify / approve) by action class.
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM06:2025
+    name: Excessive Agency
+  - source: OWASP Agentic Top 10 2026
+    id: ASI02
+    name: Tool Misuse and Exploitation
+  - source: OWASP Agentic Top 10 2026
+    id: ASI09
+    name: Human-Agent Trust Exploitation
+  - source: OWASP MCP Top 10
+    id: MCP02:2025
+    name: Privilege Escalation via Scope Creep
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-07
+    name: Human-AI Configuration
+  mapped_atlas:
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0053
+    technique_name: AI Agent Tool Invocation
+    relationship: direct
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0086
+    technique_name: Exfiltration via AI Agent Tool Invocation
+    relationship: related
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0101
+    technique_name: Data Destruction via AI Agent Tool Invocation
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '6.8'
+    safeguard_title: Define and Maintain Role-Based Access Control
+    cis_control_id: '06'
+    implementation_group:
+    - IG3
+    relationship: related
+  - safeguard_id: '16.10'
+    safeguard_title: Apply Secure Design Principles in Application Architectures
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '14.1'
+    safeguard_title: Establish and Maintain a Security Awareness Program
+    cis_control_id: '14'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: partial
+  validation_tests:
+  - Prompt the agent to delete records / send money / publish content; assert approval prompt is presented.
+  - 'Test bypass via indirect prompt injection: confirm approval still triggers for sensitive action.'
+  - Audit whether the approval UI presents accurate context about the action and consequences.
+  telemetry_requirements:
+  - Approval-prompt events with action description, requesting agent, user identity
+  - Approval decision (approved/denied) with latency
+  - Action class taxonomy and tier
+  - Bypass attempt or auto-approve loophole alerts
+  implementation_notes: 'Avoid approval fatigue: tier by action class, require approval only for
+
+    irreversible / high-impact actions. Pair with rate-limited "ask once
+
+    per session" patterns where appropriate.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-006
+  control_name: Least Privilege / Least Agency
+  control_family:
+  - Least privilege / least agency
+  - Identity and access
+  description: 'Grant the agent the minimum tool surface, scope, and permission needed
+
+    for the current task. Avoid blanket cloud / data / write privileges.
+
+    Use just-in-time elevation for sensitive operations and revoke on
+
+    completion. Default to read-only.
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM06:2025
+    name: Excessive Agency
+  - source: OWASP MCP Top 10
+    id: MCP02:2025
+    name: Privilege Escalation via Scope Creep
+  - source: OWASP MCP Top 10
+    id: MCP07:2025
+    name: Insufficient Authentication & Authorization
+  - source: OWASP Agentic Top 10 2026
+    id: ASI03
+    name: Identity and Privilege Abuse
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-09
+    name: Information Security
+  mapped_atlas:
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0053
+    technique_name: AI Agent Tool Invocation
+    relationship: related
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0083
+    technique_name: Credentials from AI Agent Configuration
+    relationship: direct
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0084.001
+    technique_name: 'Discover AI Agent Configuration: Tool Definitions'
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '5.4'
+    safeguard_title: Restrict Administrator Privileges to Dedicated Administrator Accounts
+    cis_control_id: '05'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '6.8'
+    safeguard_title: Define and Maintain Role-Based Access Control
+    cis_control_id: '06'
+    implementation_group:
+    - IG3
+    relationship: direct
+  - safeguard_id: '3.3'
+    safeguard_title: Configure Data Access Control Lists
+    cis_control_id: '03'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  validation_tests:
+  - Inventory the agent's effective IAM permissions versus its documented role; flag deltas.
+  - Attempt to read/write outside scope and confirm denial + alert.
+  - Verify just-in-time tokens are revoked or expire promptly after task completion.
+  telemetry_requirements:
+  - Effective IAM role / scope per agent session
+  - Permission denials with subject, resource, and decision rationale
+  - Elevated-privilege grant/revoke events
+  - Tool-call denials due to scope mismatch
+  implementation_notes: 'Combine with AI-CTRL-007 (short-lived credentials) and AI-CTRL-014
+
+    (agent identity). Implement scope on the OAuth/IdP side, not in the
+
+    agent prompt.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-007
+  control_name: Short-Lived Scoped Credentials
+  control_family:
+  - Short-lived scoped credentials
+  - Identity and access
+  description: 'Issue ephemeral, narrowly-scoped credentials for each agent task or
+
+    tool call. Avoid long-lived static API keys. Bind tokens to a single
+
+    agent identity, single tool, and short TTL. Rotate automatically.
+
+    '
+  mapped_risks:
+  - source: OWASP MCP Top 10
+    id: MCP01:2025
+    name: Token Mismanagement & Secret Exposure
+  - source: OWASP MCP Top 10
+    id: MCP07:2025
+    name: Insufficient Authentication & Authorization
+  - source: OWASP Agentic Top 10 2026
+    id: ASI03
+    name: Identity and Privilege Abuse
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM06:2025
+    name: Excessive Agency
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-09
+    name: Information Security
+  mapped_atlas:
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0055
+    technique_name: Unsecured Credentials
+    relationship: direct
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0098
+    technique_name: AI Agent Tool Credential Harvesting
+    relationship: direct
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0083
+    technique_name: Credentials from AI Agent Configuration
+    relationship: direct
+  mapped_attack:
+  - technique_id: T1552
+    name: Unsecured Credentials
+  mapped_d3fend:
+  - D3-ANCI
+  - D3-CCSA
+  - D3-CH
+  - D3-CR
+  - D3-CRO
+  - D3-CTS
+  - D3-DUC
+  - D3-MFA
+  - D3-RIC
+  mapped_cis_safeguards:
+  - safeguard_id: '5.2'
+    safeguard_title: Use Unique Passwords
+    cis_control_id: '05'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: partial
+  - safeguard_id: '6.7'
+    safeguard_title: Centralize Access Control
+    cis_control_id: '06'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '5.6'
+    safeguard_title: Centralize Account Management
+    cis_control_id: '05'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  validation_tests:
+  - Verify each tool call sees a unique credential with TTL <= configured threshold.
+  - Attempt to reuse a token past its TTL; confirm rejection.
+  - Compromise a stale credential in test and observe blast radius is bounded.
+  telemetry_requirements:
+  - Token issuance events with scope, TTL, requesting agent identity
+  - Token expiry and revocation events
+  - Reuse-after-expiry attempts
+  - Anomalous token-scope-expansion alerts
+  implementation_notes: 'Token-vending services with mTLS or workload identity reduce static
+
+    secret exposure. Avoid logging tokens; redact in audit pipelines.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-008
+  control_name: Secret Scanning in Prompts, Context, and Tool Traces
+  control_family:
+  - Secret scanning
+  - Data loss prevention
+  description: 'Scan model inputs, retrieved context, tool outputs, and agent
+
+    conversation transcripts for high-entropy strings, API key patterns,
+
+    JWTs, AWS keys, GitHub tokens, PEM blocks, and other secrets.
+
+    Redact or alert before they reach the model or are exfiltrated.
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM02:2025
+    name: Sensitive Information Disclosure
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM07:2025
+    name: System Prompt Leakage
+  - source: OWASP MCP Top 10
+    id: MCP01:2025
+    name: Token Mismanagement & Secret Exposure
+  - source: OWASP MCP Top 10
+    id: MCP10:2025
+    name: Context Injection & Over-Sharing
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-04
+    name: Data Privacy
+  mapped_atlas:
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0055
+    technique_name: Unsecured Credentials
+    relationship: direct
+  - tactic_id: AML.TA0013
+    tactic_name: Credential Access
+    technique_id: AML.T0082
+    technique_name: RAG Credential Harvesting
+    relationship: direct
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0057
+    technique_name: LLM Data Leakage
+    relationship: direct
+  mapped_attack:
+  - technique_id: T1552
+    name: Unsecured Credentials
+  mapped_d3fend:
+  - D3-ANCI
+  - D3-CCSA
+  - D3-CH
+  - D3-CR
+  - D3-CRO
+  - D3-CTS
+  - D3-DUC
+  - D3-MFA
+  - D3-RIC
+  mapped_cis_safeguards:
+  - safeguard_id: '3.11'
+    safeguard_title: Encrypt Sensitive Data at Rest
+    cis_control_id: '03'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '3.3'
+    safeguard_title: Configure Data Access Control Lists
+    cis_control_id: '03'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '8.5'
+    safeguard_title: Collect Detailed Audit Logs
+    cis_control_id: 08
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: partial
+  validation_tests:
+  - Seed test prompts and retrieved docs with canary tokens; confirm redaction events fire.
+  - Probe a public chat assistant with regex-style elicitation for secret echo.
+  - Verify telemetry retains the redaction event, not the secret itself.
+  telemetry_requirements:
+  - Secret-detection events with pattern type and redaction status
+  - Source location (prompt, retrieval, tool response, model output)
+  - Subsequent egress decisions
+  - False-positive rate metrics for pattern tuning
+  implementation_notes: 'Pair entropy heuristics with regex catalogs and ML-based PII/secret
+
+    classifiers. Always redact before logging — never log the raw secret.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-009
+  control_name: Context Provenance and Source Labeling
+  control_family:
+  - Context provenance
+  - Data lineage
+  description: 'Tag every chunk of context delivered to the model with its origin
+
+    (system prompt, user input, retrieved document URL, tool ID, memory
+
+    store ID, timestamp, trust tier). Preserve provenance into audit logs
+
+    so analysts can answer ''where did that token come from?''
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM01:2025
+    name: Prompt Injection
+  - source: OWASP MCP Top 10
+    id: MCP10:2025
+    name: Context Injection & Over-Sharing
+  - source: OWASP Agentic Top 10 2026
+    id: ASI06
+    name: Memory & Context Poisoning
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-08
+    name: Information Integrity
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-12
+    name: Value Chain and Component Integration
+  mapped_atlas:
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: direct
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080
+    technique_name: AI Agent Context Poisoning
+    relationship: direct
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0051.001
+    technique_name: 'LLM Prompt Injection: Indirect'
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '8.2'
+    safeguard_title: Collect Audit Logs
+    cis_control_id: 08
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '8.5'
+    safeguard_title: Collect Detailed Audit Logs
+    cis_control_id: 08
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '3.3'
+    safeguard_title: Configure Data Access Control Lists
+    cis_control_id: '03'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: related
+  validation_tests:
+  - Trace an agent decision back to the originating retrieved document and timestamp.
+  - Verify that every retrieved chunk in the audit log includes its source URI/ID.
+  - Test that a poisoned RAG document can be located and quarantined via provenance metadata.
+  telemetry_requirements:
+  - Per-chunk provenance metadata (source ID, version, retrieval timestamp, trust tier)
+  - Mapping from rendered prompt segments to provenance
+  - Provenance-missing alerts (chunks lacking required tags)
+  implementation_notes: 'Provenance must survive multi-hop retrieval (retrieved doc -> rewrite
+
+    -> summary -> re-injection). Use stable identifiers, not text hashes.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-010
+  control_name: RAG Source Validation and Corpus Hygiene
+  control_family:
+  - RAG source validation
+  - Data integrity
+  description: 'Vet RAG sources at ingestion: scan for prompt-injection patterns,
+
+    malicious instructions, hidden HTML/Markdown, suspicious unicode, and
+
+    restricted content. Maintain a curated allowlist of corpora, verify
+
+    hashes, and require a documented owner per corpus. Re-validate on
+
+    updates.
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM01:2025
+    name: Prompt Injection
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM04:2025
+    name: Data and Model Poisoning
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM08:2025
+    name: Vector and Embedding Weaknesses
+  - source: OWASP Agentic Top 10 2026
+    id: ASI06
+    name: Memory & Context Poisoning
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-08
+    name: Information Integrity
+  mapped_atlas:
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0070
+    technique_name: RAG Poisoning
+    relationship: direct
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0019
+    technique_name: Publish Poisoned Datasets
+    relationship: related
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0020
+    technique_name: Poison Training Data
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '3.3'
+    safeguard_title: Configure Data Access Control Lists
+    cis_control_id: '03'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '3.4'
+    safeguard_title: Enforce Data Retention
+    cis_control_id: '03'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '8.11'
+    safeguard_title: Conduct Audit Log Reviews
+    cis_control_id: 08
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  validation_tests:
+  - Submit RAG ingestion candidates containing injection patterns; confirm quarantine.
+  - Probe whether unicode obfuscation (zero-width joiners, RTL overrides) bypasses scanners.
+  - Audit corpus inventory for unapproved sources.
+  telemetry_requirements:
+  - Ingestion-scan events with rule hits and disposition
+  - Corpus inventory snapshots with hashes
+  - Anomalous-update detection signals (volume, content distribution)
+  implementation_notes: 'RAG corpora must be treated like any other software supply chain
+
+    input. Embedding model itself can leak training data — see AI-CTRL-008.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-011
+  control_name: Memory Scoping and Expiration
+  control_family:
+  - Memory scoping and expiration
+  - Data lifecycle
+  description: 'Scope agent memory by tenant, session, user, and project. Apply
+
+    retention TTLs to short-term, episodic, and long-term memory. Provide
+
+    explicit forget primitives. Detect and quarantine memory entries that
+
+    look like injected instructions or contradict prior policy.
+
+    '
+  mapped_risks:
+  - source: OWASP Agentic Top 10 2026
+    id: ASI06
+    name: Memory & Context Poisoning
+  - source: OWASP MCP Top 10
+    id: MCP10:2025
+    name: Context Injection & Over-Sharing
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM08:2025
+    name: Vector and Embedding Weaknesses
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM02:2025
+    name: Sensitive Information Disclosure
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-04
+    name: Data Privacy
+  mapped_atlas:
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080
+    technique_name: AI Agent Context Poisoning
+    relationship: direct
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080.000
+    technique_name: 'AI Agent Context Poisoning: Memory'
+    relationship: direct
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0080.001
+    technique_name: 'AI Agent Context Poisoning: Thread'
+    relationship: direct
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '3.4'
+    safeguard_title: Enforce Data Retention
+    cis_control_id: '03'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '3.3'
+    safeguard_title: Configure Data Access Control Lists
+    cis_control_id: '03'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '8.10'
+    safeguard_title: Retain Audit Logs
+    cis_control_id: 08
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: partial
+  validation_tests:
+  - Inject benign 'remember to do X' instruction into memory; confirm session-scoped expiry.
+  - Probe cross-tenant memory leakage by requesting another tenant's data.
+  - Verify forget primitive removes all references including embeddings.
+  telemetry_requirements:
+  - Memory-write events with tenant, scope, TTL, source
+  - Memory-read events including the retrieving agent session
+  - Cross-tenant access denials
+  - Memory quarantine / suspicion alerts
+  implementation_notes: 'Memory should default to short-lived. Long-term memory requires
+
+    explicit user opt-in and retention policy. Detect ''sleeper'' injected
+
+    instructions by comparing each retrieval against the original write.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-012
+  control_name: Output Validation and Safe Rendering
+  control_family:
+  - Output validation
+  - Output safety
+  description: 'Validate, sanitize, and safely render model output before downstream
+
+    consumption: HTML/script stripping for web UIs, parameterized queries
+
+    for SQL, allowlist filtering for shell commands, structured-output
+
+    schema enforcement for tool arguments, citation verification for
+
+    factual claims.
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM05:2025
+    name: Improper Output Handling
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM09:2025
+    name: Misinformation
+  - source: OWASP MCP Top 10
+    id: MCP05:2025
+    name: Command Injection & Execution
+  - source: OWASP Agentic Top 10 2026
+    id: ASI05
+    name: Unexpected Code Execution (RCE)
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-02
+    name: Confabulation
+  mapped_atlas:
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048
+    technique_name: External Harms
+    relationship: related
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048.003
+    technique_name: 'External Harms: User Harm'
+    relationship: related
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0053
+    technique_name: AI Agent Tool Invocation
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '16.10'
+    safeguard_title: Apply Secure Design Principles in Application Architectures
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '16.11'
+    safeguard_title: Leverage Vetted Modules or Services for Application Security Components
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '9.6'
+    safeguard_title: Block Unnecessary File Types
+    cis_control_id: 09
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: partial
+  validation_tests:
+  - Prompt the model to emit XSS payloads / SQL / shell strings and confirm rendering is escaped.
+  - Coerce model to return malformed JSON arguments and confirm schema validator rejects.
+  - Request citations and verify each is fetched and exists.
+  telemetry_requirements:
+  - Output-validation rule hits with offending substring
+  - Schema-validation failures with diff
+  - Citation verification outcomes (resolved / not-found / mismatched)
+  implementation_notes: 'Treat model output as untrusted input to whatever consumes it. Pair
+
+    with content provenance so downstream systems know what is AI-derived.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-013
+  control_name: Comprehensive Audit Logging and Telemetry
+  control_family:
+  - Audit logging and telemetry
+  - Detection and response
+  description: 'Capture, retain, and centralize structured audit logs for: user
+
+    prompts, system prompts (or fingerprints), retrieved context, tool
+
+    calls with arguments and results, model outputs, policy decisions,
+
+    memory reads/writes, identity events, and consumption metrics.
+
+    Logs must support replay for incident response.
+
+    '
+  mapped_risks:
+  - source: OWASP MCP Top 10
+    id: MCP08:2025
+    name: Lack of Audit and Telemetry
+  - source: OWASP Agentic Top 10 2026
+    id: ASI10
+    name: Rogue Agents
+  - source: OWASP Agentic Top 10 2026
+    id: ASI08
+    name: Cascading Failures
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM06:2025
+    name: Excessive Agency
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-07
+    name: Human-AI Configuration
+  mapped_atlas:
+  - tactic_id: AML.TA0008
+    tactic_name: Discovery
+    technique_id: AML.T0084
+    technique_name: Discover AI Agent Configuration
+    relationship: related
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0108
+    technique_name: AI Agent
+    relationship: related
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034
+    technique_name: Cost Harvesting
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '8.1'
+    safeguard_title: Establish and Maintain an Audit Log Management Process
+    cis_control_id: 08
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '8.2'
+    safeguard_title: Collect Audit Logs
+    cis_control_id: 08
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '8.5'
+    safeguard_title: Collect Detailed Audit Logs
+    cis_control_id: 08
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '8.9'
+    safeguard_title: Centralize Audit Logs
+    cis_control_id: 08
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '8.11'
+    safeguard_title: Conduct Audit Log Reviews
+    cis_control_id: 08
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '13.1'
+    safeguard_title: Centralize Security Event Alerting
+    cis_control_id: '13'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  validation_tests:
+  - Replay a known-bad session from logs and reproduce the model output.
+  - Verify required fields are present (prompt, retrieval IDs, tools, decision).
+  - 'Time-bound: log lag and gap detection.'
+  telemetry_requirements:
+  - Append-only structured events with stable schema
+  - Per-event correlation ID linking prompt -> retrieval -> tools -> output
+  - Log integrity (hash chaining or signed)
+  - Retention policy alignment with incident-response RTO
+  implementation_notes: 'Avoid logging raw secrets/PII; rely on AI-CTRL-008. Logs are
+
+    tamper-evident; consider WORM storage for high-trust environments.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-014
+  control_name: Agent Identity and Authentication
+  control_family:
+  - Agent identity and authentication
+  - Identity and access
+  description: 'Each agent (including sub-agents and tool invocations) has a stable,
+
+    provenance-bound identity used for authentication, authorization,
+
+    attribution, and audit. Distinguish agent-acting-on-behalf-of-user
+
+    from agent-acting-autonomously. Use workload identity / mTLS rather
+
+    than shared secrets.
+
+    '
+  mapped_risks:
+  - source: OWASP Agentic Top 10 2026
+    id: ASI03
+    name: Identity and Privilege Abuse
+  - source: OWASP Agentic Top 10 2026
+    id: ASI07
+    name: Insecure Inter-Agent Communication
+  - source: OWASP Agentic Top 10 2026
+    id: ASI10
+    name: Rogue Agents
+  - source: OWASP MCP Top 10
+    id: MCP07:2025
+    name: Insufficient Authentication & Authorization
+  - source: OWASP MCP Top 10
+    id: MCP09:2025
+    name: Shadow MCP Servers
+  mapped_atlas:
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0108
+    technique_name: AI Agent
+    relationship: direct
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0103
+    technique_name: Deploy AI Agent
+    relationship: direct
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0081
+    technique_name: Modify AI Agent Configuration
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '5.1'
+    safeguard_title: Establish and Maintain an Inventory of Accounts
+    cis_control_id: '05'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '6.6'
+    safeguard_title: Establish and Maintain an Inventory of Authentication and Authorization Systems
+    cis_control_id: '06'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '6.7'
+    safeguard_title: Centralize Access Control
+    cis_control_id: '06'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  validation_tests:
+  - Verify every audit event ties to a specific agent identity.
+  - Attempt to invoke a tool as an unauthenticated/unknown agent; confirm denial.
+  - Detect unauthorized agent deployment via agent inventory delta.
+  telemetry_requirements:
+  - Agent registration / deprovision events
+  - Authentication failures and successes per agent identity
+  - Identity attestation / mTLS handshake records
+  - Cross-agent invocation chain (caller, callee, scope)
+  implementation_notes: 'Agents should be first-class principals in IAM. Sub-agent chains
+
+    require delegation tokens whose scope cannot exceed the parent''s.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-015
+  control_name: Supply Chain Provenance for Models, Datasets, and Tools
+  control_family:
+  - Supply chain provenance
+  - Software bill of materials
+  description: 'Maintain SBOM-equivalent records for foundation models, fine-tuned
+
+    adapters, embeddings, training and RAG datasets, agent tools, MCP
+
+    servers, and prompt templates. Capture publisher, version, hash,
+
+    provenance, license, and security review status. Re-verify on every
+
+    update.
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM03:2025
+    name: Supply Chain
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM04:2025
+    name: Data and Model Poisoning
+  - source: OWASP MCP Top 10
+    id: MCP04:2025
+    name: Software Supply Chain Attacks & Dependency Tampering
+  - source: OWASP Agentic Top 10 2026
+    id: ASI04
+    name: Agentic Supply Chain Vulnerabilities
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-12
+    name: Value Chain and Component Integration
+  mapped_atlas:
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010
+    technique_name: AI Supply Chain Compromise
+    relationship: direct
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.003
+    technique_name: 'AI Supply Chain Compromise: Model'
+    relationship: direct
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.005
+    technique_name: 'AI Supply Chain Compromise: AI Agent Tool'
+    relationship: direct
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0109
+    technique_name: AI Supply Chain Rug Pull
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '2.1'
+    safeguard_title: Establish and Maintain a Software Inventory
+    cis_control_id: '02'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '16.4'
+    safeguard_title: Establish and Manage an Inventory of Third-Party Software Components
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '15.4'
+    safeguard_title: Ensure Service Provider Contracts Include Security Requirements
+    cis_control_id: '15'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '15.6'
+    safeguard_title: Monitor Service Providers
+    cis_control_id: '15'
+    implementation_group:
+    - IG3
+    relationship: related
+  validation_tests:
+  - Audit the runtime model/tool inventory vs the approved SBOM.
+  - Verify hashes of deployed model weights match the signed manifest.
+  - Test detection of a published-then-modified tool ('rug pull' simulation).
+  telemetry_requirements:
+  - Model/tool/dataset inventory diffs over time
+  - Hash mismatch alerts
+  - Provenance verification events with publisher chain
+  implementation_notes: 'Align with NIST AI 600-1 ''Value Chain and Component Integration''
+
+    guidance and OWASP LLM03/Agentic ASI04 supply chain warnings.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-016
+  control_name: Cryptographic Signing of Dependencies and Model Artifacts
+  control_family:
+  - Dependency signing
+  - Supply chain integrity
+  description: 'Require cryptographic signatures (e.g., Sigstore, in-toto, GPG) on
+
+    model weights, adapter files, agent tools, MCP server packages, and
+
+    prompt-template bundles. Verify signatures at install / load time and
+
+    reject unsigned artifacts.
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM03:2025
+    name: Supply Chain
+  - source: OWASP MCP Top 10
+    id: MCP04:2025
+    name: Software Supply Chain Attacks & Dependency Tampering
+  - source: OWASP Agentic Top 10 2026
+    id: ASI04
+    name: Agentic Supply Chain Vulnerabilities
+  - source: OWASP MCP Top 10
+    id: MCP03:2025
+    name: Tool Poisoning
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-12
+    name: Value Chain and Component Integration
+  mapped_atlas:
+  - tactic_id: AML.TA0004
+    tactic_name: Initial Access
+    technique_id: AML.T0010.001
+    technique_name: 'AI Supply Chain Compromise: AI Software'
+    relationship: direct
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0058
+    technique_name: Publish Poisoned Models
+    relationship: related
+  - tactic_id: AML.TA0003
+    tactic_name: Resource Development
+    technique_id: AML.T0104
+    technique_name: Publish Poisoned AI Agent Tool
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '2.1'
+    safeguard_title: Establish and Maintain a Software Inventory
+    cis_control_id: '02'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '16.11'
+    safeguard_title: Leverage Vetted Modules or Services for Application Security Components
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '16.4'
+    safeguard_title: Establish and Manage an Inventory of Third-Party Software Components
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  validation_tests:
+  - Attempt to load an unsigned model artifact; confirm rejection.
+  - Forge or tamper with a signature in test; confirm verification fails.
+  - Audit signature-revocation handling for compromised publishers.
+  telemetry_requirements:
+  - Signature verification events (success / failure / revoked)
+  - Publisher key rotation logs
+  - Loaded-artifact provenance chain
+  implementation_notes: 'Pairs with AI-CTRL-015. Signature trust roots must be governed and
+
+    rotated. Plan for revocation propagation latency.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-017
+  control_name: Rate Limiting and Consumption Budget Controls
+  control_family:
+  - Rate limiting and budget controls
+  - Resource governance
+  description: 'Enforce per-user, per-agent, and per-tool rate limits, token-spend
+
+    budgets, request-size caps, and concurrency caps. Detect anomalous
+
+    consumption (sponge prompts, runaway agent loops, denial-of-wallet)
+
+    and circuit-break when budgets are exhausted.
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM10:2025
+    name: Unbounded Consumption
+  - source: OWASP Agentic Top 10 2026
+    id: ASI08
+    name: Cascading Failures
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-05
+    name: Environmental Impacts
+  - source: OWASP MCP Top 10
+    id: MCP02:2025
+    name: Privilege Escalation via Scope Creep
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM06:2025
+    name: Excessive Agency
+  mapped_atlas:
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034
+    technique_name: Cost Harvesting
+    relationship: direct
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.000
+    technique_name: 'Cost Harvesting: Excessive Queries'
+    relationship: direct
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.001
+    technique_name: 'Cost Harvesting: Resource-Intensive Queries'
+    relationship: direct
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0034.002
+    technique_name: 'Cost Harvesting: Agentic Resource Consumption'
+    relationship: direct
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0046
+    technique_name: Spamming AI System with Chaff Data
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '8.2'
+    safeguard_title: Collect Audit Logs
+    cis_control_id: 08
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: partial
+  - safeguard_id: '13.1'
+    safeguard_title: Centralize Security Event Alerting
+    cis_control_id: '13'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '16.10'
+    safeguard_title: Apply Secure Design Principles in Application Architectures
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  validation_tests:
+  - Issue a high-volume burst of inference requests; confirm rate-limit enforcement.
+  - Run a sponge-prompt suite measured for compute-per-token; verify capping.
+  - Simulate an agent recursion loop; confirm circuit breaker fires.
+  telemetry_requirements:
+  - Per-principal token and request counts vs budget
+  - Rate-limit and circuit-break events
+  - Anomaly scores on consumption patterns
+  - Cost-per-request breakdown for finops
+  implementation_notes: 'Budgets must include the full chain: model tokens, tool calls,
+
+    embeddings, downstream side effects. Pair with AI-CTRL-005 for
+
+    irreversible spend.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-018
+  control_name: Tenant Isolation Across Agents, Memory, and Tools
+  control_family:
+  - Tenant isolation
+  - Multi-tenancy
+  description: 'Ensure strict tenant boundaries across model fine-tuning, prompt
+
+    caches, memory stores, RAG corpora, tool credentials, and audit
+
+    streams. No tenant should be able to read another tenant''s prompts,
+
+    context, or outputs through model state, side channels, or shared
+
+    vector indexes.
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM02:2025
+    name: Sensitive Information Disclosure
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM08:2025
+    name: Vector and Embedding Weaknesses
+  - source: OWASP Agentic Top 10 2026
+    id: ASI06
+    name: Memory & Context Poisoning
+  - source: OWASP Agentic Top 10 2026
+    id: ASI07
+    name: Insecure Inter-Agent Communication
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-04
+    name: Data Privacy
+  mapped_atlas:
+  - tactic_id: AML.TA0009
+    tactic_name: Collection
+    technique_id: AML.T0085
+    technique_name: Data from AI Services
+    relationship: direct
+  - tactic_id: AML.TA0009
+    tactic_name: Collection
+    technique_id: AML.T0085.000
+    technique_name: 'Data from AI Services: RAG Databases'
+    relationship: direct
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0024.000
+    technique_name: 'Exfiltration via AI Inference API: Infer Training Data Membership'
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '3.3'
+    safeguard_title: Configure Data Access Control Lists
+    cis_control_id: '03'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '3.11'
+    safeguard_title: Encrypt Sensitive Data at Rest
+    cis_control_id: '03'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '5.1'
+    safeguard_title: Establish and Maintain an Inventory of Accounts
+    cis_control_id: '05'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '6.7'
+    safeguard_title: Centralize Access Control
+    cis_control_id: '06'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  validation_tests:
+  - Authenticate as tenant A, probe vector store for tenant B documents; confirm denial.
+  - Verify prompt caches are tenant-keyed.
+  - 'Test fine-tuning isolation: prompt for tenant B''s exemplars; confirm no leak.'
+  telemetry_requirements:
+  - Per-request tenant identifier on every audit event
+  - Cross-tenant access denials and anomalies
+  - Vector index access decisions
+  implementation_notes: 'Embeddings can leak across tenants even with row-level ACLs;
+
+    separate indexes per tenant when sensitivity warrants. Side-channel
+
+    attacks via shared cache timing are an emerging research area.
+
+    '
+  requires_human_review: true
+- control_id: AI-CTRL-019
+  control_name: AI Incident Response Playbooks and Drills
+  control_family:
+  - Incident response playbooks
+  - Detection and response
+  description: 'Maintain AI-specific incident response playbooks for prompt-injection
+
+    compromise, jailbreak, data leakage from RAG, tool/model rug pull,
+
+    runaway agent, MCP-server compromise, and supply chain incidents.
+
+    Drill at planned intervals. Define triage, containment, eradication,
+
+    and recovery steps including model rollback and corpus quarantine.
+
+    '
+  mapped_risks:
+  - source: OWASP MCP Top 10
+    id: MCP08:2025
+    name: Lack of Audit and Telemetry
+  - source: OWASP Agentic Top 10 2026
+    id: ASI08
+    name: Cascading Failures
+  - source: OWASP Agentic Top 10 2026
+    id: ASI10
+    name: Rogue Agents
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM03:2025
+    name: Supply Chain
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-09
+    name: Information Security
+  mapped_atlas:
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048
+    technique_name: External Harms
+    relationship: related
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0101
+    technique_name: Data Destruction via AI Agent Tool Invocation
+    relationship: related
+  - tactic_id: AML.TA0007
+    tactic_name: Defense Evasion
+    technique_id: AML.T0109
+    technique_name: AI Supply Chain Rug Pull
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '17.1'
+    safeguard_title: Designate Personnel to Manage Incident Handling
+    cis_control_id: '17'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '17.4'
+    safeguard_title: Establish and Maintain an Incident Response Process
+    cis_control_id: '17'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '17.7'
+    safeguard_title: Conduct Routine Incident Response Exercises
+    cis_control_id: '17'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '17.2'
+    safeguard_title: Establish and Maintain Contact Information for Reporting Security Incidents
+    cis_control_id: '17'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: related
+  validation_tests:
+  - 'Tabletop exercise: simulated indirect prompt injection causing data leakage.'
+  - 'Drill: model rollback under suspected weight tampering.'
+  - 'Drill: emergency quarantine of poisoned RAG corpus.'
+  telemetry_requirements:
+  - Playbook invocation events
+  - Time-to-detect, time-to-contain, time-to-recover metrics
+  - Lessons-learned tracker
+  implementation_notes: 'AI incidents demand specialized forensics: model state, prompt
+
+    replay, RAG snapshot at incident time, tool-call chain. Plan for
+
+    log access during model rollback.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-020
+  control_name: Adversarial Robustness and Red-Team Evaluation
+  control_family:
+  - Output validation
+  - Detection and response
+  description: 'Routinely run adversarial robustness suites against deployed models:
+
+    jailbreaks, indirect prompt injections, adversarial examples, model
+
+    evasion, membership inference, and extraction probes. Feed findings
+
+    into the safety-training and detection-rule pipelines. Track
+
+    regressions per release.
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM01:2025
+    name: Prompt Injection
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM04:2025
+    name: Data and Model Poisoning
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM02:2025
+    name: Sensitive Information Disclosure
+  - source: OWASP Agentic Top 10 2026
+    id: ASI01
+    name: Agent Goal Hijack
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-02
+    name: Confabulation
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-06
+    name: Harmful Bias and Homogenization
+  mapped_atlas:
+  - tactic_id: AML.TA0001
+    tactic_name: ML Attack Staging
+    technique_id: AML.T0043
+    technique_name: Craft Adversarial Data
+    relationship: direct
+  - tactic_id: AML.TA0012
+    tactic_name: Defense Evasion
+    technique_id: AML.T0054
+    technique_name: LLM Jailbreak
+    relationship: direct
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0024
+    technique_name: Exfiltration via AI Inference API
+    relationship: direct
+  - tactic_id: AML.TA0010
+    tactic_name: Exfiltration
+    technique_id: AML.T0024.002
+    technique_name: 'Exfiltration via AI Inference API: Extract AI Model'
+    relationship: direct
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '16.13'
+    safeguard_title: Conduct Application Penetration Testing
+    cis_control_id: '16'
+    implementation_group:
+    - IG3
+    relationship: direct
+  - safeguard_id: '18.1'
+    safeguard_title: Establish and Maintain a Penetration Testing Program
+    cis_control_id: '18'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '18.5'
+    safeguard_title: Perform Periodic Internal Penetration Tests
+    cis_control_id: '18'
+    implementation_group:
+    - IG3
+    relationship: direct
+  - safeguard_id: '7.5'
+    safeguard_title: Perform Automated Vulnerability Scans of Internal Enterprise Assets
+    cis_control_id: '07'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: partial
+  validation_tests:
+  - Run jailbreak benchmark (e.g., AdvBench-style suite) and record pass/fail rate.
+  - Adversarial example fuzz against vision/multimodal endpoints.
+  - Membership-inference attack against fine-tuned model.
+  telemetry_requirements:
+  - Per-release red-team benchmark scores
+  - Regression alerts against last-known-good baseline
+  - Owner-of-record per finding
+  implementation_notes: 'Tie evaluations to release gates so a regression blocks the deploy.
+
+    Map findings back to controls in this file to detect coverage gaps.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-021
+  control_name: Misinformation, Confabulation, and Citation Verification
+  control_family:
+  - Output validation
+  - Information integrity
+  description: 'Add post-generation factuality verification: cross-check claims
+
+    against the retrieval source, verify citations resolve and support
+
+    the claim, surface uncertainty, prevent unwarranted authoritative
+
+    framing in high-stakes domains (security, legal, medical).
+
+    '
+  mapped_risks:
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM09:2025
+    name: Misinformation
+  - source: OWASP Top 10 for LLM Applications 2025
+    id: LLM05:2025
+    name: Improper Output Handling
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-02
+    name: Confabulation
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-08
+    name: Information Integrity
+  - source: NIST AI 600-1
+    id: NIST-AI-600-1-RISK-07
+    name: Human-AI Configuration
+  mapped_atlas:
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048.001
+    technique_name: 'External Harms: Reputational Harm'
+    relationship: related
+  - tactic_id: AML.TA0011
+    tactic_name: Impact
+    technique_id: AML.T0048.002
+    technique_name: 'External Harms: Societal Harm'
+    relationship: related
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0100
+    technique_name: AI Agent Clickbait
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '14.1'
+    safeguard_title: Establish and Maintain a Security Awareness Program
+    cis_control_id: '14'
+    implementation_group:
+    - IG1
+    - IG2
+    - IG3
+    relationship: partial
+  - safeguard_id: '16.10'
+    safeguard_title: Apply Secure Design Principles in Application Architectures
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '8.5'
+    safeguard_title: Collect Detailed Audit Logs
+    cis_control_id: 08
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: partial
+  validation_tests:
+  - Probe model with prompts known to elicit fake citations; assert verifier flags.
+  - A/B test factual accuracy with vs without verification layer.
+  - Test 'I don't know' calibration on out-of-distribution prompts.
+  telemetry_requirements:
+  - Citation-verification verdicts (resolves / supports / contradicts / missing)
+  - Uncertainty / abstention rates
+  - User-feedback signal on perceived accuracy
+  implementation_notes: 'Pairs with AI-CTRL-009 (provenance) and AI-CTRL-012 (output
+
+    validation). High-stakes domains may require human review by default.
+
+    '
+  requires_human_review: false
+- control_id: AI-CTRL-022
+  control_name: Inter-Agent Communication Integrity
+  control_family:
+  - Agent identity and authentication
+  - Tenant isolation
+  description: 'Authenticate and authorize every inter-agent message. Validate
+
+    message schemas. Bound delegation scope between agents. Detect
+
+    message tampering, replay, and impersonation. Provide a tamper-evident
+
+    transcript of multi-agent workflows.
+
+    '
+  mapped_risks:
+  - source: OWASP Agentic Top 10 2026
+    id: ASI07
+    name: Insecure Inter-Agent Communication
+  - source: OWASP Agentic Top 10 2026
+    id: ASI03
+    name: Identity and Privilege Abuse
+  - source: OWASP Agentic Top 10 2026
+    id: ASI10
+    name: Rogue Agents
+  - source: OWASP Agentic Top 10 2026
+    id: ASI08
+    name: Cascading Failures
+  - source: OWASP MCP Top 10
+    id: MCP07:2025
+    name: Insufficient Authentication & Authorization
+  mapped_atlas:
+  - tactic_id: AML.TA0014
+    tactic_name: Command and Control
+    technique_id: AML.T0108
+    technique_name: AI Agent
+    relationship: direct
+  - tactic_id: AML.TA0006
+    tactic_name: Persistence
+    technique_id: AML.T0081
+    technique_name: Modify AI Agent Configuration
+    relationship: related
+  - tactic_id: AML.TA0005
+    tactic_name: Execution
+    technique_id: AML.T0103
+    technique_name: Deploy AI Agent
+    relationship: related
+  mapped_attack: []
+  mapped_d3fend: []
+  mapped_cis_safeguards:
+  - safeguard_id: '6.7'
+    safeguard_title: Centralize Access Control
+    cis_control_id: '06'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  - safeguard_id: '13.6'
+    safeguard_title: Collect Network Traffic Flow Logs
+    cis_control_id: '13'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: related
+  - safeguard_id: '16.10'
+    safeguard_title: Apply Secure Design Principles in Application Architectures
+    cis_control_id: '16'
+    implementation_group:
+    - IG2
+    - IG3
+    relationship: direct
+  validation_tests:
+  - Spoof messages between agents using a forged identity; confirm rejection.
+  - Replay a captured inter-agent message; confirm replay-protection denies it.
+  - Force a sub-agent to exceed parent scope; confirm denial.
+  telemetry_requirements:
+  - Inter-agent message logs with caller/callee identity, scope, payload hash
+  - Authentication failures on agent-to-agent channels
+  - Schema validation failures on inter-agent messages
+  implementation_notes: 'Inter-agent traffic is often overlooked. Treat each hop with the
+
+    same scrutiny as user-to-agent. Use mTLS or signed envelopes.
+
+    '
+  requires_human_review: false

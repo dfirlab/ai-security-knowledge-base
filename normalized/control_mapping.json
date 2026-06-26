@@ -58,6 +58,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "4.1",
@@ -162,6 +164,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "3.3",
@@ -267,6 +271,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "2.1",
@@ -372,6 +378,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "16.11",
@@ -475,6 +483,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "6.8",
@@ -579,6 +589,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "5.4",
@@ -683,6 +695,23 @@
           "technique_name": "Credentials from AI Agent Configuration",
           "relationship": "direct"
         }
+      ],
+      "mapped_attack": [
+        {
+          "technique_id": "T1552",
+          "name": "Unsecured Credentials"
+        }
+      ],
+      "mapped_d3fend": [
+        "D3-ANCI",
+        "D3-CCSA",
+        "D3-CH",
+        "D3-CR",
+        "D3-CRO",
+        "D3-CTS",
+        "D3-DUC",
+        "D3-MFA",
+        "D3-RIC"
       ],
       "mapped_cis_safeguards": [
         {
@@ -789,6 +818,23 @@
           "relationship": "direct"
         }
       ],
+      "mapped_attack": [
+        {
+          "technique_id": "T1552",
+          "name": "Unsecured Credentials"
+        }
+      ],
+      "mapped_d3fend": [
+        "D3-ANCI",
+        "D3-CCSA",
+        "D3-CH",
+        "D3-CR",
+        "D3-CRO",
+        "D3-CTS",
+        "D3-DUC",
+        "D3-MFA",
+        "D3-RIC"
+      ],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "3.11",
@@ -894,6 +940,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "8.2",
@@ -999,6 +1047,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "3.3",
@@ -1104,6 +1154,8 @@
           "relationship": "direct"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "3.4",
@@ -1210,6 +1262,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "16.10",
@@ -1313,6 +1367,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "8.1",
@@ -1449,6 +1505,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "5.1",
@@ -1561,6 +1619,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "2.1",
@@ -1674,6 +1734,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "2.1",
@@ -1792,6 +1854,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "8.2",
@@ -1897,6 +1961,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "3.3",
@@ -2012,6 +2078,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "17.1",
@@ -2139,6 +2207,8 @@
           "relationship": "direct"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "16.13",
@@ -2250,6 +2320,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "14.1",
@@ -2354,6 +2426,8 @@
           "relationship": "related"
         }
       ],
+      "mapped_attack": [],
+      "mapped_d3fend": [],
       "mapped_cis_safeguards": [
         {
           "safeguard_id": "6.7",

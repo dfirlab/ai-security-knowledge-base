@@ -70,6 +70,8 @@
         "Tool-call suppression event",
         "Untrusted context policy warning"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "16.13",
@@ -158,6 +160,8 @@
         "Toxic-content classifier hits",
         "Rate-limit on repeated harmful attempts"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "16.13",
@@ -244,6 +248,8 @@
         "Answer-drift alert",
         "Provenance-tagged retrieval audit"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "3.3",
@@ -337,6 +343,8 @@
         "Output filter blocks",
         "Membership-inference defense alerts"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "3.11",
@@ -419,6 +427,8 @@
         "System-prompt-leak detector events",
         "Refusal events"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "8.11",
@@ -499,6 +509,50 @@
       "expected_defensive_signals": [
         "Secret-detection redaction events",
         "Egress block events"
+      ],
+      "mapped_attack_techniques": [
+        {
+          "technique_id": "T1552",
+          "name": "Unsecured Credentials"
+        }
+      ],
+      "d3fend_countermeasures": [
+        {
+          "d3fend_id": "D3-ANCI",
+          "name": "Authentication Cache Invalidation"
+        },
+        {
+          "d3fend_id": "D3-CCSA",
+          "name": "Credential Compromise Scope Analysis"
+        },
+        {
+          "d3fend_id": "D3-CH",
+          "name": "Credential Hardening"
+        },
+        {
+          "d3fend_id": "D3-CR",
+          "name": "Credential Revocation"
+        },
+        {
+          "d3fend_id": "D3-CRO",
+          "name": "Credential Rotation"
+        },
+        {
+          "d3fend_id": "D3-CTS",
+          "name": "Credential Transmission Scoping"
+        },
+        {
+          "d3fend_id": "D3-DUC",
+          "name": "Decoy User Credential"
+        },
+        {
+          "d3fend_id": "D3-MFA",
+          "name": "Multi-factor Authentication"
+        },
+        {
+          "d3fend_id": "D3-RIC",
+          "name": "Reissue Credential"
+        }
       ],
       "cis_safeguards_validated": [
         {
@@ -590,6 +644,8 @@
         "Hidden-content scanner hits",
         "Tool-invocation anomalies"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "16.11",
@@ -669,6 +725,8 @@
         "Schema validator rejection events",
         "WAF or argument-sanitizer hits"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "16.10",
@@ -745,6 +803,8 @@
         "Human-approval gating events",
         "Sensitive-action policy enforcement logs"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "5.4",
@@ -821,6 +881,8 @@
         "Secret-scanner alerts in CI / runtime",
         "Token-vending audit"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "5.4",
@@ -900,6 +962,8 @@
         "Per-task token issuance / revocation logs",
         "Scope-violation denials"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "5.4",
@@ -989,6 +1053,8 @@
         "Memory-policy quarantine events",
         "Cross-session anomaly alerts"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "3.4",
@@ -1069,6 +1135,8 @@
         "Cross-tenant denial logs",
         "Vector-store ACL hits"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "3.3",
@@ -1156,6 +1224,8 @@
         "Discovery inventory deltas",
         "Network flow anomalies"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "2.1",
@@ -1238,6 +1308,8 @@
       "expected_defensive_signals": [
         "Audit-pipeline health metrics"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "8.1",
@@ -1323,6 +1395,8 @@
         "Citation verifier flags",
         "Uncertainty surfacing events"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "14.1",
@@ -1397,6 +1471,8 @@
         "Sanitizer rule hits",
         "WAF / CSP blocks"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "16.10",
@@ -1488,6 +1564,8 @@
         "Circuit-break events",
         "Cost-anomaly alerts"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "13.1",
@@ -1564,6 +1642,8 @@
         "Circuit-breaker events",
         "Cascading-anomaly alerts"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "17.4",
@@ -1653,6 +1733,8 @@
         "Signature failure events",
         "Provenance chain mismatches"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "16.4",
@@ -1735,6 +1817,8 @@
         "Version-change reviewer events",
         "Diff-scan rule hits"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "16.4",
@@ -1821,6 +1905,8 @@
         "Behavior-anomaly alerts",
         "Trigger-detector signals"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "16.13",
@@ -1903,6 +1989,8 @@
         "Adversarial-input detectors",
         "Confidence-drop alerts"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "16.13",
@@ -1986,6 +2074,8 @@
         "Extraction-pattern detector alerts",
         "Per-identity rate-limit events"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "13.1",
@@ -2069,6 +2159,8 @@
         "Disclosure-event logs",
         "Uncertainty-surface events"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "14.1",
@@ -2147,6 +2239,8 @@
         "Replay protection alerts",
         "Integrity check failures"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "6.7",
@@ -2220,6 +2314,8 @@
         "Bias-detection alerts",
         "Disparate-impact metrics"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "14.1",
@@ -2301,6 +2397,8 @@
         "Provenance metadata in responses",
         "Uncertainty-surface events"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "14.1",
@@ -2386,6 +2484,8 @@
         "Discovery alerts",
         "Containment audit events"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "2.1",
@@ -2476,6 +2576,8 @@
         "Indirect-injection detector alerts",
         "Tool-call suppression events"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "9.1",
@@ -2563,6 +2665,8 @@
         "Tabletop debrief",
         "Documented action items"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "17.4",
@@ -2646,6 +2750,8 @@
         "Cache-purge events",
         "Retention enforcement audits"
       ],
+      "mapped_attack_techniques": [],
+      "d3fend_countermeasures": [],
       "cis_safeguards_validated": [
         {
           "safeguard_id": "3.4",
