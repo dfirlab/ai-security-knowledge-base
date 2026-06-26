@@ -9,7 +9,7 @@
       "version": "2021",
       "publication_date": "2021-09-24",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE.md",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "A01:2021"
@@ -201,7 +201,7 @@
       "mapped_cwes": [
         {
           "cwe_id": "CWE-22",
-          "name": "Improper Limitation of a Pathname to a Restricted Directory"
+          "name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
         },
         {
           "cwe_id": "CWE-23",
@@ -213,7 +213,7 @@
         },
         {
           "cwe_id": "CWE-59",
-          "name": "Improper Link Resolution Before File Access"
+          "name": "Improper Link Resolution Before File Access ('Link Following')"
         },
         {
           "cwe_id": "CWE-200",
@@ -221,7 +221,7 @@
         },
         {
           "cwe_id": "CWE-201",
-          "name": "Exposure of Sensitive Information Through Sent Data"
+          "name": "Insertion of Sensitive Information Into Sent Data"
         },
         {
           "cwe_id": "CWE-219",
@@ -229,7 +229,7 @@
         },
         {
           "cwe_id": "CWE-264",
-          "name": "Permissions, Privileges, and Access Controls"
+          "name": "Permissions, Privileges, and Access Controls (should no longer be used)"
         },
         {
           "cwe_id": "CWE-275",
@@ -249,7 +249,7 @@
         },
         {
           "cwe_id": "CWE-352",
-          "name": "Cross-Site Request Forgery"
+          "name": "Cross-Site Request Forgery (CSRF)"
         },
         {
           "cwe_id": "CWE-359",
@@ -261,15 +261,15 @@
         },
         {
           "cwe_id": "CWE-402",
-          "name": "Transmission of Private Resources into a New Sphere"
+          "name": "Transmission of Private Resources into a New Sphere ('Resource Leak')"
         },
         {
           "cwe_id": "CWE-425",
-          "name": "Direct Request"
+          "name": "Direct Request ('Forced Browsing')"
         },
         {
           "cwe_id": "CWE-441",
-          "name": "Unintended Proxy or Intermediary"
+          "name": "Unintended Proxy or Intermediary ('Confused Deputy')"
         },
         {
           "cwe_id": "CWE-497",
@@ -297,7 +297,7 @@
         },
         {
           "cwe_id": "CWE-601",
-          "name": "URL Redirection to Untrusted Site"
+          "name": "URL Redirection to Untrusted Site ('Open Redirect')"
         },
         {
           "cwe_id": "CWE-639",
@@ -358,7 +358,7 @@
       "version": "2021",
       "publication_date": "2021-09-24",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE.md",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "A02:2021"
@@ -566,7 +566,7 @@
         },
         {
           "cwe_id": "CWE-325",
-          "name": "Missing Required Cryptographic Step"
+          "name": "Missing Cryptographic Step"
         },
         {
           "cwe_id": "CWE-326",
@@ -578,11 +578,11 @@
         },
         {
           "cwe_id": "CWE-328",
-          "name": "Reversible One-Way Hash"
+          "name": "Use of Weak Hash"
         },
         {
           "cwe_id": "CWE-329",
-          "name": "Not Using a Random IV with CBC Mode"
+          "name": "Generation of Predictable IV with CBC Mode"
         },
         {
           "cwe_id": "CWE-330",
@@ -594,19 +594,19 @@
         },
         {
           "cwe_id": "CWE-335",
-          "name": "Incorrect Usage of Seeds in Pseudo-Random Number Generator"
+          "name": "Incorrect Usage of Seeds in Pseudo-Random Number Generator (PRNG)"
         },
         {
           "cwe_id": "CWE-336",
-          "name": "Same Seed in Pseudo-Random Number Generator"
+          "name": "Same Seed in Pseudo-Random Number Generator (PRNG)"
         },
         {
           "cwe_id": "CWE-337",
-          "name": "Predictable Seed in Pseudo-Random Number Generator"
+          "name": "Predictable Seed in Pseudo-Random Number Generator (PRNG)"
         },
         {
           "cwe_id": "CWE-338",
-          "name": "Use of Cryptographically Weak Pseudo-Random Number Generator"
+          "name": "Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)"
         },
         {
           "cwe_id": "CWE-340",
@@ -626,7 +626,7 @@
         },
         {
           "cwe_id": "CWE-757",
-          "name": "Selection of Less-Secure Algorithm During Negotiation"
+          "name": "Selection of Less-Secure Algorithm During Negotiation ('Algorithm Downgrade')"
         },
         {
           "cwe_id": "CWE-759",
@@ -671,7 +671,7 @@
       "version": "2021",
       "publication_date": "2021-09-24",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE.md",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "A03:2021"
@@ -862,27 +862,27 @@
         },
         {
           "cwe_id": "CWE-74",
-          "name": "Improper Neutralization of Special Elements in Output Used by a"
+          "name": "Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')"
         },
         {
           "cwe_id": "CWE-75",
-          "name": "Failure to Sanitize Special Elements into a Different Plane"
+          "name": "Failure to Sanitize Special Elements into a Different Plane (Special Element Injection)"
         },
         {
           "cwe_id": "CWE-77",
-          "name": "Improper Neutralization of Special Elements used in a Command"
+          "name": "Improper Neutralization of Special Elements used in a Command ('Command Injection')"
         },
         {
           "cwe_id": "CWE-78",
-          "name": "Improper Neutralization of Special Elements used in an OS Command"
+          "name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
         },
         {
           "cwe_id": "CWE-79",
-          "name": "Improper Neutralization of Input During Web Page Generation"
+          "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
         },
         {
           "cwe_id": "CWE-80",
-          "name": "Improper Neutralization of Script-Related HTML Tags in a Web Page"
+          "name": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)"
         },
         {
           "cwe_id": "CWE-83",
@@ -894,47 +894,47 @@
         },
         {
           "cwe_id": "CWE-88",
-          "name": "Improper Neutralization of Argument Delimiters in a Command"
+          "name": "Improper Neutralization of Argument Delimiters in a Command ('Argument Injection')"
         },
         {
           "cwe_id": "CWE-89",
-          "name": "Improper Neutralization of Special Elements used in an SQL Command"
+          "name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
         },
         {
           "cwe_id": "CWE-90",
-          "name": "Improper Neutralization of Special Elements used in an LDAP Query"
+          "name": "Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection')"
         },
         {
           "cwe_id": "CWE-91",
-          "name": "XML Injection"
+          "name": "XML Injection (aka Blind XPath Injection)"
         },
         {
           "cwe_id": "CWE-93",
-          "name": "Improper Neutralization of CRLF Sequences"
+          "name": "Improper Neutralization of CRLF Sequences ('CRLF Injection')"
         },
         {
           "cwe_id": "CWE-94",
-          "name": "Improper Control of Generation of Code"
+          "name": "Improper Control of Generation of Code ('Code Injection')"
         },
         {
           "cwe_id": "CWE-95",
-          "name": "Improper Neutralization of Directives in Dynamically Evaluated Code"
+          "name": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
         },
         {
           "cwe_id": "CWE-96",
-          "name": "Improper Neutralization of Directives in Statically Saved Code"
+          "name": "Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')"
         },
         {
           "cwe_id": "CWE-97",
-          "name": "Improper Neutralization of Server-Side Includes"
+          "name": "Improper Neutralization of Server-Side Includes (SSI) Within a Web Page"
         },
         {
           "cwe_id": "CWE-98",
-          "name": "Improper Control of Filename for Include/Require Statement in PHP Program"
+          "name": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion')"
         },
         {
           "cwe_id": "CWE-99",
-          "name": "Improper Control of Resource Identifiers"
+          "name": "Improper Control of Resource Identifiers ('Resource Injection')"
         },
         {
           "cwe_id": "CWE-100",
@@ -942,7 +942,7 @@
         },
         {
           "cwe_id": "CWE-113",
-          "name": "Improper Neutralization of CRLF Sequences in HTTP Headers"
+          "name": "Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting')"
         },
         {
           "cwe_id": "CWE-116",
@@ -958,11 +958,11 @@
         },
         {
           "cwe_id": "CWE-470",
-          "name": "Use of Externally-Controlled Input to Select Classes or Code"
+          "name": "Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
         },
         {
           "cwe_id": "CWE-471",
-          "name": "Modification of Assumed-Immutable Data"
+          "name": "Modification of Assumed-Immutable Data (MAID)"
         },
         {
           "cwe_id": "CWE-564",
@@ -974,7 +974,7 @@
         },
         {
           "cwe_id": "CWE-643",
-          "name": "Improper Neutralization of Data within XPath Expressions"
+          "name": "Improper Neutralization of Data within XPath Expressions ('XPath Injection')"
         },
         {
           "cwe_id": "CWE-644",
@@ -982,11 +982,11 @@
         },
         {
           "cwe_id": "CWE-652",
-          "name": "Improper Neutralization of Data within XQuery Expressions"
+          "name": "Improper Neutralization of Data within XQuery Expressions ('XQuery Injection')"
         },
         {
           "cwe_id": "CWE-917",
-          "name": "Improper Neutralization of Special Elements used in an Expression Language Statement"
+          "name": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection')"
         }
       ],
       "references": []
@@ -1011,7 +1011,7 @@
       "version": "2021",
       "publication_date": "2021-09-24",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE.md",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "A04:2021"
@@ -1253,7 +1253,7 @@
         },
         {
           "cwe_id": "CWE-256",
-          "name": "Unprotected Storage of Credentials"
+          "name": "Plaintext Storage of a Password"
         },
         {
           "cwe_id": "CWE-257",
@@ -1269,7 +1269,7 @@
         },
         {
           "cwe_id": "CWE-280",
-          "name": "Improper Handling of Insufficient Permissions or Privileges"
+          "name": "Improper Handling of Insufficient Permissions or Privileges "
         },
         {
           "cwe_id": "CWE-311",
@@ -1301,11 +1301,11 @@
         },
         {
           "cwe_id": "CWE-444",
-          "name": "Inconsistent Interpretation of HTTP Requests"
+          "name": "Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling')"
         },
         {
           "cwe_id": "CWE-451",
-          "name": "User Interface"
+          "name": "User Interface (UI) Misrepresentation of Critical Information"
         },
         {
           "cwe_id": "CWE-472",
@@ -1353,7 +1353,7 @@
         },
         {
           "cwe_id": "CWE-653",
-          "name": "Insufficient Compartmentalization"
+          "name": "Improper Isolation or Compartmentalization"
         },
         {
           "cwe_id": "CWE-656",
@@ -1414,7 +1414,7 @@
       "version": "2021",
       "publication_date": "2021-09-24",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE.md",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "A05:2021"
@@ -1568,7 +1568,7 @@
         },
         {
           "cwe_id": "CWE-526",
-          "name": "Exposure of Sensitive Information Through Environmental Variables"
+          "name": "Cleartext Storage of Sensitive Information in an Environment Variable"
         },
         {
           "cwe_id": "CWE-537",
@@ -1596,7 +1596,7 @@
         },
         {
           "cwe_id": "CWE-776",
-          "name": "Improper Restriction of Recursive Entity References in DTDs"
+          "name": "Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')"
         },
         {
           "cwe_id": "CWE-942",
@@ -1637,7 +1637,7 @@
       "version": "2021",
       "publication_date": "2021-09-24",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE.md",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "A06:2021"
@@ -1707,7 +1707,7 @@
       "version": "2021",
       "publication_date": "2021-09-24",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE.md",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "A07:2021"
@@ -1948,7 +1948,7 @@
       "version": "2021",
       "publication_date": "2021-09-24",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE.md",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "A08:2021"
@@ -2081,7 +2081,7 @@
       "version": "2021",
       "publication_date": "2021-09-24",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE.md",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "A09:2021"
@@ -2160,7 +2160,7 @@
       "version": "2021",
       "publication_date": "2021-09-24",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE.md",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "A10:2021"
@@ -2187,7 +2187,7 @@
       "mapped_cwes": [
         {
           "cwe_id": "CWE-918",
-          "name": "Server-Side Request Forgery"
+          "name": "Server-Side Request Forgery (SSRF)"
         }
       ],
       "references": []

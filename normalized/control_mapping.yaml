@@ -621,7 +621,7 @@ controls:
     secret exposure. Avoid logging tokens; redact in audit pipelines.
 
     '
-  requires_human_review: false
+  requires_human_review: true
 - control_id: AI-CTRL-008
   control_name: Secret Scanning in Prompts, Context, and Tool Traces
   control_family:
@@ -718,7 +718,7 @@ controls:
     classifiers. Always redact before logging — never log the raw secret.
 
     '
-  requires_human_review: false
+  requires_human_review: true
 - control_id: AI-CTRL-009
   control_name: Context Provenance and Source Labeling
   control_family:

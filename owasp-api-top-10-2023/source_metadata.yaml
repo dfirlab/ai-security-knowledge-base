@@ -5,9 +5,9 @@ url: https://owasp.org/API-Security/
 version: '2023'
 license: CC BY-SA 4.0
 canonical_repository: https://github.com/OWASP/API-Security
-retrieval_timestamp_utc: '2026-06-26T01:35:22.215533+00:00'
+retrieval_timestamp_utc: '2026-06-26T01:52:00.369323+00:00'
 source_format: markdown
 counts:
   risks: 10
   total_mapped_cwes: 22
-extraction_notes: From official OWASP/API-Security markdown (editions/2023/en). Mapped CWEs parsed from each risk doc; API6 lists none (flagged).
+extraction_notes: From OWASP/API-Security markdown (editions/2023/en). Authoritative API titles; CWE names canonical; API6 lists none (flagged).

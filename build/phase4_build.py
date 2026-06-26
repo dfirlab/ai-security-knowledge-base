@@ -98,6 +98,7 @@ for c in cm["controls"]:
     newc=insert_after(c,"mapped_atlas",{
         "mapped_attack":[{"technique_id":a,"name":ent.get(a,{}).get("attack",{}).get("technique_name")} for a in atk],
         "mapped_d3fend":sorted(set(d3))})
+    if d3: newc["requires_human_review"]=True
     c.clear(); c.update(newc)
 emit("control_mapping",cm)
 

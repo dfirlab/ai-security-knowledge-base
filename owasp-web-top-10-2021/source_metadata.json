@@ -6,11 +6,11 @@
   "version": "2021",
   "license": "CC BY-SA 4.0",
   "canonical_repository": "https://github.com/OWASP/Top10",
-  "retrieval_timestamp_utc": "2026-06-26T01:35:22.215533+00:00",
+  "retrieval_timestamp_utc": "2026-06-26T01:52:00.369323+00:00",
   "source_format": "markdown",
   "counts": {
     "risks": 10,
     "total_mapped_cwes": 197
   },
-  "extraction_notes": "From official OWASP/Top10 markdown (2021/docs/en). Mapped CWEs parsed from each category's 'List of Mapped CWEs' section."
+  "extraction_notes": "From OWASP/Top10 markdown (2021/docs/en). Mapped CWEs from each category's 'List of Mapped CWEs'; names resolved to canonical CWE titles."
 }

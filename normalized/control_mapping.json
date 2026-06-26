@@ -758,7 +758,7 @@
         "Anomalous token-scope-expansion alerts"
       ],
       "implementation_notes": "Token-vending services with mTLS or workload identity reduce static\nsecret exposure. Avoid logging tokens; redact in audit pipelines.\n",
-      "requires_human_review": false
+      "requires_human_review": true
     },
     {
       "control_id": "AI-CTRL-008",
@@ -880,7 +880,7 @@
         "False-positive rate metrics for pattern tuning"
       ],
       "implementation_notes": "Pair entropy heuristics with regex catalogs and ML-based PII/secret\nclassifiers. Always redact before logging — never log the raw secret.\n",
-      "requires_human_review": false
+      "requires_human_review": true
     },
     {
       "control_id": "AI-CTRL-009",

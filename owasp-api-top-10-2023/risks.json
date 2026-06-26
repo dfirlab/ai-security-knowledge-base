@@ -9,7 +9,7 @@
       "version": "2023",
       "publication_date": "2023-06-05",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/API-Security/blob/master/LICENSE",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "API1:2023"
@@ -70,7 +70,7 @@
       "version": "2023",
       "publication_date": "2023-06-05",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/API-Security/blob/master/LICENSE",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "API2:2023"
@@ -131,7 +131,7 @@
       "version": "2023",
       "publication_date": "2023-06-05",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/API-Security/blob/master/LICENSE",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "API3:2023"
@@ -192,7 +192,7 @@
       "version": "2023",
       "publication_date": "2023-06-05",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/API-Security/blob/master/LICENSE",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "API4:2023"
@@ -262,7 +262,7 @@
       "version": "2023",
       "publication_date": "2023-06-05",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/API-Security/blob/master/LICENSE",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "API5:2023"
@@ -314,14 +314,14 @@
       "version": "2023",
       "publication_date": "2023-06-05",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/API-Security/blob/master/LICENSE",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "API6:2023"
     },
     "taxonomy": {
       "source_category_id": "API6:2023",
-      "source_category_name": "Unrestricted Access To Sensitive Business Flows",
+      "source_category_name": "Unrestricted Access to Sensitive Business Flows",
       "normalized_category": "",
       "normalized_domain": [
         "application-security",
@@ -355,14 +355,14 @@
       "version": "2023",
       "publication_date": "2023-06-05",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/API-Security/blob/master/LICENSE",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "API7:2023"
     },
     "taxonomy": {
       "source_category_id": "API7:2023",
-      "source_category_name": "Server Side Request Forgery",
+      "source_category_name": "Server-Side Request Forgery",
       "normalized_category": "",
       "normalized_domain": [
         "application-security",
@@ -382,7 +382,7 @@
       "mapped_cwes": [
         {
           "cwe_id": "CWE-918",
-          "name": "Server-Side Request Forgery"
+          "name": "Server-Side Request Forgery (SSRF)"
         }
       ],
       "references": []
@@ -407,7 +407,7 @@
       "version": "2023",
       "publication_date": "2023-06-05",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/API-Security/blob/master/LICENSE",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "API8:2023"
@@ -484,7 +484,7 @@
         },
         {
           "cwe_id": "CWE-444",
-          "name": "Inconsistent Interpretation of HTTP Requests"
+          "name": "Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling')"
         },
         {
           "cwe_id": "CWE-942",
@@ -513,7 +513,7 @@
       "version": "2023",
       "publication_date": "2023-06-05",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/API-Security/blob/master/LICENSE",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "API9:2023"
@@ -540,7 +540,7 @@
       "mapped_cwes": [
         {
           "cwe_id": "CWE-1059",
-          "name": "Incomplete Documentation"
+          "name": "Insufficient Technical Documentation"
         }
       ],
       "references": []
@@ -565,14 +565,14 @@
       "version": "2023",
       "publication_date": "2023-06-05",
       "license": "CC BY-SA 4.0",
-      "license_url": "https://github.com/OWASP/API-Security/blob/master/LICENSE",
+      "license_url": "https://owasp.org/",
       "page_start": null,
       "page_end": null,
       "section": "API10:2023"
     },
     "taxonomy": {
       "source_category_id": "API10:2023",
-      "source_category_name": "Unsafe Consumption Of Apis",
+      "source_category_name": "Unsafe Consumption of APIs",
       "normalized_category": "",
       "normalized_domain": [
         "application-security",

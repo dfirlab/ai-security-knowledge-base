@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "built_at_utc": "2026-06-26T01:39:11.589714+00:00",
+    "built_at_utc": "2026-06-26T01:52:32.085532+00:00",
     "description": "Per ATT&CK technique: linked AI(ATLAS) risk, CAPEC pattern + CWE weakness, D3FEND countermeasure (inferred), ATT&CK mitigations + detections, and VERIS capability. Assembled from the normalized bridges; D3FEND links are inferred-via-artifact (requires_human_review). Authoritative ATT&CK->800-53/CIS control mapping (e.g., CTID Mappings Explorer) is a noted future add.",
     "sources": [
       "ATLAS 5.6.0",

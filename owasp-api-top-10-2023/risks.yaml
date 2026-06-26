@@ -7,7 +7,7 @@
     version: '2023'
     publication_date: '2023-06-05'
     license: CC BY-SA 4.0
-    license_url: https://github.com/OWASP/API-Security/blob/master/LICENSE
+    license_url: https://owasp.org/
     page_start: null
     page_end: null
     section: API1:2023
@@ -50,7 +50,7 @@
     version: '2023'
     publication_date: '2023-06-05'
     license: CC BY-SA 4.0
-    license_url: https://github.com/OWASP/API-Security/blob/master/LICENSE
+    license_url: https://owasp.org/
     page_start: null
     page_end: null
     section: API2:2023
@@ -93,7 +93,7 @@
     version: '2023'
     publication_date: '2023-06-05'
     license: CC BY-SA 4.0
-    license_url: https://github.com/OWASP/API-Security/blob/master/LICENSE
+    license_url: https://owasp.org/
     page_start: null
     page_end: null
     section: API3:2023
@@ -136,7 +136,7 @@
     version: '2023'
     publication_date: '2023-06-05'
     license: CC BY-SA 4.0
-    license_url: https://github.com/OWASP/API-Security/blob/master/LICENSE
+    license_url: https://owasp.org/
     page_start: null
     page_end: null
     section: API4:2023
@@ -184,7 +184,7 @@
     version: '2023'
     publication_date: '2023-06-05'
     license: CC BY-SA 4.0
-    license_url: https://github.com/OWASP/API-Security/blob/master/LICENSE
+    license_url: https://owasp.org/
     page_start: null
     page_end: null
     section: API5:2023
@@ -222,13 +222,13 @@
     version: '2023'
     publication_date: '2023-06-05'
     license: CC BY-SA 4.0
-    license_url: https://github.com/OWASP/API-Security/blob/master/LICENSE
+    license_url: https://owasp.org/
     page_start: null
     page_end: null
     section: API6:2023
   taxonomy:
     source_category_id: API6:2023
-    source_category_name: Unrestricted Access To Sensitive Business Flows
+    source_category_name: Unrestricted Access to Sensitive Business Flows
     normalized_category: ''
     normalized_domain:
     - application-security
@@ -255,13 +255,13 @@
     version: '2023'
     publication_date: '2023-06-05'
     license: CC BY-SA 4.0
-    license_url: https://github.com/OWASP/API-Security/blob/master/LICENSE
+    license_url: https://owasp.org/
     page_start: null
     page_end: null
     section: API7:2023
   taxonomy:
     source_category_id: API7:2023
-    source_category_name: Server Side Request Forgery
+    source_category_name: Server-Side Request Forgery
     normalized_category: ''
     normalized_domain:
     - application-security
@@ -275,7 +275,7 @@
     description: Server-Side Request Forgery (SSRF) flaws occur when an API is fetching a remote resource without validating the user-supplied URL. It enables an attacker to coerce the application to send a crafted request to an unexpected destination, even when protected by a firewall or a VPN.
     mapped_cwes:
     - cwe_id: CWE-918
-      name: Server-Side Request Forgery
+      name: Server-Side Request Forgery (SSRF)
     references: []
   analyst_enrichment:
     normalized_tags: []
@@ -293,7 +293,7 @@
     version: '2023'
     publication_date: '2023-06-05'
     license: CC BY-SA 4.0
-    license_url: https://github.com/OWASP/API-Security/blob/master/LICENSE
+    license_url: https://owasp.org/
     page_start: null
     page_end: null
     section: API8:2023
@@ -341,7 +341,7 @@
     - cwe_id: CWE-388
       name: Error Handling
     - cwe_id: CWE-444
-      name: Inconsistent Interpretation of HTTP Requests
+      name: Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling')
     - cwe_id: CWE-942
       name: Permissive Cross-domain Policy with Untrusted Domains
     references: []
@@ -361,7 +361,7 @@
     version: '2023'
     publication_date: '2023-06-05'
     license: CC BY-SA 4.0
-    license_url: https://github.com/OWASP/API-Security/blob/master/LICENSE
+    license_url: https://owasp.org/
     page_start: null
     page_end: null
     section: API9:2023
@@ -381,7 +381,7 @@
     description: The sprawled and connected nature of APIs and modern applications brings new challenges. It is important for organizations not only to have a good understanding and visibility of their own APIs and API endpoints, but also how the APIs are storing or sharing data with external third parties.
     mapped_cwes:
     - cwe_id: CWE-1059
-      name: Incomplete Documentation
+      name: Insufficient Technical Documentation
     references: []
   analyst_enrichment:
     normalized_tags: []
@@ -399,13 +399,13 @@
     version: '2023'
     publication_date: '2023-06-05'
     license: CC BY-SA 4.0
-    license_url: https://github.com/OWASP/API-Security/blob/master/LICENSE
+    license_url: https://owasp.org/
     page_start: null
     page_end: null
     section: API10:2023
   taxonomy:
     source_category_id: API10:2023
-    source_category_name: Unsafe Consumption Of Apis
+    source_category_name: Unsafe Consumption of APIs
     normalized_category: ''
     normalized_domain:
     - application-security
