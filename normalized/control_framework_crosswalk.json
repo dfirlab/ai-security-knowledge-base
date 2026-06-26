@@ -1,0 +1,968 @@
+{
+  "metadata": {
+    "built_at_utc": "2026-06-26T01:13:14.621707+00:00",
+    "description": "Cross-walk scaffold keyed on NIST CSF 2.0 subcategories with empty 800-53 and CIS v8.1 mapping slots. Authoritative population requires the NIST CPRT/OLIR informative-reference export (CSF<->800-53) and the CIS Controls v8.1 mapping workbook (CIS<->CSF/800-53), both of which are gated/separate and were NOT fabricated.",
+    "frameworks_indexed": {
+      "nist_csf_2_0_subcategories": 106,
+      "nist_800_53_controls": 324,
+      "cis_v8_1_safeguards": 153
+    },
+    "status": "scaffold-pending-authoritative-mappings"
+  },
+  "crosswalk": [
+    {
+      "csf_subcategory_id": "GV.OC-01",
+      "csf_category_id": "GV.OC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.OC-02",
+      "csf_category_id": "GV.OC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.OC-03",
+      "csf_category_id": "GV.OC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.OC-04",
+      "csf_category_id": "GV.OC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.OC-05",
+      "csf_category_id": "GV.OC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.OV-01",
+      "csf_category_id": "GV.OV",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.OV-02",
+      "csf_category_id": "GV.OV",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.OV-03",
+      "csf_category_id": "GV.OV",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.PO-01",
+      "csf_category_id": "GV.PO",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.PO-02",
+      "csf_category_id": "GV.PO",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RM-01",
+      "csf_category_id": "GV.RM",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RM-02",
+      "csf_category_id": "GV.RM",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RM-03",
+      "csf_category_id": "GV.RM",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RM-04",
+      "csf_category_id": "GV.RM",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RM-05",
+      "csf_category_id": "GV.RM",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RM-06",
+      "csf_category_id": "GV.RM",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RM-07",
+      "csf_category_id": "GV.RM",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RR-01",
+      "csf_category_id": "GV.RR",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RR-02",
+      "csf_category_id": "GV.RR",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RR-03",
+      "csf_category_id": "GV.RR",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.RR-04",
+      "csf_category_id": "GV.RR",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.SC-01",
+      "csf_category_id": "GV.SC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.SC-02",
+      "csf_category_id": "GV.SC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.SC-03",
+      "csf_category_id": "GV.SC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.SC-04",
+      "csf_category_id": "GV.SC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.SC-05",
+      "csf_category_id": "GV.SC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.SC-06",
+      "csf_category_id": "GV.SC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.SC-07",
+      "csf_category_id": "GV.SC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.SC-08",
+      "csf_category_id": "GV.SC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.SC-09",
+      "csf_category_id": "GV.SC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "GV.SC-10",
+      "csf_category_id": "GV.SC",
+      "csf_function_id": "GV",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.AM-01",
+      "csf_category_id": "ID.AM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.AM-02",
+      "csf_category_id": "ID.AM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.AM-03",
+      "csf_category_id": "ID.AM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.AM-04",
+      "csf_category_id": "ID.AM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.AM-05",
+      "csf_category_id": "ID.AM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.AM-07",
+      "csf_category_id": "ID.AM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.AM-08",
+      "csf_category_id": "ID.AM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.IM-01",
+      "csf_category_id": "ID.IM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.IM-02",
+      "csf_category_id": "ID.IM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.IM-03",
+      "csf_category_id": "ID.IM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.IM-04",
+      "csf_category_id": "ID.IM",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.RA-01",
+      "csf_category_id": "ID.RA",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.RA-02",
+      "csf_category_id": "ID.RA",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.RA-03",
+      "csf_category_id": "ID.RA",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.RA-04",
+      "csf_category_id": "ID.RA",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.RA-05",
+      "csf_category_id": "ID.RA",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.RA-06",
+      "csf_category_id": "ID.RA",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.RA-07",
+      "csf_category_id": "ID.RA",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.RA-08",
+      "csf_category_id": "ID.RA",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.RA-09",
+      "csf_category_id": "ID.RA",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "ID.RA-10",
+      "csf_category_id": "ID.RA",
+      "csf_function_id": "ID",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.AA-01",
+      "csf_category_id": "PR.AA",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.AA-02",
+      "csf_category_id": "PR.AA",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.AA-03",
+      "csf_category_id": "PR.AA",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.AA-04",
+      "csf_category_id": "PR.AA",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.AA-05",
+      "csf_category_id": "PR.AA",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.AA-06",
+      "csf_category_id": "PR.AA",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.AT-01",
+      "csf_category_id": "PR.AT",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.AT-02",
+      "csf_category_id": "PR.AT",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.DS-01",
+      "csf_category_id": "PR.DS",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.DS-02",
+      "csf_category_id": "PR.DS",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.DS-10",
+      "csf_category_id": "PR.DS",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.DS-11",
+      "csf_category_id": "PR.DS",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.IR-01",
+      "csf_category_id": "PR.IR",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.IR-02",
+      "csf_category_id": "PR.IR",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.IR-03",
+      "csf_category_id": "PR.IR",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.IR-04",
+      "csf_category_id": "PR.IR",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.PS-01",
+      "csf_category_id": "PR.PS",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.PS-02",
+      "csf_category_id": "PR.PS",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.PS-03",
+      "csf_category_id": "PR.PS",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.PS-04",
+      "csf_category_id": "PR.PS",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.PS-05",
+      "csf_category_id": "PR.PS",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "PR.PS-06",
+      "csf_category_id": "PR.PS",
+      "csf_function_id": "PR",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.AE-02",
+      "csf_category_id": "DE.AE",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.AE-03",
+      "csf_category_id": "DE.AE",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.AE-04",
+      "csf_category_id": "DE.AE",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.AE-06",
+      "csf_category_id": "DE.AE",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.AE-07",
+      "csf_category_id": "DE.AE",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.AE-08",
+      "csf_category_id": "DE.AE",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.CM-01",
+      "csf_category_id": "DE.CM",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.CM-02",
+      "csf_category_id": "DE.CM",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.CM-03",
+      "csf_category_id": "DE.CM",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.CM-06",
+      "csf_category_id": "DE.CM",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "DE.CM-09",
+      "csf_category_id": "DE.CM",
+      "csf_function_id": "DE",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.AN-03",
+      "csf_category_id": "RS.AN",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.AN-06",
+      "csf_category_id": "RS.AN",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.AN-07",
+      "csf_category_id": "RS.AN",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.AN-08",
+      "csf_category_id": "RS.AN",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.CO-02",
+      "csf_category_id": "RS.CO",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.CO-03",
+      "csf_category_id": "RS.CO",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.MA-01",
+      "csf_category_id": "RS.MA",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.MA-02",
+      "csf_category_id": "RS.MA",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.MA-03",
+      "csf_category_id": "RS.MA",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.MA-04",
+      "csf_category_id": "RS.MA",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.MA-05",
+      "csf_category_id": "RS.MA",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.MI-01",
+      "csf_category_id": "RS.MI",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RS.MI-02",
+      "csf_category_id": "RS.MI",
+      "csf_function_id": "RS",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RC.CO-03",
+      "csf_category_id": "RC.CO",
+      "csf_function_id": "RC",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RC.CO-04",
+      "csf_category_id": "RC.CO",
+      "csf_function_id": "RC",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RC.RP-01",
+      "csf_category_id": "RC.RP",
+      "csf_function_id": "RC",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RC.RP-02",
+      "csf_category_id": "RC.RP",
+      "csf_function_id": "RC",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RC.RP-03",
+      "csf_category_id": "RC.RP",
+      "csf_function_id": "RC",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RC.RP-04",
+      "csf_category_id": "RC.RP",
+      "csf_function_id": "RC",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RC.RP-05",
+      "csf_category_id": "RC.RP",
+      "csf_function_id": "RC",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    },
+    {
+      "csf_subcategory_id": "RC.RP-06",
+      "csf_category_id": "RC.RP",
+      "csf_function_id": "RC",
+      "mapped_nist_800_53": [],
+      "mapped_cis_v8_1": [],
+      "relationship": "unmapped",
+      "requires_human_review": true
+    }
+  ]
+}
