@@ -1,0 +1,1571 @@
+metadata:
+  built_at_utc: '2026-06-26T01:37:06.276746+00:00'
+  description: OWASP Top 10 (Web 2021) and API Top 10 2023 risks mapped to CWE, from each risk's official mapped-CWE list.
+  sources:
+  - OWASP Top 10:2021
+  - OWASP API Security Top 10 2023
+  - CWE 4.14
+  counts:
+    owasp_rows: 20
+    distinct_cwes: 201
+mappings:
+- owasp_id: A01:2021
+  owasp_name: Broken Access Control
+  framework: web
+  cwes:
+  - cwe_id: CWE-22
+    name: Improper Limitation of a Pathname to a Restricted Directory
+    resolved_in_cwe: true
+  - cwe_id: CWE-23
+    name: Relative Path Traversal
+    resolved_in_cwe: true
+  - cwe_id: CWE-35
+    name: 'Path Traversal: ''.../...//'''
+    resolved_in_cwe: true
+  - cwe_id: CWE-59
+    name: Improper Link Resolution Before File Access
+    resolved_in_cwe: true
+  - cwe_id: CWE-200
+    name: Exposure of Sensitive Information to an Unauthorized Actor
+    resolved_in_cwe: true
+  - cwe_id: CWE-201
+    name: Exposure of Sensitive Information Through Sent Data
+    resolved_in_cwe: true
+  - cwe_id: CWE-219
+    name: Storage of File with Sensitive Data Under Web Root
+    resolved_in_cwe: true
+  - cwe_id: CWE-264
+    name: Permissions, Privileges, and Access Controls
+    resolved_in_cwe: false
+  - cwe_id: CWE-275
+    name: Permission Issues
+    resolved_in_cwe: false
+  - cwe_id: CWE-276
+    name: Incorrect Default Permissions
+    resolved_in_cwe: true
+  - cwe_id: CWE-284
+    name: Improper Access Control
+    resolved_in_cwe: true
+  - cwe_id: CWE-285
+    name: Improper Authorization
+    resolved_in_cwe: true
+  - cwe_id: CWE-352
+    name: Cross-Site Request Forgery
+    resolved_in_cwe: true
+  - cwe_id: CWE-359
+    name: Exposure of Private Personal Information to an Unauthorized Actor
+    resolved_in_cwe: true
+  - cwe_id: CWE-377
+    name: Insecure Temporary File
+    resolved_in_cwe: true
+  - cwe_id: CWE-402
+    name: Transmission of Private Resources into a New Sphere
+    resolved_in_cwe: true
+  - cwe_id: CWE-425
+    name: Direct Request
+    resolved_in_cwe: true
+  - cwe_id: CWE-441
+    name: Unintended Proxy or Intermediary
+    resolved_in_cwe: true
+  - cwe_id: CWE-497
+    name: Exposure of Sensitive System Information to an Unauthorized Control Sphere
+    resolved_in_cwe: true
+  - cwe_id: CWE-538
+    name: Insertion of Sensitive Information into Externally-Accessible File or Directory
+    resolved_in_cwe: true
+  - cwe_id: CWE-540
+    name: Inclusion of Sensitive Information in Source Code
+    resolved_in_cwe: true
+  - cwe_id: CWE-548
+    name: Exposure of Information Through Directory Listing
+    resolved_in_cwe: true
+  - cwe_id: CWE-552
+    name: Files or Directories Accessible to External Parties
+    resolved_in_cwe: true
+  - cwe_id: CWE-566
+    name: Authorization Bypass Through User-Controlled SQL Primary Key
+    resolved_in_cwe: true
+  - cwe_id: CWE-601
+    name: URL Redirection to Untrusted Site
+    resolved_in_cwe: true
+  - cwe_id: CWE-639
+    name: Authorization Bypass Through User-Controlled Key
+    resolved_in_cwe: true
+  - cwe_id: CWE-651
+    name: Exposure of WSDL File Containing Sensitive Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-668
+    name: Exposure of Resource to Wrong Sphere
+    resolved_in_cwe: true
+  - cwe_id: CWE-706
+    name: Use of Incorrectly-Resolved Name or Reference
+    resolved_in_cwe: true
+  - cwe_id: CWE-862
+    name: Missing Authorization
+    resolved_in_cwe: true
+  - cwe_id: CWE-863
+    name: Incorrect Authorization
+    resolved_in_cwe: true
+  - cwe_id: CWE-913
+    name: Improper Control of Dynamically-Managed Code Resources
+    resolved_in_cwe: true
+  - cwe_id: CWE-922
+    name: Insecure Storage of Sensitive Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-1275
+    name: Sensitive Cookie with Improper SameSite Attribute
+    resolved_in_cwe: true
+- owasp_id: A02:2021
+  owasp_name: Cryptographic Failures
+  framework: web
+  cwes:
+  - cwe_id: CWE-259
+    name: Use of Hard-coded Password
+    resolved_in_cwe: true
+  - cwe_id: CWE-261
+    name: Weak Encoding for Password
+    resolved_in_cwe: true
+  - cwe_id: CWE-296
+    name: Improper Following of a Certificate's Chain of Trust
+    resolved_in_cwe: true
+  - cwe_id: CWE-310
+    name: Cryptographic Issues
+    resolved_in_cwe: false
+  - cwe_id: CWE-319
+    name: Cleartext Transmission of Sensitive Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-321
+    name: Use of Hard-coded Cryptographic Key
+    resolved_in_cwe: true
+  - cwe_id: CWE-322
+    name: Key Exchange without Entity Authentication
+    resolved_in_cwe: true
+  - cwe_id: CWE-323
+    name: Reusing a Nonce, Key Pair in Encryption
+    resolved_in_cwe: true
+  - cwe_id: CWE-324
+    name: Use of a Key Past its Expiration Date
+    resolved_in_cwe: true
+  - cwe_id: CWE-325
+    name: Missing Required Cryptographic Step
+    resolved_in_cwe: true
+  - cwe_id: CWE-326
+    name: Inadequate Encryption Strength
+    resolved_in_cwe: true
+  - cwe_id: CWE-327
+    name: Use of a Broken or Risky Cryptographic Algorithm
+    resolved_in_cwe: true
+  - cwe_id: CWE-328
+    name: Reversible One-Way Hash
+    resolved_in_cwe: true
+  - cwe_id: CWE-329
+    name: Not Using a Random IV with CBC Mode
+    resolved_in_cwe: true
+  - cwe_id: CWE-330
+    name: Use of Insufficiently Random Values
+    resolved_in_cwe: true
+  - cwe_id: CWE-331
+    name: Insufficient Entropy
+    resolved_in_cwe: true
+  - cwe_id: CWE-335
+    name: Incorrect Usage of Seeds in Pseudo-Random Number Generator
+    resolved_in_cwe: true
+  - cwe_id: CWE-336
+    name: Same Seed in Pseudo-Random Number Generator
+    resolved_in_cwe: true
+  - cwe_id: CWE-337
+    name: Predictable Seed in Pseudo-Random Number Generator
+    resolved_in_cwe: true
+  - cwe_id: CWE-338
+    name: Use of Cryptographically Weak Pseudo-Random Number Generator
+    resolved_in_cwe: true
+  - cwe_id: CWE-340
+    name: Generation of Predictable Numbers or Identifiers
+    resolved_in_cwe: true
+  - cwe_id: CWE-347
+    name: Improper Verification of Cryptographic Signature
+    resolved_in_cwe: true
+  - cwe_id: CWE-523
+    name: Unprotected Transport of Credentials
+    resolved_in_cwe: true
+  - cwe_id: CWE-720
+    name: OWASP Top Ten 2007 Category A9 - Insecure Communications
+    resolved_in_cwe: false
+  - cwe_id: CWE-757
+    name: Selection of Less-Secure Algorithm During Negotiation
+    resolved_in_cwe: true
+  - cwe_id: CWE-759
+    name: Use of a One-Way Hash without a Salt
+    resolved_in_cwe: true
+  - cwe_id: CWE-760
+    name: Use of a One-Way Hash with a Predictable Salt
+    resolved_in_cwe: true
+  - cwe_id: CWE-780
+    name: Use of RSA Algorithm without OAEP
+    resolved_in_cwe: true
+  - cwe_id: CWE-818
+    name: Insufficient Transport Layer Protection
+    resolved_in_cwe: false
+  - cwe_id: CWE-916
+    name: Use of Password Hash With Insufficient Computational Effort
+    resolved_in_cwe: true
+- owasp_id: A03:2021
+  owasp_name: Injection
+  framework: web
+  cwes:
+  - cwe_id: CWE-20
+    name: Improper Input Validation
+    resolved_in_cwe: true
+  - cwe_id: CWE-74
+    name: Improper Neutralization of Special Elements in Output Used by a
+    resolved_in_cwe: true
+  - cwe_id: CWE-75
+    name: Failure to Sanitize Special Elements into a Different Plane
+    resolved_in_cwe: true
+  - cwe_id: CWE-77
+    name: Improper Neutralization of Special Elements used in a Command
+    resolved_in_cwe: true
+  - cwe_id: CWE-78
+    name: Improper Neutralization of Special Elements used in an OS Command
+    resolved_in_cwe: true
+  - cwe_id: CWE-79
+    name: Improper Neutralization of Input During Web Page Generation
+    resolved_in_cwe: true
+  - cwe_id: CWE-80
+    name: Improper Neutralization of Script-Related HTML Tags in a Web Page
+    resolved_in_cwe: true
+  - cwe_id: CWE-83
+    name: Improper Neutralization of Script in Attributes in a Web Page
+    resolved_in_cwe: true
+  - cwe_id: CWE-87
+    name: Improper Neutralization of Alternate XSS Syntax
+    resolved_in_cwe: true
+  - cwe_id: CWE-88
+    name: Improper Neutralization of Argument Delimiters in a Command
+    resolved_in_cwe: true
+  - cwe_id: CWE-89
+    name: Improper Neutralization of Special Elements used in an SQL Command
+    resolved_in_cwe: true
+  - cwe_id: CWE-90
+    name: Improper Neutralization of Special Elements used in an LDAP Query
+    resolved_in_cwe: true
+  - cwe_id: CWE-91
+    name: XML Injection
+    resolved_in_cwe: true
+  - cwe_id: CWE-93
+    name: Improper Neutralization of CRLF Sequences
+    resolved_in_cwe: true
+  - cwe_id: CWE-94
+    name: Improper Control of Generation of Code
+    resolved_in_cwe: true
+  - cwe_id: CWE-95
+    name: Improper Neutralization of Directives in Dynamically Evaluated Code
+    resolved_in_cwe: true
+  - cwe_id: CWE-96
+    name: Improper Neutralization of Directives in Statically Saved Code
+    resolved_in_cwe: true
+  - cwe_id: CWE-97
+    name: Improper Neutralization of Server-Side Includes
+    resolved_in_cwe: true
+  - cwe_id: CWE-98
+    name: Improper Control of Filename for Include/Require Statement in PHP Program
+    resolved_in_cwe: true
+  - cwe_id: CWE-99
+    name: Improper Control of Resource Identifiers
+    resolved_in_cwe: true
+  - cwe_id: CWE-100
+    name: 'Deprecated: Was catch-all for input validation issues'
+    resolved_in_cwe: false
+  - cwe_id: CWE-113
+    name: Improper Neutralization of CRLF Sequences in HTTP Headers
+    resolved_in_cwe: true
+  - cwe_id: CWE-116
+    name: Improper Encoding or Escaping of Output
+    resolved_in_cwe: true
+  - cwe_id: CWE-138
+    name: Improper Neutralization of Special Elements
+    resolved_in_cwe: true
+  - cwe_id: CWE-184
+    name: Incomplete List of Disallowed Inputs
+    resolved_in_cwe: true
+  - cwe_id: CWE-470
+    name: Use of Externally-Controlled Input to Select Classes or Code
+    resolved_in_cwe: true
+  - cwe_id: CWE-471
+    name: Modification of Assumed-Immutable Data
+    resolved_in_cwe: true
+  - cwe_id: CWE-564
+    name: 'SQL Injection: Hibernate'
+    resolved_in_cwe: true
+  - cwe_id: CWE-610
+    name: Externally Controlled Reference to a Resource in Another Sphere
+    resolved_in_cwe: true
+  - cwe_id: CWE-643
+    name: Improper Neutralization of Data within XPath Expressions
+    resolved_in_cwe: true
+  - cwe_id: CWE-644
+    name: Improper Neutralization of HTTP Headers for Scripting Syntax
+    resolved_in_cwe: true
+  - cwe_id: CWE-652
+    name: Improper Neutralization of Data within XQuery Expressions
+    resolved_in_cwe: true
+  - cwe_id: CWE-917
+    name: Improper Neutralization of Special Elements used in an Expression Language Statement
+    resolved_in_cwe: true
+- owasp_id: A04:2021
+  owasp_name: Insecure Design
+  framework: web
+  cwes:
+  - cwe_id: CWE-73
+    name: External Control of File Name or Path
+    resolved_in_cwe: true
+  - cwe_id: CWE-183
+    name: Permissive List of Allowed Inputs
+    resolved_in_cwe: true
+  - cwe_id: CWE-209
+    name: Generation of Error Message Containing Sensitive Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-213
+    name: Exposure of Sensitive Information Due to Incompatible Policies
+    resolved_in_cwe: true
+  - cwe_id: CWE-235
+    name: Improper Handling of Extra Parameters
+    resolved_in_cwe: true
+  - cwe_id: CWE-256
+    name: Unprotected Storage of Credentials
+    resolved_in_cwe: true
+  - cwe_id: CWE-257
+    name: Storing Passwords in a Recoverable Format
+    resolved_in_cwe: true
+  - cwe_id: CWE-266
+    name: Incorrect Privilege Assignment
+    resolved_in_cwe: true
+  - cwe_id: CWE-269
+    name: Improper Privilege Management
+    resolved_in_cwe: true
+  - cwe_id: CWE-280
+    name: Improper Handling of Insufficient Permissions or Privileges
+    resolved_in_cwe: true
+  - cwe_id: CWE-311
+    name: Missing Encryption of Sensitive Data
+    resolved_in_cwe: true
+  - cwe_id: CWE-312
+    name: Cleartext Storage of Sensitive Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-313
+    name: Cleartext Storage in a File or on Disk
+    resolved_in_cwe: true
+  - cwe_id: CWE-316
+    name: Cleartext Storage of Sensitive Information in Memory
+    resolved_in_cwe: true
+  - cwe_id: CWE-419
+    name: Unprotected Primary Channel
+    resolved_in_cwe: true
+  - cwe_id: CWE-430
+    name: Deployment of Wrong Handler
+    resolved_in_cwe: true
+  - cwe_id: CWE-434
+    name: Unrestricted Upload of File with Dangerous Type
+    resolved_in_cwe: true
+  - cwe_id: CWE-444
+    name: Inconsistent Interpretation of HTTP Requests
+    resolved_in_cwe: true
+  - cwe_id: CWE-451
+    name: User Interface
+    resolved_in_cwe: true
+  - cwe_id: CWE-472
+    name: External Control of Assumed-Immutable Web Parameter
+    resolved_in_cwe: true
+  - cwe_id: CWE-501
+    name: Trust Boundary Violation
+    resolved_in_cwe: true
+  - cwe_id: CWE-522
+    name: Insufficiently Protected Credentials
+    resolved_in_cwe: true
+  - cwe_id: CWE-525
+    name: Use of Web Browser Cache Containing Sensitive Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-539
+    name: Use of Persistent Cookies Containing Sensitive Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-579
+    name: 'J2EE Bad Practices: Non-serializable Object Stored in Session'
+    resolved_in_cwe: true
+  - cwe_id: CWE-598
+    name: Use of GET Request Method With Sensitive Query Strings
+    resolved_in_cwe: true
+  - cwe_id: CWE-602
+    name: Client-Side Enforcement of Server-Side Security
+    resolved_in_cwe: true
+  - cwe_id: CWE-642
+    name: External Control of Critical State Data
+    resolved_in_cwe: true
+  - cwe_id: CWE-646
+    name: Reliance on File Name or Extension of Externally-Supplied File
+    resolved_in_cwe: true
+  - cwe_id: CWE-650
+    name: Trusting HTTP Permission Methods on the Server Side
+    resolved_in_cwe: true
+  - cwe_id: CWE-653
+    name: Insufficient Compartmentalization
+    resolved_in_cwe: true
+  - cwe_id: CWE-656
+    name: Reliance on Security Through Obscurity
+    resolved_in_cwe: true
+  - cwe_id: CWE-657
+    name: Violation of Secure Design Principles
+    resolved_in_cwe: true
+  - cwe_id: CWE-799
+    name: Improper Control of Interaction Frequency
+    resolved_in_cwe: true
+  - cwe_id: CWE-807
+    name: Reliance on Untrusted Inputs in a Security Decision
+    resolved_in_cwe: true
+  - cwe_id: CWE-840
+    name: Business Logic Errors
+    resolved_in_cwe: false
+  - cwe_id: CWE-841
+    name: Improper Enforcement of Behavioral Workflow
+    resolved_in_cwe: true
+  - cwe_id: CWE-927
+    name: Use of Implicit Intent for Sensitive Communication
+    resolved_in_cwe: true
+  - cwe_id: CWE-1021
+    name: Improper Restriction of Rendered UI Layers or Frames
+    resolved_in_cwe: true
+  - cwe_id: CWE-1173
+    name: Improper Use of Validation Framework
+    resolved_in_cwe: true
+- owasp_id: A05:2021
+  owasp_name: Security Misconfiguration
+  framework: web
+  cwes:
+  - cwe_id: CWE-2
+    name: 7PK - Environment
+    resolved_in_cwe: false
+  - cwe_id: CWE-11
+    name: 'ASP.NET Misconfiguration: Creating Debug Binary'
+    resolved_in_cwe: true
+  - cwe_id: CWE-13
+    name: 'ASP.NET Misconfiguration: Password in Configuration File'
+    resolved_in_cwe: true
+  - cwe_id: CWE-15
+    name: External Control of System or Configuration Setting
+    resolved_in_cwe: true
+  - cwe_id: CWE-16
+    name: Configuration
+    resolved_in_cwe: false
+  - cwe_id: CWE-260
+    name: Password in Configuration File
+    resolved_in_cwe: true
+  - cwe_id: CWE-315
+    name: Cleartext Storage of Sensitive Information in a Cookie
+    resolved_in_cwe: true
+  - cwe_id: CWE-520
+    name: '.NET Misconfiguration: Use of Impersonation'
+    resolved_in_cwe: true
+  - cwe_id: CWE-526
+    name: Exposure of Sensitive Information Through Environmental Variables
+    resolved_in_cwe: true
+  - cwe_id: CWE-537
+    name: Java Runtime Error Message Containing Sensitive Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-541
+    name: Inclusion of Sensitive Information in an Include File
+    resolved_in_cwe: true
+  - cwe_id: CWE-547
+    name: Use of Hard-coded, Security-relevant Constants
+    resolved_in_cwe: true
+  - cwe_id: CWE-611
+    name: Improper Restriction of XML External Entity Reference
+    resolved_in_cwe: true
+  - cwe_id: CWE-614
+    name: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute
+    resolved_in_cwe: true
+  - cwe_id: CWE-756
+    name: Missing Custom Error Page
+    resolved_in_cwe: true
+  - cwe_id: CWE-776
+    name: Improper Restriction of Recursive Entity References in DTDs
+    resolved_in_cwe: true
+  - cwe_id: CWE-942
+    name: Permissive Cross-domain Policy with Untrusted Domains
+    resolved_in_cwe: true
+  - cwe_id: CWE-1004
+    name: Sensitive Cookie Without 'HttpOnly' Flag
+    resolved_in_cwe: true
+  - cwe_id: CWE-1032
+    name: OWASP Top Ten 2017 Category A6 - Security Misconfiguration
+    resolved_in_cwe: false
+  - cwe_id: CWE-1174
+    name: 'ASP.NET Misconfiguration: Improper Model Validation'
+    resolved_in_cwe: true
+- owasp_id: A06:2021
+  owasp_name: Vulnerable and Outdated Components
+  framework: web
+  cwes:
+  - cwe_id: CWE-937
+    name: 'OWASP Top 10 2013: Using Components with Known Vulnerabilities'
+    resolved_in_cwe: false
+  - cwe_id: CWE-1035
+    name: '2017 Top 10 A9: Using Components with Known Vulnerabilities'
+    resolved_in_cwe: false
+  - cwe_id: CWE-1104
+    name: Use of Unmaintained Third Party Components
+    resolved_in_cwe: true
+- owasp_id: A07:2021
+  owasp_name: Identification and Authentication Failures
+  framework: web
+  cwes:
+  - cwe_id: CWE-255
+    name: Credentials Management Errors
+    resolved_in_cwe: false
+  - cwe_id: CWE-259
+    name: Use of Hard-coded Password
+    resolved_in_cwe: true
+  - cwe_id: CWE-287
+    name: Improper Authentication
+    resolved_in_cwe: true
+  - cwe_id: CWE-288
+    name: Authentication Bypass Using an Alternate Path or Channel
+    resolved_in_cwe: true
+  - cwe_id: CWE-290
+    name: Authentication Bypass by Spoofing
+    resolved_in_cwe: true
+  - cwe_id: CWE-294
+    name: Authentication Bypass by Capture-replay
+    resolved_in_cwe: true
+  - cwe_id: CWE-295
+    name: Improper Certificate Validation
+    resolved_in_cwe: true
+  - cwe_id: CWE-297
+    name: Improper Validation of Certificate with Host Mismatch
+    resolved_in_cwe: true
+  - cwe_id: CWE-300
+    name: Channel Accessible by Non-Endpoint
+    resolved_in_cwe: true
+  - cwe_id: CWE-302
+    name: Authentication Bypass by Assumed-Immutable Data
+    resolved_in_cwe: true
+  - cwe_id: CWE-304
+    name: Missing Critical Step in Authentication
+    resolved_in_cwe: true
+  - cwe_id: CWE-306
+    name: Missing Authentication for Critical Function
+    resolved_in_cwe: true
+  - cwe_id: CWE-307
+    name: Improper Restriction of Excessive Authentication Attempts
+    resolved_in_cwe: true
+  - cwe_id: CWE-346
+    name: Origin Validation Error
+    resolved_in_cwe: true
+  - cwe_id: CWE-384
+    name: Session Fixation
+    resolved_in_cwe: true
+  - cwe_id: CWE-521
+    name: Weak Password Requirements
+    resolved_in_cwe: true
+  - cwe_id: CWE-613
+    name: Insufficient Session Expiration
+    resolved_in_cwe: true
+  - cwe_id: CWE-620
+    name: Unverified Password Change
+    resolved_in_cwe: true
+  - cwe_id: CWE-640
+    name: Weak Password Recovery Mechanism for Forgotten Password
+    resolved_in_cwe: true
+  - cwe_id: CWE-798
+    name: Use of Hard-coded Credentials
+    resolved_in_cwe: true
+  - cwe_id: CWE-940
+    name: Improper Verification of Source of a Communication Channel
+    resolved_in_cwe: true
+  - cwe_id: CWE-1216
+    name: Lockout Mechanism Errors
+    resolved_in_cwe: false
+- owasp_id: A08:2021
+  owasp_name: Software and Data Integrity Failures
+  framework: web
+  cwes:
+  - cwe_id: CWE-345
+    name: Insufficient Verification of Data Authenticity
+    resolved_in_cwe: true
+  - cwe_id: CWE-353
+    name: Missing Support for Integrity Check
+    resolved_in_cwe: true
+  - cwe_id: CWE-426
+    name: Untrusted Search Path
+    resolved_in_cwe: true
+  - cwe_id: CWE-494
+    name: Download of Code Without Integrity Check
+    resolved_in_cwe: true
+  - cwe_id: CWE-502
+    name: Deserialization of Untrusted Data
+    resolved_in_cwe: true
+  - cwe_id: CWE-565
+    name: Reliance on Cookies without Validation and Integrity Checking
+    resolved_in_cwe: true
+  - cwe_id: CWE-784
+    name: Reliance on Cookies without Validation and Integrity Checking in a Security Decision
+    resolved_in_cwe: true
+  - cwe_id: CWE-829
+    name: Inclusion of Functionality from Untrusted Control Sphere
+    resolved_in_cwe: true
+  - cwe_id: CWE-830
+    name: Inclusion of Web Functionality from an Untrusted Source
+    resolved_in_cwe: true
+  - cwe_id: CWE-915
+    name: Improperly Controlled Modification of Dynamically-Determined Object Attributes
+    resolved_in_cwe: true
+- owasp_id: A09:2021
+  owasp_name: Security Logging and Monitoring Failures
+  framework: web
+  cwes:
+  - cwe_id: CWE-117
+    name: Improper Output Neutralization for Logs
+    resolved_in_cwe: true
+  - cwe_id: CWE-223
+    name: Omission of Security-relevant Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-532
+    name: Insertion of Sensitive Information into Log File
+    resolved_in_cwe: true
+  - cwe_id: CWE-778
+    name: Insufficient Logging
+    resolved_in_cwe: true
+- owasp_id: A10:2021
+  owasp_name: Server-Side Request Forgery (SSRF)
+  framework: web
+  cwes:
+  - cwe_id: CWE-918
+    name: Server-Side Request Forgery
+    resolved_in_cwe: true
+- owasp_id: API1:2023
+  owasp_name: Broken Object Level Authorization
+  framework: api
+  cwes:
+  - cwe_id: CWE-285
+    name: Improper Authorization
+    resolved_in_cwe: true
+  - cwe_id: CWE-639
+    name: Authorization Bypass Through User-Controlled Key
+    resolved_in_cwe: true
+- owasp_id: API2:2023
+  owasp_name: Broken Authentication
+  framework: api
+  cwes:
+  - cwe_id: CWE-204
+    name: Observable Response Discrepancy
+    resolved_in_cwe: true
+  - cwe_id: CWE-307
+    name: Improper Restriction of Excessive Authentication Attempts
+    resolved_in_cwe: true
+- owasp_id: API3:2023
+  owasp_name: Broken Object Property Level Authorization
+  framework: api
+  cwes:
+  - cwe_id: CWE-213
+    name: Exposure of Sensitive Information Due to Incompatible Policies
+    resolved_in_cwe: true
+  - cwe_id: CWE-915
+    name: Improperly Controlled Modification of Dynamically-Determined Object Attributes
+    resolved_in_cwe: true
+- owasp_id: API4:2023
+  owasp_name: Unrestricted Resource Consumption
+  framework: api
+  cwes:
+  - cwe_id: CWE-400
+    name: Uncontrolled Resource Consumption
+    resolved_in_cwe: true
+  - cwe_id: CWE-770
+    name: Allocation of Resources Without Limits or Throttling
+    resolved_in_cwe: true
+  - cwe_id: CWE-799
+    name: Improper Control of Interaction Frequency
+    resolved_in_cwe: true
+- owasp_id: API5:2023
+  owasp_name: Broken Function Level Authorization
+  framework: api
+  cwes:
+  - cwe_id: CWE-285
+    name: Improper Authorization
+    resolved_in_cwe: true
+- owasp_id: API6:2023
+  owasp_name: Unrestricted Access To Sensitive Business Flows
+  framework: api
+  cwes: []
+- owasp_id: API7:2023
+  owasp_name: Server Side Request Forgery
+  framework: api
+  cwes:
+  - cwe_id: CWE-918
+    name: Server-Side Request Forgery
+    resolved_in_cwe: true
+- owasp_id: API8:2023
+  owasp_name: Security Misconfiguration
+  framework: api
+  cwes:
+  - cwe_id: CWE-2
+    name: Environmental Security Flaws
+    resolved_in_cwe: false
+  - cwe_id: CWE-16
+    name: Configuration
+    resolved_in_cwe: false
+  - cwe_id: CWE-209
+    name: Generation of Error Message Containing Sensitive Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-319
+    name: Cleartext Transmission of Sensitive Information
+    resolved_in_cwe: true
+  - cwe_id: CWE-388
+    name: Error Handling
+    resolved_in_cwe: false
+  - cwe_id: CWE-444
+    name: Inconsistent Interpretation of HTTP Requests
+    resolved_in_cwe: true
+  - cwe_id: CWE-942
+    name: Permissive Cross-domain Policy with Untrusted Domains
+    resolved_in_cwe: true
+- owasp_id: API9:2023
+  owasp_name: Improper Inventory Management
+  framework: api
+  cwes:
+  - cwe_id: CWE-1059
+    name: Incomplete Documentation
+    resolved_in_cwe: true
+- owasp_id: API10:2023
+  owasp_name: Unsafe Consumption Of Apis
+  framework: api
+  cwes:
+  - cwe_id: CWE-20
+    name: Improper Input Validation
+    resolved_in_cwe: true
+  - cwe_id: CWE-200
+    name: Exposure of Sensitive Information to an Unauthorized Actor
+    resolved_in_cwe: true
+  - cwe_id: CWE-319
+    name: Cleartext Transmission of Sensitive Information
+    resolved_in_cwe: true
+cwe_to_owasp_index:
+- cwe_id: CWE-2
+  cwe_name: null
+  owasp:
+  - A05:2021
+  - API8:2023
+- cwe_id: CWE-11
+  cwe_name: 'ASP.NET Misconfiguration: Creating Debug Binary'
+  owasp:
+  - A05:2021
+- cwe_id: CWE-13
+  cwe_name: 'ASP.NET Misconfiguration: Password in Configuration File'
+  owasp:
+  - A05:2021
+- cwe_id: CWE-15
+  cwe_name: External Control of System or Configuration Setting
+  owasp:
+  - A05:2021
+- cwe_id: CWE-16
+  cwe_name: null
+  owasp:
+  - A05:2021
+  - API8:2023
+- cwe_id: CWE-20
+  cwe_name: Improper Input Validation
+  owasp:
+  - A03:2021
+  - API10:2023
+- cwe_id: CWE-22
+  cwe_name: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')
+  owasp:
+  - A01:2021
+- cwe_id: CWE-23
+  cwe_name: Relative Path Traversal
+  owasp:
+  - A01:2021
+- cwe_id: CWE-35
+  cwe_name: 'Path Traversal: ''.../...//'''
+  owasp:
+  - A01:2021
+- cwe_id: CWE-59
+  cwe_name: Improper Link Resolution Before File Access ('Link Following')
+  owasp:
+  - A01:2021
+- cwe_id: CWE-73
+  cwe_name: External Control of File Name or Path
+  owasp:
+  - A04:2021
+- cwe_id: CWE-74
+  cwe_name: Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-75
+  cwe_name: Failure to Sanitize Special Elements into a Different Plane (Special Element Injection)
+  owasp:
+  - A03:2021
+- cwe_id: CWE-77
+  cwe_name: Improper Neutralization of Special Elements used in a Command ('Command Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-78
+  cwe_name: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-79
+  cwe_name: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-80
+  cwe_name: Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)
+  owasp:
+  - A03:2021
+- cwe_id: CWE-83
+  cwe_name: Improper Neutralization of Script in Attributes in a Web Page
+  owasp:
+  - A03:2021
+- cwe_id: CWE-87
+  cwe_name: Improper Neutralization of Alternate XSS Syntax
+  owasp:
+  - A03:2021
+- cwe_id: CWE-88
+  cwe_name: Improper Neutralization of Argument Delimiters in a Command ('Argument Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-89
+  cwe_name: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-90
+  cwe_name: Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-91
+  cwe_name: XML Injection (aka Blind XPath Injection)
+  owasp:
+  - A03:2021
+- cwe_id: CWE-93
+  cwe_name: Improper Neutralization of CRLF Sequences ('CRLF Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-94
+  cwe_name: Improper Control of Generation of Code ('Code Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-95
+  cwe_name: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-96
+  cwe_name: Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-97
+  cwe_name: Improper Neutralization of Server-Side Includes (SSI) Within a Web Page
+  owasp:
+  - A03:2021
+- cwe_id: CWE-98
+  cwe_name: Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-99
+  cwe_name: Improper Control of Resource Identifiers ('Resource Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-100
+  cwe_name: null
+  owasp:
+  - A03:2021
+- cwe_id: CWE-113
+  cwe_name: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-116
+  cwe_name: Improper Encoding or Escaping of Output
+  owasp:
+  - A03:2021
+- cwe_id: CWE-117
+  cwe_name: Improper Output Neutralization for Logs
+  owasp:
+  - A09:2021
+- cwe_id: CWE-138
+  cwe_name: Improper Neutralization of Special Elements
+  owasp:
+  - A03:2021
+- cwe_id: CWE-183
+  cwe_name: Permissive List of Allowed Inputs
+  owasp:
+  - A04:2021
+- cwe_id: CWE-184
+  cwe_name: Incomplete List of Disallowed Inputs
+  owasp:
+  - A03:2021
+- cwe_id: CWE-200
+  cwe_name: Exposure of Sensitive Information to an Unauthorized Actor
+  owasp:
+  - A01:2021
+  - API10:2023
+- cwe_id: CWE-201
+  cwe_name: Insertion of Sensitive Information Into Sent Data
+  owasp:
+  - A01:2021
+- cwe_id: CWE-204
+  cwe_name: Observable Response Discrepancy
+  owasp:
+  - API2:2023
+- cwe_id: CWE-209
+  cwe_name: Generation of Error Message Containing Sensitive Information
+  owasp:
+  - A04:2021
+  - API8:2023
+- cwe_id: CWE-213
+  cwe_name: Exposure of Sensitive Information Due to Incompatible Policies
+  owasp:
+  - A04:2021
+  - API3:2023
+- cwe_id: CWE-219
+  cwe_name: Storage of File with Sensitive Data Under Web Root
+  owasp:
+  - A01:2021
+- cwe_id: CWE-223
+  cwe_name: Omission of Security-relevant Information
+  owasp:
+  - A09:2021
+- cwe_id: CWE-235
+  cwe_name: Improper Handling of Extra Parameters
+  owasp:
+  - A04:2021
+- cwe_id: CWE-255
+  cwe_name: null
+  owasp:
+  - A07:2021
+- cwe_id: CWE-256
+  cwe_name: Plaintext Storage of a Password
+  owasp:
+  - A04:2021
+- cwe_id: CWE-257
+  cwe_name: Storing Passwords in a Recoverable Format
+  owasp:
+  - A04:2021
+- cwe_id: CWE-259
+  cwe_name: Use of Hard-coded Password
+  owasp:
+  - A02:2021
+  - A07:2021
+- cwe_id: CWE-260
+  cwe_name: Password in Configuration File
+  owasp:
+  - A05:2021
+- cwe_id: CWE-261
+  cwe_name: Weak Encoding for Password
+  owasp:
+  - A02:2021
+- cwe_id: CWE-264
+  cwe_name: null
+  owasp:
+  - A01:2021
+- cwe_id: CWE-266
+  cwe_name: Incorrect Privilege Assignment
+  owasp:
+  - A04:2021
+- cwe_id: CWE-269
+  cwe_name: Improper Privilege Management
+  owasp:
+  - A04:2021
+- cwe_id: CWE-275
+  cwe_name: null
+  owasp:
+  - A01:2021
+- cwe_id: CWE-276
+  cwe_name: Incorrect Default Permissions
+  owasp:
+  - A01:2021
+- cwe_id: CWE-280
+  cwe_name: 'Improper Handling of Insufficient Permissions or Privileges '
+  owasp:
+  - A04:2021
+- cwe_id: CWE-284
+  cwe_name: Improper Access Control
+  owasp:
+  - A01:2021
+- cwe_id: CWE-285
+  cwe_name: Improper Authorization
+  owasp:
+  - A01:2021
+  - API1:2023
+  - API5:2023
+- cwe_id: CWE-287
+  cwe_name: Improper Authentication
+  owasp:
+  - A07:2021
+- cwe_id: CWE-288
+  cwe_name: Authentication Bypass Using an Alternate Path or Channel
+  owasp:
+  - A07:2021
+- cwe_id: CWE-290
+  cwe_name: Authentication Bypass by Spoofing
+  owasp:
+  - A07:2021
+- cwe_id: CWE-294
+  cwe_name: Authentication Bypass by Capture-replay
+  owasp:
+  - A07:2021
+- cwe_id: CWE-295
+  cwe_name: Improper Certificate Validation
+  owasp:
+  - A07:2021
+- cwe_id: CWE-296
+  cwe_name: Improper Following of a Certificate's Chain of Trust
+  owasp:
+  - A02:2021
+- cwe_id: CWE-297
+  cwe_name: Improper Validation of Certificate with Host Mismatch
+  owasp:
+  - A07:2021
+- cwe_id: CWE-300
+  cwe_name: Channel Accessible by Non-Endpoint
+  owasp:
+  - A07:2021
+- cwe_id: CWE-302
+  cwe_name: Authentication Bypass by Assumed-Immutable Data
+  owasp:
+  - A07:2021
+- cwe_id: CWE-304
+  cwe_name: Missing Critical Step in Authentication
+  owasp:
+  - A07:2021
+- cwe_id: CWE-306
+  cwe_name: Missing Authentication for Critical Function
+  owasp:
+  - A07:2021
+- cwe_id: CWE-307
+  cwe_name: Improper Restriction of Excessive Authentication Attempts
+  owasp:
+  - A07:2021
+  - API2:2023
+- cwe_id: CWE-310
+  cwe_name: null
+  owasp:
+  - A02:2021
+- cwe_id: CWE-311
+  cwe_name: Missing Encryption of Sensitive Data
+  owasp:
+  - A04:2021
+- cwe_id: CWE-312
+  cwe_name: Cleartext Storage of Sensitive Information
+  owasp:
+  - A04:2021
+- cwe_id: CWE-313
+  cwe_name: Cleartext Storage in a File or on Disk
+  owasp:
+  - A04:2021
+- cwe_id: CWE-315
+  cwe_name: Cleartext Storage of Sensitive Information in a Cookie
+  owasp:
+  - A05:2021
+- cwe_id: CWE-316
+  cwe_name: Cleartext Storage of Sensitive Information in Memory
+  owasp:
+  - A04:2021
+- cwe_id: CWE-319
+  cwe_name: Cleartext Transmission of Sensitive Information
+  owasp:
+  - A02:2021
+  - API8:2023
+  - API10:2023
+- cwe_id: CWE-321
+  cwe_name: Use of Hard-coded Cryptographic Key
+  owasp:
+  - A02:2021
+- cwe_id: CWE-322
+  cwe_name: Key Exchange without Entity Authentication
+  owasp:
+  - A02:2021
+- cwe_id: CWE-323
+  cwe_name: Reusing a Nonce, Key Pair in Encryption
+  owasp:
+  - A02:2021
+- cwe_id: CWE-324
+  cwe_name: Use of a Key Past its Expiration Date
+  owasp:
+  - A02:2021
+- cwe_id: CWE-325
+  cwe_name: Missing Cryptographic Step
+  owasp:
+  - A02:2021
+- cwe_id: CWE-326
+  cwe_name: Inadequate Encryption Strength
+  owasp:
+  - A02:2021
+- cwe_id: CWE-327
+  cwe_name: Use of a Broken or Risky Cryptographic Algorithm
+  owasp:
+  - A02:2021
+- cwe_id: CWE-328
+  cwe_name: Use of Weak Hash
+  owasp:
+  - A02:2021
+- cwe_id: CWE-329
+  cwe_name: Generation of Predictable IV with CBC Mode
+  owasp:
+  - A02:2021
+- cwe_id: CWE-330
+  cwe_name: Use of Insufficiently Random Values
+  owasp:
+  - A02:2021
+- cwe_id: CWE-331
+  cwe_name: Insufficient Entropy
+  owasp:
+  - A02:2021
+- cwe_id: CWE-335
+  cwe_name: Incorrect Usage of Seeds in Pseudo-Random Number Generator (PRNG)
+  owasp:
+  - A02:2021
+- cwe_id: CWE-336
+  cwe_name: Same Seed in Pseudo-Random Number Generator (PRNG)
+  owasp:
+  - A02:2021
+- cwe_id: CWE-337
+  cwe_name: Predictable Seed in Pseudo-Random Number Generator (PRNG)
+  owasp:
+  - A02:2021
+- cwe_id: CWE-338
+  cwe_name: Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)
+  owasp:
+  - A02:2021
+- cwe_id: CWE-340
+  cwe_name: Generation of Predictable Numbers or Identifiers
+  owasp:
+  - A02:2021
+- cwe_id: CWE-345
+  cwe_name: Insufficient Verification of Data Authenticity
+  owasp:
+  - A08:2021
+- cwe_id: CWE-346
+  cwe_name: Origin Validation Error
+  owasp:
+  - A07:2021
+- cwe_id: CWE-347
+  cwe_name: Improper Verification of Cryptographic Signature
+  owasp:
+  - A02:2021
+- cwe_id: CWE-352
+  cwe_name: Cross-Site Request Forgery (CSRF)
+  owasp:
+  - A01:2021
+- cwe_id: CWE-353
+  cwe_name: Missing Support for Integrity Check
+  owasp:
+  - A08:2021
+- cwe_id: CWE-359
+  cwe_name: Exposure of Private Personal Information to an Unauthorized Actor
+  owasp:
+  - A01:2021
+- cwe_id: CWE-377
+  cwe_name: Insecure Temporary File
+  owasp:
+  - A01:2021
+- cwe_id: CWE-384
+  cwe_name: Session Fixation
+  owasp:
+  - A07:2021
+- cwe_id: CWE-388
+  cwe_name: null
+  owasp:
+  - API8:2023
+- cwe_id: CWE-400
+  cwe_name: Uncontrolled Resource Consumption
+  owasp:
+  - API4:2023
+- cwe_id: CWE-402
+  cwe_name: Transmission of Private Resources into a New Sphere ('Resource Leak')
+  owasp:
+  - A01:2021
+- cwe_id: CWE-419
+  cwe_name: Unprotected Primary Channel
+  owasp:
+  - A04:2021
+- cwe_id: CWE-425
+  cwe_name: Direct Request ('Forced Browsing')
+  owasp:
+  - A01:2021
+- cwe_id: CWE-426
+  cwe_name: Untrusted Search Path
+  owasp:
+  - A08:2021
+- cwe_id: CWE-430
+  cwe_name: Deployment of Wrong Handler
+  owasp:
+  - A04:2021
+- cwe_id: CWE-434
+  cwe_name: Unrestricted Upload of File with Dangerous Type
+  owasp:
+  - A04:2021
+- cwe_id: CWE-441
+  cwe_name: Unintended Proxy or Intermediary ('Confused Deputy')
+  owasp:
+  - A01:2021
+- cwe_id: CWE-444
+  cwe_name: Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling')
+  owasp:
+  - A04:2021
+  - API8:2023
+- cwe_id: CWE-451
+  cwe_name: User Interface (UI) Misrepresentation of Critical Information
+  owasp:
+  - A04:2021
+- cwe_id: CWE-470
+  cwe_name: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-471
+  cwe_name: Modification of Assumed-Immutable Data (MAID)
+  owasp:
+  - A03:2021
+- cwe_id: CWE-472
+  cwe_name: External Control of Assumed-Immutable Web Parameter
+  owasp:
+  - A04:2021
+- cwe_id: CWE-494
+  cwe_name: Download of Code Without Integrity Check
+  owasp:
+  - A08:2021
+- cwe_id: CWE-497
+  cwe_name: Exposure of Sensitive System Information to an Unauthorized Control Sphere
+  owasp:
+  - A01:2021
+- cwe_id: CWE-501
+  cwe_name: Trust Boundary Violation
+  owasp:
+  - A04:2021
+- cwe_id: CWE-502
+  cwe_name: Deserialization of Untrusted Data
+  owasp:
+  - A08:2021
+- cwe_id: CWE-520
+  cwe_name: '.NET Misconfiguration: Use of Impersonation'
+  owasp:
+  - A05:2021
+- cwe_id: CWE-521
+  cwe_name: Weak Password Requirements
+  owasp:
+  - A07:2021
+- cwe_id: CWE-522
+  cwe_name: Insufficiently Protected Credentials
+  owasp:
+  - A04:2021
+- cwe_id: CWE-523
+  cwe_name: Unprotected Transport of Credentials
+  owasp:
+  - A02:2021
+- cwe_id: CWE-525
+  cwe_name: Use of Web Browser Cache Containing Sensitive Information
+  owasp:
+  - A04:2021
+- cwe_id: CWE-526
+  cwe_name: Cleartext Storage of Sensitive Information in an Environment Variable
+  owasp:
+  - A05:2021
+- cwe_id: CWE-532
+  cwe_name: Insertion of Sensitive Information into Log File
+  owasp:
+  - A09:2021
+- cwe_id: CWE-537
+  cwe_name: Java Runtime Error Message Containing Sensitive Information
+  owasp:
+  - A05:2021
+- cwe_id: CWE-538
+  cwe_name: Insertion of Sensitive Information into Externally-Accessible File or Directory
+  owasp:
+  - A01:2021
+- cwe_id: CWE-539
+  cwe_name: Use of Persistent Cookies Containing Sensitive Information
+  owasp:
+  - A04:2021
+- cwe_id: CWE-540
+  cwe_name: Inclusion of Sensitive Information in Source Code
+  owasp:
+  - A01:2021
+- cwe_id: CWE-541
+  cwe_name: Inclusion of Sensitive Information in an Include File
+  owasp:
+  - A05:2021
+- cwe_id: CWE-547
+  cwe_name: Use of Hard-coded, Security-relevant Constants
+  owasp:
+  - A05:2021
+- cwe_id: CWE-548
+  cwe_name: Exposure of Information Through Directory Listing
+  owasp:
+  - A01:2021
+- cwe_id: CWE-552
+  cwe_name: Files or Directories Accessible to External Parties
+  owasp:
+  - A01:2021
+- cwe_id: CWE-564
+  cwe_name: 'SQL Injection: Hibernate'
+  owasp:
+  - A03:2021
+- cwe_id: CWE-565
+  cwe_name: Reliance on Cookies without Validation and Integrity Checking
+  owasp:
+  - A08:2021
+- cwe_id: CWE-566
+  cwe_name: Authorization Bypass Through User-Controlled SQL Primary Key
+  owasp:
+  - A01:2021
+- cwe_id: CWE-579
+  cwe_name: 'J2EE Bad Practices: Non-serializable Object Stored in Session'
+  owasp:
+  - A04:2021
+- cwe_id: CWE-598
+  cwe_name: Use of GET Request Method With Sensitive Query Strings
+  owasp:
+  - A04:2021
+- cwe_id: CWE-601
+  cwe_name: URL Redirection to Untrusted Site ('Open Redirect')
+  owasp:
+  - A01:2021
+- cwe_id: CWE-602
+  cwe_name: Client-Side Enforcement of Server-Side Security
+  owasp:
+  - A04:2021
+- cwe_id: CWE-610
+  cwe_name: Externally Controlled Reference to a Resource in Another Sphere
+  owasp:
+  - A03:2021
+- cwe_id: CWE-611
+  cwe_name: Improper Restriction of XML External Entity Reference
+  owasp:
+  - A05:2021
+- cwe_id: CWE-613
+  cwe_name: Insufficient Session Expiration
+  owasp:
+  - A07:2021
+- cwe_id: CWE-614
+  cwe_name: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute
+  owasp:
+  - A05:2021
+- cwe_id: CWE-620
+  cwe_name: Unverified Password Change
+  owasp:
+  - A07:2021
+- cwe_id: CWE-639
+  cwe_name: Authorization Bypass Through User-Controlled Key
+  owasp:
+  - A01:2021
+  - API1:2023
+- cwe_id: CWE-640
+  cwe_name: Weak Password Recovery Mechanism for Forgotten Password
+  owasp:
+  - A07:2021
+- cwe_id: CWE-642
+  cwe_name: External Control of Critical State Data
+  owasp:
+  - A04:2021
+- cwe_id: CWE-643
+  cwe_name: Improper Neutralization of Data within XPath Expressions ('XPath Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-644
+  cwe_name: Improper Neutralization of HTTP Headers for Scripting Syntax
+  owasp:
+  - A03:2021
+- cwe_id: CWE-646
+  cwe_name: Reliance on File Name or Extension of Externally-Supplied File
+  owasp:
+  - A04:2021
+- cwe_id: CWE-650
+  cwe_name: Trusting HTTP Permission Methods on the Server Side
+  owasp:
+  - A04:2021
+- cwe_id: CWE-651
+  cwe_name: Exposure of WSDL File Containing Sensitive Information
+  owasp:
+  - A01:2021
+- cwe_id: CWE-652
+  cwe_name: Improper Neutralization of Data within XQuery Expressions ('XQuery Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-653
+  cwe_name: Improper Isolation or Compartmentalization
+  owasp:
+  - A04:2021
+- cwe_id: CWE-656
+  cwe_name: Reliance on Security Through Obscurity
+  owasp:
+  - A04:2021
+- cwe_id: CWE-657
+  cwe_name: Violation of Secure Design Principles
+  owasp:
+  - A04:2021
+- cwe_id: CWE-668
+  cwe_name: Exposure of Resource to Wrong Sphere
+  owasp:
+  - A01:2021
+- cwe_id: CWE-706
+  cwe_name: Use of Incorrectly-Resolved Name or Reference
+  owasp:
+  - A01:2021
+- cwe_id: CWE-720
+  cwe_name: null
+  owasp:
+  - A02:2021
+- cwe_id: CWE-756
+  cwe_name: Missing Custom Error Page
+  owasp:
+  - A05:2021
+- cwe_id: CWE-757
+  cwe_name: Selection of Less-Secure Algorithm During Negotiation ('Algorithm Downgrade')
+  owasp:
+  - A02:2021
+- cwe_id: CWE-759
+  cwe_name: Use of a One-Way Hash without a Salt
+  owasp:
+  - A02:2021
+- cwe_id: CWE-760
+  cwe_name: Use of a One-Way Hash with a Predictable Salt
+  owasp:
+  - A02:2021
+- cwe_id: CWE-770
+  cwe_name: Allocation of Resources Without Limits or Throttling
+  owasp:
+  - API4:2023
+- cwe_id: CWE-776
+  cwe_name: Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')
+  owasp:
+  - A05:2021
+- cwe_id: CWE-778
+  cwe_name: Insufficient Logging
+  owasp:
+  - A09:2021
+- cwe_id: CWE-780
+  cwe_name: Use of RSA Algorithm without OAEP
+  owasp:
+  - A02:2021
+- cwe_id: CWE-784
+  cwe_name: Reliance on Cookies without Validation and Integrity Checking in a Security Decision
+  owasp:
+  - A08:2021
+- cwe_id: CWE-798
+  cwe_name: Use of Hard-coded Credentials
+  owasp:
+  - A07:2021
+- cwe_id: CWE-799
+  cwe_name: Improper Control of Interaction Frequency
+  owasp:
+  - A04:2021
+  - API4:2023
+- cwe_id: CWE-807
+  cwe_name: Reliance on Untrusted Inputs in a Security Decision
+  owasp:
+  - A04:2021
+- cwe_id: CWE-818
+  cwe_name: null
+  owasp:
+  - A02:2021
+- cwe_id: CWE-829
+  cwe_name: Inclusion of Functionality from Untrusted Control Sphere
+  owasp:
+  - A08:2021
+- cwe_id: CWE-830
+  cwe_name: Inclusion of Web Functionality from an Untrusted Source
+  owasp:
+  - A08:2021
+- cwe_id: CWE-840
+  cwe_name: null
+  owasp:
+  - A04:2021
+- cwe_id: CWE-841
+  cwe_name: Improper Enforcement of Behavioral Workflow
+  owasp:
+  - A04:2021
+- cwe_id: CWE-862
+  cwe_name: Missing Authorization
+  owasp:
+  - A01:2021
+- cwe_id: CWE-863
+  cwe_name: Incorrect Authorization
+  owasp:
+  - A01:2021
+- cwe_id: CWE-913
+  cwe_name: Improper Control of Dynamically-Managed Code Resources
+  owasp:
+  - A01:2021
+- cwe_id: CWE-915
+  cwe_name: Improperly Controlled Modification of Dynamically-Determined Object Attributes
+  owasp:
+  - A08:2021
+  - API3:2023
+- cwe_id: CWE-916
+  cwe_name: Use of Password Hash With Insufficient Computational Effort
+  owasp:
+  - A02:2021
+- cwe_id: CWE-917
+  cwe_name: Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection')
+  owasp:
+  - A03:2021
+- cwe_id: CWE-918
+  cwe_name: Server-Side Request Forgery (SSRF)
+  owasp:
+  - A10:2021
+  - API7:2023
+- cwe_id: CWE-922
+  cwe_name: Insecure Storage of Sensitive Information
+  owasp:
+  - A01:2021
+- cwe_id: CWE-927
+  cwe_name: Use of Implicit Intent for Sensitive Communication
+  owasp:
+  - A04:2021
+- cwe_id: CWE-937
+  cwe_name: null
+  owasp:
+  - A06:2021
+- cwe_id: CWE-940
+  cwe_name: Improper Verification of Source of a Communication Channel
+  owasp:
+  - A07:2021
+- cwe_id: CWE-942
+  cwe_name: Permissive Cross-domain Policy with Untrusted Domains
+  owasp:
+  - A05:2021
+  - API8:2023
+- cwe_id: CWE-1004
+  cwe_name: Sensitive Cookie Without 'HttpOnly' Flag
+  owasp:
+  - A05:2021
+- cwe_id: CWE-1021
+  cwe_name: Improper Restriction of Rendered UI Layers or Frames
+  owasp:
+  - A04:2021
+- cwe_id: CWE-1032
+  cwe_name: null
+  owasp:
+  - A05:2021
+- cwe_id: CWE-1035
+  cwe_name: null
+  owasp:
+  - A06:2021
+- cwe_id: CWE-1059
+  cwe_name: Insufficient Technical Documentation
+  owasp:
+  - API9:2023
+- cwe_id: CWE-1104
+  cwe_name: Use of Unmaintained Third Party Components
+  owasp:
+  - A06:2021
+- cwe_id: CWE-1173
+  cwe_name: Improper Use of Validation Framework
+  owasp:
+  - A04:2021
+- cwe_id: CWE-1174
+  cwe_name: 'ASP.NET Misconfiguration: Improper Model Validation'
+  owasp:
+  - A05:2021
+- cwe_id: CWE-1216
+  cwe_name: null
+  owasp:
+  - A07:2021
+- cwe_id: CWE-1275
+  cwe_name: Sensitive Cookie with Improper SameSite Attribute
+  owasp:
+  - A01:2021

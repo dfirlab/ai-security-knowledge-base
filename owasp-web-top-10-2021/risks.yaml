@@ -1,0 +1,1315 @@
+- id: A01:2021
+  source:
+    document_id: OWASP-TOP10-2021
+    document_title: OWASP Top 10:2021
+    publisher: OWASP
+    url: https://owasp.org/Top10/A01_2021-Broken_Access_Control/
+    version: '2021'
+    publication_date: '2021-09-24'
+    license: CC BY-SA 4.0
+    license_url: https://github.com/OWASP/Top10/blob/master/LICENSE.md
+    page_start: null
+    page_end: null
+    section: A01:2021
+  taxonomy:
+    source_category_id: A01:2021
+    source_category_name: Broken Access Control
+    normalized_category: ''
+    normalized_domain:
+    - application-security
+    - web
+    related_frameworks:
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-22
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-23
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-35
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-59
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-200
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-201
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-219
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-264
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-275
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-276
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-284
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-285
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-352
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-359
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-377
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-402
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-425
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-441
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-497
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-538
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-540
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-548
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-552
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-566
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-601
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-639
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-651
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-668
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-706
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-862
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-863
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-913
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-922
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-1275
+  source_derived:
+    summary: 'Moving up from the fifth position, 94% of applications were tested for some form of broken access control with the average incidence rate of 3.81%, and has the most occurrences in the contributed dataset with over 318k. Notable Common Weakness Enumerations (CWEs) included are *CWE-200: Exposure of Sensitive Information to an Unauthorized Actor*, *CWE-201: Insertion of Sensitive Information Into Sent Data*, and *CWE-352: Cross-Site Request Forgery*.'
+    description: 'Access control enforces policy such that users cannot act outside of their intended permissions. Failures typically lead to unauthorized information disclosure, modification, or destruction of all data or performing a business function outside the user''s limits. Common access control vulnerabilities include:'
+    mapped_cwes:
+    - cwe_id: CWE-22
+      name: Improper Limitation of a Pathname to a Restricted Directory
+    - cwe_id: CWE-23
+      name: Relative Path Traversal
+    - cwe_id: CWE-35
+      name: 'Path Traversal: ''.../...//'''
+    - cwe_id: CWE-59
+      name: Improper Link Resolution Before File Access
+    - cwe_id: CWE-200
+      name: Exposure of Sensitive Information to an Unauthorized Actor
+    - cwe_id: CWE-201
+      name: Exposure of Sensitive Information Through Sent Data
+    - cwe_id: CWE-219
+      name: Storage of File with Sensitive Data Under Web Root
+    - cwe_id: CWE-264
+      name: Permissions, Privileges, and Access Controls
+    - cwe_id: CWE-275
+      name: Permission Issues
+    - cwe_id: CWE-276
+      name: Incorrect Default Permissions
+    - cwe_id: CWE-284
+      name: Improper Access Control
+    - cwe_id: CWE-285
+      name: Improper Authorization
+    - cwe_id: CWE-352
+      name: Cross-Site Request Forgery
+    - cwe_id: CWE-359
+      name: Exposure of Private Personal Information to an Unauthorized Actor
+    - cwe_id: CWE-377
+      name: Insecure Temporary File
+    - cwe_id: CWE-402
+      name: Transmission of Private Resources into a New Sphere
+    - cwe_id: CWE-425
+      name: Direct Request
+    - cwe_id: CWE-441
+      name: Unintended Proxy or Intermediary
+    - cwe_id: CWE-497
+      name: Exposure of Sensitive System Information to an Unauthorized Control Sphere
+    - cwe_id: CWE-538
+      name: Insertion of Sensitive Information into Externally-Accessible File or Directory
+    - cwe_id: CWE-540
+      name: Inclusion of Sensitive Information in Source Code
+    - cwe_id: CWE-548
+      name: Exposure of Information Through Directory Listing
+    - cwe_id: CWE-552
+      name: Files or Directories Accessible to External Parties
+    - cwe_id: CWE-566
+      name: Authorization Bypass Through User-Controlled SQL Primary Key
+    - cwe_id: CWE-601
+      name: URL Redirection to Untrusted Site
+    - cwe_id: CWE-639
+      name: Authorization Bypass Through User-Controlled Key
+    - cwe_id: CWE-651
+      name: Exposure of WSDL File Containing Sensitive Information
+    - cwe_id: CWE-668
+      name: Exposure of Resource to Wrong Sphere
+    - cwe_id: CWE-706
+      name: Use of Incorrectly-Resolved Name or Reference
+    - cwe_id: CWE-862
+      name: Missing Authorization
+    - cwe_id: CWE-863
+      name: Incorrect Authorization
+    - cwe_id: CWE-913
+      name: Improper Control of Dynamically-Managed Code Resources
+    - cwe_id: CWE-922
+      name: Insecure Storage of Sensitive Information
+    - cwe_id: CWE-1275
+      name: Sensitive Cookie with Improper SameSite Attribute
+    references: []
+  analyst_enrichment:
+    normalized_tags: []
+    related_attack: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: A02:2021
+  source:
+    document_id: OWASP-TOP10-2021
+    document_title: OWASP Top 10:2021
+    publisher: OWASP
+    url: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/
+    version: '2021'
+    publication_date: '2021-09-24'
+    license: CC BY-SA 4.0
+    license_url: https://github.com/OWASP/Top10/blob/master/LICENSE.md
+    page_start: null
+    page_end: null
+    section: A02:2021
+  taxonomy:
+    source_category_id: A02:2021
+    source_category_name: Cryptographic Failures
+    normalized_category: ''
+    normalized_domain:
+    - application-security
+    - web
+    related_frameworks:
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-259
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-261
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-296
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-310
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-319
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-321
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-322
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-323
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-324
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-325
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-326
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-327
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-328
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-329
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-330
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-331
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-335
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-336
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-337
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-338
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-340
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-347
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-523
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-720
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-757
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-759
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-760
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-780
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-818
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-916
+  source_derived:
+    summary: 'Shifting up one position to #2, previously known as *Sensitive Data Exposure*, which is more of a broad symptom rather than a root cause, the focus is on failures related to cryptography (or lack thereof). Which often lead to exposure of sensitive data. Notable Common Weakness Enumerations (CWEs) included are *CWE-259: Use of Hard-coded Password*, *CWE-327: Broken or Risky Crypto Algorithm*, and *CWE-331 Insufficient Entropy*.'
+    description: 'The first thing is to determine the protection needs of data in transit and at rest. For example, passwords, credit card numbers, health records, personal information, and business secrets require extra protection, mainly if that data falls under privacy laws, e.g., EU''s General Data Protection Regulation (GDPR), or regulations, e.g., financial data protection such as PCI Data Security Standard (PCI DSS). For all such data:'
+    mapped_cwes:
+    - cwe_id: CWE-259
+      name: Use of Hard-coded Password
+    - cwe_id: CWE-261
+      name: Weak Encoding for Password
+    - cwe_id: CWE-296
+      name: Improper Following of a Certificate's Chain of Trust
+    - cwe_id: CWE-310
+      name: Cryptographic Issues
+    - cwe_id: CWE-319
+      name: Cleartext Transmission of Sensitive Information
+    - cwe_id: CWE-321
+      name: Use of Hard-coded Cryptographic Key
+    - cwe_id: CWE-322
+      name: Key Exchange without Entity Authentication
+    - cwe_id: CWE-323
+      name: Reusing a Nonce, Key Pair in Encryption
+    - cwe_id: CWE-324
+      name: Use of a Key Past its Expiration Date
+    - cwe_id: CWE-325
+      name: Missing Required Cryptographic Step
+    - cwe_id: CWE-326
+      name: Inadequate Encryption Strength
+    - cwe_id: CWE-327
+      name: Use of a Broken or Risky Cryptographic Algorithm
+    - cwe_id: CWE-328
+      name: Reversible One-Way Hash
+    - cwe_id: CWE-329
+      name: Not Using a Random IV with CBC Mode
+    - cwe_id: CWE-330
+      name: Use of Insufficiently Random Values
+    - cwe_id: CWE-331
+      name: Insufficient Entropy
+    - cwe_id: CWE-335
+      name: Incorrect Usage of Seeds in Pseudo-Random Number Generator
+    - cwe_id: CWE-336
+      name: Same Seed in Pseudo-Random Number Generator
+    - cwe_id: CWE-337
+      name: Predictable Seed in Pseudo-Random Number Generator
+    - cwe_id: CWE-338
+      name: Use of Cryptographically Weak Pseudo-Random Number Generator
+    - cwe_id: CWE-340
+      name: Generation of Predictable Numbers or Identifiers
+    - cwe_id: CWE-347
+      name: Improper Verification of Cryptographic Signature
+    - cwe_id: CWE-523
+      name: Unprotected Transport of Credentials
+    - cwe_id: CWE-720
+      name: OWASP Top Ten 2007 Category A9 - Insecure Communications
+    - cwe_id: CWE-757
+      name: Selection of Less-Secure Algorithm During Negotiation
+    - cwe_id: CWE-759
+      name: Use of a One-Way Hash without a Salt
+    - cwe_id: CWE-760
+      name: Use of a One-Way Hash with a Predictable Salt
+    - cwe_id: CWE-780
+      name: Use of RSA Algorithm without OAEP
+    - cwe_id: CWE-818
+      name: Insufficient Transport Layer Protection
+    - cwe_id: CWE-916
+      name: Use of Password Hash With Insufficient Computational Effort
+    references: []
+  analyst_enrichment:
+    normalized_tags: []
+    related_attack: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: A03:2021
+  source:
+    document_id: OWASP-TOP10-2021
+    document_title: OWASP Top 10:2021
+    publisher: OWASP
+    url: https://owasp.org/Top10/A03_2021-Injection/
+    version: '2021'
+    publication_date: '2021-09-24'
+    license: CC BY-SA 4.0
+    license_url: https://github.com/OWASP/Top10/blob/master/LICENSE.md
+    page_start: null
+    page_end: null
+    section: A03:2021
+  taxonomy:
+    source_category_id: A03:2021
+    source_category_name: Injection
+    normalized_category: ''
+    normalized_domain:
+    - application-security
+    - web
+    related_frameworks:
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-20
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-74
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-75
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-77
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-78
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-79
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-80
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-83
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-87
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-88
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-89
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-90
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-91
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-93
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-94
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-95
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-96
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-97
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-98
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-99
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-100
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-113
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-116
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-138
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-184
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-470
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-471
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-564
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-610
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-643
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-644
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-652
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-917
+  source_derived:
+    summary: 'Injection slides down to the third position. 94% of the applications were tested for some form of injection with a max incidence rate of 19%, an average incidence rate of 3%, and 274k occurrences. Notable Common Weakness Enumerations (CWEs) included are *CWE-79: Cross-site Scripting*, *CWE-89: SQL Injection*, and *CWE-73: External Control of File Name or Path*.'
+    description: 'An application is vulnerable to attack when:'
+    mapped_cwes:
+    - cwe_id: CWE-20
+      name: Improper Input Validation
+    - cwe_id: CWE-74
+      name: Improper Neutralization of Special Elements in Output Used by a
+    - cwe_id: CWE-75
+      name: Failure to Sanitize Special Elements into a Different Plane
+    - cwe_id: CWE-77
+      name: Improper Neutralization of Special Elements used in a Command
+    - cwe_id: CWE-78
+      name: Improper Neutralization of Special Elements used in an OS Command
+    - cwe_id: CWE-79
+      name: Improper Neutralization of Input During Web Page Generation
+    - cwe_id: CWE-80
+      name: Improper Neutralization of Script-Related HTML Tags in a Web Page
+    - cwe_id: CWE-83
+      name: Improper Neutralization of Script in Attributes in a Web Page
+    - cwe_id: CWE-87
+      name: Improper Neutralization of Alternate XSS Syntax
+    - cwe_id: CWE-88
+      name: Improper Neutralization of Argument Delimiters in a Command
+    - cwe_id: CWE-89
+      name: Improper Neutralization of Special Elements used in an SQL Command
+    - cwe_id: CWE-90
+      name: Improper Neutralization of Special Elements used in an LDAP Query
+    - cwe_id: CWE-91
+      name: XML Injection
+    - cwe_id: CWE-93
+      name: Improper Neutralization of CRLF Sequences
+    - cwe_id: CWE-94
+      name: Improper Control of Generation of Code
+    - cwe_id: CWE-95
+      name: Improper Neutralization of Directives in Dynamically Evaluated Code
+    - cwe_id: CWE-96
+      name: Improper Neutralization of Directives in Statically Saved Code
+    - cwe_id: CWE-97
+      name: Improper Neutralization of Server-Side Includes
+    - cwe_id: CWE-98
+      name: Improper Control of Filename for Include/Require Statement in PHP Program
+    - cwe_id: CWE-99
+      name: Improper Control of Resource Identifiers
+    - cwe_id: CWE-100
+      name: 'Deprecated: Was catch-all for input validation issues'
+    - cwe_id: CWE-113
+      name: Improper Neutralization of CRLF Sequences in HTTP Headers
+    - cwe_id: CWE-116
+      name: Improper Encoding or Escaping of Output
+    - cwe_id: CWE-138
+      name: Improper Neutralization of Special Elements
+    - cwe_id: CWE-184
+      name: Incomplete List of Disallowed Inputs
+    - cwe_id: CWE-470
+      name: Use of Externally-Controlled Input to Select Classes or Code
+    - cwe_id: CWE-471
+      name: Modification of Assumed-Immutable Data
+    - cwe_id: CWE-564
+      name: 'SQL Injection: Hibernate'
+    - cwe_id: CWE-610
+      name: Externally Controlled Reference to a Resource in Another Sphere
+    - cwe_id: CWE-643
+      name: Improper Neutralization of Data within XPath Expressions
+    - cwe_id: CWE-644
+      name: Improper Neutralization of HTTP Headers for Scripting Syntax
+    - cwe_id: CWE-652
+      name: Improper Neutralization of Data within XQuery Expressions
+    - cwe_id: CWE-917
+      name: Improper Neutralization of Special Elements used in an Expression Language Statement
+    references: []
+  analyst_enrichment:
+    normalized_tags: []
+    related_attack: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: A04:2021
+  source:
+    document_id: OWASP-TOP10-2021
+    document_title: OWASP Top 10:2021
+    publisher: OWASP
+    url: https://owasp.org/Top10/A04_2021-Insecure_Design/
+    version: '2021'
+    publication_date: '2021-09-24'
+    license: CC BY-SA 4.0
+    license_url: https://github.com/OWASP/Top10/blob/master/LICENSE.md
+    page_start: null
+    page_end: null
+    section: A04:2021
+  taxonomy:
+    source_category_id: A04:2021
+    source_category_name: Insecure Design
+    normalized_category: ''
+    normalized_domain:
+    - application-security
+    - web
+    related_frameworks:
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-73
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-183
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-209
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-213
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-235
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-256
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-257
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-266
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-269
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-280
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-311
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-312
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-313
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-316
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-419
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-430
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-434
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-444
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-451
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-472
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-501
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-522
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-525
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-539
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-579
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-598
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-602
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-642
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-646
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-650
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-653
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-656
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-657
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-799
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-807
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-840
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-841
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-927
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-1021
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-1173
+  source_derived:
+    summary: 'A new category for 2021 focuses on risks related to design and architectural flaws, with a call for more use of threat modeling, secure design patterns, and reference architectures. As a community we need to move beyond  "shift-left" in the coding space to pre-code activities that are critical for the principles of Secure by Design. Notable Common Weakness Enumerations (CWEs) include *CWE-209: Generation of Error Message Containing Sensitive Information*, *CWE-256: Unprotected Storage of Credentials*, *CWE-501: Trust Boundary Violation*, and *CWE-522: Insufficiently Protected Credentials*.'
+    description: Insecure design is a broad category representing different weaknesses, expressed as “missing or ineffective control design.” Insecure design is not the source for all other Top 10 risk categories. There is a difference between insecure design and insecure implementation. We differentiate between design flaws and implementation defects for a reason, they have different root causes and remediation. A secure design can still have implementation defects leading to vulnerabilities that may be exploited. An insecure design cannot be fixed by a perfect implementation as by definition, needed security controls were never created to defend against specific attacks. One of the factors that contribute to insecure design is the lack of business risk profiling inherent in the software or system being developed, and thus the failure to determine what level of security design is required.
+    mapped_cwes:
+    - cwe_id: CWE-73
+      name: External Control of File Name or Path
+    - cwe_id: CWE-183
+      name: Permissive List of Allowed Inputs
+    - cwe_id: CWE-209
+      name: Generation of Error Message Containing Sensitive Information
+    - cwe_id: CWE-213
+      name: Exposure of Sensitive Information Due to Incompatible Policies
+    - cwe_id: CWE-235
+      name: Improper Handling of Extra Parameters
+    - cwe_id: CWE-256
+      name: Unprotected Storage of Credentials
+    - cwe_id: CWE-257
+      name: Storing Passwords in a Recoverable Format
+    - cwe_id: CWE-266
+      name: Incorrect Privilege Assignment
+    - cwe_id: CWE-269
+      name: Improper Privilege Management
+    - cwe_id: CWE-280
+      name: Improper Handling of Insufficient Permissions or Privileges
+    - cwe_id: CWE-311
+      name: Missing Encryption of Sensitive Data
+    - cwe_id: CWE-312
+      name: Cleartext Storage of Sensitive Information
+    - cwe_id: CWE-313
+      name: Cleartext Storage in a File or on Disk
+    - cwe_id: CWE-316
+      name: Cleartext Storage of Sensitive Information in Memory
+    - cwe_id: CWE-419
+      name: Unprotected Primary Channel
+    - cwe_id: CWE-430
+      name: Deployment of Wrong Handler
+    - cwe_id: CWE-434
+      name: Unrestricted Upload of File with Dangerous Type
+    - cwe_id: CWE-444
+      name: Inconsistent Interpretation of HTTP Requests
+    - cwe_id: CWE-451
+      name: User Interface
+    - cwe_id: CWE-472
+      name: External Control of Assumed-Immutable Web Parameter
+    - cwe_id: CWE-501
+      name: Trust Boundary Violation
+    - cwe_id: CWE-522
+      name: Insufficiently Protected Credentials
+    - cwe_id: CWE-525
+      name: Use of Web Browser Cache Containing Sensitive Information
+    - cwe_id: CWE-539
+      name: Use of Persistent Cookies Containing Sensitive Information
+    - cwe_id: CWE-579
+      name: 'J2EE Bad Practices: Non-serializable Object Stored in Session'
+    - cwe_id: CWE-598
+      name: Use of GET Request Method With Sensitive Query Strings
+    - cwe_id: CWE-602
+      name: Client-Side Enforcement of Server-Side Security
+    - cwe_id: CWE-642
+      name: External Control of Critical State Data
+    - cwe_id: CWE-646
+      name: Reliance on File Name or Extension of Externally-Supplied File
+    - cwe_id: CWE-650
+      name: Trusting HTTP Permission Methods on the Server Side
+    - cwe_id: CWE-653
+      name: Insufficient Compartmentalization
+    - cwe_id: CWE-656
+      name: Reliance on Security Through Obscurity
+    - cwe_id: CWE-657
+      name: Violation of Secure Design Principles
+    - cwe_id: CWE-799
+      name: Improper Control of Interaction Frequency
+    - cwe_id: CWE-807
+      name: Reliance on Untrusted Inputs in a Security Decision
+    - cwe_id: CWE-840
+      name: Business Logic Errors
+    - cwe_id: CWE-841
+      name: Improper Enforcement of Behavioral Workflow
+    - cwe_id: CWE-927
+      name: Use of Implicit Intent for Sensitive Communication
+    - cwe_id: CWE-1021
+      name: Improper Restriction of Rendered UI Layers or Frames
+    - cwe_id: CWE-1173
+      name: Improper Use of Validation Framework
+    references: []
+  analyst_enrichment:
+    normalized_tags: []
+    related_attack: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: A05:2021
+  source:
+    document_id: OWASP-TOP10-2021
+    document_title: OWASP Top 10:2021
+    publisher: OWASP
+    url: https://owasp.org/Top10/A05_2021-Security_Misconfiguration/
+    version: '2021'
+    publication_date: '2021-09-24'
+    license: CC BY-SA 4.0
+    license_url: https://github.com/OWASP/Top10/blob/master/LICENSE.md
+    page_start: null
+    page_end: null
+    section: A05:2021
+  taxonomy:
+    source_category_id: A05:2021
+    source_category_name: Security Misconfiguration
+    normalized_category: ''
+    normalized_domain:
+    - application-security
+    - web
+    related_frameworks:
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-2
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-11
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-13
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-15
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-16
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-260
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-315
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-520
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-526
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-537
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-541
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-547
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-611
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-614
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-756
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-776
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-942
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-1004
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-1032
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-1174
+  source_derived:
+    summary: 'Moving up from #6 in the previous edition, 90% of applications were tested for some form of misconfiguration, with an average incidence rate of 4.51%, and over 208k occurrences of a Common Weakness Enumeration (CWE) in this risk category. With more shifts into highly configurable software, it''s not surprising to see this category move up. Notable CWEs included are *CWE-16 Configuration* and *CWE-611 Improper Restriction of XML External Entity Reference*.'
+    description: 'The application might be vulnerable if the application is:'
+    mapped_cwes:
+    - cwe_id: CWE-2
+      name: 7PK - Environment
+    - cwe_id: CWE-11
+      name: 'ASP.NET Misconfiguration: Creating Debug Binary'
+    - cwe_id: CWE-13
+      name: 'ASP.NET Misconfiguration: Password in Configuration File'
+    - cwe_id: CWE-15
+      name: External Control of System or Configuration Setting
+    - cwe_id: CWE-16
+      name: Configuration
+    - cwe_id: CWE-260
+      name: Password in Configuration File
+    - cwe_id: CWE-315
+      name: Cleartext Storage of Sensitive Information in a Cookie
+    - cwe_id: CWE-520
+      name: '.NET Misconfiguration: Use of Impersonation'
+    - cwe_id: CWE-526
+      name: Exposure of Sensitive Information Through Environmental Variables
+    - cwe_id: CWE-537
+      name: Java Runtime Error Message Containing Sensitive Information
+    - cwe_id: CWE-541
+      name: Inclusion of Sensitive Information in an Include File
+    - cwe_id: CWE-547
+      name: Use of Hard-coded, Security-relevant Constants
+    - cwe_id: CWE-611
+      name: Improper Restriction of XML External Entity Reference
+    - cwe_id: CWE-614
+      name: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute
+    - cwe_id: CWE-756
+      name: Missing Custom Error Page
+    - cwe_id: CWE-776
+      name: Improper Restriction of Recursive Entity References in DTDs
+    - cwe_id: CWE-942
+      name: Permissive Cross-domain Policy with Untrusted Domains
+    - cwe_id: CWE-1004
+      name: Sensitive Cookie Without 'HttpOnly' Flag
+    - cwe_id: CWE-1032
+      name: OWASP Top Ten 2017 Category A6 - Security Misconfiguration
+    - cwe_id: CWE-1174
+      name: 'ASP.NET Misconfiguration: Improper Model Validation'
+    references: []
+  analyst_enrichment:
+    normalized_tags: []
+    related_attack: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: A06:2021
+  source:
+    document_id: OWASP-TOP10-2021
+    document_title: OWASP Top 10:2021
+    publisher: OWASP
+    url: https://owasp.org/Top10/A06_2021-Vulnerable_and_Outdated_Components/
+    version: '2021'
+    publication_date: '2021-09-24'
+    license: CC BY-SA 4.0
+    license_url: https://github.com/OWASP/Top10/blob/master/LICENSE.md
+    page_start: null
+    page_end: null
+    section: A06:2021
+  taxonomy:
+    source_category_id: A06:2021
+    source_category_name: Vulnerable and Outdated Components
+    normalized_category: ''
+    normalized_domain:
+    - application-security
+    - web
+    related_frameworks:
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-937
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-1035
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-1104
+  source_derived:
+    summary: 'It was #2 from the Top 10 community survey but also had enough data to make the Top 10 via data. Vulnerable Components are a known issue that we struggle to test and assess risk and is the only category to not have any Common Vulnerability and Exposures (CVEs) mapped to the included CWEs, so a default exploits/impact weight of 5.0 is used. Notable CWEs included are *CWE-1104: Use of Unmaintained Third-Party Components* and the two CWEs from Top 10 2013 and 2017.'
+    description: 'You are likely vulnerable:'
+    mapped_cwes:
+    - cwe_id: CWE-937
+      name: 'OWASP Top 10 2013: Using Components with Known Vulnerabilities'
+    - cwe_id: CWE-1035
+      name: '2017 Top 10 A9: Using Components with Known Vulnerabilities'
+    - cwe_id: CWE-1104
+      name: Use of Unmaintained Third Party Components
+    references: []
+  analyst_enrichment:
+    normalized_tags: []
+    related_attack: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: A07:2021
+  source:
+    document_id: OWASP-TOP10-2021
+    document_title: OWASP Top 10:2021
+    publisher: OWASP
+    url: https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/
+    version: '2021'
+    publication_date: '2021-09-24'
+    license: CC BY-SA 4.0
+    license_url: https://github.com/OWASP/Top10/blob/master/LICENSE.md
+    page_start: null
+    page_end: null
+    section: A07:2021
+  taxonomy:
+    source_category_id: A07:2021
+    source_category_name: Identification and Authentication Failures
+    normalized_category: ''
+    normalized_domain:
+    - application-security
+    - web
+    related_frameworks:
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-255
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-259
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-287
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-288
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-290
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-294
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-295
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-297
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-300
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-302
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-304
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-306
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-307
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-346
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-384
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-521
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-613
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-620
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-640
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-798
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-940
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-1216
+  source_derived:
+    summary: 'Previously known as *Broken Authentication*, this category slid down from the second position and now includes Common Weakness Enumerations (CWEs) related to identification failures. Notable CWEs included are *CWE-297: Improper Validation of Certificate with Host Mismatch*, *CWE-287: Improper Authentication*, and *CWE-384: Session Fixation*.'
+    description: 'Confirmation of the user''s identity, authentication, and session management is critical to protect against authentication-related attacks. There may be authentication weaknesses if the application:'
+    mapped_cwes:
+    - cwe_id: CWE-255
+      name: Credentials Management Errors
+    - cwe_id: CWE-259
+      name: Use of Hard-coded Password
+    - cwe_id: CWE-287
+      name: Improper Authentication
+    - cwe_id: CWE-288
+      name: Authentication Bypass Using an Alternate Path or Channel
+    - cwe_id: CWE-290
+      name: Authentication Bypass by Spoofing
+    - cwe_id: CWE-294
+      name: Authentication Bypass by Capture-replay
+    - cwe_id: CWE-295
+      name: Improper Certificate Validation
+    - cwe_id: CWE-297
+      name: Improper Validation of Certificate with Host Mismatch
+    - cwe_id: CWE-300
+      name: Channel Accessible by Non-Endpoint
+    - cwe_id: CWE-302
+      name: Authentication Bypass by Assumed-Immutable Data
+    - cwe_id: CWE-304
+      name: Missing Critical Step in Authentication
+    - cwe_id: CWE-306
+      name: Missing Authentication for Critical Function
+    - cwe_id: CWE-307
+      name: Improper Restriction of Excessive Authentication Attempts
+    - cwe_id: CWE-346
+      name: Origin Validation Error
+    - cwe_id: CWE-384
+      name: Session Fixation
+    - cwe_id: CWE-521
+      name: Weak Password Requirements
+    - cwe_id: CWE-613
+      name: Insufficient Session Expiration
+    - cwe_id: CWE-620
+      name: Unverified Password Change
+    - cwe_id: CWE-640
+      name: Weak Password Recovery Mechanism for Forgotten Password
+    - cwe_id: CWE-798
+      name: Use of Hard-coded Credentials
+    - cwe_id: CWE-940
+      name: Improper Verification of Source of a Communication Channel
+    - cwe_id: CWE-1216
+      name: Lockout Mechanism Errors
+    references: []
+  analyst_enrichment:
+    normalized_tags: []
+    related_attack: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: A08:2021
+  source:
+    document_id: OWASP-TOP10-2021
+    document_title: OWASP Top 10:2021
+    publisher: OWASP
+    url: https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures/
+    version: '2021'
+    publication_date: '2021-09-24'
+    license: CC BY-SA 4.0
+    license_url: https://github.com/OWASP/Top10/blob/master/LICENSE.md
+    page_start: null
+    page_end: null
+    section: A08:2021
+  taxonomy:
+    source_category_id: A08:2021
+    source_category_name: Software and Data Integrity Failures
+    normalized_category: ''
+    normalized_domain:
+    - application-security
+    - web
+    related_frameworks:
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-345
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-353
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-426
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-494
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-502
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-565
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-784
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-829
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-830
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-915
+  source_derived:
+    summary: 'A new category for 2021 focuses on making assumptions related to software updates, critical data, and CI/CD pipelines without verifying integrity. One of the highest weighted impacts from Common Vulnerability and Exposures/Common Vulnerability Scoring System (CVE/CVSS) data. Notable Common Weakness Enumerations (CWEs) include *CWE-829: Inclusion of Functionality from Untrusted Control Sphere*, *CWE-494: Download of Code Without Integrity Check*, and *CWE-502: Deserialization of Untrusted Data*.'
+    description: Software and data integrity failures relate to code and infrastructure that does not protect against integrity violations. An example of this is where an application relies upon plugins, libraries, or modules from untrusted sources, repositories, and content delivery networks (CDNs). An insecure CI/CD pipeline can introduce the potential for unauthorized access, malicious code, or system compromise. Lastly, many applications now include auto-update functionality, where updates are downloaded without sufficient integrity verification and applied to the previously trusted application. Attackers could potentially upload their own updates to be distributed and run on all installations. Another example is where objects or data are encoded or serialized into a structure that an attacker can see and modify is vulnerable to insecure deserialization.
+    mapped_cwes:
+    - cwe_id: CWE-345
+      name: Insufficient Verification of Data Authenticity
+    - cwe_id: CWE-353
+      name: Missing Support for Integrity Check
+    - cwe_id: CWE-426
+      name: Untrusted Search Path
+    - cwe_id: CWE-494
+      name: Download of Code Without Integrity Check
+    - cwe_id: CWE-502
+      name: Deserialization of Untrusted Data
+    - cwe_id: CWE-565
+      name: Reliance on Cookies without Validation and Integrity Checking
+    - cwe_id: CWE-784
+      name: Reliance on Cookies without Validation and Integrity Checking in a Security Decision
+    - cwe_id: CWE-829
+      name: Inclusion of Functionality from Untrusted Control Sphere
+    - cwe_id: CWE-830
+      name: Inclusion of Web Functionality from an Untrusted Source
+    - cwe_id: CWE-915
+      name: Improperly Controlled Modification of Dynamically-Determined Object Attributes
+    references: []
+  analyst_enrichment:
+    normalized_tags: []
+    related_attack: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: A09:2021
+  source:
+    document_id: OWASP-TOP10-2021
+    document_title: OWASP Top 10:2021
+    publisher: OWASP
+    url: https://owasp.org/Top10/A09_2021-Security_Logging_and_Monitoring_Failures/
+    version: '2021'
+    publication_date: '2021-09-24'
+    license: CC BY-SA 4.0
+    license_url: https://github.com/OWASP/Top10/blob/master/LICENSE.md
+    page_start: null
+    page_end: null
+    section: A09:2021
+  taxonomy:
+    source_category_id: A09:2021
+    source_category_name: Security Logging and Monitoring Failures
+    normalized_category: ''
+    normalized_domain:
+    - application-security
+    - web
+    related_frameworks:
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-117
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-223
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-532
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-778
+  source_derived:
+    summary: Security logging and monitoring came from the Top 10 community survey (#3), up slightly from the tenth position in the OWASP Top 10 2017. Logging and monitoring can be challenging to test, often involving interviews or asking if attacks were detected during a penetration test. There isn't much CVE/CVSS data for this category, but detecting and responding to breaches is critical. Still, it can be very impactful for accountability, visibility, incident alerting, and forensics. This category expands beyond *CWE-778 Insufficient Logging* to include *CWE-117 Improper Output Neutralization for Logs*, *CWE-223 Omission of Security-relevant Information*, and *CWE-532* *Insertion of Sensitive Information into Log File*.
+    description: 'Returning to the OWASP Top 10 2021, this category is to help detect, escalate, and respond to active breaches. Without logging and monitoring, breaches cannot be detected. Insufficient logging, detection, monitoring, and active response occurs any time:'
+    mapped_cwes:
+    - cwe_id: CWE-117
+      name: Improper Output Neutralization for Logs
+    - cwe_id: CWE-223
+      name: Omission of Security-relevant Information
+    - cwe_id: CWE-532
+      name: Insertion of Sensitive Information into Log File
+    - cwe_id: CWE-778
+      name: Insufficient Logging
+    references: []
+  analyst_enrichment:
+    normalized_tags: []
+    related_attack: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: A10:2021
+  source:
+    document_id: OWASP-TOP10-2021
+    document_title: OWASP Top 10:2021
+    publisher: OWASP
+    url: https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_(SSRF)/
+    version: '2021'
+    publication_date: '2021-09-24'
+    license: CC BY-SA 4.0
+    license_url: https://github.com/OWASP/Top10/blob/master/LICENSE.md
+    page_start: null
+    page_end: null
+    section: A10:2021
+  taxonomy:
+    source_category_id: A10:2021
+    source_category_name: Server-Side Request Forgery (SSRF)
+    normalized_category: ''
+    normalized_domain:
+    - application-security
+    - web
+    related_frameworks:
+    - framework: CWE
+      relationship: mapped-cwe
+      id: CWE-918
+  source_derived:
+    summary: This category is added from the Top 10 community survey (#1). The data shows a relatively low incidence rate with above average testing coverage and above-average Exploit and Impact potential ratings. As new entries are likely to be a single or small cluster of Common Weakness Enumerations (CWEs) for attention and awareness, the hope is that they are subject to focus and can be rolled into a larger category in a future edition.
+    description: SSRF flaws occur whenever a web application is fetching a remote resource without validating the user-supplied URL. It allows an attacker to coerce the application to send a crafted request to an unexpected destination, even when protected by a firewall, VPN, or another type of network access control list (ACL).
+    mapped_cwes:
+    - cwe_id: CWE-918
+      name: Server-Side Request Forgery
+    references: []
+  analyst_enrichment:
+    normalized_tags: []
+    related_attack: []
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''

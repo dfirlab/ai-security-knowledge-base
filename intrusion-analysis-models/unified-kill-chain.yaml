@@ -1,0 +1,82 @@
+id: unified-kill-chain
+source:
+  document_id: UNIFIED-KILL-CHAIN
+  document_title: The Unified Kill Chain
+  authors:
+  - Paul Pols
+  publisher: unifiedkillchain.com
+  url: https://www.unifiedkillchain.com/assets/The-Unified-Kill-Chain.pdf
+  version: rev. 2022
+  publication_date: '2017'
+  license: CC (academic thesis)
+model:
+  name: Unified Kill Chain
+  object_type: intrusion-analysis-model
+  phase_count: 18
+source_derived:
+  summary: 'An 18-tactic model unifying Lockheed''s Cyber Kill Chain and MITRE ATT&CK, grouped into three phases: gaining an initial foothold (In), network propagation (Through), and action on objectives (Out).'
+  phases:
+  - order: 1
+    name: Reconnaissance
+    phase_group: In (Initial Foothold)
+  - order: 2
+    name: Weaponization
+    phase_group: In (Initial Foothold)
+  - order: 3
+    name: Delivery
+    phase_group: In (Initial Foothold)
+  - order: 4
+    name: Social Engineering
+    phase_group: In (Initial Foothold)
+  - order: 5
+    name: Exploitation
+    phase_group: In (Initial Foothold)
+  - order: 6
+    name: Persistence
+    phase_group: In (Initial Foothold)
+  - order: 7
+    name: Defense Evasion
+    phase_group: In (Initial Foothold)
+  - order: 8
+    name: Command & Control
+    phase_group: In (Initial Foothold)
+  - order: 9
+    name: Pivoting
+    phase_group: Through (Network Propagation)
+  - order: 10
+    name: Discovery
+    phase_group: Through (Network Propagation)
+  - order: 11
+    name: Privilege Escalation
+    phase_group: Through (Network Propagation)
+  - order: 12
+    name: Execution
+    phase_group: Through (Network Propagation)
+  - order: 13
+    name: Credential Access
+    phase_group: Through (Network Propagation)
+  - order: 14
+    name: Lateral Movement
+    phase_group: Through (Network Propagation)
+  - order: 15
+    name: Collection
+    phase_group: Out (Action on Objectives)
+  - order: 16
+    name: Exfiltration
+    phase_group: Out (Action on Objectives)
+  - order: 17
+    name: Impact
+    phase_group: Out (Action on Objectives)
+  - order: 18
+    name: Objectives
+    phase_group: Out (Action on Objectives)
+analyst_enrichment:
+  related_frameworks:
+  - framework: MITRE ATT&CK
+    relationship: UKC tactics are derived in part from ATT&CK tactics (contextual)
+  - framework: Lockheed Cyber Kill Chain
+    relationship: extends/unifies
+quality:
+  extraction_confidence: high
+  requires_human_review: false
+  review_notes: Analyst-structured from the primary published source (no machine-readable distribution exists).

@@ -1,0 +1,67 @@
+{
+  "id": "diamond-model",
+  "source": {
+    "document_id": "DIAMOND-MODEL",
+    "document_title": "The Diamond Model of Intrusion Analysis",
+    "authors": [
+      "Sergio Caltagirone",
+      "Andrew Pendergast",
+      "Christopher Betz"
+    ],
+    "publisher": "Center for Cyber Intelligence Analysis and Threat Research",
+    "url": "https://www.activeresponse.org/wp-content/uploads/2013/07/diamond.pdf",
+    "version": "1.0",
+    "publication_date": "2013-07-05",
+    "license": "public release"
+  },
+  "model": {
+    "name": "Diamond Model of Intrusion Analysis",
+    "object_type": "intrusion-analysis-model"
+  },
+  "source_derived": {
+    "summary": "An analytic framework asserting that for every intrusion event an adversary uses a capability over some infrastructure against a victim; these four core features are connected as a diamond and enriched by meta-features.",
+    "core_features": [
+      {
+        "name": "Adversary",
+        "description": "The actor/organization responsible for the intrusion event."
+      },
+      {
+        "name": "Capability",
+        "description": "The tools and/or techniques (TTPs) the adversary uses (the 'capability' axis; e.g., malware, exploits)."
+      },
+      {
+        "name": "Infrastructure",
+        "description": "The physical/logical communications structures (e.g., domains, IPs, email) used to deliver capability or maintain control."
+      },
+      {
+        "name": "Victim",
+        "description": "The target against whom the capability is used (persona, assets, networks)."
+      }
+    ],
+    "meta_features": [
+      "timestamp",
+      "phase",
+      "result",
+      "direction",
+      "methodology",
+      "resources"
+    ],
+    "extended_axes": [
+      "social-political (adversary-victim relationship / intent)",
+      "technology (capability-infrastructure relationship)"
+    ]
+  },
+  "analyst_enrichment": {
+    "related_frameworks": [
+      {
+        "framework": "MITRE ATT&CK",
+        "relationship": "capability axis maps to ATT&CK techniques (contextual)"
+      }
+    ]
+  },
+  "quality": {
+    "extraction_confidence": "high",
+    "requires_human_review": false,
+    "review_notes": "Analyst-structured from the primary published source (no machine-readable distribution exists)."
+  }
+}

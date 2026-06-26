@@ -1,0 +1,70 @@
+{
+  "id": "lockheed-cyber-kill-chain",
+  "source": {
+    "document_id": "LM-CYBER-KILL-CHAIN",
+    "document_title": "Cyber Kill Chain",
+    "publisher": "Lockheed Martin",
+    "url": "https://www.lockheedmartin.com/en-us/capabilities/cyber/cyber-kill-chain.html",
+    "version": null,
+    "publication_date": "2011",
+    "license": "Lockheed Martin"
+  },
+  "model": {
+    "name": "Lockheed Martin Cyber Kill Chain",
+    "object_type": "intrusion-analysis-model",
+    "phase_count": 7
+  },
+  "source_derived": {
+    "summary": "A seven-stage model of the phases of a targeted cyber intrusion, from reconnaissance through actions on objectives.",
+    "phases": [
+      {
+        "order": 1,
+        "name": "Reconnaissance",
+        "description": "Research, identification, and selection of targets."
+      },
+      {
+        "order": 2,
+        "name": "Weaponization",
+        "description": "Coupling a remote-access trojan/exploit into a deliverable payload."
+      },
+      {
+        "order": 3,
+        "name": "Delivery",
+        "description": "Transmission of the weapon to the target (email, web, USB, etc.)."
+      },
+      {
+        "order": 4,
+        "name": "Exploitation",
+        "description": "Triggering the intruder's code on the victim system."
+      },
+      {
+        "order": 5,
+        "name": "Installation",
+        "description": "Installation of a backdoor/implant for persistence."
+      },
+      {
+        "order": 6,
+        "name": "Command and Control (C2)",
+        "description": "Establishing a channel for remote manipulation of the victim."
+      },
+      {
+        "order": 7,
+        "name": "Actions on Objectives",
+        "description": "Adversary accomplishes goals (exfiltration, disruption, etc.)."
+      }
+    ]
+  },
+  "analyst_enrichment": {
+    "related_frameworks": [
+      {
+        "framework": "MITRE ATT&CK",
+        "relationship": "phases align broadly with ATT&CK tactic ordering (contextual)"
+      }
+    ]
+  },
+  "quality": {
+    "extraction_confidence": "high",
+    "requires_human_review": false,
+    "review_notes": "Analyst-structured from the primary published source (no machine-readable distribution exists)."
+  }
+}
