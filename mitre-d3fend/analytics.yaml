@@ -1,0 +1,5470 @@
+- id: D3A-AAD
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:AverageAbsoluteDeviation
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-AAD
+  d3fend:
+    d3fend_id: D3A-AAD
+    name: Average Absolute Deviation
+    object_type: analytic
+    parents:
+    - Variability
+  source_derived:
+    definition: The average absolute deviation (AAD) of a data set is the average of the absolute deviations from a central point.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ABC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ANN-basedClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ABC
+  d3fend:
+    d3fend_id: D3A-ABC
+    name: ANN-based Clustering
+    object_type: analytic
+    parents:
+    - Cluster Analysis
+  source_derived:
+    definition: Combines the principles of Artificial Neural Networks (ANN) and clustering methods.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-AC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Actor-Critic
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-AC
+  d3fend:
+    d3fend_id: D3A-AC
+    name: Actor-Critic
+    object_type: analytic
+    parents:
+    - Policy Gradient
+    - Temporal Difference Learning
+  source_derived:
+    definition: 'Actor-Critic is a Temporal Difference(TD) version of Policy gradient. It has two networks: Actor and Critic. The actor decided which action should be taken and critic inform the actor how good was the action and how it should adjust. The learning of the actor is based on policy gradient approach. In comparison, critics evaluate the action produced by the actor by computing the value function.'
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-AFTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:AsymmetricFeature-basedTransferLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-AFTL
+  d3fend:
+    d3fend_id: D3A-AFTL
+    name: Asymmetric Feature-based Transfer Learning
+    object_type: analytic
+    parents:
+    - Homogenous Transfer Learning
+  source_derived:
+    definition: Homogeneous (where the metrics are the same for both source and target) asymmetric transformation mapping transforms the source feature space to align with that of the target or the target to that of the source. This, in effect, bridges the feature space gap and reduces the problem into a homogeneous transfer problem when further distribution differences need to be corrected.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-AL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ActiveLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-AL
+  d3fend:
+    d3fend_id: D3A-AL
+    name: Active Learning
+    object_type: analytic
+    parents:
+    - Machine Learning
+  source_derived:
+    definition: Active learning aims to improve learning efficiency by allowing the learning algorithm to select which data to learn from.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-AM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ARIMAModel
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-AM
+  d3fend:
+    d3fend_id: D3A-AM
+    name: ARIMA Model
+    object_type: analytic
+    parents:
+    - Time Series Analysis
+  source_derived:
+    definition: An autoregressive integrated moving average (ARIMA) model is a generalization of an autoregressive moving average (ARMA) model.
+    synonyms:
+    - Autoregressive Integrated Moving Average Model
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ANNC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ArtificialNeuralNetClassification
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ANNC
+  d3fend:
+    d3fend_id: D3A-ANNC
+    name: Artificial Neural Network Classification
+    object_type: analytic
+    parents:
+    - Classification
+  source_derived:
+    definition: ''
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ARL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:AssociationRuleLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ARL
+  d3fend:
+    d3fend_id: D3A-ARL
+    name: Association Rule Learning
+    object_type: analytic
+    parents:
+    - Unsupervised Learning
+  source_derived:
+    definition: Association rule learning is a rule-based machine learning method for discovering interesting relations between variables in large databases.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ARTC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:AdaptiveResonanceTheoryClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ARTC
+  d3fend:
+    d3fend_id: D3A-ARTC
+    name: Adaptive Resonance Theory Clustering
+    object_type: analytic
+    parents:
+    - ANN-based Clustering
+  source_derived:
+    definition: Adaptive Resonance Theory (ART) Clustering is a  neural network algorithm used for clustering data and is open to new learning(i.e. adaptive) without discarding the previous or the old information(i.e. resonance).
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ASM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ApproximateStringMatching
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ASM
+  d3fend:
+    d3fend_id: D3A-ASM
+    name: Approximate String Matching
+    object_type: analytic
+    parents:
+    - Partial Matching
+  source_derived:
+    definition: Approximate string matching is a form of string matching that allows errrors.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ASP
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:AnswerSetProgramming
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ASP
+  d3fend:
+    d3fend_id: D3A-ASP
+    name: Answer Set Programming
+    object_type: analytic
+    parents:
+    - Logic Programming
+  source_derived:
+    definition: Answer set programming is a form of declarative programming based on the stable model (answer set) semantics of logic programming.
+    synonyms:
+    - ASP
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-AUT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Autoencoding
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-AUT
+  d3fend:
+    d3fend_id: D3A-AUT
+    name: Autoencoding
+    object_type: analytic
+    parents:
+    - Dimension Reduction
+  source_derived:
+    definition: Autoencoders are specific type of deep learning architecture used for learning representation of data, typically for the purpose of dimensionality reduction. This is achieved by designing deep learning architecture that aims that copying input layer at its output layer.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BootstrapAggregating
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BA
+  d3fend:
+    d3fend_id: D3A-BA
+    name: Bootstrap Aggregating
+    object_type: analytic
+    parents:
+    - Resampling Ensemble
+  source_derived:
+    definition: Bootstrap aggregating, also called bagging (from bootstrap aggregating), is a machine learning ensemble meta-algorithm designed to improve the stability and accuracy of machine learning algorithms used in statistical classification and regression. It also reduces variance and helps to avoid overfitting. Although it is usually applied to decision tree methods, it can be used with any type of method. Bagging is a special case of the model averaging approach.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BE
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BayesianEstimation
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BE
+  d3fend:
+    d3fend_id: D3A-BE
+    name: Bayesian Estimation
+    object_type: analytic
+    parents:
+    - Bayesian Method
+  source_derived:
+    definition: A Bayes estimator or a Bayes action is an estimator or decision rule that minimizes the posterior expected value of a loss function (i.e., the posterior expected loss).
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BEM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BooleanExpressionMatching
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BEM
+  d3fend:
+    d3fend_id: D3A-BEM
+    name: Boolean Expression Matching
+    object_type: analytic
+    parents:
+    - Logical Rules
+  source_derived:
+    definition: Boolean expression matching produces a Boolean truth value for a given boolean expression and assignment of values to variables in the expression.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BER
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BERT
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BER
+  d3fend:
+    d3fend_id: D3A-BER
+    name: BERT
+    object_type: analytic
+    parents:
+    - Transformer-based Learning
+  source_derived:
+    definition: Bidirectional Encoder Representations from Transformers (BERT) is based on a deep learning model in which every output element is connected to every input element, and the weightings between them are dynamically calculated based upon their connection.
+    synonyms:
+    - Bidirectional Encoder Representations from Transformers
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BHT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BayesianHypothesisTesting
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BHT
+  d3fend:
+    d3fend_id: D3A-BHT
+    name: Bayesian Hypothesis Testing
+    object_type: analytic
+    parents:
+    - Bayesian Method
+  source_derived:
+    definition: Bayesian hypothesis testing can be framed as a special case of model comparison where a model refers to a likelihood function and a prior distribution.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BLR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BayesianLinearRegression
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BLR
+  d3fend:
+    d3fend_id: D3A-BLR
+    name: Bayesian Linear Regression
+    object_type: analytic
+    parents:
+    - Regression Analysis
+  source_derived:
+    definition: Bayesian linear regression is a type of conditional modeling in which the mean of one variable is described by a linear combination of other variables, with the goal of obtaining the posterior probability of the regression coefficients.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BLRL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BayesianLinearRegressionLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BLRL
+  d3fend:
+    d3fend_id: D3A-BLRL
+    name: Bayesian Linear Regression Learning
+    object_type: analytic
+    parents:
+    - Regression Analysis Learning
+  source_derived:
+    definition: A supervised learning method that builds a Bayesian linear regression model using training data.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BayesianMethod
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BM
+  d3fend:
+    d3fend_id: D3A-BM
+    name: Bayesian Method
+    object_type: analytic
+    parents:
+    - Statistical Method
+  source_derived:
+    definition: Bayesian analysis is a statistical procedure which endeavors to estimate parameters of an underlying distribution based on the observed distribution.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BMA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BayesianModelAveraging
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BMA
+  d3fend:
+    d3fend_id: D3A-BMA
+    name: Bayesian Model Averaging
+    object_type: analytic
+    parents:
+    - Ensemble Learning
+  source_derived:
+    definition: A parameter estimate (or a prediction of new observations) obtained by averaging the estimates (or predictions) of the different models under consideration, each weighted by its model probability.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BMC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BayesianModelCombination
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BMC
+  d3fend:
+    d3fend_id: D3A-BMC
+    name: Bayesian Model Combination
+    object_type: analytic
+    parents:
+    - Ensemble Learning
+  source_derived:
+    definition: Bayesian model combination (BMC) is an algorithmic correction to Bayesian model averaging (BMA). Instead of sampling each model in the ensemble individually, it samples from the space of possible ensembles (with model weights drawn randomly from a Dirichlet distribution having uniform parameters)
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BOC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BayesOptimalClassifier
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BOC
+  d3fend:
+    d3fend_id: D3A-BOC
+    name: Bayes Optimal Classifier
+    object_type: analytic
+    parents:
+    - Ensemble Learning
+  source_derived:
+    definition: A probabilistic model that makes the most probable prediction for a new example.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BOM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:BucketOfModels
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BOM
+  d3fend:
+    d3fend_id: D3A-BOM
+    name: Bucket of Models
+    object_type: analytic
+    parents:
+    - Ensemble Learning
+  source_derived:
+    definition: A "bucket of models" is an ensemble technique in which a model selection algorithm is used to choose the best model for each problem. When tested with only one problem, a bucket of models can produce no better results than the best model in the set, but when evaluated across many problems, it will typically produce much better results, on average, than any model in the set.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-BOO
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Boosting
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-BOO
+  d3fend:
+    d3fend_id: D3A-BOO
+    name: Boosting
+    object_type: analytic
+    parents:
+    - Ensemble Learning
+  source_derived:
+    definition: Boosting is a sequential process where each subsequent model attempts to correct the errors of the previous model
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-C4.
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:C4.5
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-C4.
+  d3fend:
+    d3fend_id: D3A-C4.
+    name: C4.5
+    object_type: analytic
+    parents:
+    - Decision Tree
+  source_derived:
+    definition: C4.5 is an algorithm that is strongly based off ID3. It creates decision trees the same way as ID3. C4.5 improves on several aspects of ID3, including handling discreet variables, handling training data with missing values, and has the ability to automatically prune the decision trees it creates.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-C5.
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:C5.0
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-C5.
+  d3fend:
+    d3fend_id: D3A-C5.
+    name: C5.0
+    object_type: analytic
+    parents:
+    - Decision Tree
+  source_derived:
+    definition: C5.0 is the next version of C4.5, which in turn is the upgrade from ID3. The only difference between C5.0 and C4.5 is some improvements made to C5.0.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-CA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ClusterAnalysis
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-CA
+  d3fend:
+    d3fend_id: D3A-CA
+    name: Cluster Analysis
+    object_type: analytic
+    parents:
+    - Unsupervised Learning
+  source_derived:
+    definition: Cluster analysis or clustering is the task of grouping a set of objects in such a way that objects in the same group (called a cluster) are more similar (in some sense) to each other than to those in other groups (clusters).
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-CAR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:CART
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-CAR
+  d3fend:
+    d3fend_id: D3A-CAR
+    name: CART
+    object_type: analytic
+    parents:
+    - Decision Tree
+  source_derived:
+    definition: The CART algorithm is a type of classification algorithm that is required to build a decision tree on the basis of Gini’s impurity index.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-CBC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Centroid-basedClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-CBC
+  d3fend:
+    d3fend_id: D3A-CBC
+    name: Centroid-based Clustering
+    object_type: analytic
+    parents:
+    - Cluster Analysis
+  source_derived:
+    definition: Centroid-based clustering organizes the data into non-hierarchical clusters, in contrast to hierarchical clustering defined below. K-means is the most widely-used centroid-based clustering algorithm. Centroid-based algorithms are efficient but sensitive to initial conditions and outliers.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-CC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:CanopyClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-CC
+  d3fend:
+    d3fend_id: D3A-CC
+    name: Canopy Clustering
+    object_type: analytic
+    parents:
+    - Cluster Analysis
+  source_derived:
+    definition: The canopy clustering algorithm is an unsupervised pre-clustering algorithm  often used as preprocessing step for the K-means algorithm or the Hierarchical clustering algorithm. It is intended to speed up clustering operations on large data sets.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-CLA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Classification
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-CLA
+  d3fend:
+    d3fend_id: D3A-CLA
+    name: Classification
+    object_type: analytic
+    parents:
+    - Supervised Learning
+  source_derived:
+    definition: Classification uses an algorithm to accurately assign test data into specific categories.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-CNN
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ConvolutionalNeuralNetwork
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-CNN
+  d3fend:
+    d3fend_id: D3A-CNN
+    name: Convolutional Neural Network
+    object_type: analytic
+    parents:
+    - Deep Neural Network Classification
+  source_derived:
+    definition: A class of artificial neural network most commonly applied to analyze visual imagery.CNNs use a mathematical operation called convolution in place of general matrix multiplication in at least one of their layers.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-COR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Correlation
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-COR
+  d3fend:
+    d3fend_id: D3A-COR
+    name: Correlation
+    object_type: analytic
+    parents:
+    - Descriptive Statistics
+  source_derived:
+    definition: Correlation is the degree to which two or more quantities are linearly associated.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-COV
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:CoefficientOfVariation
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-COV
+  d3fend:
+    d3fend_id: D3A-COV
+    name: Coefficient of Variation
+    object_type: analytic
+    parents:
+    - Variability
+  source_derived:
+    definition: 'The coefficient of variation (CV), also known as relative standard deviation (RSD), is a standardized measure of dispersion of a probability distribution or frequency distribution.
+
+
+      The coefficient of variation (CV) is defined as the ratio of the standard deviation to the mean .'
+    synonyms:
+    - Relative Standard Deviation
+    - RSD
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-CT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:CentralTendency
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-CT
+  d3fend:
+    d3fend_id: D3A-CT
+    name: Central Tendency
+    object_type: analytic
+    parents:
+    - Descriptive Statistics
+  source_derived:
+    definition: A measure of central tendency ) is a summary measure that attempts to describe a whole set of data with a single value that represents the middle or centre of its distribution.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-CV
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:CramersV
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-CV
+  d3fend:
+    d3fend_id: D3A-CV
+    name: Cramer's V
+    object_type: analytic
+    parents:
+    - Correlation
+  source_derived:
+    definition: Cramér's V (sometimes referred to as Cramér's phi and denoted as φc) is a measure of association between two nominal variables, giving a value between 0 and +1 (inclusive) and is based on Pearson's chi-squared statistic.
+    synonyms:
+    - Cramer's Phi
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-CYC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:CycleGAN
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-CYC
+  d3fend:
+    d3fend_id: D3A-CYC
+    name: CycleGAN
+    object_type: analytic
+    parents:
+    - Image-to-Image Translation GAN
+  source_derived:
+    definition: The Cycle Generative Adversarial Network (CycleGAN) is an approach to training a deep convolutional neural network for image-to-image translation tasks by mapping between input and output images using unpaired dataset.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DiscriminantAnalysis
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DA
+  d3fend:
+    d3fend_id: D3A-DA
+    name: Discriminant Analysis
+    object_type: analytic
+    parents:
+    - Multivariate Analysis
+  source_derived:
+    definition: Discriminant analysis attempts to establish whether a set of variables can be used to distinguish between two or more groups of cases.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DAT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Datalog
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DAT
+  d3fend:
+    d3fend_id: D3A-DAT
+    name: Datalog
+    object_type: analytic
+    parents:
+    - Logic Programming
+  source_derived:
+    definition: Datalog is a declarative logic programming language that is a syntactically a subset of Prolog.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DBC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Density-basedClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DBC
+  d3fend:
+    d3fend_id: D3A-DBC
+    name: Density-based Clustering
+    object_type: analytic
+    parents:
+    - Cluster Analysis
+  source_derived:
+    definition: Density-based clustering connects areas of high example density into clusters. This allows for arbitrary-shaped distributions as long as dense areas can be connected.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DBS
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DBSCAN
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DBS
+  d3fend:
+    d3fend_id: D3A-DBS
+    name: DBSCAN
+    object_type: analytic
+    parents:
+    - Density-based Clustering
+  source_derived:
+    definition: A density-based clustering algorithm that works on the assumption that clusters are dense regions in space separated by regions of lower density.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DivisiveClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DC
+  d3fend:
+    d3fend_id: D3A-DC
+    name: Divisive Clustering
+    object_type: analytic
+    parents:
+    - Hierarchical Clustering
+  source_derived:
+    definition: A divisive clustering approach is a hierarchical, top-down approach to clustering a dataset.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DCG
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DeepConvolutionalGAN
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DCG
+  d3fend:
+    d3fend_id: D3A-DCG
+    name: Deep Convolutional GAN
+    object_type: analytic
+    parents:
+    - Image Synthesis GAN
+  source_derived:
+    definition: Deep Convolutional GAN (DCGAN) uses convolutional and convolutional-transpose layers in the generator and discriminator, respectively.
+    synonyms:
+    - DCGAN
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DeonticLogic
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DL
+  d3fend:
+    d3fend_id: D3A-DL
+    name: Deontic Logic
+    object_type: analytic
+    parents:
+    - Modal Logic
+  source_derived:
+    definition: Deontic logic addresses the modality of obligations and norms; i.e., the modality of morality.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DNNC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DeepNeuralNetClassification
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DNNC
+  d3fend:
+    d3fend_id: D3A-DNNC
+    name: Deep Neural Network Classification
+    object_type: analytic
+    parents:
+    - Artificial Neural Network Classification
+  source_derived:
+    definition: 'A deep neural network (DNN) is an artificial neural network (ANN) with multiple layers between the input and output layers. There are different types of neural networks but they always consist of the same components: neurons, synapses, weights, biases, and functions. These components as a whole function similarly to a human brain, and can be trained like any other ML algorithm'
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DP
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DistributionProperties
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DP
+  d3fend:
+    d3fend_id: D3A-DP
+    name: Distribution Properties
+    object_type: analytic
+    parents:
+    - Descriptive Statistics
+  source_derived:
+    definition: The properties derived from a probability distribution.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DQ
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Dyna-Q
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DQ
+  d3fend:
+    d3fend_id: D3A-DQ
+    name: Dyna-Q
+    object_type: analytic
+    parents:
+    - Model-based Reinforcement Learning
+  source_derived:
+    definition: A Dyna-Q agent combines acting, learning, and planning.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DQL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DeepQ-learning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DQL
+  d3fend:
+    d3fend_id: D3A-DQL
+    name: Deep Q-learning
+    object_type: analytic
+    parents:
+    - Q-Learning
+  source_derived:
+    definition: Uses a deep convolutional neural network, with layers of tiled convolutional filters to mimic the effects of receptive fields.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DimensionReduction
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DR
+  d3fend:
+    d3fend_id: D3A-DR
+    name: Dimension Reduction
+    object_type: analytic
+    parents:
+    - Unsupervised Learning
+  source_derived:
+    definition: Dimensionality reduction is a key technique within unsupervised learning. It compresses the data by finding a smaller, different set of variables that capture what matters most in the original features, while minimizing the loss of information.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DS
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DescriptiveStatistics
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DS
+  d3fend:
+    d3fend_id: D3A-DS
+    name: Descriptive Statistics
+    object_type: analytic
+    parents:
+    - Statistical Method
+  source_derived:
+    definition: Descriptive statistics provide simple summaries about the sample and about the observations that have been made.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DecisionTree
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DT
+  d3fend:
+    d3fend_id: D3A-DT
+    name: Decision Tree
+    object_type: analytic
+    parents:
+    - Classification
+  source_derived:
+    definition: Decision tree learning is a supervised learning approach used in statistics, data mining, and machine learning. In this formalism, a classification or regression decision tree is used as a predictive model to draw conclusions about a set of observations.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DTR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:DecisionTreeRegression
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DTR
+  d3fend:
+    d3fend_id: D3A-DTR
+    name: Decision Tree Regression
+    object_type: analytic
+    parents:
+    - Regression Analysis Learning
+  source_derived:
+    definition: Decision Trees Regression is asupervised learning method with the goal  to create a model that predicts the value of a target variable by learning simple decision rules inferred from the data features
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-DWM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Density-weightedMethod
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-DWM
+  d3fend:
+    d3fend_id: D3A-DWM
+    name: Density-weighted Method
+    object_type: analytic
+    parents:
+    - Active Learning
+  source_derived:
+    definition: An Actvie Learning technique that uses a density estimate meta-parameter to avoid sampling sparsely populated regions of the feature space and can be based parametrically or from a parameter free model.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-EER
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ExpectedErrorReduction
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-EER
+  d3fend:
+    d3fend_id: D3A-EER
+    name: Expected Error Reduction
+    object_type: analytic
+    parents:
+    - Active Learning
+  source_derived:
+    definition: Expected Error Reduction (EER) follows similar ideas as EMC, but again looks at the model output instead of the model itself and also takes the other data into account. In particular, a sample x is considered useful, if we can expect that knowing the label will reduce the future error on unseen samples
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-EL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:EnsembleLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-EL
+  d3fend:
+    d3fend_id: D3A-EL
+    name: Ensemble Learning
+    object_type: analytic
+    parents:
+    - Machine Learning
+  source_derived:
+    definition: In statistics and machine learning, ensemble methods use multiple learning algorithms to obtain better predictive performance than could be obtained from any of the constituent learning algorithms alone
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-EM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:EquivalenceMatching
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-EM
+  d3fend:
+    d3fend_id: D3A-EM
+    name: Equivalence Matching
+    object_type: analytic
+    parents:
+    - Logical Rules
+  source_derived:
+    definition: Equivalence matching is matching two values, which may be bound to variables, to see if they are equivalent.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-EMC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Expectation-maximizationClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-EMC
+  d3fend:
+    d3fend_id: D3A-EMC
+    name: Expectation-maximization Clustering
+    object_type: analytic
+    parents:
+    - Distribution-based Clustering
+  source_derived:
+    definition: An unsupervised clustering algorithm and extends to NLP applications like Latent Dirichlet Allocation, the Baum-Welch algorithm for Hidden Markov Models, and medical imaging.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-EST
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Estimation
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-EST
+  d3fend:
+    d3fend_id: D3A-EST
+    name: Estimation
+    object_type: analytic
+    parents:
+    - Inferential Statistics
+  source_derived:
+    definition: Estimation represents ways or a process of learning and determining the population parameter based on the model fitted to the data.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-FL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:FuzzyLogic
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-FL
+  d3fend:
+    d3fend_id: D3A-FL
+    name: Fuzzy Logic
+    object_type: analytic
+    parents:
+    - Symbolic AI
+  source_derived:
+    definition: Fuzzy logic is a form of many-valued logic in which the truth value of variables may be any real number between 0 and 1.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-FOL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:First-orderLogic
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-FOL
+  d3fend:
+    d3fend_id: D3A-FOL
+    name: First-order Logic
+    object_type: analytic
+    parents:
+    - Predicate Logic
+  source_derived:
+    definition: First-order logic is a collection of formal systems used in mathematics, philosophy, linguistics, and computer science. First-order logic uses quantified variables over non-logical objects, and allows the use of sentences that contain variables.
+    synonyms:
+    - First-order Predicate Calculus
+    - FOL
+    - Quantificational Logic
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-GAKG
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:GoodmanAndKruskalsGamma
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-GAKG
+  d3fend:
+    d3fend_id: D3A-GAKG
+    name: Goodman and Kruskal's Gamma
+    object_type: analytic
+    parents:
+    - Rank Correlation
+  source_derived:
+    definition: Goodman-Kruskal $\\gamma$ is a measure of rank correlation between x and y and is given by $(n_c -n_d) / (n_c + n_d)$, where $n_c$ is the number of concordant pairs of the observations and $n_d$ is the number of discordant pairs.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-GAN
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:GenerativeAdversarialNetwork
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-GAN
+  d3fend:
+    d3fend_id: D3A-GAN
+    name: Generative Adversarial Network
+    object_type: analytic
+    parents:
+    - Unsupervised Learning
+  source_derived:
+    definition: Generative Adversarial Networks (GAN) are an approach to generative modeling using deep learning methods, such as convolutional neural networks.
+    synonyms:
+    - GAN
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-GBC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Graph-basedClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-GBC
+  d3fend:
+    d3fend_id: D3A-GBC
+    name: Graph-based Clustering
+    object_type: analytic
+    parents:
+    - Cluster Analysis
+  source_derived:
+    definition: Graph-based Clustering is a form of clustering where data is represented with graphs to identify clusters.  We include Connection-based Clustering in this class.
+    synonyms:
+    - Connection-based Clustering
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-GBDT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:GradientBoostedDecisionTree
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-GBDT
+  d3fend:
+    d3fend_id: D3A-GBDT
+    name: Gradient-Boosted Decision Tree
+    object_type: analytic
+    parents:
+    - CART
+  source_derived:
+    definition: A gradient-boosted decision tree is, as in other bagging and boosting methods, a method where the relatively 'weak' machine learning model (a decision tree) is used in an ensemble to form a 'strong' machine learning model.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-GBSSL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Graph-basedSemi-supervisedLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-GBSSL
+  d3fend:
+    d3fend_id: D3A-GBSSL
+    name: Graph-based Semi-supervised Learning
+    object_type: analytic
+    parents:
+    - Semi-supervised Transductive Learning
+  source_derived:
+    definition: Graph-based Semi-Supervised Learning (GSSL) methods aim to classify unlabeled data by learning the graph structure and labeled data jointly.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-GC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Grid-CNN
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-GC
+  d3fend:
+    d3fend_id: D3A-GC
+    name: Grid-CNN
+    object_type: analytic
+    parents:
+    - Convolutional Neural Network
+  source_derived:
+    definition: A class of neural networks that specializes in processing data that has a grid-like topology, such as an image.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-GM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:GeometricMean
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-GM
+  d3fend:
+    d3fend_id: D3A-GM
+    name: Geometric Mean
+    object_type: analytic
+    parents:
+    - Central Tendency
+  source_derived:
+    definition: The nth root of the product of the data values, where there are n of these. This measure is valid only for data that are measured absolutely on a strictly positive scale.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-GPT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:GPT
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-GPT
+  d3fend:
+    d3fend_id: D3A-GPT
+    name: GPT
+    object_type: analytic
+    parents:
+    - Transformer-based Learning
+  source_derived:
+    definition: Generative pre-trained transformers (GPT) are a type of large language model (LLM) and a prominent framework for generative artificial intelligence.
+    synonyms:
+    - Generative Pre-trained Transformer
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-GRU
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:GatedRecurrentUnit
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-GRU
+  d3fend:
+    d3fend_id: D3A-GRU
+    name: Gated Recurrent Unit
+    object_type: analytic
+    parents:
+    - Recurrent Neural Network
+  source_derived:
+    definition: The GRU is like a long short-term memory (LSTM) with a forget gate, but has fewer parameters than LSTM, as it lacks an output gate. GRU's performance on certain tasks of polyphonic music modeling, speech signal modeling and natural language processing was found to be similar to that of LSTM
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-HAFBTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:HeterogeneousAsymmetricFeature-basedTransferLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-HAFBTL
+  d3fend:
+    d3fend_id: D3A-HAFBTL
+    name: Heterogeneous Asymmetric Feature-based Transfer Learning
+    object_type: analytic
+    parents:
+    - Heterogeneous Transfer Learning
+  source_derived:
+    definition: Asymmetric transformation mapping  transforms the source feature space to align with that of the target or the target to that of the source. This, in effect, bridges the feature space gap and reduces the problem into a homogeneous transfer problem when further distribution differences need to be corrected.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-HBTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Hybrid-basedTransferLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-HBTL
+  d3fend:
+    d3fend_id: D3A-HBTL
+    name: Hybrid-based Transfer Learning
+    object_type: analytic
+    parents:
+    - Homogenous Transfer Learning
+  source_derived:
+    definition: This method creates an asymmetric mapping from the target to the source and takes into account bias issues of cross-domain correspondences.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-HC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:HierarchicalClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-HC
+  d3fend:
+    d3fend_id: D3A-HC
+    name: Hierarchical Clustering
+    object_type: analytic
+    parents:
+    - Cluster Analysis
+  source_derived:
+    definition: Hierarchical clustering (also called hierarchical cluster analysis or HCA) is a method of cluster analysis that seeks to build a hierarchy of clusters.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-HDC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:High-dimensionClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-HDC
+  d3fend:
+    d3fend_id: D3A-HDC
+    name: High-dimension Clustering
+    object_type: analytic
+    parents:
+    - Cluster Analysis
+  source_derived:
+    definition: The cluster analysis of data with anywhere from a few dozen to many thousands of dimensions.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-HFBTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:HeterogeneousFeature-basedTransferLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-HFBTL
+  d3fend:
+    d3fend_id: D3A-HFBTL
+    name: Heterogeneous Feature-based Transfer Learning
+    object_type: analytic
+    parents:
+    - Heterogeneous Transfer Learning
+  source_derived:
+    definition: Symmetric transformation  takes both the source feature space Xs and target feature space Xt and learns feature transformations as to project each onto a common subspace Xc for adaptation purposes. This derived subspace becomes a domain-invariant feature subspace to associate cross-domain data, and in effect, reduces marginal distribution differences.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-HM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:HarmonicMean
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-HM
+  d3fend:
+    d3fend_id: D3A-HM
+    name: Harmonic Mean
+    object_type: analytic
+    parents:
+    - Central Tendency
+  source_derived:
+    definition: The reciprocal of the arithmetic mean of the reciprocals of the data values. This measure too is valid only for data that are measured absolutely on a strictly positive scale.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-HOL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Higher-orderLogic
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-HOL
+  d3fend:
+    d3fend_id: D3A-HOL
+    name: Higher-order Logic
+    object_type: analytic
+    parents:
+    - Predicate Logic
+  source_derived:
+    definition: Higher-order logic is a form of predicate logic that is distinguished from first-order logic by additional quantifiers and, sometimes, stronger semantics. Higher-order logics with their standard semantics are more expressive, but their model-theoretic properties are less well-behaved than those of first-order logic.
+    synonyms:
+    - HOL
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-HT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:HypothesisTesting
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-HT
+  d3fend:
+    d3fend_id: D3A-HT
+    name: Hypothesis Testing
+    object_type: analytic
+    parents:
+    - Inferential Statistics
+  source_derived:
+    definition: A statistical hypothesis test is a method of statistical inference used to decide whether the data at hand sufficiently support a particular hypothesis. Hypothesis testing allows us to make probabilistic statements about population parameters.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-HTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:HeterogeneousTransferLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-HTL
+  d3fend:
+    d3fend_id: D3A-HTL
+    name: Heterogeneous Transfer Learning
+    object_type: analytic
+    parents:
+    - Transfer Learning
+  source_derived:
+    definition: Heterogeneous transfer learning is characterized by the source and target domains having differing feature spaces, but may also be combined with other issues such as differing data distributions and label spaces.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-IBTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Instance-basedTransferLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-IBTL
+  d3fend:
+    d3fend_id: D3A-IBTL
+    name: Instance-based Transfer Learning
+    object_type: analytic
+    parents:
+    - Homogenous Transfer Learning
+  source_derived:
+    definition: Instance-based transfer learning methods try to reweight the samples in the source domain in an attempt to correct for marginal distribution differences. These reweighted instances are then directly used in the target domain for training.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ID3
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ID3
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ID3
+  d3fend:
+    d3fend_id: D3A-ID3
+    name: ID3
+    object_type: analytic
+    parents:
+    - Decision Tree
+  source_derived:
+    definition: ID3 stands for Iterative Dichotomiser 3 and is named such because the algorithm iteratively (repeatedly) dichotomizes(divides) features into two or more groups at each step.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-IE
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:IntervalEstimation
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-IE
+  d3fend:
+    d3fend_id: D3A-IE
+    name: Interval Estimation
+    object_type: analytic
+    parents:
+    - Estimation
+  source_derived:
+    definition: Interval estimation is the use of sample data to estimate an interval of possible values of a parameter of interest.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-IR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:InterquartileRange
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-IR
+  d3fend:
+    d3fend_id: D3A-IR
+    name: Interquartile Range
+    object_type: analytic
+    parents:
+    - Variability
+  source_derived:
+    definition: The interquartile range (IQR) is a measure of statistical dispersion, which is the spread of the data and is defined as the difference between the 75th and 25th percentiles of the data.
+    synonyms:
+    - IQR
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-IS
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:InferentialStatistics
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-IS
+  d3fend:
+    d3fend_id: D3A-IS
+    name: Inferential Statistics
+    object_type: analytic
+    parents:
+    - Statistical Method
+  source_derived:
+    definition: Statistical inference is the process of using data analysis to infer properties of an underlying distribution of probability.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ISG
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ImageSynthesisGAN
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ISG
+  d3fend:
+    d3fend_id: D3A-ISG
+    name: Image Synthesis GAN
+    object_type: analytic
+    parents:
+    - Generative Adversarial Network
+  source_derived:
+    definition: Image synthesis thorugh the application of Generative Adversarial Networks.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ISSL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:IntrinsicallySemi-supervisedLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ISSL
+  d3fend:
+    d3fend_id: D3A-ISSL
+    name: Intrinsically Semi-supervised Learning
+    object_type: analytic
+    parents:
+    - Semi-Supervised Learning
+  source_derived:
+    definition: These methods directly optimize an objective function with components for labeled and unlabeled samples and do not rely on any intermediate steps or supervised base learners. Basically, these methods are extension of existing supervised methods to include the effect of unlabeled data samples in the objective function.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ITITG
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Image-to-ImageTranslationGAN
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ITITG
+  d3fend:
+    d3fend_id: D3A-ITITG
+    name: Image-to-Image Translation GAN
+    object_type: analytic
+    parents:
+    - Generative Adversarial Network
+  source_derived:
+    definition: Image-to-image translation is the task of transferring styles and characteristics from one image domain to another.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-KCC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:K-CenterClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-KCC
+  d3fend:
+    d3fend_id: D3A-KCC
+    name: K-Center Clustering
+    object_type: analytic
+    parents:
+    - Graph-based Clustering
+  source_derived:
+    definition: K-center Clustering is a type of clustering based on an combinatorial optimization methods.  It clusters a set of points so as to minimize the maximum intercluster distance.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-KFCV
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:K-FoldCross-Validation
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-KFCV
+  d3fend:
+    d3fend_id: D3A-KFCV
+    name: K-Fold Cross-Validation
+    object_type: analytic
+    parents:
+    - Resampling Ensemble
+  source_derived:
+    definition: Cross-validation is a resampling procedure used to evaluate machine learning models on a limited data sample. The procedure has a single parameter called k that refers to the number of groups that a given data sample is to be split into. As such, the procedure is often called k-fold cross-validation. When a specific value for k is chosen, it may be used in place of k in the reference to the model, such as k=10 becoming 10-fold cross-validation
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-KMC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:K-meansClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-KMC
+  d3fend:
+    d3fend_id: D3A-KMC
+    name: K-means Clustering
+    object_type: analytic
+    parents:
+    - Centroid-based Clustering
+  source_derived:
+    definition: K-means algorithm identifies k number of centroids, and then allocates every data point to the nearest cluster, while keeping the centroids as small as possible.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-KNN
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:K-NearestNeighbors
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-KNN
+  d3fend:
+    d3fend_id: D3A-KNN
+    name: K-Nearest Neighbors
+    object_type: analytic
+    parents:
+    - Classification
+  source_derived:
+    definition: The k-nearest neighbors algorithm, also known as KNN or k-NN, is a non-parametric, supervised learning classifier, which uses proximity to make classifications or predictions about the grouping of an individual data point.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-KRCC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:KendallsRankCorrelationCoefficient
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-KRCC
+  d3fend:
+    d3fend_id: D3A-KRCC
+    name: Kendall's Rank Correlation Coefficient
+    object_type: analytic
+    parents:
+    - Rank Correlation
+  source_derived:
+    definition: Kendall's $\\tau$ between and is given by $(n_c - n_d) / \\sqrt((n_c+n_d+n_x)(n_c+n_d+n_y)$, where is the number of concordant pairs of observations, is the number of discordant pairs, is the number of ties involving only the variable, and is the number of ties involving only the variable." ;
+    synonyms:
+    - Kendall's Tau Coefficient
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-KUR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Kurtosis
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-KUR
+  d3fend:
+    d3fend_id: D3A-KUR
+    name: Kurtosis
+    object_type: analytic
+    parents:
+    - Distribution Properties
+  source_derived:
+    definition: The measure of the "fatness" of the tails of a pmf or pdf. The fourth standardized moment of the distribution.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-LC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:LinearClassifier
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-LC
+  d3fend:
+    d3fend_id: D3A-LC
+    name: Linear Classifier
+    object_type: analytic
+    parents:
+    - Classification
+  source_derived:
+    definition: A linear classifier is a model that makes a decision to categories a set of data points to a discrete class based on a linear combination of its explanatory variables
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-LLP
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:LinearLogicProgramming
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-LLP
+  d3fend:
+    d3fend_id: D3A-LLP
+    name: Linear Logic Programming
+    object_type: analytic
+    parents:
+    - Logic Programming
+  source_derived:
+    definition: Linear logic programming is a form of logic programming that uses linear logic, that is, it emphasizes the use of formulas as resources.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-LM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:LevenshteinMatching
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-LM
+  d3fend:
+    d3fend_id: D3A-LM
+    name: Levenschtein Matching
+    object_type: analytic
+    parents:
+    - Approximate String Matching
+  source_derived:
+    definition: The Levenshtein distance (LD) is a metric for measuring the differences between two sequences - or strings. Informally, the LD is the number of individual edits one would have to make to turn one sequence into another.
+    synonyms:
+    - Edit Distance
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-LP
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:LogicProgramming
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-LP
+  d3fend:
+    d3fend_id: D3A-LP
+    name: Logic Programming
+    object_type: analytic
+    parents:
+    - Symbolic AI
+  source_derived:
+    definition: Logic programming is a programming paradigm which is largely based on formal logic.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-LR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:LinearRegression
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-LR
+  d3fend:
+    d3fend_id: D3A-LR
+    name: Linear Regression
+    object_type: analytic
+    parents:
+    - Regression Analysis
+  source_derived:
+    definition: Statistical regression method used for predictive analysis by modeling the linear relationship between independent and dependent variables.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-LRL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:LinearRegressionLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-LRL
+  d3fend:
+    d3fend_id: D3A-LRL
+    name: Linear Regression Learning
+    object_type: analytic
+    parents:
+    - Regression Analysis Learning
+  source_derived:
+    definition: A supervised learning method that builds a linear regression model using training data.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-LSTM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:LongShort-termMemory
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-LSTM
+  d3fend:
+    d3fend_id: D3A-LSTM
+    name: Long Short-term Memory
+    object_type: analytic
+    parents:
+    - Recurrent Neural Network
+  source_derived:
+    definition: Unlike standard feedforward neural networks, LSTM has feedback connections. Such a recurrent neural network (RNN) can process not only single data points (such as images), but also entire sequences of data (such as speech or video). This characteristic makes LSTM networks ideal for processing and predicting data
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:MultivariateAnalysis
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MA
+  d3fend:
+    d3fend_id: D3A-MA
+    name: Multivariate Analysis
+    object_type: analytic
+    parents:
+    - Statistical Method
+  source_derived:
+    definition: Multivariate statistics encompassed the simultaneous observation and analysis of more than one outcome variable, i.e., multivariate random variables.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MAD
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:MeanAbsoluteDeviation
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MAD
+  d3fend:
+    d3fend_id: D3A-MAD
+    name: Mean Absolute Deviation
+    object_type: analytic
+    parents:
+    - Average Absolute Deviation
+  source_derived:
+    definition: 'The mean absolute deviation (MAD), also referred to as the "mean deviation" or sometimes "average absolute deviation", is the mean of the data''s absolute deviations around the data''s mean: the average (absolute) distance from the mean.'
+    synonyms:
+    - MAD
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MAM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:MovingAverageModel
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MAM
+  d3fend:
+    d3fend_id: D3A-MAM
+    name: Moving Average Model
+    object_type: analytic
+    parents:
+    - Time Series Analysis
+  source_derived:
+    definition: the moving-average model (MA model) is an approach for modeling univariate time series and specifies that the output variable is cross-correlated with a non-identical to itself random-variable.
+    synonyms:
+    - MA Model
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MBPO
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Model-basedPolicyOptimization
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MBPO
+  d3fend:
+    d3fend_id: D3A-MBPO
+    name: Model-based Policy Optimization
+    object_type: analytic
+    parents:
+    - Model-based Reinforcement Learning
+  source_derived:
+    definition: Model-based policy optimization (MBPO) is a model-based, online, off-policy reinforcement learning algorithm. For more information on the different types of reinforcement learning agents
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MBRL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Model-basedReinforcementLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MBRL
+  d3fend:
+    d3fend_id: D3A-MBRL
+    name: Model-based Reinforcement Learning
+    object_type: analytic
+    parents:
+    - Reinforcement Learning
+  source_derived:
+    definition: Model-based Reinforcement Learning refers to learning optimal behavior indirectly by learning a model of the environment by taking actions and observing the outcomes that include the next state and the immediate reward. The models predict the outcomes of actions and are used in lieu of or in addition to interaction with the environment to learn optimal policies.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MBVI
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Model-basedValueIteration
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MBVI
+  d3fend:
+    d3fend_id: D3A-MBVI
+    name: Model-based Value Iteration
+    object_type: analytic
+    parents:
+    - Model-based Reinforcement Learning
+  source_derived:
+    definition: Value Iteration effectively reducesthe evaluation stage down to a single sweep of the states. Additionally, to improve things further, it combines the Policy Evaluation and Policy Improvement stages into a single update.
+    synonyms:
+    - MBVI
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MEA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Mean
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MEA
+  d3fend:
+    d3fend_id: D3A-MEA
+    name: Mean
+    object_type: analytic
+    parents:
+    - Central Tendency
+  source_derived:
+    definition: The sum of all measurements divided by the number of observations in the data set.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MED
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Median
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MED
+  d3fend:
+    d3fend_id: D3A-MED
+    name: Median
+    object_type: analytic
+    parents:
+    - Central Tendency
+  source_derived:
+    definition: The middle value that separates the higher half from the lower half of the data set. The median and the mode are the only measures of central tendency that can be used for ordinal data, in which values are ranked relative to each other but are not measured absolutely.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MFRL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Model-freeReinforcementLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MFRL
+  d3fend:
+    d3fend_id: D3A-MFRL
+    name: Model-free Reinforcement Learning
+    object_type: analytic
+    parents:
+    - Reinforcement Learning
+  source_derived:
+    definition: In reinforcement learning (RL), a model-free algorithm (as opposed to a model-based one) is an algorithm which does not use the transition probability distribution (and the reward function) associated with the Markov decision process (MDP),which, in RL, represents the problem to be solved. The transition probability distribution (or transition model) and the reward function are often collectively called the "model" of the environment (or MDP), hence the name "model-free". A model-free RL algorithm can be thought of as an "explicit" trial-and-error algorithm. An example of a model-free algorithm is Q-learning.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-ML
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:MachineLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-ML
+  d3fend:
+    d3fend_id: D3A-ML
+    name: Machine Learning
+    object_type: analytic
+    parents:
+    - Analytic Technique
+  source_derived:
+    definition: Machine learning techniques are computational methods that combine statistics, probability, and optimization to make accurate predictions and/or improve performance.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MML
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Maximum-marginLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MML
+  d3fend:
+    d3fend_id: D3A-MML
+    name: Maximum-margin Learning
+    object_type: analytic
+    parents:
+    - Intrinsically Semi-supervised Learning
+  source_derived:
+    definition: Maximum-margin classifiers attempt to maximize the distance between the given data points and the decision boundary
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MOD
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Mode
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MOD
+  d3fend:
+    d3fend_id: D3A-MOD
+    name: Mode
+    object_type: analytic
+    parents:
+    - Central Tendency
+  source_derived:
+    definition: The most frequent value in the data set. This is the only central tendency measure that can be used with nominal data, which have purely qualitative category assignments.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MOM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Moments
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MOM
+  d3fend:
+    d3fend_id: D3A-MOM
+    name: Moments
+    object_type: analytic
+    parents:
+    - Distribution Properties
+  source_derived:
+    definition: With a probability distribution function, the the first moment is the expected value, the second central moment is the variance, the third standardized moment is the skewness, and the fourth standardized moment is the kurtosis.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MPC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:MultilayerPerceptronClassification
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MPC
+  d3fend:
+    d3fend_id: D3A-MPC
+    name: Multilayer Perceptron Classification
+    object_type: analytic
+    parents:
+    - Artificial Neural Network Classification
+  source_derived:
+    definition: 'A multilayer perceptron (MLP) is a fully connected class of feedforward artificial neural network (ANN).An MLP consists of at least three layers of nodes: an input layer, a hidden layer and an output layer.'
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:MultipleRegression
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MR
+  d3fend:
+    d3fend_id: D3A-MR
+    name: Multiple Regression
+    object_type: analytic
+    parents:
+    - Regression Analysis
+  source_derived:
+    definition: Multiple (linear) regression attempts to model the relationship between two or more explanatory variables and a response variable by fitting a linear equation to observed data.
+    synonyms:
+    - Multiple Linear Regression
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-MRL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:MultipleRegressionLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-MRL
+  d3fend:
+    d3fend_id: D3A-MRL
+    name: Multiple Regression Learning
+    object_type: analytic
+    parents:
+    - Regression Analysis Learning
+  source_derived:
+    definition: A supervised learning method that builds a multiple regression model using training data.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-NBC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:NaiveBayesClassifier
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-NBC
+  d3fend:
+    d3fend_id: D3A-NBC
+    name: Naive Bayes Classifier
+    object_type: analytic
+    parents:
+    - Classification
+  source_derived:
+    definition: The Naïve Bayes classifier is a supervised machine learning algorithm, which is used for classification tasks, like text classification. It is also part of a family of generative learning algorithms, meaning that it seeks to model the distribution of inputs of a given class or category.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-NML
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Non-monotonicLogic
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-NML
+  d3fend:
+    d3fend_id: D3A-NML
+    name: Non-monotonic Logic
+    object_type: analytic
+    parents:
+    - Symbolic AI
+  source_derived:
+    definition: Non-monotonic logic is a formal logic whose conclusion relation is not monotonic. In other words, non-monotonic logics are devised to capture and represent defeasible inferences (cf. defeasible reasoning), i.e., a kind of inference in which reasoners draw tentative conclusions, enabling reasoners to retract their conclusion(s) based on further evidence.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-NPM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:NumericPatternMatching
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-NPM
+  d3fend:
+    d3fend_id: D3A-NPM
+    name: Numeric Pattern Matching
+    object_type: analytic
+    parents:
+    - Pattern Matching
+  source_derived:
+    definition: Numeric pattern matching uses a pattern specification and sees if the numeric value matches that pattern--simple forms include exact matching and range matching.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-NPT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Non-ParametricTests
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-NPT
+  d3fend:
+    d3fend_id: D3A-NPT
+    name: Non-Parametric Tests
+    object_type: analytic
+    parents:
+    - Hypothesis Testing
+  source_derived:
+    definition: A non-parametric test relies is used when the underlying distribution of data is non-symmetric (non-normal distribution).
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-NR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:NonlinearRegression
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-NR
+  d3fend:
+    d3fend_id: D3A-NR
+    name: Nonlinear Regression
+    object_type: analytic
+    parents:
+    - Regression Analysis
+  source_derived:
+    definition: Nonlinear regression is a form of regression analysis in which observational data are modeled by a function which is a nonlinear combination of the model parameters and depends on one or more independent variables.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-NRL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:NonlinearRegressionLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-NRL
+  d3fend:
+    d3fend_id: D3A-NRL
+    name: Nonlinear Regression Learning
+    object_type: analytic
+    parents:
+    - Regression Analysis Learning
+  source_derived:
+    definition: A supervised learning method that builds a non-linear regression model using training data.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-OWL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:OWL
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-OWL
+  d3fend:
+    d3fend_id: D3A-OWL
+    name: OWL
+    object_type: analytic
+    parents:
+    - Description Logic
+  source_derived:
+    definition: The Web Ontology Language (OWL) is a family of knowledge representation languages for authoring ontologies.
+    synonyms:
+    - Web Ontology Language
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PBC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Projection-basedClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PBC
+  d3fend:
+    d3fend_id: D3A-PBC
+    name: Projection-based Clustering
+    object_type: analytic
+    parents:
+    - High-dimension Clustering
+  source_derived:
+    definition: Projection Based Clustering is a clustering framework based on a chosen projection method and projection method a parameter-free high-dimensional data visualization technique.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PBCC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Point-biserialCorrelationCoefficient
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PBCC
+  d3fend:
+    d3fend_id: D3A-PBCC
+    name: Point-biserial Correlation Coefficient
+    object_type: analytic
+    parents:
+    - Correlation
+  source_derived:
+    definition: The point biserial correlation coefficient (rpb) is a correlation coefficient used when one variable (e.g. Y) is dichotomous; Y can either be "naturally" dichotomous, like whether a coin lands heads or tails, or an artificially dichotomized variable.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PBL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Perturbation-basedLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PBL
+  d3fend:
+    d3fend_id: D3A-PBL
+    name: Perturbation-based Learning
+    object_type: analytic
+    parents:
+    - Intrinsically Semi-supervised Learning
+  source_derived:
+    definition: Perturbation based methods are proposed under the smoothness assumption, which indicates that two data points close to each other in feature space are likely to have the same label.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PBTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Parameter-basedTransferLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PBTL
+  d3fend:
+    d3fend_id: D3A-PBTL
+    name: Parameter-based Transfer Learning
+    object_type: analytic
+    parents:
+    - Homogenous Transfer Learning
+  source_derived:
+    definition: The idea behind parameter-based methods is that a well-trained model on the source domain has learned a well-defined structure, and if two tasks are related, this structure can be transferred to the target model.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:PhiCoefficient
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PC
+  d3fend:
+    d3fend_id: D3A-PC
+    name: Phi Coefficient
+    object_type: analytic
+    parents:
+    - Correlation
+  source_derived:
+    definition: The phi coefficient (or mean square contingency coefficient is a measure of association for two binary variables.
+    synonyms:
+    - Matthews Correlation Coefficient (in machine learning)
+    - MCC
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PCA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:PrincipalComponentAnalysis
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PCA
+  d3fend:
+    d3fend_id: D3A-PCA
+    name: Principal Component Analysis
+    object_type: analytic
+    parents:
+    - Multivariate Analysis
+  source_derived:
+    definition: Principal components analysis (PCA) creates a new set of orthogonal variables that contain the same information as the original set. It rotates the axes of variation to give a new set of orthogonal axes, ordered so that they summarize decreasing proportions of the variation.
+    synonyms:
+    - PCA
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PCC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:PearsonsCorrelationCoefficient
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PCC
+  d3fend:
+    d3fend_id: D3A-PCC
+    name: Pearson's Correlation Coefficient
+    object_type: analytic
+    parents:
+    - Correlation
+  source_derived:
+    definition: ''
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PE
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:PointEstimation
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PE
+  d3fend:
+    d3fend_id: D3A-PE
+    name: Point Estimation
+    object_type: analytic
+    parents:
+    - Estimation
+  source_derived:
+    definition: A point estimation is a single value that estimates the parameter. Point estimates are single values calculated from the sample
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PG
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:PolicyGradient
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PG
+  d3fend:
+    d3fend_id: D3A-PG
+    name: Policy Gradient
+    object_type: analytic
+    parents:
+    - Model-free Reinforcement Learning
+  source_derived:
+    definition: The objective of a Reinforcement Learning Policy Gradient agent is to maximize the “expected” reward when following a policy
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PGG
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ProgressivelyGrowingGAN
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PGG
+  d3fend:
+    d3fend_id: D3A-PGG
+    name: Progressively Growing GAN
+    object_type: analytic
+    parents:
+    - Image Synthesis GAN
+  source_derived:
+    definition: Progressive Growing GAN (ProGAN) is an extension to the GAN training process that allows for the stable training of generator models that can output large high-quality images.
+    synonyms:
+    - ProGAN
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PIX
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Pix2Pix
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PIX
+  d3fend:
+    d3fend_id: D3A-PIX
+    name: Pix2Pix
+    object_type: analytic
+    parents:
+    - Image-to-Image Translation GAN
+  source_derived:
+    definition: Pix2Pix is based on condtional GAN architecture and are trained on paired set of images or scenes from two domains to be used for translation.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:PredicateLogic
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PL
+  d3fend:
+    d3fend_id: D3A-PL
+    name: Predicate Logic
+    object_type: analytic
+    parents:
+    - Symbolic AI
+  source_derived:
+    definition: Predicate logic is is collection of formal systems used in mathematics, philosophy, linguistics, and computer science. First-order logic and Higher-order logic both incorporate predicate logic.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:PartialMatching
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PM
+  d3fend:
+    d3fend_id: D3A-PM
+    name: Partial Matching
+    object_type: analytic
+    parents:
+    - String Pattern Matching
+  source_derived:
+    definition: Partial string pattern matching is a special case of string pattern matching where one seeks to find a pattern within a larger string (text). It allows for the detection of patterns that occur as substrings or partial segments within the full string, rather than requiring an exact match across the entire string.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PRO
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Prolog
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PRO
+  d3fend:
+    d3fend_id: D3A-PRO
+    name: Prolog
+    object_type: analytic
+    parents:
+    - Logic Programming
+  source_derived:
+    definition: Prolog has its roots in first-order logic, a formal logic, and unlike many other programming languages.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-PT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ParametricTests
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-PT
+  d3fend:
+    d3fend_id: D3A-PT
+    name: Parametric Tests
+    object_type: analytic
+    parents:
+    - Hypothesis Testing
+  source_derived:
+    definition: A parametric test relies upon the assumption that the data you want to test is (or approximately is) normally distributed.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-QBC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:QueryByCommittee
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-QBC
+  d3fend:
+    d3fend_id: D3A-QBC
+    name: Query By Committee
+    object_type: analytic
+    parents:
+    - Active Learning
+  source_derived:
+    definition: Query by Committee (QBC) takes inspiration from ensemble methods. Instead of just one classifier, it takes into account the decision of a committee C=ℎ1,…,ℎc of classifiers ℎi. Each classifier has the same target classes, but a different underlying model or a different view on the data.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-QL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Q-Learning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-QL
+  d3fend:
+    d3fend_id: D3A-QL
+    name: Q-Learning
+    object_type: analytic
+    parents:
+    - Model-free Reinforcement Learning
+  source_derived:
+    definition: Q-learning is a model-free reinforcement learning algorithm to learn the value of an action in a particular state. It does not require a model of the environment (hence "model-free"), and it can handle problems with stochastic transitions and rewards without requiring adaptations.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:RegressionAnalysis
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RA
+  d3fend:
+    d3fend_id: D3A-RA
+    name: Regression Analysis
+    object_type: analytic
+    parents:
+    - Statistical Method
+  source_derived:
+    definition: Regression analysis is a set of statistical processes for estimating the relationships between a dependent variable (often called the 'outcome' or 'response' variable, or a 'label' in machine learning parlance) and one or more independent variables (often called 'predictors', 'covariates', 'explanatory variables' or 'features').
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RAL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:RegressionAnalysisLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RAL
+  d3fend:
+    d3fend_id: D3A-RAL
+    name: Regression Analysis Learning
+    object_type: analytic
+    parents:
+    - Supervised Learning
+  source_derived:
+    definition: Regression is used to understand the relationship between dependent and independent variables which is then used to make projections, such as for sales revenue for a given business.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RAN
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Range
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RAN
+  d3fend:
+    d3fend_id: D3A-RAN
+    name: Range
+    object_type: analytic
+    parents:
+    - Variability
+  source_derived:
+    definition: The range of a set of data is the difference between the largest and smallest value.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RBTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Relational-basedTransferLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RBTL
+  d3fend:
+    d3fend_id: D3A-RBTL
+    name: Relational-based Transfer Learning
+    object_type: analytic
+    parents:
+    - Homogenous Transfer Learning
+  source_derived:
+    definition: Relational-based Transfer Learning is a subfield of machine learning where knowledge and patterns learned from one domain, characterized by relational and structured data, are transferred to enhance the learning of another related domain. This approach leverages shared concepts, relations, and structures across domains, taking advantage of the rich semantic knowledge within relational data to improve learning performance in the target task.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:RankCorrelationCoefficient
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RC
+  d3fend:
+    d3fend_id: D3A-RC
+    name: Rank Correlation
+    object_type: analytic
+    parents:
+    - Correlation
+  source_derived:
+    definition: A rank correlation is any of several statistics that measure an ordinal association-the relationship between rankings of different ordinal variables or different rankings of the same variable, where a "ranking" is the assignment of the ordering labels "first", "second", "third", etc. to different observations of a particular variable.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RE
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ResamplingEnsemble
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RE
+  d3fend:
+    d3fend_id: D3A-RE
+    name: Resampling Ensemble
+    object_type: analytic
+    parents:
+    - Ensemble Learning
+  source_derived:
+    definition: In the method, the small classes are oversampled and large classes are undersampled. The resampling scale is determined by the ratio of the min class number and max class number. And multiple machine learning methods are selected to construct the ensemble
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RF
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:RandomForest
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RF
+  d3fend:
+    d3fend_id: D3A-RF
+    name: Random Forest
+    object_type: analytic
+    parents:
+    - Bootstrap Aggregating
+  source_derived:
+    definition: Random Forest is a ML method that combines several other ML methods. At its core, Random Forest is an ensemble method of multiple bootstrapped decision trees filled with training data and random feature selection.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:ReinforcementLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RL
+  d3fend:
+    d3fend_id: D3A-RL
+    name: Reinforcement Learning
+    object_type: analytic
+    parents:
+    - Machine Learning
+  source_derived:
+    definition: Reinforcement Learning is a subjugate technique of machine learning that uses feedback to reinforce good or valid rules and lessen the reliance of bad or ineffective rules
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:RangeMatching
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RM
+  d3fend:
+    d3fend_id: D3A-RM
+    name: Range Matching
+    object_type: analytic
+    parents:
+    - Numeric Pattern Matching
+  source_derived:
+    definition: Numeric Range Matching determines if a value lies with an interval of values (i.e., within the range of values.)
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RNN
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:RecurrentNeuralNetwork
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RNN
+  d3fend:
+    d3fend_id: D3A-RNN
+    name: Recurrent Neural Network
+    object_type: analytic
+    parents:
+    - Deep Neural Network Classification
+  source_derived:
+    definition: Recurrent Nerual Networks (RNN) are a class of artificial neural networks where connections between nodes can create a cycle, allowing output from some nodes to affect subsequent input to the same nodes. This allows it to exhibit temporal dynamic behavior.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-RS
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:RandomSplits
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-RS
+  d3fend:
+    d3fend_id: D3A-RS
+    name: Random Splits
+    object_type: analytic
+    parents:
+    - Resampling Ensemble
+  source_derived:
+    definition: The dataset is repeatedly sampled with a random split of the data into train and test sets.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SAR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SARSA
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SAR
+  d3fend:
+    d3fend_id: D3A-SAR
+    name: SARSA
+    object_type: analytic
+    parents:
+    - Model-free Reinforcement Learning
+  source_derived:
+    definition: State-action-reward-state-action (SARSA) is an algorithm for learning a Markov decision process policy, used in the reinforcement learning area of machine learning.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SpectralClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SC
+  d3fend:
+    d3fend_id: D3A-SC
+    name: Spectral Clustering
+    object_type: analytic
+    parents:
+    - Graph-based Clustering
+  source_derived:
+    definition: Spectral clustering is a technique that identifies communities of nodes in a graph based on the edges connecting them.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SD
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SomersD
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SD
+  d3fend:
+    d3fend_id: D3A-SD
+    name: Somers' D
+    object_type: analytic
+    parents:
+    - Rank Correlation
+  source_derived:
+    definition: ''
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SEM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:StringEquivalenceMatching
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SEM
+  d3fend:
+    d3fend_id: D3A-SEM
+    name: String Equivalence Matching
+    object_type: analytic
+    parents:
+    - Equivalence Matching
+    - String Pattern Matching
+  source_derived:
+    definition: String equivalence matching is a type of string pattern matching which is exact; that is, the strings being compared must have the same value for each character in their sequence and be of the same length.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SEQ
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SeqGAN
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SEQ
+  d3fend:
+    d3fend_id: D3A-SEQ
+    name: SeqGAN
+    object_type: analytic
+    parents:
+    - Generative Adversarial Network
+  source_derived:
+    definition: Sequence Generation Framework (SeqGAN) models the data generator as a stochastic policy in reinforcement learning (RL), SeqGAN bypasses the generator differentiation problem by directly performing gradient policy update.
+    synonyms:
+    - Sequence GAN
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SFTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SymmetricFeature-basedTransferLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SFTL
+  d3fend:
+    d3fend_id: D3A-SFTL
+    name: Symmetric Feature-based Transfer Learning
+    object_type: analytic
+    parents:
+    - Homogenous Transfer Learning
+  source_derived:
+    definition: Homogeneous symmetric transformation takes both the source feature space Xs and target feature space Xt and learns feature transformations as to project each onto a common subspace Xc for adaptation purposes. This derived subspace becomes a domain-invariant feature subspace to associate cross-domain data, and in effect, reduces marginal distribution differences.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SKE
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Skewness
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SKE
+  d3fend:
+    d3fend_id: D3A-SKE
+    name: Skewness
+    object_type: analytic
+    parents:
+    - Distribution Properties
+  source_derived:
+    definition: Skewness is a measure of the asymmetry of the probability distribution of a real-valued random variable about its mean. The standardized moment of a probability distribution function.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SupervisedLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SL
+  d3fend:
+    d3fend_id: D3A-SL
+    name: Supervised Learning
+    object_type: analytic
+    parents:
+    - Machine Learning
+  source_derived:
+    definition: Supervised learning establishes a relationship between the known input and output variables to conduct a predictive analysis.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SoundexMatching
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SM
+  d3fend:
+    d3fend_id: D3A-SM
+    name: Soundex Matching
+    object_type: analytic
+    parents:
+    - Partial Matching
+  source_derived:
+    definition: Soundex is a phonetic algorithm for indexing names by sound, as pronounced in English.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SOM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Self-organizingMap
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SOM
+  d3fend:
+    d3fend_id: D3A-SOM
+    name: Self-organizing Map
+    object_type: analytic
+    parents:
+    - ANN-based Clustering
+  source_derived:
+    definition: A Self-Organizing Map (SOM) is a unsupervised learning model in Artificial Neural Network where the feature maps are the generated two-dimensional discretized form of an input space during the model training (based on competitive learning)
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SPM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:StringPatternMatching
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SPM
+  d3fend:
+    d3fend_id: D3A-SPM
+    name: String Pattern Matching
+    object_type: analytic
+    parents:
+    - Pattern Matching
+  source_derived:
+    definition: String pattern-matching algorithms, also known as string-matching algorithms, are an important class of string algorithms that try to find a place where one or several strings (also called patterns) are found within a larger string or text
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SymbolicAI
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SR
+  d3fend:
+    d3fend_id: D3A-SR
+    name: Symbolic AI
+    object_type: analytic
+    parents:
+    - Symbolic Logic
+  source_derived:
+    definition: Symbolic artificial intelligence is the term for the collection of all methods in artificial intelligence that are based on high-level symbolic (human-readable) representations of problems, logic, and search.
+    synonyms:
+    - Symbolic Artificial Intelligence
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SRCC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SpearmansRankCorrelationCoefficient
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SRCC
+  d3fend:
+    d3fend_id: D3A-SRCC
+    name: Spearman's Rank Correlation Coefficient
+    object_type: analytic
+    parents:
+    - Rank Correlation
+  source_derived:
+    definition: ''
+    synonyms:
+    - Spearman's Rho
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSB
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedBoosting
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSB
+  d3fend:
+    d3fend_id: D3A-SSB
+    name: Semi-supervised Boosting
+    object_type: analytic
+    parents:
+    - Semi-supervised Wrapper Method
+  source_derived:
+    definition: Boosting methods can be readily extended to the semi-supervised setting, by introducing pseudo-labeled data after each learning step; which gives rise to the idea of semi-supervised boosting methods. The pseudo-labeling approach of self- training and co-training can be easily extended to boosting methods. Several boosting methods such as SSMBoost, ASSEMBLE, SemiBoost, RegBoost, etc can be found which can be applied for utilizing unlabeled datasets for supervised classifiers.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSCT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedCo-training
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSCT
+  d3fend:
+    d3fend_id: D3A-SSCT
+    name: Semi-supervised Co-training
+    object_type: analytic
+    parents:
+    - Semi-supervised Wrapper Method
+  source_derived:
+    definition: Multi-view co-training involves training the classifiers in completely different views of training data. On the other hand, single-view co-training methods are generally applied as ensemble methods.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSCTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedCluster-then-label
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSCTL
+  d3fend:
+    d3fend_id: D3A-SSCTL
+    name: Semi-supervised Cluster-then-label
+    object_type: analytic
+    parents:
+    - Unsupervised Preprocessing
+  source_derived:
+    definition: Pre-training methods are aimed to guide the parameters of a network towards interesting regions in model space using unlabeled data, before fine-tuning the parameters with the labeled data.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSFE
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedFeatureExtraction
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSFE
+  d3fend:
+    d3fend_id: D3A-SSFE
+    name: Semi-supervised Feature Extraction
+    object_type: analytic
+    parents:
+    - Unsupervised Preprocessing
+  source_derived:
+    definition: Feature extraction refers to reducing the number of dimensions in a data point so that it is computationally feasible and effective to learn a model.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSGML
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedGenerativeModelLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSGML
+  d3fend:
+    d3fend_id: D3A-SSGML
+    name: Semi-supervised Generative Model Learning
+    object_type: analytic
+    parents:
+    - Intrinsically Semi-supervised Learning
+  source_derived:
+    definition: A Semi Supervised Machine Learning model which assume that the distributions take some particular form p(x|y,theta) parameterized by the vector. If these assumptions are incorrect, the unlabeled data may actually decrease the accuracy of the solution relative to what would have been obtained from labeled data alone. However, if the assumptions are correct, then the unlabeled data necessarily improves performance.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSIL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedInductiveLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSIL
+  d3fend:
+    d3fend_id: D3A-SSIL
+    name: Semi-supervised Inductive Learning
+    object_type: analytic
+    parents:
+    - Semi-Supervised Learning
+  source_derived:
+    definition: The goal of inductive learning is to infer the correct mapping from X to Y.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-SupervisedLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSL
+  d3fend:
+    d3fend_id: D3A-SSL
+    name: Semi-Supervised Learning
+    object_type: analytic
+    parents:
+    - Machine Learning
+  source_derived:
+    definition: Semi-supervised learning is a branch of machine learning that combines a small amount of labeled data with a large amount of unlabeled data during training.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSML
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedManifoldLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSML
+  d3fend:
+    d3fend_id: D3A-SSML
+    name: Semi-supervised Manifold Learning
+    object_type: analytic
+    parents:
+    - Intrinsically Semi-supervised Learning
+  source_derived:
+    definition: A version of Semi-Supervised Learning that applies the Manifold assumption that the data like approximately on a manifold of much lower dimension than the input space.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSPT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedPre-training
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSPT
+  d3fend:
+    d3fend_id: D3A-SSPT
+    name: Semi-supervised Pre-training
+    object_type: analytic
+    parents:
+    - Unsupervised Preprocessing
+  source_derived:
+    definition: Pre-training methods are aimed to guide the parameters of a network towards interesting regions in model space using unlabeled data, before fine-tuning the parameters with the labeled data
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSST
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedSelf-training
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSST
+  d3fend:
+    d3fend_id: D3A-SSST
+    name: Semi-supervised Self-training
+    object_type: analytic
+    parents:
+    - Semi-supervised Wrapper Method
+  source_derived:
+    definition: Self-training is the procedure in which a supervised method for classification or regression is modified it to work in a semi-supervised manner, taking advantage of labeled and unlabeled data
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSTL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedTransductiveLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSTL
+  d3fend:
+    d3fend_id: D3A-SSTL
+    name: Semi-supervised Transductive Learning
+    object_type: analytic
+    parents:
+    - Semi-Supervised Learning
+  source_derived:
+    definition: 'The goal of transductive learning is to infer the correct labels for the given unlabeled data
+
+      x_{l+1},... ,x_{l+u} only'
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SSWM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Semi-supervisedWrapperMethod
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SSWM
+  d3fend:
+    d3fend_id: D3A-SSWM
+    name: Semi-supervised Wrapper Method
+    object_type: analytic
+    parents:
+    - Semi-Supervised Learning
+  source_derived:
+    definition: The principle behind wrapper methods is that we train a model with labeled data and then generate pseudo-labels for the unlabeled data using the trained model iteratively.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-STA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Stacking
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-STA
+  d3fend:
+    d3fend_id: D3A-STA
+    name: Stacking
+    object_type: analytic
+    parents:
+    - Ensemble Learning
+  source_derived:
+    definition: Stacking is a method of using the results and predictions from one layer of ML models as inputs to another layer of ML models. Stacking (sometimes called stacked generalization) involves training a model to combine the predictions of several other learning algorithms.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-STY
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:StyleGAN
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-STY
+  d3fend:
+    d3fend_id: D3A-STY
+    name: StyleGAN
+    object_type: analytic
+    parents:
+    - Image Synthesis GAN
+  source_derived:
+    definition: Successor to the ProGAN.
+    synonyms:
+    - Style GAN
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SVD
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SingularValueDecomposition
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SVD
+  d3fend:
+    d3fend_id: D3A-SVD
+    name: Singular Value Decomposition
+    object_type: analytic
+    parents:
+    - Dimension Reduction
+  source_derived:
+    definition: Singular Value Decomposition (SVD) is an algorithm that represents a matrix as a linear series of data and to find the set of factors that will best predict an outcome
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-SVMC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:SupportVectorMachineClassification
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-SVMC
+  d3fend:
+    d3fend_id: D3A-SVMC
+    name: Support Vector Machine Classification
+    object_type: analytic
+    parents:
+    - Classification
+  source_derived:
+    definition: Support Vector Machine (SVM) is a robust classification and regression technique that maximizes the predictive accuracy of a model without overfitting the training data. SVM is particularly suited to analyzing data with very large numbers (for example, thousands) of predictor fields.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-TBL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Transformer-basedLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-TBL
+  d3fend:
+    d3fend_id: D3A-TBL
+    name: Transformer-based Learning
+    object_type: analytic
+    parents:
+    - Machine Learning
+  source_derived:
+    definition: A transformer is a deep learning model. It is distinguished by its adoption of self-attention, differentially weighting the significance of each part of the input (which includes the recursive output) data.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-TDL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:TemporalDifferenceLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-TDL
+  d3fend:
+    d3fend_id: D3A-TDL
+    name: Temporal Difference Learning
+    object_type: analytic
+    parents:
+    - Model-free Reinforcement Learning
+  source_derived:
+    definition: Temporal difference (TD) learning refers to a class of model-free reinforcement learning methods which learn by bootstrapping from the current estimate of the value function. These methods sample from the environment, like Monte Carlo methods, and perform updates based on current estimates, like dynamic programming methods
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-TL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:TemporalLogic
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-TL
+  d3fend:
+    d3fend_id: D3A-TL
+    name: Temporal Logic
+    object_type: analytic
+    parents:
+    - Modal Logic
+  source_derived:
+    definition: Temporal logic addresses the semantics of tense; i.e., qualifying expressions of when.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-TM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:TrimmedMean
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-TM
+  d3fend:
+    d3fend_id: D3A-TM
+    name: Trimmed Mean
+    object_type: analytic
+    parents:
+    - Central Tendency
+  source_derived:
+    definition: The arithmetic mean of data values after a certain number or proportion of the highest and lowest data values have been discarded.
+    synonyms:
+    - Truncated mean
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-TSA
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:TimeSeriesAnalysis
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-TSA
+  d3fend:
+    d3fend_id: D3A-TSA
+    name: Time Series Analysis
+    object_type: analytic
+    parents:
+    - Statistical Method
+  source_derived:
+    definition: Time series analysis comprises methods for analyzing time series data in order to extract meaningful statistics and other characteristics of the data.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-TSC
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:t-SNEClustering
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-TSC
+  d3fend:
+    d3fend_id: D3A-TSC
+    name: t-SNE Clustering
+    object_type: analytic
+    parents:
+    - Projection-based Clustering
+  source_derived:
+    definition: T-distributed Stochastic Neighbor Embedding (t-SNE) is a statistical method for visualizing high-dimensional data by giving each datapoint a location in a two or three-dimensional map.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-TX
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Transformer-XL
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-TX
+  d3fend:
+    d3fend_id: D3A-TX
+    name: Transformer-XL
+    object_type: analytic
+    parents:
+    - Transformer-based Learning
+  source_derived:
+    definition: Transformer-XL is a transformer architecture that introduces the notion of recurrence to the deep self-attention network. Instead of computing the hidden states from scratch for each new segment, Transformer-XL reuses the hidden states obtained in previous segments.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-UL
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:UnsupervisedLearning
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-UL
+  d3fend:
+    d3fend_id: D3A-UL
+    name: Unsupervised Learning
+    object_type: analytic
+    parents:
+    - Machine Learning
+  source_derived:
+    definition: Unsupervised learning creates relationships with unlabeled data without the input of a human or other outside actor. Uses only input data.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-UP
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:UnsupervisedPreprocessing
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-UP
+  d3fend:
+    d3fend_id: D3A-UP
+    name: Unsupervised Preprocessing
+    object_type: analytic
+    parents:
+    - Semi-Supervised Learning
+  source_derived:
+    definition: When performing unsupervised learning, the machine is presented with unlabeled data. (Unlabeled data has no target.) Unsupervised learning algorithms seek to discover intrinsic patterns that underlie the data, such as a clustering parameter or a redundant parameter (dimension) that can be reduced.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-US
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:UncertaintySampling
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-US
+  d3fend:
+    d3fend_id: D3A-US
+    name: Uncertainty Sampling
+    object_type: analytic
+    parents:
+    - Active Learning
+  source_derived:
+    definition: Makes the utility inversely proportional to the uncertainty of the model with respect to the sample and will work with any  model provided it can assess its uncertainty of a predection.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-VAR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Variability
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-VAR
+  d3fend:
+    d3fend_id: D3A-VAR
+    name: Variability
+    object_type: analytic
+    parents:
+    - Descriptive Statistics
+  source_derived:
+    definition: Dispersion (also called variability, scatter, or spread) is the extent to which a distribution is stretched or squeezed. A measure of statistical dispersion is a nonnegative real number that is zero if all the data are the same and increases as the data become more diverse.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-VOT
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:Voting
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-VOT
+  d3fend:
+    d3fend_id: D3A-VOT
+    name: Voting
+    object_type: analytic
+    parents:
+    - Ensemble Learning
+  source_derived:
+    definition: Voting is another form of ensembling.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-VR
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:VarianceReduction
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-VR
+  d3fend:
+    d3fend_id: D3A-VR
+    name: Variance Reduction
+    object_type: analytic
+    parents:
+    - Active Learning
+  source_derived:
+    definition: Leverages a well-known result from statistical learning and decomposes the model error into a data noise term, a model bias term and a model variance term. As the noise term only depends on the data and the bias is induced by the choice of model, any reduction in the error can only come from the variance term.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: D3A-WM
+  source:
+    document_id: MITRE-D3FEND
+    document_title: MITRE D3FEND
+    publisher: MITRE
+    url: https://d3fend.mitre.org/technique/d3f:WeightedMean
+    version: ontology (src TTL)
+    publication_date: null
+    license: D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use
+    license_url: https://d3fend.mitre.org/resources/legal/
+    page_start: null
+    page_end: null
+    section: analytic/D3A-WM
+  d3fend:
+    d3fend_id: D3A-WM
+    name: Weighted Mean
+    object_type: analytic
+    parents:
+    - Central Tendency
+  source_derived:
+    definition: A mean that incorporates weighting to certain data elements.
+    synonyms: []
+    digital_artifacts: []
+  analyst_enrichment: {}
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''

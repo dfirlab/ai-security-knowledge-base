@@ -1,5 +1,5 @@
 metadata:
-  built_at_utc: '2026-06-26T01:13:14.621707+00:00'
+  built_at_utc: '2026-06-26T01:27:04.477527+00:00'
   description: ATT&CK technique -> D3FEND defensive techniques, inferred via D3FEND's shared-digital-artifact model. Every row requires_human_review; authoritative curated mappings are the official d3fend-full-mappings / ATT&CK-Mitigations->D3FEND exports.
   sources:
   - MITRE D3FEND (ontology TTL)
@@ -425,7 +425,7 @@ countermeasures:
 - attack_id: T0830
   attack_name: null
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -510,7 +510,7 @@ countermeasures:
 - attack_id: T0840
   attack_name: null
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -551,7 +551,7 @@ countermeasures:
 - attack_id: T0842
   attack_name: null
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -596,7 +596,7 @@ countermeasures:
 - attack_id: T0846
   attack_name: null
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -662,7 +662,7 @@ countermeasures:
 - attack_id: T0848
   attack_name: null
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -954,7 +954,7 @@ countermeasures:
 - attack_id: T0885
   attack_name: null
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -1005,7 +1005,7 @@ countermeasures:
 - attack_id: T0888
   attack_name: null
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -1165,7 +1165,7 @@ countermeasures:
 - attack_id: T0894
   attack_name: null
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -1250,7 +1250,7 @@ countermeasures:
 - attack_id: T0895
   attack_name: null
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -1641,7 +1641,7 @@ countermeasures:
 - attack_id: T1018
   attack_name: Remote System Discovery
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -3471,7 +3471,7 @@ countermeasures:
 - attack_id: T1205
   attack_name: Traffic Signaling
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -3512,7 +3512,7 @@ countermeasures:
 - attack_id: T1205.001
   attack_name: Port Knocking
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -3687,7 +3687,7 @@ countermeasures:
 - attack_id: T1218.003
   attack_name: CMSTP
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -4512,7 +4512,7 @@ countermeasures:
 - attack_id: T1550.001
   attack_name: Application Access Token
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -4707,7 +4707,7 @@ countermeasures:
 - attack_id: T1557
   attack_name: Adversary-in-the-Middle
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
@@ -4949,7 +4949,7 @@ countermeasures:
 - attack_id: T1565.002
   attack_name: Transmitted Data Manipulation
   d3fend_countermeasures:
-  - d3fend_id: ' D3-APCA'
+  - d3fend_id: D3-APCA
     d3fend_name: Application Protocol Command Analysis
     shared_digital_artifacts:
     - Network Traffic
