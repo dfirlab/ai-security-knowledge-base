@@ -1,0 +1,19 @@
+{
+  "document_id": "CIS-CONTROLS-V8-1",
+  "document_title": "CIS Critical Security Controls v8.1",
+  "publisher": "Center for Internet Security",
+  "url": "https://www.cisecurity.org/controls/v8-1",
+  "version": "8.1",
+  "license": "CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use",
+  "retrieval_url": "https://www.cisecurity.org/controls/v8-1 (full workbook registration-gated)",
+  "retrieval_timestamp_utc": "2026-06-26T01:11:28.203548+00:00",
+  "source_format": "assembled-from-companion-guide",
+  "counts": {
+    "controls": 18,
+    "safeguards": 153,
+    "IG1": 56,
+    "IG2": 130,
+    "IG3": 153
+  },
+  "extraction_notes": "CIS v8.1 base catalog assembled from the official v8.1 safeguard metadata embedded in the CIS AI LLM Companion Guide extraction already in this repo (covers all 18 controls / 153 safeguards with official descriptions, asset type, security function, IG). The full CIS workbook download is registration-gated; re-pin recommended. AI-specific guidance lives in the cis-controls-v8-1-ai-* folders."
+}

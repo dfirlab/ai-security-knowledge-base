@@ -1,0 +1,306 @@
+- id: CIS-V8.1-C01
+  cis:
+    cis_control_id: '01'
+    cis_control_name: Inventory and Control of Enterprise Assets
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/01
+- id: CIS-V8.1-C02
+  cis:
+    cis_control_id: '02'
+    cis_control_name: Inventory and Control of Software Assets
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/02
+- id: CIS-V8.1-C03
+  cis:
+    cis_control_id: '03'
+    cis_control_name: Data Protection
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/03
+- id: CIS-V8.1-C04
+  cis:
+    cis_control_id: '04'
+    cis_control_name: Secure Configuration of Enterprise Assets and Software
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/04
+- id: CIS-V8.1-C05
+  cis:
+    cis_control_id: '05'
+    cis_control_name: Account Management
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/05
+- id: CIS-V8.1-C06
+  cis:
+    cis_control_id: '06'
+    cis_control_name: Access Control Management
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/06
+- id: CIS-V8.1-C07
+  cis:
+    cis_control_id: '07'
+    cis_control_name: Continuous Vulnerability Management
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/07
+- id: CIS-V8.1-C08
+  cis:
+    cis_control_id: 08
+    cis_control_name: Audit Log Management
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/08
+- id: CIS-V8.1-C09
+  cis:
+    cis_control_id: 09
+    cis_control_name: Email and Web Browser Protections
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/09
+- id: CIS-V8.1-C10
+  cis:
+    cis_control_id: '10'
+    cis_control_name: Malware Defenses
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/10
+- id: CIS-V8.1-C11
+  cis:
+    cis_control_id: '11'
+    cis_control_name: Data Recovery
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/11
+- id: CIS-V8.1-C12
+  cis:
+    cis_control_id: '12'
+    cis_control_name: Network Infrastructure Management
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/12
+- id: CIS-V8.1-C13
+  cis:
+    cis_control_id: '13'
+    cis_control_name: Network Monitoring and Defense
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/13
+- id: CIS-V8.1-C14
+  cis:
+    cis_control_id: '14'
+    cis_control_name: Security Awareness and Skills Training
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/14
+- id: CIS-V8.1-C15
+  cis:
+    cis_control_id: '15'
+    cis_control_name: Service Provider Management
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/15
+- id: CIS-V8.1-C16
+  cis:
+    cis_control_id: '16'
+    cis_control_name: Application Software Security
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/16
+- id: CIS-V8.1-C17
+  cis:
+    cis_control_id: '17'
+    cis_control_name: Incident Response Management
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/17
+- id: CIS-V8.1-C18
+  cis:
+    cis_control_id: '18'
+    cis_control_name: Penetration Testing
+    object_type: control
+  source:
+    document_id: CIS-CONTROLS-V8-1
+    document_title: CIS Critical Security Controls v8.1
+    publisher: Center for Internet Security
+    url: https://www.cisecurity.org/controls/v8-1
+    version: '8.1'
+    publication_date: null
+    license: CIS Controls v8.1 — © Center for Internet Security; used under CIS Controls Terms of Use
+    license_url: https://www.cisecurity.org/controls/v8-1
+    page_start: null
+    page_end: null
+    section: safeguard/18
