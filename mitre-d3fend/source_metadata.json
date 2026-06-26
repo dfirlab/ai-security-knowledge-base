@@ -1,0 +1,19 @@
+{
+  "document_id": "MITRE-D3FEND",
+  "document_title": "MITRE D3FEND",
+  "publisher": "MITRE",
+  "url": "https://d3fend.mitre.org/",
+  "version": "ontology source (d3fend-protege.ttl)",
+  "license": "D3FEND — © The MITRE Corporation; used under the MITRE D3FEND Terms of Use",
+  "canonical_repository": "https://github.com/d3fend/d3fend-ontology",
+  "retrieval_url": "https://github.com/d3fend/d3fend-ontology/blob/master/src/ontology/d3fend-protege.ttl",
+  "retrieval_timestamp_utc": "2026-06-26T01:12:30.868288+00:00",
+  "retrieval_sha256": "fea8aaebc740e65300199d7ef75a6eab4584521f71d4c699fab318088b103781",
+  "retrieval_size_bytes": 3336181,
+  "source_format": "owl-ttl",
+  "counts": {
+    "defensive_techniques": 497,
+    "inferred_attack_mappings": 1024
+  },
+  "extraction_notes": "D3FEND from the ontology source TTL. Defensive techniques + their digital artifacts are asserted. The D3FEND<->ATT&CK technique mapping is INFERRED via shared digital artifacts (D3FEND's own model: a defensive technique acts on an artifact that an ATT&CK technique produces/uses); every inferred row is flagged requires_human_review. The official curated export (d3fend-full-mappings) and the ATT&CK-Mitigations->D3FEND table are built artifacts not committed to the source repo; re-pin from d3fend.mitre.org when needed."
+}
