@@ -1,0 +1,21 @@
+{
+  "document_id": "NIST-CSF-2-0",
+  "document_title": "NIST Cybersecurity Framework 2.0",
+  "publisher": "NIST",
+  "url": "https://www.nist.gov/cyberframework",
+  "version": "2.0",
+  "license": "NIST — U.S. Government Work (public domain)",
+  "canonical_repository": "https://github.com/usnistgov/oscal-content",
+  "retrieval_url": "https://github.com/usnistgov/oscal-content/blob/main/nist.gov/CSF/v2.0/json/NIST_CSF_v2.0_catalog.json",
+  "retrieval_timestamp_utc": "2026-06-26T01:10:03.843627+00:00",
+  "retrieval_sha256": "4836943f21d393f2821df85ada4e6f3c0617243b4ddf44263fe68205400210b4",
+  "retrieval_size_bytes": 349827,
+  "source_format": "oscal-catalog-json",
+  "counts": {
+    "functions": 6,
+    "categories": 22,
+    "subcategories": 106,
+    "excluded_withdrawn_csf_1_1": 91
+  },
+  "extraction_notes": "From official NIST OSCAL CSF catalog. The catalog mixes CSF 1.1 + 2.0; entries marked status=withdrawn (CSF 1.1) are EXCLUDED so this reflects CSF 2.0 only (6 functions, 22 categories, 106 subcategories). OLIR Informative References are published separately (NIST CPRT) and are NOT in this catalog."
+}

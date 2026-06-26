@@ -1,0 +1,528 @@
+- id: GV.OC
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/GV.OC
+  csf:
+    category_id: GV.OC
+    category_name: Organizational Context
+    function_id: GV
+    object_type: category
+  source_derived:
+    description: The circumstances - mission, stakeholder expectations, dependencies, and legal, regulatory, and contractual requirements - surrounding the organization's cybersecurity risk management decisions are understood
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: GV.OV
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/GV.OV
+  csf:
+    category_id: GV.OV
+    category_name: Oversight
+    function_id: GV
+    object_type: category
+  source_derived:
+    description: Results of organization-wide cybersecurity risk management activities and performance are used to inform, improve, and adjust the risk management strategy
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: GV.PO
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/GV.PO
+  csf:
+    category_id: GV.PO
+    category_name: Policy
+    function_id: GV
+    object_type: category
+  source_derived:
+    description: Organizational cybersecurity policy is established, communicated, and enforced
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: GV.RM
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/GV.RM
+  csf:
+    category_id: GV.RM
+    category_name: Risk Management Strategy
+    function_id: GV
+    object_type: category
+  source_derived:
+    description: The organization's priorities, constraints, risk tolerance and appetite statements, and assumptions are established, communicated, and used to support operational risk decisions
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: GV.RR
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/GV.RR
+  csf:
+    category_id: GV.RR
+    category_name: Roles, Responsibilities, and Authorities
+    function_id: GV
+    object_type: category
+  source_derived:
+    description: Cybersecurity roles, responsibilities, and authorities to foster accountability, performance assessment, and continuous improvement are established and communicated
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: GV.SC
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/GV.SC
+  csf:
+    category_id: GV.SC
+    category_name: Cybersecurity Supply Chain Risk Management
+    function_id: GV
+    object_type: category
+  source_derived:
+    description: Cyber supply chain risk management processes are identified, established, managed, monitored, and improved by organizational stakeholders
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: ID.AM
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/ID.AM
+  csf:
+    category_id: ID.AM
+    category_name: Asset Management
+    function_id: ID
+    object_type: category
+  source_derived:
+    description: Assets (e.g., data, hardware, software, systems, facilities, services, people) that enable the organization to achieve business purposes are identified and managed consistent with their relative importance to organizational objectives and the organization's risk strategy
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: ID.IM
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/ID.IM
+  csf:
+    category_id: ID.IM
+    category_name: Improvement
+    function_id: ID
+    object_type: category
+  source_derived:
+    description: Improvements to organizational cybersecurity risk management processes, procedures and activities are identified across all CSF Functions
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: ID.RA
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/ID.RA
+  csf:
+    category_id: ID.RA
+    category_name: Risk Assessment
+    function_id: ID
+    object_type: category
+  source_derived:
+    description: The cybersecurity risk to the organization, assets, and individuals is understood by the organization
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: PR.AA
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/PR.AA
+  csf:
+    category_id: PR.AA
+    category_name: Identity Management, Authentication, and Access Control
+    function_id: PR
+    object_type: category
+  source_derived:
+    description: Access to physical and logical assets is limited to authorized users, services, and hardware and managed commensurate with the assessed risk of unauthorized access
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: PR.AT
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/PR.AT
+  csf:
+    category_id: PR.AT
+    category_name: Awareness and Training
+    function_id: PR
+    object_type: category
+  source_derived:
+    description: The organization's personnel are provided with cybersecurity awareness and training so that they can perform their cybersecurity-related tasks
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: PR.DS
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/PR.DS
+  csf:
+    category_id: PR.DS
+    category_name: Data Security
+    function_id: PR
+    object_type: category
+  source_derived:
+    description: Data are managed consistent with the organization's risk strategy to protect the confidentiality, integrity, and availability of information
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: PR.IR
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/PR.IR
+  csf:
+    category_id: PR.IR
+    category_name: Technology Infrastructure Resilience
+    function_id: PR
+    object_type: category
+  source_derived:
+    description: Security architectures are managed with the organization's risk strategy to protect asset confidentiality, integrity, and availability, and organizational resilience
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: PR.PS
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/PR.PS
+  csf:
+    category_id: PR.PS
+    category_name: Platform Security
+    function_id: PR
+    object_type: category
+  source_derived:
+    description: The hardware, software (e.g., firmware, operating systems, applications), and services of physical and virtual platforms are managed consistent with the organization's risk strategy to protect their confidentiality, integrity, and availability
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: DE.AE
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/DE.AE
+  csf:
+    category_id: DE.AE
+    category_name: Adverse Event Analysis
+    function_id: DE
+    object_type: category
+  source_derived:
+    description: Anomalies, indicators of compromise, and other potentially adverse events are analyzed to characterize the events and detect cybersecurity incidents
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: DE.CM
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/DE.CM
+  csf:
+    category_id: DE.CM
+    category_name: Continuous Monitoring
+    function_id: DE
+    object_type: category
+  source_derived:
+    description: Assets are monitored to find anomalies, indicators of compromise, and other potentially adverse events
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: RS.AN
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/RS.AN
+  csf:
+    category_id: RS.AN
+    category_name: Incident Analysis
+    function_id: RS
+    object_type: category
+  source_derived:
+    description: Investigations are conducted to ensure effective response and support forensics and recovery activities
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: RS.CO
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/RS.CO
+  csf:
+    category_id: RS.CO
+    category_name: Incident Response Reporting and Communication
+    function_id: RS
+    object_type: category
+  source_derived:
+    description: Response activities are coordinated with internal and external stakeholders as required by laws, regulations, or policies
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: RS.MA
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/RS.MA
+  csf:
+    category_id: RS.MA
+    category_name: Incident Management
+    function_id: RS
+    object_type: category
+  source_derived:
+    description: Responses to detected cybersecurity incidents are managed
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: RS.MI
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/RS.MI
+  csf:
+    category_id: RS.MI
+    category_name: Incident Mitigation
+    function_id: RS
+    object_type: category
+  source_derived:
+    description: Activities are performed to prevent expansion of an event and mitigate its effects
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: RC.CO
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/RC.CO
+  csf:
+    category_id: RC.CO
+    category_name: Incident Recovery Communication
+    function_id: RC
+    object_type: category
+  source_derived:
+    description: Restoration activities are coordinated with internal and external parties
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: RC.RP
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: category/RC.RP
+  csf:
+    category_id: RC.RP
+    category_name: Incident Recovery Plan Execution
+    function_id: RC
+    object_type: category
+  source_derived:
+    description: Restoration activities are performed to ensure operational availability of systems and services affected by cybersecurity incidents
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''

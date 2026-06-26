@@ -1,0 +1,138 @@
+- id: GV
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: function/GV
+  csf:
+    function_id: GV
+    function_name: GOVERN
+    object_type: function
+  source_derived:
+    description: GOVERN
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: ID
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: function/ID
+  csf:
+    function_id: ID
+    function_name: IDENTIFY
+    object_type: function
+  source_derived:
+    description: IDENTIFY
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: PR
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: function/PR
+  csf:
+    function_id: PR
+    function_name: PROTECT
+    object_type: function
+  source_derived:
+    description: PROTECT
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: DE
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: function/DE
+  csf:
+    function_id: DE
+    function_name: DETECT
+    object_type: function
+  source_derived:
+    description: DETECT
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: RS
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: function/RS
+  csf:
+    function_id: RS
+    function_name: RESPOND
+    object_type: function
+  source_derived:
+    description: RESPOND
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
+- id: RC
+  source:
+    document_id: NIST-CSF-2-0
+    document_title: NIST Cybersecurity Framework 2.0
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    version: '2.0'
+    publication_date: '2024-02-26'
+    license: NIST — U.S. Government Work (public domain)
+    license_url: https://www.nist.gov/
+    page_start: null
+    page_end: null
+    section: function/RC
+  csf:
+    function_id: RC
+    function_name: RECOVER
+    object_type: function
+  source_derived:
+    description: RECOVER
+  quality:
+    extraction_confidence: high
+    requires_human_review: false
+    review_notes: ''
